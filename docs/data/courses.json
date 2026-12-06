@@ -12,7 +12,7 @@
     "s": "German"
    },
    "color": "#b4610f",
-   "mb": 72,
+   "mb": 76,
    "levels": [
     {
      "id": "A1",
@@ -1554,7 +1554,7 @@
     "s": "Pharmacy German"
    },
    "color": "#2e7d5b",
-   "mb": 27,
+   "mb": 30,
    "badge": "FSP",
    "about": "Fachsprachprüfung · explained in English",
    "levels": [
