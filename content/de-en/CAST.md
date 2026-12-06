@@ -59,3 +59,10 @@ Reza and Sara are siblings. Their parents also live in Köln now (married 45 yea
 
 New side characters: use other common German names (Paula, Stefan …) or Iranian names (Bahar, Dariush,
 Golnaz …). Do not give a side character the first name of a main cast member.
+
+## Extension units (B2 u11–u30, C1 u11–u30, December 2026)
+
+These units are mostly independent of the family story. Each dialogue has its own pair of side characters, used only in that unit:
+B2 u11: **Paula** and **Stefan**; B2 u12: **Miriam** and **Sven**; B2 u13: **Bahar** and **Nils**; B2 u14: **Clara** and **Moritz**; B2 u15: **Yasmin** and **Jan**; B2 u16: **Shadi** and **Simon**; B2 u17: **Pegah** and **Oliver**; B2 u18: **Golnaz** and **Erik**; B2 u19: **Hannah** and **Emil**; B2 u20: **Frieda** and **Oskar**; B2 u21: **Nora** and **Theo**; B2 u22: **Lea** and **Bernd**; B2 u23: **Greta** and **Anton**; B2 u24: **Ida** and **Ben**; B2 u25: **Jana** and **Fabian**; B2 u26: **Carla** and **Arman**; B2 u27: **Helena** and **Tarek**; B2 u28: **Lina** and **David**; B2 u29: **Mona** and **Kai**; B2 u30: **Hannah** and **Urs**; C1 u11: **Leyla** and **Matthias**; C1 u12: **Roya** and **Henrik**; C1 u13: **Katharina** and **Volker**; C1 u14: **Paulina** and **Richard**; C1 u15: **Miriam** and **Jonathan**; C1 u16: **Dorothea** and **Malte**; C1 u17: **Marie** and **Friedrich**; C1 u18: **Theresa** and **Georg**; C1 u19: **Ronja** and **Herbert**; C1 u20: **Marlene** and **Laurin**; C1 u21: **Susanne** and **Marek**; C1 u22: **Antonia** and **Lasse**; C1 u23: **Edith** and **Jannik**; C1 u24: **Valentina** and **Gregor**; C1 u25: **Mathilda** and **Konrad**; C1 u26: **Svenja** and **Rüdiger**; C1 u27: **Tabea** and **Cornelius**; C1 u28: **Josefine** and **Leopold**; C1 u29: **Henrike** and **Bastian**; C1 u30: **Luise** and **Raphael**.
+Named people in readings: **Dennis Krämer** (B2 u18). Where a dialogue uses a surname, it belongs to the speaker of that unit
+(for example Frau Yilmaz and Herr Lehmann in C1 u18, Herr Novak in C1 u21, Herr Hansen in C1 u25).
