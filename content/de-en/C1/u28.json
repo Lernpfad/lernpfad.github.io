@@ -1,0 +1,689 @@
+{
+  "id": "u28",
+  "level": "C1",
+  "emoji": "😊",
+  "title": {
+    "t": "Humor, Ironie und Satire",
+    "s": "Humor, irony and satire"
+  },
+  "goals": [
+    "Talk about what makes you laugh and where humor has its limits",
+    "Recognize irony and react to a joke",
+    "Understand the small words halt, eben, wohl, schon, bloß, ruhig and etwa"
+  ],
+  "words": [
+    {
+      "id": "w01",
+      "t": "der Humor",
+      "s": "humor, sense of humor",
+      "emoji": "😊",
+      "ex": {
+        "t": "Mit Humor lassen sich auch schwierige Situationen ertragen.",
+        "s": "With humor even difficult situations can be endured."
+      },
+      "sym": true
+    },
+    {
+      "id": "w02",
+      "t": "die Ironie",
+      "s": "irony",
+      "emoji": "",
+      "ex": {
+        "t": "Ironie wird in E-Mails leicht missverstanden.",
+        "s": "Irony is easily misunderstood in emails."
+      }
+    },
+    {
+      "id": "w03",
+      "t": "die Satire",
+      "s": "satire",
+      "emoji": "",
+      "ex": {
+        "t": "Die Sendung verbindet Nachrichten mit bissiger Satire.",
+        "s": "The show combines news with biting satire."
+      }
+    },
+    {
+      "id": "w04",
+      "t": "die Pointe",
+      "s": "punchline",
+      "emoji": "",
+      "ex": {
+        "t": "Er hat die Pointe verraten, bevor der Witz zu Ende war.",
+        "s": "He gave away the punchline before the joke was over."
+      }
+    },
+    {
+      "id": "w05",
+      "t": "das Wortspiel",
+      "s": "pun, play on words",
+      "emoji": "",
+      "ex": {
+        "t": "Der Name des Friseursalons ist ein Wortspiel.",
+        "s": "The name of the hair salon is a pun."
+      }
+    },
+    {
+      "id": "w06",
+      "t": "die Zweideutigkeit",
+      "s": "ambiguity, double meaning",
+      "emoji": "",
+      "ex": {
+        "t": "Der Witz lebt von der Zweideutigkeit eines einzigen Wortes.",
+        "s": "The joke depends on the double meaning of a single word."
+      }
+    },
+    {
+      "id": "w07",
+      "t": "der Spott",
+      "s": "mockery, ridicule",
+      "emoji": "",
+      "ex": {
+        "t": "Nach der Niederlage musste der Trainer viel Spott ertragen.",
+        "s": "After the defeat the coach had to endure a great deal of mockery."
+      }
+    },
+    {
+      "id": "w08",
+      "t": "sich lustig machen über + A",
+      "s": "to make fun of",
+      "emoji": "",
+      "ex": {
+        "t": "Die Kinder machten sich über seinen Akzent lustig.",
+        "s": "The children made fun of his accent."
+      }
+    },
+    {
+      "id": "w09",
+      "t": "jdn. auf den Arm nehmen",
+      "s": "to pull someone's leg",
+      "emoji": "",
+      "ex": {
+        "t": "Glaub ihm kein Wort, er nimmt dich nur auf den Arm.",
+        "s": "Don't believe a word he says; he's only pulling your leg."
+      }
+    },
+    {
+      "id": "w10",
+      "t": "die Übertreibung",
+      "s": "exaggeration",
+      "emoji": "",
+      "ex": {
+        "t": "Satire arbeitet mit bewusster Übertreibung.",
+        "s": "Satire works with deliberate exaggeration."
+      }
+    },
+    {
+      "id": "w11",
+      "t": "die Untertreibung",
+      "s": "understatement",
+      "emoji": "",
+      "ex": {
+        "t": "Zu sagen, es habe ein wenig geregnet, wäre eine Untertreibung.",
+        "s": "To say that it rained a little would be an understatement."
+      }
+    },
+    {
+      "id": "w12",
+      "t": "schlagfertig",
+      "s": "quick-witted",
+      "emoji": "",
+      "ex": {
+        "t": "Auf die freche Frage reagierte sie schlagfertig.",
+        "s": "She responded quick-wittedly to the cheeky question."
+      }
+    },
+    {
+      "id": "w13",
+      "t": "die Schadenfreude",
+      "s": "schadenfreude, pleasure at someone else's misfortune",
+      "emoji": "",
+      "ex": {
+        "t": "Als der Angeber stolperte, konnte sie ihre Schadenfreude kaum verbergen.",
+        "s": "When the show-off stumbled she could hardly hide her schadenfreude."
+      }
+    },
+    {
+      "id": "w14",
+      "t": "das Kabarett",
+      "s": "(political) cabaret, satirical revue",
+      "emoji": "🎭",
+      "ex": {
+        "t": "Im Kabarett wird die Politik der Woche aufs Korn genommen.",
+        "s": "In the cabaret the week's politics are taken aim at."
+      },
+      "sym": true
+    },
+    {
+      "id": "w15",
+      "t": "etw. überspitzen",
+      "s": "to overstate, to exaggerate something",
+      "emoji": "",
+      "ex": {
+        "t": "Der Autor überspitzt die Lage, um sie deutlicher zu machen.",
+        "s": "The author overstates the situation in order to make it clearer."
+      }
+    },
+    {
+      "id": "w16",
+      "t": "die Karikatur",
+      "s": "caricature, cartoon",
+      "emoji": "",
+      "ex": {
+        "t": "Auf der Titelseite war eine Karikatur des Ministers zu sehen.",
+        "s": "On the front page there was a caricature of the minister."
+      }
+    }
+  ],
+  "phrases": [
+    {
+      "id": "p01",
+      "t": "Das war doch nur ein Scherz.",
+      "s": "It was only a joke."
+    },
+    {
+      "id": "p02",
+      "t": "Ich lache mich kaputt.",
+      "s": "I'm dying of laughter."
+    },
+    {
+      "id": "p03",
+      "t": "Sehr witzig!",
+      "s": "Very funny!"
+    },
+    {
+      "id": "p04",
+      "t": "Das ist nicht zum Lachen.",
+      "s": "That is no laughing matter."
+    },
+    {
+      "id": "p05",
+      "t": "Verstehst du keinen Spaß?",
+      "s": "Can't you take a joke?"
+    },
+    {
+      "id": "p06",
+      "t": "Der hat gesessen.",
+      "s": "That one hit home."
+    },
+    {
+      "id": "p07",
+      "t": "Nimm es mit Humor.",
+      "s": "Take it with a sense of humor."
+    },
+    {
+      "id": "p08",
+      "t": "Mir ist das Lachen vergangen.",
+      "s": "I no longer feel like laughing."
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "t": "Nur ein Scherz",
+      "s": "Only a joke"
+    },
+    "speakers": {
+      "A": {
+        "name": "Josefine",
+        "voice": "f"
+      },
+      "B": {
+        "name": "Leopold",
+        "voice": "m"
+      }
+    },
+    "lines": [
+      {
+        "sp": "A",
+        "t": "Leopold, warum schaust du so finster? Hat dich etwa jemand geärgert?",
+        "s": "Leopold, why are you looking so grim? Don't tell me someone has annoyed you?"
+      },
+      {
+        "sp": "B",
+        "t": "Der neue Kollege hat in der Besprechung gesagt, meine Präsentation sei ein wirksames Mittel gegen Schlaflosigkeit.",
+        "s": "The new colleague said in the meeting that my presentation was an effective remedy for insomnia."
+      },
+      {
+        "sp": "A",
+        "t": "Und alle haben gelacht, nehme ich an.",
+        "s": "And everyone laughed, I suppose."
+      },
+      {
+        "sp": "B",
+        "t": "Alle außer mir. Ich fand das ziemlich unverschämt.",
+        "s": "Everyone except me. I found it pretty outrageous."
+      },
+      {
+        "sp": "A",
+        "t": "Er hat dich bloß auf den Arm genommen. Bei ihm zu Hause in Hamburg ist das wohl eine Art, Sympathie zu zeigen.",
+        "s": "He was just pulling your leg. Where he comes from in Hamburg that's probably a way of showing he likes you."
+      },
+      {
+        "sp": "B",
+        "t": "Eine merkwürdige Art. Woher soll ich denn wissen, ob er es ernst meint?",
+        "s": "A strange way. How am I supposed to know whether he means it seriously?"
+      },
+      {
+        "sp": "A",
+        "t": "Achte auf sein Gesicht. Wenn er dabei völlig ernst bleibt, ist es fast immer Ironie.",
+        "s": "Watch his face. If he stays completely serious while saying it, it's almost always irony."
+      },
+      {
+        "sp": "B",
+        "t": "Das ist ja noch verwirrender. Und was hätte ich antworten sollen?",
+        "s": "That's even more confusing. And what should I have answered?"
+      },
+      {
+        "sp": "A",
+        "t": "Sei beim nächsten Mal ruhig schlagfertig. Sag einfach, dass du seine Vorträge dafür als Wecker benutzt.",
+        "s": "Feel free to be quick-witted next time. Just say that in return you use his talks as an alarm clock."
+      },
+      {
+        "sp": "B",
+        "t": "Nicht schlecht. Aber so etwas fällt mir halt immer erst drei Stunden später ein.",
+        "s": "Not bad. But that sort of thing just always occurs to me three hours later."
+      }
+    ]
+  },
+  "grammar": [
+    {
+      "id": "g01",
+      "title": {
+        "t": "Das ist halt so · Lach ruhig!",
+        "s": "Small words that color a sentence"
+      },
+      "explain": "Modal particles are short, **unstressed** words in the middle of the sentence. They do not change the facts but show the **speaker's attitude**. They cannot stand in first position and are hardly ever translated literally.\n**halt / eben:** something cannot be changed and has to be accepted: Das ist **halt** so. · Dann warten wir **eben**.\n**wohl:** an **assumption**: Er hat den Witz **wohl** nicht verstanden. (= probably)\n**schon:** **partial agreement** before an objection: Das ist **schon** lustig, aber … – or **reassurance**: Das wird **schon** klappen.\n**bloß** (= nur): a **warning** in commands: Sag das **bloß** nicht weiter! – or helplessness in questions: Wo ist **bloß** mein Schlüssel?\n**ruhig:** **encouragement** or permission: Lach **ruhig**! · Sie können **ruhig** fragen.\n**etwa:** in yes/no questions it shows **surprise**; the speaker hopes the answer is no: Hast du das **etwa** ernst gemeint?",
+      "examples": [
+        {
+          "t": "Er versteht keine Ironie, so ist er eben.",
+          "s": "He doesn't understand irony; that's just the way he is."
+        },
+        {
+          "t": "Sie hat es wohl als Kompliment gemeint.",
+          "s": "She probably meant it as a compliment."
+        },
+        {
+          "t": "Kommen Sie ruhig herein, wir beißen nicht.",
+          "s": "Do come in, we don't bite."
+        },
+        {
+          "t": "Was hat er sich bloß dabei gedacht?",
+          "s": "What on earth was he thinking?"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "choice",
+          "t": "Hast du das ___ ernst gemeint? Ich dachte, es war ein Scherz.",
+          "options": [
+            "etwa",
+            "ruhig",
+            "halt"
+          ],
+          "answer": 0,
+          "s": "Did you actually mean that seriously? I thought it was a joke.",
+          "why": "A surprised yes/no question hoping for no → etwa."
+        },
+        {
+          "type": "choice",
+          "t": "Du kannst ___ lachen, ich bin nicht beleidigt.",
+          "options": [
+            "bloß",
+            "ruhig",
+            "etwa"
+          ],
+          "answer": 1,
+          "s": "Go ahead and laugh, I'm not offended.",
+          "why": "Encouragement or permission → ruhig."
+        },
+        {
+          "type": "choice",
+          "t": "Erzähl ihm den Witz ___ nicht, er versteht keinen Spaß!",
+          "options": [
+            "wohl",
+            "eben",
+            "bloß"
+          ],
+          "answer": 2,
+          "s": "Whatever you do, don't tell him the joke; he can't take a joke!",
+          "why": "A warning in a command → bloß."
+        },
+        {
+          "type": "type",
+          "t": "Er lacht nicht. Er hat die Pointe ___ nicht verstanden.",
+          "answer": [
+            "wohl"
+          ],
+          "s": "He isn't laughing. He probably didn't get the punchline.",
+          "why": "An assumption → wohl.",
+          "hint": "Vermutung"
+        },
+        {
+          "type": "type",
+          "t": "Manche Leute haben keinen Humor. Das ist ___ so, da kann man nichts machen.",
+          "answer": [
+            "halt",
+            "eben"
+          ],
+          "s": "Some people have no sense of humor. That's just how it is; nothing can be done about it.",
+          "why": "Something has to be accepted → halt or eben."
+        },
+        {
+          "type": "order",
+          "t": "Das wird schon klappen.",
+          "s": "It'll work out all right."
+        },
+        {
+          "type": "type",
+          "task": "Add the particle that encourages the listener.",
+          "cue": "Fragen Sie nach, wenn Sie den Witz nicht verstehen.",
+          "t": "Fragen Sie ___ nach, wenn Sie den Witz nicht verstehen.",
+          "answer": [
+            "ruhig"
+          ],
+          "s": "Feel free to ask if you don't understand the joke.",
+          "why": "ruhig turns the command into a friendly encouragement."
+        },
+        {
+          "type": "choice",
+          "task": "Which sentence fits?",
+          "cue": "You agree in part, but you have an objection.",
+          "t": "___",
+          "options": [
+            "Der Film ist schon witzig, aber stellenweise geschmacklos.",
+            "Der Film ist etwa witzig, aber stellenweise geschmacklos.",
+            "Der Film ist ruhig witzig, aber stellenweise geschmacklos."
+          ],
+          "answer": 0,
+          "s": "The film is funny, I grant you, but tasteless in places.",
+          "why": "schon … aber expresses agreement with a reservation."
+        }
+      ],
+      "table": [
+        [
+          "particle",
+          "what it signals",
+          "example"
+        ],
+        [
+          "halt, eben",
+          "it cannot be changed",
+          "Das ist halt so."
+        ],
+        [
+          "wohl",
+          "assumption",
+          "Er ist wohl beleidigt."
+        ],
+        [
+          "schon",
+          "partial agreement; reassurance",
+          "Das stimmt schon, aber …"
+        ],
+        [
+          "bloß",
+          "warning; helpless question",
+          "Sag das bloß nicht!"
+        ],
+        [
+          "ruhig",
+          "encouragement, permission",
+          "Lach ruhig!"
+        ],
+        [
+          "etwa",
+          "surprised question",
+          "Bist du etwa beleidigt?"
+        ]
+      ],
+      "thead": true
+    }
+  ],
+  "reading": {
+    "title": {
+      "t": "Haben die Deutschen Humor?",
+      "s": "Do the Germans have a sense of humor?"
+    },
+    "text": [
+      {
+        "t": "Fragt man im Ausland nach typisch deutschen Eigenschaften, fallen Wörter wie Fleiß, Ordnung und Pünktlichkeit, Humor dagegen fast nie.",
+        "s": "If you ask abroad about typically German qualities, words like diligence, order and punctuality come up, but humor almost never."
+      },
+      {
+        "t": "Das Klischee vom ernsten Deutschen hält sich hartnäckig, obwohl ein Blick in die Kulturgeschichte ein anderes Bild ergibt.",
+        "s": "The cliché of the serious German persists stubbornly, although a look at cultural history yields a different picture."
+      },
+      {
+        "t": "Schon im Karneval des Mittelalters durfte das Volk für einige Tage über Fürsten und Geistliche spotten, ohne bestraft zu werden.",
+        "s": "As early as the carnival of the Middle Ages the people were allowed to mock princes and clergy for a few days without being punished."
+      },
+      {
+        "t": "Bis heute nehmen die Redner in Köln und Mainz Politiker aller Parteien aufs Korn.",
+        "s": "To this day the speakers in Cologne and Mainz take aim at politicians of all parties."
+      },
+      {
+        "t": "Um 1900 entstanden in Berlin und München die ersten Kabaretts, kleine Bühnen, auf denen Gesellschaft und Regierung mit Liedern und Szenen verspottet wurden.",
+        "s": "Around 1900 the first cabarets came into being in Berlin and Munich, small stages on which society and government were mocked in songs and sketches."
+      },
+      {
+        "t": "Aus dieser Tradition stammt auch die berühmteste deutsche Antwort auf die Frage, was Satire dürfe.",
+        "s": "From this tradition also comes the most famous German answer to the question of what satire may do."
+      },
+      {
+        "t": "Der Schriftsteller Kurt Tucholsky gab sie im Jahr 1919 mit einem einzigen Wort: alles.",
+        "s": "The writer Kurt Tucholsky gave it in 1919 in a single word: everything."
+      },
+      {
+        "t": "Gemeint war, dass Satire übertreiben und verletzen dürfe, weil sie sich gegen Mächtige richte und Missstände sichtbar mache.",
+        "s": "What was meant was that satire may exaggerate and hurt because it is directed against the powerful and makes abuses visible."
+      },
+      {
+        "t": "Ob dieser Satz ohne Einschränkung gilt, wird bis heute diskutiert, vor allem dann, wenn Spott nicht die Starken trifft, sondern Minderheiten.",
+        "s": "Whether this sentence holds without qualification is debated to this day, above all when mockery hits not the strong but minorities."
+      },
+      {
+        "t": "Eine ganz andere Art von Komik prägte in der zweiten Hälfte des zwanzigsten Jahrhunderts der Zeichner und Autor Loriot.",
+        "s": "A quite different kind of comedy was shaped in the second half of the twentieth century by the cartoonist and author Loriot."
+      },
+      {
+        "t": "Seine Figuren sind höfliche, gut gekleidete Bürger, die an den kleinen Dingen des Alltags scheitern.",
+        "s": "His characters are polite, well-dressed citizens who fail at the small things of everyday life."
+      },
+      {
+        "t": "Ein Ehepaar streitet am Frühstückstisch mit größter Ernsthaftigkeit darüber, wie lange ein Ei gekocht werden muss.",
+        "s": "A married couple argue at the breakfast table with the utmost seriousness about how long an egg has to be boiled."
+      },
+      {
+        "t": "Gelacht wird hier nicht über andere, sondern über die eigene Unfähigkeit, miteinander zu reden.",
+        "s": "Here the laughter is not at others but at one's own inability to talk to one another."
+      },
+      {
+        "t": "Dass deutscher Humor im Ausland wenig bekannt ist, hat auch sprachliche Gründe.",
+        "s": "That German humor is little known abroad also has linguistic reasons."
+      },
+      {
+        "t": "Er lebt häufig von Wortspielen und Zweideutigkeiten, die sich kaum übersetzen lassen.",
+        "s": "It often depends on puns and double meanings that can hardly be translated."
+      },
+      {
+        "t": "Hinzu kommt eine Vorliebe für Ironie, die mit unbewegter Miene vorgetragen und deshalb leicht für Ernst gehalten wird.",
+        "s": "Added to this is a fondness for irony that is delivered with a straight face and is therefore easily taken seriously."
+      },
+      {
+        "t": "Wer länger im Land lebt, stellt jedenfalls fest, dass hier nicht weniger gelacht wird als anderswo.",
+        "s": "Anyone who lives in the country for some time finds, in any case, that people laugh no less here than elsewhere."
+      },
+      {
+        "t": "Man lacht nur manchmal über andere Dinge und gelegentlich etwas später.",
+        "s": "It is just that people sometimes laugh at different things, and occasionally a little later."
+      }
+    ],
+    "questions": [
+      {
+        "q": {
+          "t": "Welches Klischee wird am Anfang genannt?",
+          "s": "Which cliché is mentioned at the beginning?"
+        },
+        "options": [
+          "Deutsche seien unpünktlich.",
+          "Deutsche hätten keinen Humor.",
+          "Deutsche lachten zu viel."
+        ],
+        "answer": 1
+      },
+      {
+        "q": {
+          "t": "Was geschieht im Karneval bis heute?",
+          "s": "What happens at carnival to this day?"
+        },
+        "options": [
+          "Politiker werden verspottet.",
+          "Satire ist verboten.",
+          "Es wird nur gesungen."
+        ],
+        "answer": 0
+      },
+      {
+        "q": {
+          "t": "Was meinte Tucholsky mit seiner Antwort?",
+          "s": "What did Tucholsky mean by his answer?"
+        },
+        "options": [
+          "Satire müsse immer höflich bleiben.",
+          "Satire solle Minderheiten treffen.",
+          "Satire dürfe übertreiben, um Missstände zu zeigen."
+        ],
+        "answer": 2
+      },
+      {
+        "q": {
+          "t": "Worüber lacht man bei Loriot?",
+          "s": "What do people laugh at in Loriot's work?"
+        },
+        "options": [
+          "über Politiker",
+          "über das eigene Scheitern im Alltag",
+          "über fremde Länder"
+        ],
+        "answer": 1
+      },
+      {
+        "q": {
+          "t": "Warum ist deutscher Humor im Ausland wenig bekannt?",
+          "s": "Why is German humor little known abroad?"
+        },
+        "options": [
+          "Weil er sich schwer übersetzen lässt und oft trocken vorgetragen wird.",
+          "Weil es kaum deutsche Komiker gibt.",
+          "Weil er lange verboten war."
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  "sentences": [
+    {
+      "t": "Sie hat einen trockenen Humor.",
+      "s": "She has a dry sense of humor."
+    },
+    {
+      "t": "Er nimmt mich ständig auf den Arm.",
+      "s": "He is always pulling my leg."
+    },
+    {
+      "t": "Die Pointe habe ich nicht verstanden.",
+      "s": "I didn't get the punchline."
+    },
+    {
+      "t": "Das war wohl ironisch gemeint.",
+      "s": "That was probably meant ironically."
+    },
+    {
+      "t": "Lach ruhig, es ist erlaubt.",
+      "s": "Go ahead and laugh, it's allowed."
+    },
+    {
+      "t": "Mach dich nicht über mich lustig.",
+      "s": "Don't make fun of me."
+    },
+    {
+      "t": "Die Karikatur ist ziemlich gewagt.",
+      "s": "The caricature is rather daring."
+    },
+    {
+      "t": "Sag das bloß nicht dem Chef.",
+      "s": "Whatever you do, don't tell the boss that."
+    }
+  ],
+  "speaking": {
+    "title": {
+      "t": "Worüber ich lache",
+      "s": "What makes me laugh"
+    },
+    "lines": [
+      {
+        "t": "Ich lache am liebsten über Situationen, in denen ich mich selbst wiedererkenne.",
+        "s": "I like best to laugh at situations in which I recognize myself."
+      },
+      {
+        "t": "Witze auf Kosten von Schwächeren finde ich dagegen selten komisch.",
+        "s": "Jokes at the expense of weaker people, by contrast, I rarely find funny."
+      },
+      {
+        "t": "An die deutsche Ironie musste ich mich erst gewöhnen.",
+        "s": "I had to get used to German irony first."
+      },
+      {
+        "t": "Anfangs habe ich vieles wörtlich genommen und war dann halt beleidigt.",
+        "s": "At first I took a lot of things literally and then, well, I was offended."
+      },
+      {
+        "t": "Inzwischen merke ich meistens, wenn mich jemand auf den Arm nimmt.",
+        "s": "By now I usually notice when someone is pulling my leg."
+      },
+      {
+        "t": "Schlagfertig bin ich auf Deutsch allerdings noch nicht, die gute Antwort fällt mir immer zu spät ein.",
+        "s": "I'm not yet quick-witted in German, though; the good answer always occurs to me too late."
+      },
+      {
+        "t": "Das wird schon noch, sagt meine Kollegin, und vermutlich hat sie recht.",
+        "s": "It will come, says my colleague, and she is probably right."
+      }
+    ],
+    "prompts": [
+      {
+        "q": {
+          "t": "Worüber können Sie lachen?",
+          "s": "What can you laugh about?"
+        },
+        "a": {
+          "t": "Am meisten lache ich über Wortspiele und über Missverständnisse im Alltag. Auch über mich selbst kann ich lachen, vor allem über meine Fehler im Deutschen.",
+          "s": "I laugh most at puns and at misunderstandings in everyday life. I can also laugh at myself, especially at my mistakes in German."
+        },
+        "h": "das Wortspiel · das Missverständnis"
+      },
+      {
+        "q": {
+          "t": "Gibt es Grenzen für Humor und Satire?",
+          "s": "Are there limits to humor and satire?"
+        },
+        "a": {
+          "t": "Meiner Meinung nach darf Satire scharf sein, solange sie sich gegen Mächtige richtet. Wenn sie Menschen trifft, die sich nicht wehren können, ist für mich eine Grenze erreicht.",
+          "s": "In my opinion satire may be sharp as long as it is directed against the powerful. When it hits people who cannot defend themselves, a limit has been reached for me."
+        },
+        "h": "die Satire · der Spott"
+      },
+      {
+        "q": {
+          "t": "Ist der Humor in Ihrem Heimatland anders als in Deutschland?",
+          "s": "Is humor in your home country different from that in Germany?"
+        },
+        "a": {
+          "t": "In meinem Heimatland wird lauter und direkter gelacht, und man erzählt gern lange Witze. In Deutschland ist der Humor wohl trockener, und die Ironie erkennt man oft erst auf den zweiten Blick.",
+          "s": "In my home country people laugh more loudly and directly, and they like telling long jokes. In Germany humor is probably drier, and the irony is often recognized only at second glance."
+        },
+        "h": "die Ironie · wohl"
+      }
+    ]
+  }
+}

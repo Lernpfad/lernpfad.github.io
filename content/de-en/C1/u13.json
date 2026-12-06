@@ -1,0 +1,684 @@
+{
+  "id": "u13",
+  "level": "C1",
+  "emoji": "🌍",
+  "title": {
+    "t": "Klimapolitik und Energiewende",
+    "s": "Climate policy and the energy transition"
+  },
+  "goals": [
+    "Discuss the energy transition, its costs and its conflicts of goals",
+    "Weigh up arguments in a political debate",
+    "Use noun–verb combinations such as in Frage stellen and zur Verfügung stehen"
+  ],
+  "words": [
+    {
+      "id": "w01",
+      "t": "die Energiewende",
+      "s": "energy transition (the shift to renewable energy)",
+      "emoji": "♻",
+      "ex": {
+        "t": "Die Energiewende gilt als eines der größten Projekte seit der Wiedervereinigung.",
+        "s": "The energy transition is regarded as one of the biggest projects since reunification."
+      },
+      "sym": true
+    },
+    {
+      "id": "w02",
+      "t": "der Kohleausstieg",
+      "s": "coal phase-out",
+      "emoji": "",
+      "ex": {
+        "t": "Der Kohleausstieg soll bis spätestens 2038 abgeschlossen sein.",
+        "s": "The coal phase-out is to be completed by 2038 at the latest."
+      }
+    },
+    {
+      "id": "w03",
+      "t": "die Emissionen",
+      "s": "emissions (plural)",
+      "emoji": "",
+      "ex": {
+        "t": "Die Emissionen im Verkehr sind seit Jahrzehnten kaum gesunken.",
+        "s": "Emissions from transport have hardly fallen in decades."
+      }
+    },
+    {
+      "id": "w04",
+      "t": "der ökologische Fußabdruck",
+      "s": "ecological footprint",
+      "emoji": "",
+      "ex": {
+        "t": "Flugreisen vergrößern den ökologischen Fußabdruck erheblich.",
+        "s": "Air travel increases one's ecological footprint considerably."
+      }
+    },
+    {
+      "id": "w05",
+      "t": "die Klimaneutralität",
+      "s": "climate neutrality",
+      "emoji": "",
+      "ex": {
+        "t": "Deutschland hat sich verpflichtet, bis 2045 Klimaneutralität zu erreichen.",
+        "s": "Germany has committed itself to achieving climate neutrality by 2045."
+      }
+    },
+    {
+      "id": "w06",
+      "t": "die Windkraft",
+      "s": "wind power",
+      "emoji": "🌬",
+      "ex": {
+        "t": "An der Küste liefert die Windkraft bereits den größten Teil des Stroms.",
+        "s": "On the coast, wind power already supplies most of the electricity."
+      },
+      "sym": true
+    },
+    {
+      "id": "w07",
+      "t": "die Speichertechnologie",
+      "s": "storage technology",
+      "emoji": "",
+      "ex": {
+        "t": "Ohne leistungsfähige Speichertechnologie bleibt Solarstrom nachts ungenutzt.",
+        "s": "Without efficient storage technology, solar power remains unused at night."
+      }
+    },
+    {
+      "id": "w08",
+      "t": "das Stromnetz",
+      "s": "power grid",
+      "emoji": "⚡",
+      "ex": {
+        "t": "Das Stromnetz muss ausgebaut werden, um den Windstrom nach Süden zu leiten.",
+        "s": "The power grid has to be expanded in order to carry the wind power south."
+      },
+      "sym": true
+    },
+    {
+      "id": "w09",
+      "t": "der Emissionshandel",
+      "s": "emissions trading",
+      "emoji": "",
+      "ex": {
+        "t": "Der Emissionshandel macht den Ausstoß von Kohlendioxid schrittweise teurer.",
+        "s": "Emissions trading gradually makes it more expensive to emit carbon dioxide."
+      }
+    },
+    {
+      "id": "w10",
+      "t": "die Subvention",
+      "s": "subsidy",
+      "emoji": "",
+      "ex": {
+        "t": "Umweltverbände fordern den Abbau klimaschädlicher Subventionen.",
+        "s": "Environmental groups are calling for the reduction of climate-damaging subsidies."
+      }
+    },
+    {
+      "id": "w11",
+      "t": "der Zielkonflikt",
+      "s": "conflict of objectives, trade-off",
+      "emoji": "",
+      "ex": {
+        "t": "Zwischen Naturschutz und dem Bau neuer Windräder besteht ein Zielkonflikt.",
+        "s": "There is a conflict of objectives between nature conservation and the construction of new wind turbines."
+      }
+    },
+    {
+      "id": "w12",
+      "t": "die Versorgungssicherheit",
+      "s": "security of supply",
+      "emoji": "",
+      "ex": {
+        "t": "Die Versorgungssicherheit hat für die Industrie oberste Priorität.",
+        "s": "Security of supply has top priority for industry."
+      }
+    },
+    {
+      "id": "w13",
+      "t": "fossil",
+      "s": "fossil (fuels)",
+      "emoji": "",
+      "ex": {
+        "t": "Noch immer stammt ein großer Teil der Wärme aus fossilen Brennstoffen.",
+        "s": "A large share of heat still comes from fossil fuels."
+      }
+    },
+    {
+      "id": "w14",
+      "t": "etw. eindämmen",
+      "s": "to contain something, to curb something",
+      "emoji": "",
+      "ex": {
+        "t": "Nur gemeinsam lässt sich die Erderwärmung eindämmen.",
+        "s": "Global warming can only be curbed together."
+      }
+    },
+    {
+      "id": "w15",
+      "t": "der Kipppunkt",
+      "s": "tipping point",
+      "emoji": "",
+      "ex": {
+        "t": "Forscher warnen, dass einige Kipppunkte des Klimasystems bald erreicht sein könnten.",
+        "s": "Researchers warn that some tipping points of the climate system could soon be reached."
+      }
+    },
+    {
+      "id": "w16",
+      "t": "etw. umsetzen",
+      "s": "to implement something, to put something into practice",
+      "emoji": "",
+      "ex": {
+        "t": "Die Beschlüsse sind ehrgeizig, werden aber nur schleppend umgesetzt.",
+        "s": "The resolutions are ambitious but are being implemented only sluggishly."
+      }
+    }
+  ],
+  "phrases": [
+    {
+      "id": "p01",
+      "t": "Die Sache hat einen Haken.",
+      "s": "There is a catch."
+    },
+    {
+      "id": "p02",
+      "t": "Die Zeit drängt.",
+      "s": "Time is pressing."
+    },
+    {
+      "id": "p03",
+      "t": "Hier prallen unterschiedliche Interessen aufeinander.",
+      "s": "Different interests clash here."
+    },
+    {
+      "id": "p04",
+      "t": "Das steht in keinem Verhältnis zum Nutzen.",
+      "s": "That is out of all proportion to the benefit."
+    },
+    {
+      "id": "p05",
+      "t": "Daran wird man sich messen lassen müssen.",
+      "s": "One will have to be judged by that."
+    },
+    {
+      "id": "p06",
+      "t": "Das lässt sich nicht von heute auf morgen ändern.",
+      "s": "That cannot be changed overnight."
+    },
+    {
+      "id": "p07",
+      "t": "Wer soll das bezahlen?",
+      "s": "Who is supposed to pay for that?"
+    },
+    {
+      "id": "p08",
+      "t": "Es führt kein Weg daran vorbei, jetzt zu handeln.",
+      "s": "There is no way around acting now."
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "t": "Windräder vor der Haustür",
+      "s": "Wind turbines on the doorstep"
+    },
+    "speakers": {
+      "A": {
+        "name": "Katharina",
+        "voice": "f"
+      },
+      "B": {
+        "name": "Volker",
+        "voice": "m"
+      }
+    },
+    "lines": [
+      {
+        "sp": "A",
+        "t": "Herr Petersen, Ihre Bürgerinitiative wehrt sich gegen den geplanten Windpark. Stellen Sie damit nicht die gesamte Energiewende in Frage?",
+        "s": "Mr. Petersen, your citizens' initiative is resisting the planned wind farm. Aren't you thereby calling the entire energy transition into question?"
+      },
+      {
+        "sp": "B",
+        "t": "Keineswegs. Wir sind für erneuerbare Energien, aber nicht in fünfhundert Metern Entfernung von unseren Häusern.",
+        "s": "Not at all. We are in favor of renewable energy, but not five hundred meters away from our houses."
+      },
+      {
+        "sp": "A",
+        "t": "Irgendwo müssen die Anlagen doch stehen. Wo, wenn nicht in einer windreichen Region wie Ihrer?",
+        "s": "The turbines have to stand somewhere. Where, if not in a windy region like yours?"
+      },
+      {
+        "sp": "B",
+        "t": "Das bestreite ich nicht. Uns stört, dass die Entscheidung über unsere Köpfe hinweg getroffen wurde.",
+        "s": "I don't dispute that. What bothers us is that the decision was made over our heads."
+      },
+      {
+        "sp": "A",
+        "t": "Die Gemeinde verweist darauf, dass alle Pläne öffentlich zur Verfügung standen.",
+        "s": "The municipality points out that all the plans were publicly available."
+      },
+      {
+        "sp": "B",
+        "t": "Ausgelegt im Rathaus, drei Wochen lang, während der Sommerferien. Das nenne ich keine Beteiligung.",
+        "s": "Laid out at the town hall for three weeks during the summer vacation. I don't call that participation."
+      },
+      {
+        "sp": "A",
+        "t": "Was müsste geschehen, damit Sie dem Projekt zustimmen?",
+        "s": "What would have to happen for you to agree to the project?"
+      },
+      {
+        "sp": "B",
+        "t": "Größere Abstände und eine finanzielle Beteiligung der Anwohner an den Erträgen.",
+        "s": "Greater distances and a financial share for the residents in the proceeds."
+      },
+      {
+        "sp": "A",
+        "t": "Andernorts hat genau das die Akzeptanz deutlich erhöht. Wären Sie zu Gesprächen bereit?",
+        "s": "Elsewhere precisely that has increased acceptance considerably. Would you be willing to hold talks?"
+      },
+      {
+        "sp": "B",
+        "t": "Jederzeit. Wir wollen nichts verhindern, wir wollen ernst genommen werden.",
+        "s": "At any time. We don't want to prevent anything; we want to be taken seriously."
+      }
+    ]
+  },
+  "grammar": [
+    {
+      "id": "g01",
+      "title": {
+        "t": "In Frage stellen, zur Verfügung stehen",
+        "s": "Noun–verb combinations (part 2)"
+      },
+      "explain": "Formal German likes **fixed combinations of a noun and a verb with little meaning of its own** (Funktionsverbgefüge). They often have a simple verb as an equivalent but sound more official and allow finer shades of meaning.\n**Active meaning:** etw. **in Frage stellen** (to question) · etw. **in Betracht ziehen** (to consider) · **Maßnahmen ergreifen / treffen** (to take measures) · eine **Entscheidung treffen** (to decide) · **Kritik üben an** + D (to criticize) · etw. **in Kraft setzen** (to put into force) · etw. **zur Sprache bringen** (to raise) · einen **Beitrag leisten zu** + D (to contribute).\n**Passive-like meaning** (something happens to the subject): **zur Verfügung stehen** (to be available) · **zur Diskussion stehen** (to be under discussion) · **unter Druck stehen** (to be under pressure) · **in Kraft treten** (to come into force) · **Anerkennung finden** (to be recognized) · **zum Einsatz kommen** (to be used).\nCompare the pairs: Die Regierung **setzt** das Gesetz **in Kraft**. – Das Gesetz **tritt in Kraft**. Wir **stellen** Geld **zur Verfügung**. – Das Geld **steht zur Verfügung**.",
+      "examples": [
+        {
+          "t": "Niemand stellt die Notwendigkeit des Klimaschutzes ernsthaft in Frage.",
+          "s": "Nobody seriously questions the necessity of climate protection."
+        },
+        {
+          "t": "Für den Ausbau der Netze stehen Milliarden zur Verfügung.",
+          "s": "Billions are available for the expansion of the grids."
+        },
+        {
+          "t": "Die Opposition übte scharfe Kritik an den Plänen der Regierung.",
+          "s": "The opposition sharply criticized the government's plans."
+        },
+        {
+          "t": "Das neue Gesetz tritt am ersten Januar in Kraft.",
+          "s": "The new law comes into force on January first."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "choice",
+          "t": "Die Regierung muss endlich wirksame Maßnahmen ___.",
+          "options": [
+            "ergreifen",
+            "stellen",
+            "ziehen"
+          ],
+          "answer": 0,
+          "s": "The government must finally take effective measures.",
+          "why": "The fixed combination is Maßnahmen ergreifen (or treffen)."
+        },
+        {
+          "type": "choice",
+          "t": "Auch ein höherer Preis für Kohlendioxid wird in Betracht ___.",
+          "options": [
+            "gestellt",
+            "genommen",
+            "gezogen"
+          ],
+          "answer": 2,
+          "s": "A higher price for carbon dioxide is also being considered.",
+          "why": "in Betracht goes with ziehen: etwas in Betracht ziehen."
+        },
+        {
+          "type": "choice",
+          "t": "Die Industrie ___ wegen der hohen Energiepreise unter Druck.",
+          "options": [
+            "steht",
+            "stellt",
+            "setzt"
+          ],
+          "answer": 0,
+          "s": "Industry is under pressure because of high energy prices.",
+          "why": "The state is expressed with stehen: unter Druck stehen."
+        },
+        {
+          "type": "type",
+          "t": "Jeder kann einen Beitrag zum Klimaschutz ___.",
+          "answer": [
+            "leisten"
+          ],
+          "s": "Everyone can make a contribution to climate protection.",
+          "why": "The verb that goes with Beitrag is leisten."
+        },
+        {
+          "type": "type",
+          "t": "Umweltverbände üben ___ an der langsamen Umsetzung.",
+          "answer": [
+            "Kritik"
+          ],
+          "s": "Environmental groups criticize the slow implementation.",
+          "why": "kritisieren = Kritik üben an + dative."
+        },
+        {
+          "type": "order",
+          "t": "Das Gesetz tritt nächstes Jahr in Kraft.",
+          "s": "The law comes into force next year."
+        },
+        {
+          "type": "type",
+          "task": "Say it with a noun–verb combination.",
+          "cue": "Die Anwohner bezweifeln den Nutzen des Projekts.",
+          "t": "Die Anwohner stellen den Nutzen des Projekts ___.",
+          "answer": [
+            "in Frage",
+            "infrage"
+          ],
+          "s": "The residents question the benefit of the project.",
+          "why": "bezweifeln = in Frage stellen (also written infrage)."
+        },
+        {
+          "type": "choice",
+          "task": "Which sentence means the same?",
+          "cue": "Die Pläne waren für alle verfügbar.",
+          "t": "___",
+          "options": [
+            "Die Pläne standen allen zur Verfügung.",
+            "Die Pläne stellten allen zur Verfügung.",
+            "Die Pläne zogen allen in Betracht."
+          ],
+          "answer": 0,
+          "s": "The plans were available to everyone.",
+          "why": "verfügbar sein = zur Verfügung stehen; stellen would need an object."
+        }
+      ],
+      "table": [
+        [
+          "combination",
+          "simple verb",
+          "meaning"
+        ],
+        [
+          "in Frage stellen",
+          "bezweifeln",
+          "to question"
+        ],
+        [
+          "in Betracht ziehen",
+          "erwägen",
+          "to consider"
+        ],
+        [
+          "Kritik üben an + D",
+          "kritisieren",
+          "to criticize"
+        ],
+        [
+          "zur Verfügung stehen",
+          "verfügbar sein",
+          "to be available"
+        ],
+        [
+          "zum Einsatz kommen",
+          "eingesetzt werden",
+          "to be used"
+        ]
+      ],
+      "thead": true
+    }
+  ],
+  "reading": {
+    "title": {
+      "t": "Das Dilemma der Energiewende",
+      "s": "The dilemma of the energy transition"
+    },
+    "text": [
+      {
+        "t": "Kaum ein politisches Vorhaben genießt in Deutschland so breite Zustimmung wie die Energiewende, und kaum eines wird so heftig kritisiert, sobald es konkret wird.",
+        "s": "Hardly any political project enjoys such broad support in Germany as the energy transition, and hardly any is criticized so fiercely as soon as it becomes concrete."
+      },
+      {
+        "t": "In Umfragen spricht sich eine klare Mehrheit dafür aus, Kohle, Öl und Gas durch erneuerbare Energien zu ersetzen.",
+        "s": "In surveys a clear majority is in favor of replacing coal, oil and gas with renewable energy."
+      },
+      {
+        "t": "Sollen jedoch Windräder in Sichtweite oder Stromleitungen durch die eigene Gemeinde gebaut werden, formiert sich häufig Widerstand.",
+        "s": "However, if wind turbines are to be built within sight or power lines through one's own municipality, resistance often forms."
+      },
+      {
+        "t": "Fachleute sprechen von einem klassischen Zielkonflikt.",
+        "s": "Experts speak of a classic conflict of objectives."
+      },
+      {
+        "t": "Die Energieversorgung soll zugleich klimafreundlich, bezahlbar und sicher sein, doch diese drei Ziele lassen sich nicht immer gleichzeitig erreichen.",
+        "s": "The energy supply is supposed to be climate-friendly, affordable and secure at the same time, yet these three goals cannot always be achieved simultaneously."
+      },
+      {
+        "t": "Wind und Sonne liefern Strom günstig, aber unregelmäßig.",
+        "s": "Wind and sun supply electricity cheaply but irregularly."
+      },
+      {
+        "t": "An windstillen Wintertagen müssen daher andere Kraftwerke einspringen, solange leistungsfähige Speicher fehlen.",
+        "s": "On windless winter days other power plants therefore have to step in as long as efficient storage is lacking."
+      },
+      {
+        "t": "Hinzu kommt ein geografisches Problem: Der meiste Windstrom entsteht im Norden, während die großen Industriebetriebe im Süden angesiedelt sind.",
+        "s": "Added to this is a geographical problem: most wind power is generated in the north, while the large industrial plants are located in the south."
+      },
+      {
+        "t": "Die dafür notwendigen Leitungen werden seit über einem Jahrzehnt geplant, sind aber erst zu einem Teil fertiggestellt.",
+        "s": "The lines needed for this have been planned for more than a decade but have so far been only partly completed."
+      },
+      {
+        "t": "Schuld daran sind langwierige Genehmigungsverfahren und zahlreiche Klagen von Anwohnern.",
+        "s": "Lengthy approval procedures and numerous lawsuits by residents are to blame for this."
+      },
+      {
+        "t": "Umstritten ist auch die Verteilung der Kosten.",
+        "s": "The distribution of the costs is also contentious."
+      },
+      {
+        "t": "Wer ein eigenes Haus besitzt, kann von Solaranlagen und Förderprogrammen profitieren.",
+        "s": "Those who own their own home can benefit from solar installations and support programs."
+      },
+      {
+        "t": "Mieter mit geringem Einkommen tragen dagegen über höhere Preise einen überproportionalen Teil der Last.",
+        "s": "Tenants with low incomes, by contrast, bear a disproportionate share of the burden through higher prices."
+      },
+      {
+        "t": "Ökonomen plädieren deshalb dafür, die Einnahmen aus dem Emissionshandel pro Kopf an die Bürger zurückzuzahlen.",
+        "s": "Economists therefore argue for returning the revenue from emissions trading to citizens on a per capita basis."
+      },
+      {
+        "t": "Davon würden gerade diejenigen profitieren, die wenig Energie verbrauchen.",
+        "s": "Precisely those who use little energy would benefit from this."
+      },
+      {
+        "t": "Bei aller Kritik sollte man die Fortschritte nicht übersehen.",
+        "s": "For all the criticism, the progress should not be overlooked."
+      },
+      {
+        "t": "Inzwischen stammt mehr als die Hälfte des deutschen Stroms aus erneuerbaren Quellen, was vor zwanzig Jahren kaum jemand für möglich gehalten hätte.",
+        "s": "More than half of German electricity now comes from renewable sources, which hardly anyone would have thought possible twenty years ago."
+      },
+      {
+        "t": "Ob die Wende gelingt, entscheidet sich weniger an der Technik als an der Frage, ob sie als gerecht empfunden wird.",
+        "s": "Whether the transition succeeds will be decided less by technology than by the question of whether it is perceived as fair."
+      }
+    ],
+    "questions": [
+      {
+        "q": {
+          "t": "Welchen Widerspruch beschreibt der Text am Anfang?",
+          "s": "What contradiction does the text describe at the beginning?"
+        },
+        "options": [
+          "Viele befürworten die Energiewende, lehnen aber Anlagen in ihrer Nähe ab.",
+          "Die Mehrheit lehnt erneuerbare Energien ab.",
+          "Die Politik will die Wende, die Industrie verhindert sie."
+        ],
+        "answer": 0
+      },
+      {
+        "q": {
+          "t": "Worin besteht der Zielkonflikt?",
+          "s": "What does the conflict of objectives consist of?"
+        },
+        "options": [
+          "Wind und Sonne sind teurer als Kohle.",
+          "Klimaschutz, niedrige Preise und Sicherheit sind nicht immer zugleich erreichbar.",
+          "Der Norden will keinen Strom an den Süden liefern."
+        ],
+        "answer": 1
+      },
+      {
+        "q": {
+          "t": "Warum kommt der Bau der Stromleitungen nur langsam voran?",
+          "s": "Why is the construction of the power lines progressing only slowly?"
+        },
+        "options": [
+          "wegen fehlender Fachkräfte",
+          "wegen zu geringer Nachfrage im Süden",
+          "wegen langer Verfahren und vieler Klagen"
+        ],
+        "answer": 2
+      },
+      {
+        "q": {
+          "t": "Wen belastet die Energiewende laut Text besonders?",
+          "s": "According to the text, who is particularly burdened by the energy transition?"
+        },
+        "options": [
+          "Hausbesitzer mit Solaranlagen",
+          "Mieter mit geringem Einkommen",
+          "große Industriebetriebe"
+        ],
+        "answer": 1
+      },
+      {
+        "q": {
+          "t": "Wovon hängt der Erfolg nach Ansicht des Autors vor allem ab?",
+          "s": "In the author's view, what does success mainly depend on?"
+        },
+        "options": [
+          "davon, ob die Menschen die Wende als gerecht empfinden",
+          "von neuen technischen Erfindungen",
+          "von der Zahl der Windräder"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  "sentences": [
+    {
+      "t": "Die Zeit zum Handeln ist knapp.",
+      "s": "Time to act is short."
+    },
+    {
+      "t": "Das Gesetz tritt bald in Kraft.",
+      "s": "The law will soon come into force."
+    },
+    {
+      "t": "Wir müssen die Emissionen senken.",
+      "s": "We have to reduce emissions."
+    },
+    {
+      "t": "Die Pläne stehen zur Verfügung.",
+      "s": "The plans are available."
+    },
+    {
+      "t": "Niemand stellt das Ziel in Frage.",
+      "s": "Nobody questions the goal."
+    },
+    {
+      "t": "Das Stromnetz muss ausgebaut werden.",
+      "s": "The power grid has to be expanded."
+    },
+    {
+      "t": "Die Kosten sind ungerecht verteilt.",
+      "s": "The costs are unfairly distributed."
+    },
+    {
+      "t": "Fossile Energie hat keine Zukunft.",
+      "s": "Fossil energy has no future."
+    }
+  ],
+  "speaking": {
+    "title": {
+      "t": "Ist die Energiewende gerecht?",
+      "s": "Is the energy transition fair?"
+    },
+    "lines": [
+      {
+        "t": "Ich möchte kurz zu der Frage Stellung nehmen, ob die Energiewende gerecht gestaltet ist.",
+        "s": "I'd like to comment briefly on the question of whether the energy transition is designed fairly."
+      },
+      {
+        "t": "Grundsätzlich halte ich den Umstieg auf erneuerbare Energien für unvermeidlich.",
+        "s": "In principle, I consider the switch to renewable energy unavoidable."
+      },
+      {
+        "t": "Allerdings sind die Lasten bislang ungleich verteilt.",
+        "s": "However, the burdens have so far been unevenly distributed."
+      },
+      {
+        "t": "Wer ein Haus besitzt, profitiert von Förderprogrammen, während Mieter vor allem höhere Preise spüren.",
+        "s": "Those who own a house benefit from support programs, while tenants mainly feel higher prices."
+      },
+      {
+        "t": "Hier muss die Politik dringend Maßnahmen ergreifen.",
+        "s": "Here politicians urgently need to take measures."
+      },
+      {
+        "t": "Denkbar wäre, die Einnahmen aus dem Emissionshandel an alle Bürger zurückzuzahlen.",
+        "s": "One conceivable option would be to return the revenue from emissions trading to all citizens."
+      },
+      {
+        "t": "Nur wenn die Wende als fair empfunden wird, findet sie dauerhaft Akzeptanz.",
+        "s": "Only if the transition is perceived as fair will it gain lasting acceptance."
+      }
+    ],
+    "prompts": [
+      {
+        "q": {
+          "t": "Was halten Sie von Windrädern in der Nähe von Wohngebieten?",
+          "s": "What do you think of wind turbines near residential areas?"
+        },
+        "a": {
+          "t": "Ich kann den Widerstand der Anwohner nachvollziehen, halte die Anlagen aber für notwendig. Eine finanzielle Beteiligung der Gemeinden könnte die Akzeptanz erhöhen.",
+          "s": "I can understand the residents' resistance, but I consider the turbines necessary. A financial share for the municipalities could increase acceptance."
+        },
+        "h": "die Akzeptanz · nachvollziehen"
+      },
+      {
+        "q": {
+          "t": "Welchen Beitrag kann der Einzelne zum Klimaschutz leisten?",
+          "s": "What contribution can the individual make to climate protection?"
+        },
+        "a": {
+          "t": "Jeder kann einen Beitrag leisten, indem er weniger fliegt und Energie spart. Entscheidend sind aus meiner Sicht jedoch die politischen Rahmenbedingungen.",
+          "s": "Everyone can make a contribution by flying less and saving energy. From my point of view, however, the political framework is decisive."
+        },
+        "h": "einen Beitrag leisten · die Rahmenbedingungen"
+      },
+      {
+        "q": {
+          "t": "Sollte Energie teurer werden, um das Klima zu schützen?",
+          "s": "Should energy become more expensive in order to protect the climate?"
+        },
+        "a": {
+          "t": "Höhere Preise setzen zwar die richtigen Anreize, treffen aber Menschen mit geringem Einkommen besonders hart. Deshalb müsste es einen sozialen Ausgleich geben.",
+          "s": "Higher prices do set the right incentives, but they hit people on low incomes particularly hard. That is why there would have to be social compensation."
+        },
+        "h": "der Anreiz · der soziale Ausgleich"
+      }
+    ]
+  }
+}

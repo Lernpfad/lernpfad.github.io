@@ -1,0 +1,685 @@
+{
+  "id": "u11",
+  "level": "C1",
+  "emoji": "🎓",
+  "title": {
+    "t": "Bildung und Chancengleichheit",
+    "s": "Education and equal opportunity"
+  },
+  "goals": [
+    "Discuss how social background influences education",
+    "Argue for and against measures such as tuition fees and scholarships",
+    "Turn subordinate clauses into compact noun phrases"
+  ],
+  "words": [
+    {
+      "id": "w01",
+      "t": "die Chancengleichheit",
+      "s": "equal opportunity",
+      "emoji": "",
+      "ex": {
+        "t": "Von echter Chancengleichheit ist das Bildungssystem noch weit entfernt.",
+        "s": "The education system is still a long way from real equal opportunity."
+      }
+    },
+    {
+      "id": "w02",
+      "t": "die Bildungsgerechtigkeit",
+      "s": "educational equity, fairness in education",
+      "emoji": "",
+      "ex": {
+        "t": "Mehr Ganztagsschulen sollen für mehr Bildungsgerechtigkeit sorgen.",
+        "s": "More all-day schools are meant to ensure greater educational equity."
+      }
+    },
+    {
+      "id": "w03",
+      "t": "die soziale Herkunft",
+      "s": "social background",
+      "emoji": "",
+      "ex": {
+        "t": "Der Schulerfolg hängt in Deutschland stark von der sozialen Herkunft ab.",
+        "s": "In Germany, success at school depends heavily on social background."
+      }
+    },
+    {
+      "id": "w04",
+      "t": "der Bildungsaufstieg",
+      "s": "upward mobility through education",
+      "emoji": "",
+      "ex": {
+        "t": "Ihr Bildungsaufstieg vom Arbeiterkind zur Professorin ist bemerkenswert.",
+        "s": "Her rise through education from working-class child to professor is remarkable."
+      }
+    },
+    {
+      "id": "w05",
+      "t": "das Stipendium",
+      "s": "scholarship, grant (plural: die Stipendien)",
+      "emoji": "",
+      "ex": {
+        "t": "Ohne das Stipendium hätte er sich das Studium nicht leisten können.",
+        "s": "Without the scholarship he couldn't have afforded to study."
+      }
+    },
+    {
+      "id": "w06",
+      "t": "die Studiengebühren",
+      "s": "tuition fees (plural)",
+      "emoji": "",
+      "ex": {
+        "t": "An staatlichen Hochschulen werden in Deutschland kaum Studiengebühren erhoben.",
+        "s": "Hardly any tuition fees are charged at state universities in Germany."
+      }
+    },
+    {
+      "id": "w07",
+      "t": "der Numerus clausus",
+      "s": "restricted admission based on grades (NC)",
+      "emoji": "",
+      "ex": {
+        "t": "Für Medizin gilt an allen Universitäten ein strenger Numerus clausus.",
+        "s": "A strict numerus clausus applies to medicine at all universities."
+      }
+    },
+    {
+      "id": "w08",
+      "t": "die Durchlässigkeit",
+      "s": "permeability; here: ease of moving between types of school",
+      "emoji": "",
+      "ex": {
+        "t": "Kritiker bemängeln die geringe Durchlässigkeit zwischen den Schulformen.",
+        "s": "Critics complain about how hard it is to move between the types of school."
+      }
+    },
+    {
+      "id": "w09",
+      "t": "benachteiligt",
+      "s": "disadvantaged",
+      "emoji": "",
+      "ex": {
+        "t": "Kinder aus ärmeren Familien sind beim Zugang zum Gymnasium benachteiligt.",
+        "s": "Children from poorer families are disadvantaged when it comes to access to the Gymnasium."
+      }
+    },
+    {
+      "id": "w10",
+      "t": "die Förderung",
+      "s": "support, funding, promotion",
+      "emoji": "",
+      "ex": {
+        "t": "Die frühe Förderung der Sprache ist besonders wirksam.",
+        "s": "Early language support is particularly effective."
+      }
+    },
+    {
+      "id": "w11",
+      "t": "der Bildungsabschluss",
+      "s": "educational qualification (plural: die Bildungsabschlüsse)",
+      "emoji": "",
+      "ex": {
+        "t": "Ein höherer Bildungsabschluss verbessert die Chancen auf dem Arbeitsmarkt deutlich.",
+        "s": "A higher educational qualification significantly improves one's chances on the job market."
+      }
+    },
+    {
+      "id": "w12",
+      "t": "die Abbrecherquote",
+      "s": "dropout rate",
+      "emoji": "",
+      "ex": {
+        "t": "In einigen technischen Fächern liegt die Abbrecherquote bei über vierzig Prozent.",
+        "s": "In some technical subjects the dropout rate is over forty percent."
+      }
+    },
+    {
+      "id": "w13",
+      "t": "die Begabung",
+      "s": "talent, aptitude, gift",
+      "emoji": "",
+      "ex": {
+        "t": "Ihre musikalische Begabung wurde schon im Kindergarten erkannt.",
+        "s": "Her musical talent was recognized as early as kindergarten."
+      }
+    },
+    {
+      "id": "w14",
+      "t": "die Inklusion",
+      "s": "inclusion",
+      "emoji": "",
+      "ex": {
+        "t": "Inklusion bedeutet, dass Kinder mit und ohne Behinderung gemeinsam lernen.",
+        "s": "Inclusion means that children with and without disabilities learn together."
+      }
+    },
+    {
+      "id": "w15",
+      "t": "etw. voraussetzen",
+      "s": "to require something, to presuppose something",
+      "emoji": "",
+      "ex": {
+        "t": "Das Studium setzt gute Englischkenntnisse voraus.",
+        "s": "The degree program requires a good knowledge of English."
+      }
+    },
+    {
+      "id": "w16",
+      "t": "das duale Studium",
+      "s": "dual study program (university plus work in a company)",
+      "emoji": "",
+      "ex": {
+        "t": "Im dualen Studium wechseln sich Theorie an der Hochschule und Praxis im Betrieb ab.",
+        "s": "In a dual study program, theory at the university alternates with practice in the company."
+      }
+    }
+  ],
+  "phrases": [
+    {
+      "id": "p01",
+      "t": "Bildung darf keine Frage des Geldbeutels sein.",
+      "s": "Education must not be a question of money."
+    },
+    {
+      "id": "p02",
+      "t": "Davon sind wir noch weit entfernt.",
+      "s": "We are still a long way from that."
+    },
+    {
+      "id": "p03",
+      "t": "Die Zahlen sprechen eine deutliche Sprache.",
+      "s": "The figures speak for themselves."
+    },
+    {
+      "id": "p04",
+      "t": "Hier besteht dringender Handlungsbedarf.",
+      "s": "There is an urgent need for action here."
+    },
+    {
+      "id": "p05",
+      "t": "Das greift meiner Ansicht nach zu kurz.",
+      "s": "In my view, that doesn't go far enough."
+    },
+    {
+      "id": "p06",
+      "t": "Man darf dabei nicht außer Acht lassen, dass …",
+      "s": "In this context one must not ignore the fact that …"
+    },
+    {
+      "id": "p07",
+      "t": "Daran führt kein Weg vorbei.",
+      "s": "There is no way around it."
+    },
+    {
+      "id": "p08",
+      "t": "Die Weichen werden früh gestellt.",
+      "s": "The course is set early."
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "t": "Als Erste in der Familie",
+      "s": "The first in the family"
+    },
+    "speakers": {
+      "A": {
+        "name": "Leyla",
+        "voice": "f"
+      },
+      "B": {
+        "name": "Matthias",
+        "voice": "m"
+      }
+    },
+    "lines": [
+      {
+        "sp": "A",
+        "t": "Herr Professor Albrecht, haben Sie kurz Zeit? Ich bräuchte Ihren Rat.",
+        "s": "Professor Albrecht, do you have a moment? I could use your advice."
+      },
+      {
+        "sp": "B",
+        "t": "Natürlich, Frau Demir. Geht es um Ihre Abschlussarbeit?",
+        "s": "Of course, Ms. Demir. Is it about your final thesis?"
+      },
+      {
+        "sp": "A",
+        "t": "Nein, um die Zeit danach. Ich überlege zu promovieren, aber in meiner Familie hat vor mir niemand studiert.",
+        "s": "No, about the time afterward. I'm thinking of doing a doctorate, but nobody in my family went to university before me."
+      },
+      {
+        "sp": "B",
+        "t": "Und nun zweifeln Sie, ob Sie dafür geeignet sind? Ihre Leistungen sprechen eine deutliche Sprache.",
+        "s": "And now you doubt whether you are suited to it? Your achievements speak for themselves."
+      },
+      {
+        "sp": "A",
+        "t": "Es ist eher die Finanzierung. Meine Eltern können mich nicht unterstützen, und eine volle Stelle gibt es am Institut nicht.",
+        "s": "It's more the funding. My parents can't support me, and there is no full-time position at the institute."
+      },
+      {
+        "sp": "B",
+        "t": "Haben Sie schon an ein Stipendium gedacht? Einige Stiftungen fördern gezielt Studierende wie Sie.",
+        "s": "Have you thought about a scholarship? Some foundations specifically support students like you."
+      },
+      {
+        "sp": "A",
+        "t": "Ehrlich gesagt dachte ich, so etwas sei nur für Leute mit den richtigen Kontakten.",
+        "s": "To be honest, I thought that kind of thing was only for people with the right connections."
+      },
+      {
+        "sp": "B",
+        "t": "Das ist ein verbreiteter Irrtum. Entscheidend sind Begabung und Engagement, nicht die soziale Herkunft.",
+        "s": "That is a widespread misconception. What counts is talent and commitment, not social background."
+      },
+      {
+        "sp": "A",
+        "t": "Würden Sie mir denn ein Gutachten schreiben, falls ich mich bewerbe?",
+        "s": "Would you write me a reference if I apply?"
+      },
+      {
+        "sp": "B",
+        "t": "Mit dem größten Vergnügen. Schicken Sie mir bis nächste Woche Ihren Lebenslauf und eine kurze Skizze Ihres Themas.",
+        "s": "With the greatest pleasure. Send me your résumé and a short outline of your topic by next week."
+      }
+    ]
+  },
+  "grammar": [
+    {
+      "id": "g01",
+      "title": {
+        "t": "Wegen fehlender Förderung, trotz guter Noten",
+        "s": "From clauses to noun phrases"
+      },
+      "explain": "Formal and academic German often replaces a **subordinate clause** with a **preposition + noun**. The verb or adjective becomes a noun, and the subject often appears in the genitive.\n**Reason:** weil / da → **wegen, aufgrund** + genitive: *Weil die Förderung fehlt* → **wegen fehlender Förderung**.\n**Contrast:** obwohl → **trotz** + genitive: *Obwohl sie gute Noten hatte* → **trotz guter Noten**.\n**Time:** nachdem → **nach** + dative · bevor → **vor** + dative · während → **während** + genitive · seit(dem) → **seit** + dative · bis → **bis zu** + dative: *Nachdem er das Studium abgeschlossen hatte* → **nach Abschluss des Studiums**.\n**Condition:** wenn / falls → **bei** + dative, **im Falle** + genitive: *Wenn man Interesse hat* → **bei Interesse**.\n**Purpose:** um … zu / damit → **zu, zwecks, für**: *um die Sprache zu fördern* → **zur Förderung der Sprache**.\nThe noun phrase sounds dense and impersonal; in conversation the clause is more natural.",
+      "examples": [
+        {
+          "t": "Aufgrund der hohen Abbrecherquote wurde der Studiengang reformiert.",
+          "s": "Because of the high dropout rate, the degree program was reformed."
+        },
+        {
+          "t": "Trotz ihrer Begabung bekam sie keinen Studienplatz.",
+          "s": "Despite her talent she did not get a place at university."
+        },
+        {
+          "t": "Bei Bedarf erhalten die Kinder zusätzliche Förderung.",
+          "s": "If necessary, the children receive additional support."
+        },
+        {
+          "t": "Nach Abschluss des Studiums begann er eine Promotion.",
+          "s": "After completing his degree, he began a doctorate."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "choice",
+          "t": "___ fehlender Sprachkenntnisse haben viele Kinder Probleme in der Schule.",
+          "options": [
+            "Trotz",
+            "Wegen",
+            "Bei"
+          ],
+          "answer": 1,
+          "s": "Because of a lack of language skills, many children have problems at school.",
+          "why": "A reason is expressed with wegen + genitive."
+        },
+        {
+          "type": "choice",
+          "t": "___ guter Noten wurde ihre Bewerbung abgelehnt.",
+          "options": [
+            "Trotz",
+            "Aufgrund",
+            "Zwecks"
+          ],
+          "answer": 0,
+          "s": "Despite good grades, her application was rejected.",
+          "why": "A contrast (= obwohl) is expressed with trotz + genitive."
+        },
+        {
+          "type": "choice",
+          "t": "___ Interesse können Sie sich bis Ende Mai bewerben.",
+          "options": [
+            "Nach",
+            "Wegen",
+            "Bei"
+          ],
+          "answer": 2,
+          "s": "If you are interested, you can apply until the end of May.",
+          "why": "A condition (= wenn, falls) becomes bei + dative."
+        },
+        {
+          "type": "type",
+          "t": "___ des Studiums arbeitete sie als Kellnerin, um Geld zu verdienen.",
+          "answer": [
+            "Während"
+          ],
+          "s": "During her studies she worked as a waitress to earn money.",
+          "why": "während as a preposition takes the genitive and replaces a während-clause."
+        },
+        {
+          "type": "type",
+          "t": "Nach ___ der Schule machte er zunächst eine Ausbildung.",
+          "answer": [
+            "Abschluss"
+          ],
+          "s": "After finishing school he first did vocational training.",
+          "why": "abschließen → der Abschluss; nach + dative replaces a nachdem-clause.",
+          "hint": "abschließen"
+        },
+        {
+          "type": "order",
+          "t": "Trotz aller Probleme gab sie nicht auf.",
+          "s": "Despite all the problems she did not give up."
+        },
+        {
+          "type": "type",
+          "task": "Replace the clause with a noun phrase.",
+          "cue": "Weil die Studiengebühren hoch sind, brechen viele das Studium ab.",
+          "t": "Wegen der hohen ___ brechen viele das Studium ab.",
+          "answer": [
+            "Studiengebühren"
+          ],
+          "s": "Because of the high tuition fees, many drop out of university.",
+          "why": "weil → wegen + genitive; the subject of the clause becomes the noun of the phrase."
+        },
+        {
+          "type": "choice",
+          "task": "Which sentence means the same?",
+          "cue": "Obwohl der Vater dagegen war, begann sie zu studieren.",
+          "t": "___",
+          "options": [
+            "Trotz des Widerstands ihres Vaters begann sie zu studieren.",
+            "Wegen des Widerstands ihres Vaters begann sie zu studieren.",
+            "Bei Widerstand ihres Vaters begann sie zu studieren."
+          ],
+          "answer": 0,
+          "s": "Despite her father's opposition, she began to study.",
+          "why": "obwohl corresponds to trotz + genitive; wegen would give a reason, bei a condition."
+        }
+      ],
+      "table": [
+        [
+          "meaning",
+          "clause",
+          "noun phrase"
+        ],
+        [
+          "reason",
+          "weil, da",
+          "wegen, aufgrund + genitive"
+        ],
+        [
+          "contrast",
+          "obwohl",
+          "trotz + genitive"
+        ],
+        [
+          "time",
+          "nachdem / bevor / während",
+          "nach / vor + dative, während + genitive"
+        ],
+        [
+          "condition",
+          "wenn, falls",
+          "bei + dative, im Falle + genitive"
+        ],
+        [
+          "purpose",
+          "um … zu, damit",
+          "zu + dative, zwecks + genitive"
+        ]
+      ],
+      "thead": true
+    }
+  ],
+  "reading": {
+    "title": {
+      "t": "Der Bildungstrichter",
+      "s": "The education funnel"
+    },
+    "text": [
+      {
+        "t": "Deutschland versteht sich als Land, in dem Leistung zählt und nicht die Herkunft.",
+        "s": "Germany sees itself as a country in which achievement counts and not background."
+      },
+      {
+        "t": "Die Statistik zeichnet allerdings ein anderes Bild, das Forscher als Bildungstrichter bezeichnen.",
+        "s": "The statistics, however, paint a different picture, which researchers call the education funnel."
+      },
+      {
+        "t": "Von hundert Kindern aus Akademikerfamilien beginnen etwa achtzig ein Studium.",
+        "s": "Out of a hundred children from families of university graduates, about eighty begin a degree."
+      },
+      {
+        "t": "Bei Kindern, deren Eltern nicht studiert haben, sind es nur rund fünfundzwanzig.",
+        "s": "Among children whose parents did not go to university, the figure is only around twenty-five."
+      },
+      {
+        "t": "Auf jeder weiteren Stufe wird der Trichter enger: Einen Doktortitel erwirbt am Ende nur eines von hundert Arbeiterkindern, aber zehn von hundert Akademikerkindern.",
+        "s": "At each further stage the funnel becomes narrower: in the end only one in a hundred working-class children earns a doctorate, but ten in a hundred children of graduates do."
+      },
+      {
+        "t": "An mangelnder Begabung liegt das nachweislich nicht.",
+        "s": "This is demonstrably not due to a lack of talent."
+      },
+      {
+        "t": "Studien belegen, dass Kinder aus einfachen Verhältnissen selbst bei gleichen Noten seltener eine Empfehlung für das Gymnasium erhalten.",
+        "s": "Studies show that children from modest backgrounds receive a recommendation for the Gymnasium less often even when their grades are the same."
+      },
+      {
+        "t": "Hinzu kommen Hürden, die weniger sichtbar sind.",
+        "s": "In addition, there are hurdles that are less visible."
+      },
+      {
+        "t": "Wer als Erster in der Familie studiert, kennt niemanden, der erklären könnte, wie man eine Hausarbeit schreibt oder ein Stipendium beantragt.",
+        "s": "Those who are the first in their family to study know nobody who could explain how to write a term paper or apply for a scholarship."
+      },
+      {
+        "t": "Viele unterschätzen zudem ihre Chancen und entscheiden sich aus Angst vor Schulden für eine Ausbildung.",
+        "s": "Moreover, many underestimate their chances and, for fear of debt, opt for vocational training."
+      },
+      {
+        "t": "Dabei ist ein Studium in Deutschland vergleichsweise günstig, und die staatliche Unterstützung muss nur zur Hälfte zurückgezahlt werden.",
+        "s": "Yet studying in Germany is comparatively inexpensive, and only half of the state support has to be repaid."
+      },
+      {
+        "t": "Um die Lage zu verbessern, setzen Fachleute an mehreren Stellen an.",
+        "s": "To improve the situation, experts are tackling it at several points."
+      },
+      {
+        "t": "Als besonders wirksam gilt eine frühe Sprachförderung im Kindergarten, weil sich Rückstände später kaum noch aufholen lassen.",
+        "s": "Early language support in kindergarten is considered particularly effective because deficits can hardly be made up later."
+      },
+      {
+        "t": "Ganztagsschulen können ausgleichen, was Eltern nachmittags nicht leisten können.",
+        "s": "All-day schools can compensate for what parents cannot provide in the afternoon."
+      },
+      {
+        "t": "An den Hochschulen helfen Mentoren, die selbst aus nichtakademischen Familien stammen, Neulingen beim Einstieg.",
+        "s": "At universities, mentors who themselves come from non-academic families help newcomers get started."
+      },
+      {
+        "t": "Einige Stiftungen vergeben inzwischen Stipendien, die sich ausdrücklich an Studierende der ersten Generation richten.",
+        "s": "Some foundations now award scholarships aimed explicitly at first-generation students."
+      },
+      {
+        "t": "Kritiker wenden ein, solche Programme bekämpften nur die Symptome.",
+        "s": "Critics object that such programs merely combat the symptoms."
+      },
+      {
+        "t": "Solange Kinder bereits mit zehn Jahren auf verschiedene Schulformen verteilt würden, bleibe das System ungerecht.",
+        "s": "As long as children are divided among different types of school at the age of ten, they say, the system remains unjust."
+      },
+      {
+        "t": "Einig sind sich beide Seiten nur darin, dass ein Land ohne Rohstoffe es sich nicht leisten kann, Talente zu verschwenden.",
+        "s": "The two sides agree only that a country without raw materials cannot afford to waste talent."
+      }
+    ],
+    "questions": [
+      {
+        "q": {
+          "t": "Was beschreibt das Bild vom Bildungstrichter?",
+          "s": "What does the image of the education funnel describe?"
+        },
+        "options": [
+          "Dass immer mehr junge Menschen studieren.",
+          "Dass der Anteil der Arbeiterkinder von Stufe zu Stufe sinkt.",
+          "Dass die Hochschulen zu wenig Geld haben."
+        ],
+        "answer": 1
+      },
+      {
+        "q": {
+          "t": "Woran liegt die Ungleichheit laut Text nicht?",
+          "s": "According to the text, what is the inequality not due to?"
+        },
+        "options": [
+          "an fehlender Begabung",
+          "an fehlenden Informationen",
+          "an den Empfehlungen der Lehrer"
+        ],
+        "answer": 0
+      },
+      {
+        "q": {
+          "t": "Welche Hürde ist weniger sichtbar?",
+          "s": "Which hurdle is less visible?"
+        },
+        "options": [
+          "die Höhe der Studiengebühren",
+          "der Numerus clausus",
+          "fehlende Vorbilder und Ansprechpartner in der Familie"
+        ],
+        "answer": 2
+      },
+      {
+        "q": {
+          "t": "Warum halten Fachleute frühe Sprachförderung für so wichtig?",
+          "s": "Why do experts consider early language support so important?"
+        },
+        "options": [
+          "Weil sie am billigsten ist.",
+          "Weil Rückstände später schwer aufzuholen sind.",
+          "Weil Eltern sie verlangen."
+        ],
+        "answer": 1
+      },
+      {
+        "q": {
+          "t": "Was werfen Kritiker den Förderprogrammen vor?",
+          "s": "What do critics accuse the support programs of?"
+        },
+        "options": [
+          "Sie änderten nichts an der eigentlichen Ursache.",
+          "Sie seien zu erfolgreich.",
+          "Sie bevorzugten Akademikerkinder."
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  "sentences": [
+    {
+      "t": "Bildung darf nicht vom Einkommen abhängen.",
+      "s": "Education must not depend on income."
+    },
+    {
+      "t": "Sie hat ein Stipendium bekommen.",
+      "s": "She has received a scholarship."
+    },
+    {
+      "t": "Das Studium setzt gute Noten voraus.",
+      "s": "The degree program requires good grades."
+    },
+    {
+      "t": "Die Abbrecherquote ist zu hoch.",
+      "s": "The dropout rate is too high."
+    },
+    {
+      "t": "Trotz aller Hürden hat er promoviert.",
+      "s": "Despite all the hurdles he earned a doctorate."
+    },
+    {
+      "t": "Viele Kinder sind benachteiligt.",
+      "s": "Many children are disadvantaged."
+    },
+    {
+      "t": "Begabung allein reicht oft nicht aus.",
+      "s": "Talent alone is often not enough."
+    },
+    {
+      "t": "Wir brauchen mehr frühe Förderung.",
+      "s": "We need more early support."
+    }
+  ],
+  "speaking": {
+    "title": {
+      "t": "Bildung und Herkunft",
+      "s": "Education and background"
+    },
+    "lines": [
+      {
+        "t": "Meiner Ansicht nach hängt der Bildungserfolg in vielen Ländern zu stark von der sozialen Herkunft ab.",
+        "s": "In my view, educational success in many countries depends too heavily on social background."
+      },
+      {
+        "t": "Kinder aus wohlhabenden Familien erhalten Nachhilfe, Auslandsaufenthalte und nützliche Kontakte.",
+        "s": "Children from affluent families receive tutoring, stays abroad and useful contacts."
+      },
+      {
+        "t": "Andere müssen neben der Schule arbeiten und haben niemanden, der ihnen bei den Hausaufgaben hilft.",
+        "s": "Others have to work alongside school and have nobody to help them with their homework."
+      },
+      {
+        "t": "Trotz gleicher Begabung haben sie deshalb deutlich schlechtere Chancen.",
+        "s": "Despite equal talent, they therefore have significantly worse chances."
+      },
+      {
+        "t": "Für besonders wichtig halte ich eine gezielte Förderung schon im Kindergarten.",
+        "s": "I consider targeted support as early as kindergarten particularly important."
+      },
+      {
+        "t": "Darüber hinaus sollten Stipendien bekannter gemacht und einfacher beantragt werden können.",
+        "s": "In addition, scholarships should be made better known and easier to apply for."
+      },
+      {
+        "t": "Chancengleichheit entsteht nicht von selbst, sie setzt politischen Willen voraus.",
+        "s": "Equal opportunity does not arise by itself; it requires political will."
+      }
+    ],
+    "prompts": [
+      {
+        "q": {
+          "t": "Hängt Bildungserfolg Ihrer Erfahrung nach von der Herkunft ab?",
+          "s": "In your experience, does educational success depend on background?"
+        },
+        "a": {
+          "t": "Meiner Erfahrung nach spielt die Herkunft eine erhebliche Rolle. Wer zu Hause Unterstützung und Vorbilder hat, findet sich im Bildungssystem deutlich leichter zurecht.",
+          "s": "In my experience, background plays a considerable role. Those who have support and role models at home find their way through the education system much more easily."
+        },
+        "h": "die soziale Herkunft · eine Rolle spielen"
+      },
+      {
+        "q": {
+          "t": "Sollte ein Studium Ihrer Meinung nach kostenlos sein?",
+          "s": "In your opinion, should university education be free?"
+        },
+        "a": {
+          "t": "Ich bin der Ansicht, dass Studiengebühren begabte junge Menschen aus ärmeren Familien abschrecken. Bildung ist eine Investition, von der die gesamte Gesellschaft profitiert.",
+          "s": "I take the view that tuition fees deter talented young people from poorer families. Education is an investment from which the whole of society benefits."
+        },
+        "h": "die Studiengebühren · profitieren von"
+      },
+      {
+        "q": {
+          "t": "Was könnte man tun, um benachteiligte Kinder besser zu fördern?",
+          "s": "What could be done to better support disadvantaged children?"
+        },
+        "a": {
+          "t": "Man könnte mehr Ganztagsschulen einrichten und die Sprachförderung im Kindergarten ausbauen. Außerdem halte ich Mentorenprogramme für sinnvoll, weil persönliche Vorbilder sehr motivieren.",
+          "s": "More all-day schools could be set up and language support in kindergarten expanded. I also consider mentoring programs worthwhile because personal role models are very motivating."
+        },
+        "h": "benachteiligt · die Förderung"
+      }
+    ]
+  }
+}

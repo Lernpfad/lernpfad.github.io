@@ -1,0 +1,682 @@
+{
+  "id": "u20",
+  "level": "C1",
+  "emoji": "🧠",
+  "title": {
+    "t": "Gehirn und Lernen",
+    "s": "The brain and learning"
+  },
+  "goals": [
+    "Explain how memory works and why we forget",
+    "Describe and recommend effective ways of learning",
+    "Use es and da(r)- to announce a following clause"
+  ],
+  "words": [
+    {
+      "id": "w01",
+      "t": "das Gedächtnis",
+      "s": "memory",
+      "emoji": "🧠",
+      "ex": {
+        "t": "Mit zunehmendem Alter lässt das Gedächtnis für Namen nach.",
+        "s": "With increasing age, memory for names declines."
+      },
+      "sym": true
+    },
+    {
+      "id": "w02",
+      "t": "die Nervenzelle",
+      "s": "nerve cell, neuron",
+      "emoji": "",
+      "ex": {
+        "t": "Das menschliche Gehirn besteht aus etwa 86 Milliarden Nervenzellen.",
+        "s": "The human brain consists of about 86 billion nerve cells."
+      }
+    },
+    {
+      "id": "w03",
+      "t": "die Aufmerksamkeit",
+      "s": "attention",
+      "emoji": "",
+      "ex": {
+        "t": "Nach zwanzig Minuten lässt die Aufmerksamkeit der Zuhörer spürbar nach.",
+        "s": "After twenty minutes the listeners' attention flags noticeably."
+      }
+    },
+    {
+      "id": "w04",
+      "t": "die Wahrnehmung",
+      "s": "perception",
+      "emoji": "",
+      "ex": {
+        "t": "Unsere Wahrnehmung filtert den größten Teil aller Eindrücke heraus.",
+        "s": "Our perception filters out the majority of all impressions."
+      }
+    },
+    {
+      "id": "w05",
+      "t": "sich (D) etw. einprägen",
+      "s": "to memorize something, to commit something to memory",
+      "emoji": "",
+      "ex": {
+        "t": "Zahlen kann ich mir nur schwer einprägen.",
+        "s": "I find it hard to memorize numbers."
+      }
+    },
+    {
+      "id": "w06",
+      "t": "etw. abrufen",
+      "s": "to retrieve, to recall something",
+      "emoji": "",
+      "ex": {
+        "t": "In der Prüfung konnte sie das Gelernte plötzlich nicht mehr abrufen.",
+        "s": "In the exam she was suddenly unable to recall what she had learned."
+      }
+    },
+    {
+      "id": "w07",
+      "t": "das Unterbewusstsein",
+      "s": "the subconscious",
+      "emoji": "",
+      "ex": {
+        "t": "Vieles, was wir tun, wird vom Unterbewusstsein gesteuert.",
+        "s": "Much of what we do is controlled by the subconscious."
+      }
+    },
+    {
+      "id": "w08",
+      "t": "der Reiz",
+      "s": "stimulus; appeal (plural: die Reize)",
+      "emoji": "",
+      "ex": {
+        "t": "Das Gehirn reagiert besonders stark auf neue Reize.",
+        "s": "The brain responds particularly strongly to new stimuli."
+      }
+    },
+    {
+      "id": "w09",
+      "t": "die Reizüberflutung",
+      "s": "sensory overload",
+      "emoji": "",
+      "ex": {
+        "t": "Ständige Benachrichtigungen führen zu einer Reizüberflutung.",
+        "s": "Constant notifications lead to sensory overload."
+      }
+    },
+    {
+      "id": "w10",
+      "t": "die Ablenkung",
+      "s": "distraction",
+      "emoji": "📱",
+      "ex": {
+        "t": "Schon ein Handy auf dem Tisch ist eine Ablenkung.",
+        "s": "Even a cell phone on the table is a distraction."
+      },
+      "sym": true
+    },
+    {
+      "id": "w11",
+      "t": "die Vergesslichkeit",
+      "s": "forgetfulness",
+      "emoji": "",
+      "ex": {
+        "t": "Leichte Vergesslichkeit im Alltag ist kein Grund zur Sorge.",
+        "s": "Slight forgetfulness in everyday life is no cause for concern."
+      }
+    },
+    {
+      "id": "w12",
+      "t": "etw. verknüpfen (mit + D)",
+      "s": "to link, to connect something (with)",
+      "emoji": "",
+      "ex": {
+        "t": "Neues behält man besser, wenn man es mit Bekanntem verknüpft.",
+        "s": "You retain new things better if you link them with what you already know."
+      }
+    },
+    {
+      "id": "w13",
+      "t": "das Kurzzeitgedächtnis",
+      "s": "short-term memory",
+      "emoji": "",
+      "ex": {
+        "t": "Das Kurzzeitgedächtnis kann nur wenige Informationen gleichzeitig halten.",
+        "s": "Short-term memory can hold only a few pieces of information at a time."
+      }
+    },
+    {
+      "id": "w14",
+      "t": "die Lernstrategie",
+      "s": "learning strategy",
+      "emoji": "",
+      "ex": {
+        "t": "Eine wirksame Lernstrategie besteht darin, sich selbst abzufragen.",
+        "s": "One effective learning strategy is to quiz yourself."
+      }
+    },
+    {
+      "id": "w15",
+      "t": "kognitiv",
+      "s": "cognitive",
+      "emoji": "",
+      "ex": {
+        "t": "Bewegung verbessert nachweislich die kognitive Leistung.",
+        "s": "Exercise demonstrably improves cognitive performance."
+      }
+    },
+    {
+      "id": "w16",
+      "t": "die Eselsbrücke",
+      "s": "mnemonic, memory aid",
+      "emoji": "",
+      "ex": {
+        "t": "Mit einer Eselsbrücke merke ich mir die Reihenfolge der Planeten.",
+        "s": "I use a mnemonic to remember the order of the planets."
+      }
+    }
+  ],
+  "phrases": [
+    {
+      "id": "p01",
+      "t": "Das kann ich mir einfach nicht merken.",
+      "s": "I just can't remember that."
+    },
+    {
+      "id": "p02",
+      "t": "Es liegt mir auf der Zunge.",
+      "s": "It's on the tip of my tongue."
+    },
+    {
+      "id": "p03",
+      "t": "Ich hatte einen Blackout.",
+      "s": "My mind went blank."
+    },
+    {
+      "id": "p04",
+      "t": "Das ist reine Übungssache.",
+      "s": "That is purely a matter of practice."
+    },
+    {
+      "id": "p05",
+      "t": "Das geht zum einen Ohr rein und zum anderen wieder raus.",
+      "s": "It goes in one ear and out the other."
+    },
+    {
+      "id": "p06",
+      "t": "Jetzt fällt es mir wieder ein.",
+      "s": "Now it's coming back to me."
+    },
+    {
+      "id": "p07",
+      "t": "Ich kann mich beim besten Willen nicht erinnern.",
+      "s": "I can't remember for the life of me."
+    },
+    {
+      "id": "p08",
+      "t": "Darüber muss ich eine Nacht schlafen.",
+      "s": "I have to sleep on it."
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "t": "Vor der Prüfung",
+      "s": "Before the exam"
+    },
+    "speakers": {
+      "A": {
+        "name": "Marlene",
+        "voice": "f"
+      },
+      "B": {
+        "name": "Laurin",
+        "voice": "m"
+      }
+    },
+    "lines": [
+      {
+        "sp": "A",
+        "t": "Laurin, du siehst furchtbar aus. Hast du etwa die ganze Nacht gelernt?",
+        "s": "Laurin, you look terrible. Don't tell me you studied all night?"
+      },
+      {
+        "sp": "B",
+        "t": "Bis vier Uhr morgens. Übermorgen ist die Anatomieprüfung, und ich kann mir die Namen der Nerven einfach nicht einprägen.",
+        "s": "Until four in the morning. The anatomy exam is the day after tomorrow, and I just can't memorize the names of the nerves."
+      },
+      {
+        "sp": "A",
+        "t": "Das liegt vermutlich daran, dass du zu wenig schläfst. Im Schlaf festigt das Gehirn, was man tagsüber gelernt hat.",
+        "s": "That's probably because you sleep too little. During sleep the brain consolidates what you've learned during the day."
+      },
+      {
+        "sp": "B",
+        "t": "Mag sein, aber ich bin darauf angewiesen, jede freie Minute zu nutzen.",
+        "s": "Maybe, but I have to use every free minute."
+      },
+      {
+        "sp": "A",
+        "t": "Wie lernst du denn? Liest du die Kapitel immer wieder durch?",
+        "s": "How do you study, then? Do you read through the chapters again and again?"
+      },
+      {
+        "sp": "B",
+        "t": "Ja, und ich markiere alles Wichtige. Am Ende ist allerdings die halbe Seite gelb.",
+        "s": "Yes, and I highlight everything important. In the end, though, half the page is yellow."
+      },
+      {
+        "sp": "A",
+        "t": "Es ist erwiesen, dass bloßes Wiederlesen wenig bringt. Viel wirksamer ist es, das Buch zu schließen und sich selbst abzufragen.",
+        "s": "It has been proven that merely rereading does little. It is far more effective to close the book and quiz yourself."
+      },
+      {
+        "sp": "B",
+        "t": "Das fühlt sich aber anstrengender an, und ich merke dabei ständig, was ich nicht weiß.",
+        "s": "But that feels more strenuous, and I keep noticing what I don't know."
+      },
+      {
+        "sp": "A",
+        "t": "Genau darauf kommt es an. Was man mühsam abruft, bleibt länger im Gedächtnis.",
+        "s": "That's exactly the point. What you retrieve with effort stays in your memory longer."
+      },
+      {
+        "sp": "B",
+        "t": "Also gut. Ich verlasse mich darauf, dass du recht hast, und gehe heute um elf ins Bett.",
+        "s": "All right. I'll rely on you being right and go to bed at eleven tonight."
+      }
+    ]
+  },
+  "grammar": [
+    {
+      "id": "g01",
+      "title": {
+        "t": "Es ist erwiesen, dass … · Es hängt davon ab, ob …",
+        "s": "Words that announce a clause: es and da(r)-"
+      },
+      "explain": "A dass-clause, an ob-clause or an infinitive clause is often **announced in the main clause** by a small placeholder word, a so-called correlate.\n**es** announces a clause that is the subject or the accusative object: **Es** ist erwiesen, dass Schlaf wichtig ist. · Ich finde **es** erstaunlich, wie schnell Kinder lernen. If the clause comes **first**, *es* disappears: Dass Schlaf wichtig ist, ist erwiesen.\n**da(r)- + preposition** is used with verbs, adjectives and nouns that take a fixed preposition: achten **auf** → Achte **darauf**, genug zu schlafen. · abhängen **von** → Es hängt **davon** ab, ob man wiederholt. · liegen **an** → Das liegt **daran**, dass wir abgelenkt sind.\nWith some expressions the correlate is **obligatory** (es kommt darauf an, es liegt daran, es hängt davon ab, sich darauf verlassen); with others it is **optional** (sich (darüber) freuen, (darum) bitten, sich (daran) erinnern).",
+      "examples": [
+        {
+          "t": "Es ist schon lange bekannt, dass Stress das Lernen erschwert.",
+          "s": "It has long been known that stress makes learning harder."
+        },
+        {
+          "t": "Viele halten es für normal, beim Lernen Musik zu hören.",
+          "s": "Many consider it normal to listen to music while studying."
+        },
+        {
+          "t": "Der Erfolg hängt davon ab, ob man regelmäßig wiederholt.",
+          "s": "Success depends on whether you review regularly."
+        },
+        {
+          "t": "Dass wir Namen vergessen, liegt oft daran, dass wir nicht richtig zugehört haben.",
+          "s": "The fact that we forget names is often due to our not having listened properly."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "choice",
+          "t": "Der Lernerfolg hängt ___ ab, wie oft man den Stoff wiederholt.",
+          "options": [
+            "davon",
+            "darauf",
+            "daran"
+          ],
+          "answer": 0,
+          "s": "Success in learning depends on how often you review the material.",
+          "why": "abhängen takes von → the correlate is davon."
+        },
+        {
+          "type": "choice",
+          "t": "Dass man sich so wenig merkt, liegt häufig ___, dass man abgelenkt ist.",
+          "options": [
+            "darauf",
+            "daran",
+            "dafür"
+          ],
+          "answer": 1,
+          "s": "The fact that you remember so little is frequently due to being distracted.",
+          "why": "liegen an → daran."
+        },
+        {
+          "type": "choice",
+          "t": "Ich finde ___ erstaunlich, wie viel sich das Gehirn merken kann.",
+          "options": [
+            "darüber",
+            "dabei",
+            "es"
+          ],
+          "answer": 2,
+          "s": "I find it astonishing how much the brain can remember.",
+          "why": "The clause is the object of finden → it is announced by es."
+        },
+        {
+          "type": "type",
+          "t": "Achten Sie ___, vor einer Prüfung ausreichend zu schlafen.",
+          "answer": [
+            "darauf"
+          ],
+          "s": "Make sure you get enough sleep before an exam.",
+          "why": "achten auf → darauf before the infinitive clause."
+        },
+        {
+          "type": "type",
+          "t": "___ ist kaum zu glauben, dass wir jede Nacht mehrere Stunden träumen.",
+          "answer": [
+            "Es"
+          ],
+          "s": "It is hard to believe that we dream for several hours every night.",
+          "why": "The dass-clause is the subject; es holds its place at the beginning."
+        },
+        {
+          "type": "order",
+          "t": "Darauf kommt es an.",
+          "s": "That is what matters."
+        },
+        {
+          "type": "type",
+          "task": "Put the dass-clause first.",
+          "cue": "Es ist kein Geheimnis, dass Bewegung dem Gehirn guttut.",
+          "t": "Dass Bewegung dem Gehirn guttut, ___ kein Geheimnis.",
+          "answer": [
+            "ist"
+          ],
+          "s": "That exercise is good for the brain is no secret.",
+          "why": "When the dass-clause comes first, the placeholder es disappears and the verb follows directly."
+        },
+        {
+          "type": "choice",
+          "task": "Which sentence is correct?",
+          "cue": "Eine Studentin beschreibt ihre Gewohnheiten.",
+          "t": "___",
+          "options": [
+            "Ich habe mich daran gewöhnt, jeden Abend zwanzig Minuten zu wiederholen.",
+            "Ich habe mich darauf gewöhnt, jeden Abend zwanzig Minuten zu wiederholen.",
+            "Ich habe mich es gewöhnt, jeden Abend zwanzig Minuten zu wiederholen."
+          ],
+          "answer": 0,
+          "s": "I have gotten used to reviewing for twenty minutes every evening.",
+          "why": "sich gewöhnen an → daran."
+        }
+      ],
+      "table": [
+        [
+          "expression",
+          "correlate",
+          "example"
+        ],
+        [
+          "es ist wichtig / bekannt / erwiesen",
+          "es",
+          "Es ist bekannt, dass …"
+        ],
+        [
+          "etw. wichtig / schwierig finden",
+          "es",
+          "Ich finde es wichtig, dass …"
+        ],
+        [
+          "achten auf",
+          "darauf",
+          "Achte darauf, dass …"
+        ],
+        [
+          "abhängen von",
+          "davon",
+          "Es hängt davon ab, ob …"
+        ],
+        [
+          "liegen an",
+          "daran",
+          "Das liegt daran, dass …"
+        ]
+      ],
+      "thead": true
+    }
+  ],
+  "reading": {
+    "title": {
+      "t": "Warum wir vergessen und wie wir behalten",
+      "s": "Why we forget and how we remember"
+    },
+    "text": [
+      {
+        "t": "Wer für eine Prüfung lernt, greift meist zu Methoden, die sich gut anfühlen, aber wenig bewirken.",
+        "s": "Anyone studying for an exam usually resorts to methods that feel good but achieve little."
+      },
+      {
+        "t": "Texte werden mehrfach gelesen, wichtige Stellen farbig markiert und Zusammenfassungen abgeschrieben.",
+        "s": "Texts are read several times, important passages highlighted in color and summaries copied out."
+      },
+      {
+        "t": "Die Lernforschung zeigt seit Langem, dass gerade diese beliebten Verfahren zu den schwächsten gehören.",
+        "s": "Research on learning has long shown that precisely these popular techniques are among the weakest."
+      },
+      {
+        "t": "Schon im Jahr 1885 beschrieb der Psychologe Hermann Ebbinghaus, wie schnell neu Gelerntes wieder verloren geht.",
+        "s": "As early as 1885 the psychologist Hermann Ebbinghaus described how quickly newly learned material is lost again."
+      },
+      {
+        "t": "Bereits nach einem Tag ist ein großer Teil davon nicht mehr abrufbar, sofern man es nicht wiederholt.",
+        "s": "After just one day a large part of it can no longer be recalled unless it is reviewed."
+      },
+      {
+        "t": "Entscheidend ist allerdings, wie und wann wiederholt wird.",
+        "s": "What is decisive, however, is how and when the reviewing is done."
+      },
+      {
+        "t": "Wer den Stoff auf mehrere Tage verteilt, behält deutlich mehr als jemand, der dieselbe Zeit an einem einzigen Abend investiert.",
+        "s": "Those who spread the material over several days retain considerably more than someone who invests the same time in a single evening."
+      },
+      {
+        "t": "Noch wirksamer ist es, sich selbst zu prüfen, statt den Text erneut zu lesen.",
+        "s": "It is even more effective to test yourself instead of reading the text again."
+      },
+      {
+        "t": "Jeder Versuch, eine Information aus dem Gedächtnis abzurufen, festigt die Verbindung zwischen den beteiligten Nervenzellen.",
+        "s": "Every attempt to retrieve a piece of information from memory strengthens the connection between the nerve cells involved."
+      },
+      {
+        "t": "Dass sich dieses Vorgehen mühsam anfühlt, ist kein Nachteil, sondern ein Zeichen dafür, dass das Gehirn arbeitet.",
+        "s": "The fact that this approach feels laborious is not a disadvantage but a sign that the brain is working."
+      },
+      {
+        "t": "Eine zentrale Rolle spielt außerdem der Schlaf.",
+        "s": "Sleep also plays a central role."
+      },
+      {
+        "t": "Während wir schlafen, werden die Eindrücke des Tages geordnet und ins Langzeitgedächtnis übertragen.",
+        "s": "While we sleep, the day's impressions are sorted and transferred to long-term memory."
+      },
+      {
+        "t": "Wer die Nacht vor der Prüfung durchlernt, schadet sich daher doppelt: Er ist unkonzentriert und hat das Gelernte schlechter gespeichert.",
+        "s": "Those who study through the night before the exam therefore harm themselves twice over: they are unfocused and have stored what they learned less well."
+      },
+      {
+        "t": "Unterschätzt wird schließlich die Wirkung von Ablenkung.",
+        "s": "Finally, the effect of distraction is underestimated."
+      },
+      {
+        "t": "Versuche haben gezeigt, dass schon ein ausgeschaltetes Handy auf dem Tisch die Aufmerksamkeit messbar verringert.",
+        "s": "Experiments have shown that even a switched-off cell phone on the table measurably reduces attention."
+      },
+      {
+        "t": "Das Gehirn kann sich nämlich nicht zwei anspruchsvollen Aufgaben gleichzeitig widmen, es springt lediglich rasch zwischen ihnen hin und her.",
+        "s": "The brain cannot devote itself to two demanding tasks at once; it merely jumps back and forth between them quickly."
+      },
+      {
+        "t": "Hilfreich ist es dagegen, Neues mit bereits Bekanntem zu verknüpfen, etwa durch Bilder, Beispiele oder eine Eselsbrücke.",
+        "s": "It is helpful, by contrast, to link new things with what is already known, for instance through images, examples or a mnemonic."
+      },
+      {
+        "t": "Erfolgreiches Lernen hängt also weniger von Begabung ab als davon, ob man die Arbeitsweise des eigenen Gehirns kennt.",
+        "s": "Successful learning therefore depends less on talent than on whether you know how your own brain works."
+      }
+    ],
+    "questions": [
+      {
+        "q": {
+          "t": "Was sagt die Forschung über Markieren und Wiederlesen?",
+          "s": "What does research say about highlighting and rereading?"
+        },
+        "options": [
+          "Sie gehören zu den wirksamsten Methoden.",
+          "Sie bringen vergleichsweise wenig.",
+          "Sie sind nur für Kinder geeignet."
+        ],
+        "answer": 1
+      },
+      {
+        "q": {
+          "t": "Was fand Ebbinghaus heraus?",
+          "s": "What did Ebbinghaus discover?"
+        },
+        "options": [
+          "dass man Neues ohne Wiederholung rasch vergisst",
+          "dass Erwachsene nicht mehr lernen können",
+          "dass Schlaf dem Gedächtnis schadet"
+        ],
+        "answer": 0
+      },
+      {
+        "q": {
+          "t": "Warum ist es gut, wenn sich das Abrufen anstrengend anfühlt?",
+          "s": "Why is it good when retrieval feels strenuous?"
+        },
+        "options": [
+          "Weil man dann schneller fertig ist.",
+          "Weil man dann weniger wiederholen muss.",
+          "Weil es zeigt, dass sich das Gelernte festigt."
+        ],
+        "answer": 2
+      },
+      {
+        "q": {
+          "t": "Was passiert, wenn man die Nacht vor der Prüfung durchlernt?",
+          "s": "What happens if you study through the night before the exam?"
+        },
+        "options": [
+          "Man ist unkonzentriert und behält weniger.",
+          "Man behält mehr, ist aber müde.",
+          "Es hat keine Auswirkungen."
+        ],
+        "answer": 0
+      },
+      {
+        "q": {
+          "t": "Welche Schlussfolgerung zieht der Text?",
+          "s": "What conclusion does the text draw?"
+        },
+        "options": [
+          "Begabung ist das Wichtigste.",
+          "Wer weiß, wie das Gehirn arbeitet, lernt erfolgreicher.",
+          "Lernen mit dem Handy ist besonders wirksam."
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  "sentences": [
+    {
+      "t": "Ich kann mir Namen schlecht merken.",
+      "s": "I'm bad at remembering names."
+    },
+    {
+      "t": "Das Gedächtnis lässt im Alter nach.",
+      "s": "Memory declines in old age."
+    },
+    {
+      "t": "Schlaf ist wichtig für das Lernen.",
+      "s": "Sleep is important for learning."
+    },
+    {
+      "t": "Es kommt auf die Wiederholung an.",
+      "s": "It all depends on reviewing."
+    },
+    {
+      "t": "Ich habe eine gute Eselsbrücke.",
+      "s": "I have a good mnemonic."
+    },
+    {
+      "t": "Das Handy ist eine ständige Ablenkung.",
+      "s": "The cell phone is a constant distraction."
+    },
+    {
+      "t": "Achte darauf, regelmäßig Pausen zu machen.",
+      "s": "Make sure you take regular breaks."
+    },
+    {
+      "t": "Neues sollte man mit Bekanntem verknüpfen.",
+      "s": "New things should be linked with what is already known."
+    }
+  ],
+  "speaking": {
+    "title": {
+      "t": "So lerne ich",
+      "s": "How I learn"
+    },
+    "lines": [
+      {
+        "t": "Früher habe ich vor Prüfungen nächtelang gelernt und trotzdem vieles vergessen.",
+        "s": "I used to study night after night before exams and still forgot a great deal."
+      },
+      {
+        "t": "Inzwischen achte ich darauf, den Stoff auf mehrere Wochen zu verteilen.",
+        "s": "Now I make sure to spread the material over several weeks."
+      },
+      {
+        "t": "Es hat sich bewährt, jeden Abend zwanzig Minuten zu wiederholen.",
+        "s": "Reviewing for twenty minutes every evening has proved its worth."
+      },
+      {
+        "t": "Statt die Texte nur zu lesen, frage ich mich selbst ab.",
+        "s": "Instead of just reading the texts, I quiz myself."
+      },
+      {
+        "t": "Neue Wörter verknüpfe ich mit Bildern oder kleinen Geschichten.",
+        "s": "I link new words with images or little stories."
+      },
+      {
+        "t": "Es fällt mir schwer, das Handy wegzulegen, aber es lohnt sich.",
+        "s": "I find it hard to put the phone away, but it is worth it."
+      },
+      {
+        "t": "Am meisten hat mich überrascht, wie sehr ausreichender Schlaf das Gedächtnis stärkt.",
+        "s": "What surprised me most was how much sufficient sleep strengthens memory."
+      }
+    ],
+    "prompts": [
+      {
+        "q": {
+          "t": "Wie lernen Sie neue Wörter?",
+          "s": "How do you learn new words?"
+        },
+        "a": {
+          "t": "Ich schreibe neue Wörter mit einem Beispielsatz auf und wiederhole sie nach einem, drei und sieben Tagen. Außerdem achte ich darauf, sie möglichst bald in einem Gespräch zu verwenden.",
+          "s": "I write down new words with an example sentence and review them after one, three and seven days. I also make sure to use them in a conversation as soon as possible."
+        },
+        "h": "achten auf · wiederholen"
+      },
+      {
+        "q": {
+          "t": "Was lenkt Sie beim Lernen ab, und was tun Sie dagegen?",
+          "s": "What distracts you when studying, and what do you do about it?"
+        },
+        "a": {
+          "t": "Am stärksten lenkt mich mein Handy ab. Deshalb lege ich es in ein anderes Zimmer, bevor ich anfange, und es ist erstaunlich, wie viel ruhiger ich dann arbeite.",
+          "s": "My phone distracts me most. That is why I put it in another room before I start, and it is astonishing how much more calmly I then work."
+        },
+        "h": "die Ablenkung · es ist erstaunlich"
+      },
+      {
+        "q": {
+          "t": "Kennen Sie eine gute Eselsbrücke?",
+          "s": "Do you know a good mnemonic?"
+        },
+        "a": {
+          "t": "Um mir den Artikel eines Wortes einzuprägen, stelle ich mir das Ding in einer bestimmten Farbe vor. Maskuline Wörter sind bei mir blau, also sehe ich einen blauen Tisch vor mir.",
+          "s": "To memorize the article of a word, I picture the thing in a particular color. Masculine words are blue for me, so I see a blue table in front of me."
+        },
+        "h": "die Eselsbrücke · sich einprägen"
+      }
+    ]
+  }
+}

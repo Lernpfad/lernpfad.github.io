@@ -1,0 +1,679 @@
+{
+  "id": "u26",
+  "level": "C1",
+  "emoji": "🚆",
+  "title": {
+    "t": "Mobilität der Zukunft",
+    "s": "The mobility of the future"
+  },
+  "goals": [
+    "Describe how you get around and what would have to change",
+    "Discuss the transport transition in the city and in the countryside",
+    "Put time, reason, manner and place in the natural order"
+  ],
+  "words": [
+    {
+      "id": "w01",
+      "t": "die Verkehrswende",
+      "s": "transport transition (the shift to sustainable transport)",
+      "emoji": "🚆",
+      "ex": {
+        "t": "Ohne den Ausbau der Bahn wird die Verkehrswende nicht gelingen.",
+        "s": "Without the expansion of the railways the transport transition will not succeed."
+      },
+      "sym": true
+    },
+    {
+      "id": "w02",
+      "t": "die Elektromobilität",
+      "s": "electric mobility",
+      "emoji": "🚗",
+      "ex": {
+        "t": "Die Elektromobilität setzt sich langsamer durch als erwartet.",
+        "s": "Electric mobility is catching on more slowly than expected."
+      },
+      "sym": true
+    },
+    {
+      "id": "w03",
+      "t": "das autonome Fahren",
+      "s": "autonomous driving",
+      "emoji": "",
+      "ex": {
+        "t": "Beim autonomen Fahren übernimmt der Computer das Steuer.",
+        "s": "In autonomous driving the computer takes the wheel."
+      }
+    },
+    {
+      "id": "w04",
+      "t": "die Ladeinfrastruktur",
+      "s": "charging infrastructure",
+      "emoji": "",
+      "ex": {
+        "t": "Auf dem Land ist die Ladeinfrastruktur noch lückenhaft.",
+        "s": "In the countryside the charging infrastructure is still patchy."
+      }
+    },
+    {
+      "id": "w05",
+      "t": "der Individualverkehr",
+      "s": "private transport",
+      "emoji": "",
+      "ex": {
+        "t": "Der Individualverkehr verursacht den größten Teil der Staus.",
+        "s": "Private transport causes most of the traffic jams."
+      }
+    },
+    {
+      "id": "w06",
+      "t": "der Schienenverkehr",
+      "s": "rail transport",
+      "emoji": "",
+      "ex": {
+        "t": "Der Schienenverkehr gilt als besonders klimafreundlich.",
+        "s": "Rail transport is regarded as particularly climate-friendly."
+      }
+    },
+    {
+      "id": "w07",
+      "t": "die Batteriekapazität",
+      "s": "battery capacity",
+      "emoji": "",
+      "ex": {
+        "t": "Von der Batteriekapazität hängt ab, wie weit ein Elektroauto kommt.",
+        "s": "How far an electric car gets depends on the battery capacity."
+      }
+    },
+    {
+      "id": "w08",
+      "t": "der Verbrennungsmotor",
+      "s": "internal combustion engine",
+      "emoji": "",
+      "ex": {
+        "t": "Autos mit Verbrennungsmotor stoßen Abgase aus.",
+        "s": "Cars with an internal combustion engine emit exhaust fumes."
+      }
+    },
+    {
+      "id": "w09",
+      "t": "die Pendlerpauschale",
+      "s": "commuter tax allowance",
+      "emoji": "",
+      "ex": {
+        "t": "Mit der Pendlerpauschale lassen sich Fahrtkosten von der Steuer absetzen.",
+        "s": "With the commuter allowance travel costs can be deducted from tax."
+      }
+    },
+    {
+      "id": "w10",
+      "t": "die Taktung",
+      "s": "frequency (of a service), timetable intervals",
+      "emoji": "",
+      "ex": {
+        "t": "Eine dichtere Taktung würde die Bahn für Pendler attraktiver machen.",
+        "s": "More frequent services would make the train more attractive to commuters."
+      }
+    },
+    {
+      "id": "w11",
+      "t": "die Vernetzung",
+      "s": "networking, interconnection",
+      "emoji": "",
+      "ex": {
+        "t": "Die Vernetzung von Bus, Bahn und Leihrad erleichtert das Umsteigen.",
+        "s": "The interconnection of bus, train and rental bike makes changing easier."
+      }
+    },
+    {
+      "id": "w12",
+      "t": "der Güterverkehr",
+      "s": "freight transport",
+      "emoji": "",
+      "ex": {
+        "t": "Ein großer Teil des Güterverkehrs rollt noch immer über die Autobahn.",
+        "s": "A large part of freight traffic still travels on the highway."
+      }
+    },
+    {
+      "id": "w13",
+      "t": "emissionsfrei",
+      "s": "emission-free, zero-emission",
+      "emoji": "",
+      "ex": {
+        "t": "Die neuen Busse fahren in der Innenstadt emissionsfrei.",
+        "s": "The new buses run emission-free in the city center."
+      }
+    },
+    {
+      "id": "w14",
+      "t": "die letzte Meile",
+      "s": "the last mile (the final stretch of a journey or delivery)",
+      "emoji": "",
+      "ex": {
+        "t": "Für die letzte Meile vom Bahnhof nach Hause nehme ich ein Leihrad.",
+        "s": "For the last mile from the station to my home I take a rental bike."
+      }
+    },
+    {
+      "id": "w15",
+      "t": "etw. ausbauen",
+      "s": "to expand, to extend something",
+      "emoji": "",
+      "ex": {
+        "t": "Das Radwegenetz soll in den nächsten Jahren ausgebaut werden.",
+        "s": "The network of bike paths is to be expanded in the next few years."
+      }
+    },
+    {
+      "id": "w16",
+      "t": "die Umstellung",
+      "s": "changeover, switch",
+      "emoji": "",
+      "ex": {
+        "t": "Die Umstellung auf Elektrobusse kostet die Stadt Millionen.",
+        "s": "The switch to electric buses is costing the city millions."
+      }
+    }
+  ],
+  "phrases": [
+    {
+      "id": "p01",
+      "t": "Ich stehe schon wieder im Stau.",
+      "s": "I'm stuck in traffic again."
+    },
+    {
+      "id": "p02",
+      "t": "Der Zug hat wieder einmal Verspätung.",
+      "s": "The train is late once again."
+    },
+    {
+      "id": "p03",
+      "t": "Ohne Auto geht hier gar nichts.",
+      "s": "You can't get anywhere here without a car."
+    },
+    {
+      "id": "p04",
+      "t": "Ich bin auf das Auto angewiesen.",
+      "s": "I depend on the car."
+    },
+    {
+      "id": "p05",
+      "t": "Wir bilden eine Fahrgemeinschaft.",
+      "s": "We carpool."
+    },
+    {
+      "id": "p06",
+      "t": "Die Verbindung ist miserabel.",
+      "s": "The connection is terrible."
+    },
+    {
+      "id": "p07",
+      "t": "Das letzte Stück gehe ich zu Fuß.",
+      "s": "I walk the last stretch."
+    },
+    {
+      "id": "p08",
+      "t": "Der Anschluss ist weg.",
+      "s": "I've missed my connection."
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "t": "Der Wagen ist verkauft",
+      "s": "The car has been sold"
+    },
+    "speakers": {
+      "A": {
+        "name": "Svenja",
+        "voice": "f"
+      },
+      "B": {
+        "name": "Rüdiger",
+        "voice": "m"
+      }
+    },
+    "lines": [
+      {
+        "sp": "A",
+        "t": "Rüdiger, du kommst ja mit dem Fahrrad! Ist dein Wagen in der Werkstatt?",
+        "s": "Rüdiger, you've come by bike! Is your car at the garage?"
+      },
+      {
+        "sp": "B",
+        "t": "Nein, ich habe ihn letzte Woche verkauft. Seit Montag fahre ich mit dem Rad zum Bahnhof und von dort mit der S-Bahn weiter.",
+        "s": "No, I sold it last week. Since Monday I've been cycling to the station and going on from there by suburban train."
+      },
+      {
+        "sp": "A",
+        "t": "Du, der Autoliebhaber? Das hätte ich dir nie zugetraut.",
+        "s": "You, the car lover? I would never have thought you capable of it."
+      },
+      {
+        "sp": "B",
+        "t": "Ich mir auch nicht. Aber ich habe ausgerechnet, dass mich das Auto jeden Monat über vierhundert Euro gekostet hat.",
+        "s": "Neither would I. But I worked out that the car was costing me over four hundred euros every month."
+      },
+      {
+        "sp": "A",
+        "t": "Und wie kommst du am Wochenende zu deinen Eltern aufs Land?",
+        "s": "And how do you get to your parents in the countryside on the weekend?"
+      },
+      {
+        "sp": "B",
+        "t": "Dafür leihe ich mir ein Elektroauto. Die Station ist gleich um die Ecke, und man bucht es mit dem Handy.",
+        "s": "For that I rent an electric car. The station is just around the corner, and you book it with your phone."
+      },
+      {
+        "sp": "A",
+        "t": "Klingt praktisch. Aber was machst du, wenn die Bahn wieder einmal ausfällt?",
+        "s": "Sounds practical. But what do you do when the train is canceled once again?"
+      },
+      {
+        "sp": "B",
+        "t": "Dann arbeite ich notfalls von zu Hause. Gestern bin ich übrigens trotz der Baustelle pünktlich im Büro gewesen.",
+        "s": "Then I work from home if necessary. Yesterday, by the way, I was at the office on time despite the construction work."
+      },
+      {
+        "sp": "A",
+        "t": "Ich bewundere dich. Mir wäre das mit zwei kleinen Kindern zu umständlich.",
+        "s": "I admire you. With two small children that would be too much trouble for me."
+      },
+      {
+        "sp": "B",
+        "t": "Das verstehe ich gut. Probier es doch einfach einen Monat lang aus, den Fahrradanhänger leihe ich dir gern.",
+        "s": "I understand that well. Why not just try it for a month? I'll gladly lend you the bike trailer."
+      }
+    ]
+  },
+  "grammar": [
+    {
+      "id": "g01",
+      "title": {
+        "t": "Heute wegen des Streiks mit dem Rad ins Büro",
+        "s": "Word order in the middle of the sentence"
+      },
+      "explain": "Between the conjugated verb and the end of the sentence several pieces of information often stand side by side. Their neutral order follows a few rules.\n**Adverbials:** **te – ka – mo – lo** = **te**mporal (when?) – **ka**usal (why?) – **mo**dal (how? by what means?) – **lo**kal (where? where to?): Ich fahre **heute** **wegen des Streiks** **mit dem Rad** **ins Büro**.\n**Objects:** two nouns → **dative before accusative**: Ich leihe **meinem Bruder das Fahrrad**. A **pronoun** stands **before a noun**: Ich leihe **es** meinem Bruder. · Ich leihe **ihm** das Fahrrad. Two pronouns → **accusative before dative**: Ich leihe **es ihm**.\n**Known before new:** information that is already known (definite article) tends to stand before new information (indefinite article).\nAny one of these elements can be moved to **position 1** for emphasis; the rest keep their order: **Wegen des Streiks** fahre ich heute mit dem Rad ins Büro.",
+      "examples": [
+        {
+          "t": "Ich bin gestern wegen des Regens mit dem Bus zur Arbeit gefahren.",
+          "s": "I took the bus to work yesterday because of the rain."
+        },
+        {
+          "t": "Sie hat ihrem Sohn ein Fahrrad gekauft.",
+          "s": "She bought her son a bicycle."
+        },
+        {
+          "t": "Sie hat es ihm zum Geburtstag gekauft.",
+          "s": "She bought it for him for his birthday."
+        },
+        {
+          "t": "Wir treffen uns morgen um acht am Bahnhof.",
+          "s": "We are meeting at the station at eight tomorrow."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "choice",
+          "t": "Sie fährt ___ zur Arbeit.",
+          "options": [
+            "jeden Tag mit der Bahn",
+            "mit der Bahn jeden Tag",
+            "mit jeden Tag der Bahn"
+          ],
+          "answer": 0,
+          "s": "She takes the train to work every day.",
+          "why": "Temporal (jeden Tag) comes before modal (mit der Bahn)."
+        },
+        {
+          "type": "choice",
+          "t": "Der Zug ist ___ ausgefallen.",
+          "options": [
+            "wegen eines Sturms gestern",
+            "gestern wegen eines Sturms",
+            "wegen gestern eines Sturms"
+          ],
+          "answer": 1,
+          "s": "The train was canceled yesterday because of a storm.",
+          "why": "Temporal (gestern) comes before causal (wegen eines Sturms)."
+        },
+        {
+          "type": "choice",
+          "t": "Das neue Modell? Der Händler hat ___ gestern gezeigt.",
+          "options": [
+            "mir es",
+            "es mich",
+            "es mir"
+          ],
+          "answer": 2,
+          "s": "The new model? The dealer showed it to me yesterday.",
+          "why": "Two pronouns: accusative (es) before dative (mir)."
+        },
+        {
+          "type": "type",
+          "t": "Hast du deiner Kollegin die Fahrkarte gegeben? Ja, ich habe ___ ihr gegeben.",
+          "answer": [
+            "sie"
+          ],
+          "s": "Did you give your colleague the ticket? Yes, I gave it to her.",
+          "why": "die Fahrkarte → sie; the accusative pronoun comes before the dative pronoun.",
+          "hint": "die Fahrkarte"
+        },
+        {
+          "type": "type",
+          "t": "Leihst du mir dein Fahrrad? Leider nicht, ich habe es schon ___ geliehen.",
+          "answer": [
+            "meinem Bruder"
+          ],
+          "s": "Will you lend me your bike? Unfortunately not, I've already lent it to my brother.",
+          "why": "The pronoun (es) comes before the noun (meinem Bruder, dative).",
+          "hint": "mein Bruder"
+        },
+        {
+          "type": "order",
+          "t": "Ich fahre heute mit dem Rad ins Büro.",
+          "s": "I'm cycling to the office today."
+        },
+        {
+          "type": "type",
+          "task": "Put the three phrases in the neutral order.",
+          "cue": "mit dem Zug · wegen der Baustelle · seit Montag",
+          "t": "Er fährt ___ nach Köln.",
+          "answer": [
+            "seit Montag wegen der Baustelle mit dem Zug"
+          ],
+          "s": "Since Monday he has been taking the train to Cologne because of the construction work.",
+          "why": "te – ka – mo – lo: seit Montag (when) – wegen der Baustelle (why) – mit dem Zug (how) – nach Köln (where to)."
+        },
+        {
+          "type": "choice",
+          "task": "Which sentence has the neutral word order?",
+          "cue": "Eine Pendlerin erzählt.",
+          "t": "___",
+          "options": [
+            "Ich bin gestern wegen des Staus mit der S-Bahn in die Stadt gefahren.",
+            "Ich bin in die Stadt mit der S-Bahn wegen des Staus gestern gefahren.",
+            "Ich bin mit der S-Bahn gestern in die Stadt wegen des Staus gefahren."
+          ],
+          "answer": 0,
+          "s": "Yesterday I took the suburban train into the city because of the traffic jam.",
+          "why": "gestern (te) – wegen des Staus (ka) – mit der S-Bahn (mo) – in die Stadt (lo)."
+        }
+      ],
+      "table": [
+        [
+          "position",
+          "question",
+          "example"
+        ],
+        [
+          "1 temporal",
+          "wann? wie oft?",
+          "heute, seit Montag"
+        ],
+        [
+          "2 kausal",
+          "warum?",
+          "wegen des Streiks"
+        ],
+        [
+          "3 modal",
+          "wie? womit?",
+          "mit dem Rad"
+        ],
+        [
+          "4 lokal",
+          "wo? wohin?",
+          "ins Büro"
+        ]
+      ],
+      "thead": true
+    }
+  ],
+  "reading": {
+    "title": {
+      "t": "Abschied vom eigenen Auto?",
+      "s": "Farewell to the private car?"
+    },
+    "text": [
+      {
+        "t": "Fast fünfzig Millionen Autos sind in Deutschland zugelassen, mehr als je zuvor.",
+        "s": "Almost fifty million cars are registered in Germany, more than ever before."
+      },
+      {
+        "t": "Im Durchschnitt steht jedes von ihnen dreiundzwanzig Stunden am Tag ungenutzt herum und beansprucht Platz, der in den Städten immer knapper wird.",
+        "s": "On average each of them stands around unused for twenty-three hours a day and takes up space that is becoming ever scarcer in the cities."
+      },
+      {
+        "t": "Zugleich ist der Verkehr der einzige große Bereich, in dem der Ausstoß von Treibhausgasen seit 1990 kaum gesunken ist.",
+        "s": "At the same time transport is the only major sector in which greenhouse gas emissions have hardly fallen since 1990."
+      },
+      {
+        "t": "Unter dem Schlagwort Verkehrswende wird deshalb seit Jahren über eine grundlegende Umstellung diskutiert.",
+        "s": "Under the catchword Verkehrswende a fundamental changeover has therefore been under discussion for years."
+      },
+      {
+        "t": "Gemeint ist zweierlei.",
+        "s": "Two things are meant."
+      },
+      {
+        "t": "Zum einen sollen Fahrzeuge anders angetrieben werden: An die Stelle des Verbrennungsmotors tritt der Elektromotor.",
+        "s": "For one thing, vehicles are to be powered differently: the electric motor takes the place of the internal combustion engine."
+      },
+      {
+        "t": "Zum anderen soll sich das Verhalten ändern, weg vom eigenen Wagen, hin zu Bahn, Bus, Fahrrad und geteilten Fahrzeugen.",
+        "s": "For another, behavior is to change, away from one's own car and toward train, bus, bicycle and shared vehicles."
+      },
+      {
+        "t": "Der erste Teil kommt voran, wenn auch langsamer als erhofft.",
+        "s": "The first part is making progress, albeit more slowly than hoped."
+      },
+      {
+        "t": "Elektroautos sind inzwischen alltagstauglich, doch hohe Preise und Lücken in der Ladeinfrastruktur schrecken viele Käufer ab.",
+        "s": "Electric cars are now fit for everyday use, but high prices and gaps in the charging infrastructure deter many buyers."
+      },
+      {
+        "t": "Der zweite Teil erweist sich als weit schwieriger.",
+        "s": "The second part is proving far more difficult."
+      },
+      {
+        "t": "In den Großstädten lässt sich der Alltag gut ohne Auto bewältigen, zumal ein bundesweit gültiges Monatsticket den Nahverkehr seit 2023 stark vereinfacht hat.",
+        "s": "In the big cities everyday life can be managed well without a car, especially since a monthly ticket valid nationwide has greatly simplified local transport since 2023."
+      },
+      {
+        "t": "Auf dem Land dagegen fährt der Bus oft nur zweimal am Tag, und zum nächsten Bahnhof sind es zwanzig Kilometer.",
+        "s": "In the countryside, by contrast, the bus often runs only twice a day, and it is twenty kilometers to the nearest station."
+      },
+      {
+        "t": "Wer dort wohnt, empfindet Appelle zum Umsteigen leicht als Belehrung aus der Stadt.",
+        "s": "Those who live there easily perceive appeals to switch as a lecture from the city."
+      },
+      {
+        "t": "Hinzu kommt der Zustand der Bahn.",
+        "s": "Then there is the state of the railways."
+      },
+      {
+        "t": "Jahrzehntelang wurde zu wenig in Gleise, Brücken und Stellwerke investiert, was sich heute in Verspätungen und Ausfällen rächt.",
+        "s": "For decades too little was invested in tracks, bridges and signal boxes, which is now taking its toll in delays and cancellations."
+      },
+      {
+        "t": "Die nun begonnene Sanierung wichtiger Strecken bedeutet zunächst monatelange Sperrungen.",
+        "s": "The refurbishment of important lines that has now begun means months of closures at first."
+      },
+      {
+        "t": "Fachleute halten die Wende dennoch für machbar, sofern beides zusammenkommt: bessere Angebote und ehrliche Preise.",
+        "s": "Experts nevertheless consider the transition feasible provided two things come together: better services and honest prices."
+      },
+      {
+        "t": "Solange Parken fast nichts kostet und die Bahn unzuverlässig bleibt, wird kaum jemand freiwillig den Autoschlüssel abgeben.",
+        "s": "As long as parking costs almost nothing and the railways remain unreliable, hardly anyone will voluntarily hand in their car key."
+      }
+    ],
+    "questions": [
+      {
+        "q": {
+          "t": "Was erfährt man über die Autos in Deutschland?",
+          "s": "What do we learn about cars in Germany?"
+        },
+        "options": [
+          "Ihre Zahl sinkt seit Jahren.",
+          "Sie werden die meiste Zeit nicht benutzt.",
+          "Die meisten fahren bereits elektrisch."
+        ],
+        "answer": 1
+      },
+      {
+        "q": {
+          "t": "Was ist mit Verkehrswende gemeint?",
+          "s": "What is meant by Verkehrswende?"
+        },
+        "options": [
+          "nur der Bau neuer Straßen",
+          "nur der Umstieg auf Elektroautos",
+          "andere Antriebe und ein anderes Verhalten"
+        ],
+        "answer": 2
+      },
+      {
+        "q": {
+          "t": "Warum kaufen viele kein Elektroauto?",
+          "s": "Why do many people not buy an electric car?"
+        },
+        "options": [
+          "wegen der hohen Preise und fehlender Ladestationen",
+          "weil sie zu langsam sind",
+          "weil sie in Städten verboten sind"
+        ],
+        "answer": 0
+      },
+      {
+        "q": {
+          "t": "Wie wirken Appelle zum Umsteigen auf viele Menschen auf dem Land?",
+          "s": "How do appeals to switch come across to many people in the countryside?"
+        },
+        "options": [
+          "Sie sind begeistert davon.",
+          "Sie fühlen sich belehrt.",
+          "Sie verkaufen sofort ihr Auto."
+        ],
+        "answer": 1
+      },
+      {
+        "q": {
+          "t": "Unter welcher Bedingung halten Fachleute die Wende für möglich?",
+          "s": "On what condition do experts consider the transition possible?"
+        },
+        "options": [
+          "wenn Autos verboten werden",
+          "wenn die Bahn teurer wird",
+          "wenn das Angebot besser wird und die Preise stimmen"
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  "sentences": [
+    {
+      "t": "Ich fahre täglich mit der Bahn.",
+      "s": "I take the train every day."
+    },
+    {
+      "t": "Das Auto bleibt heute stehen.",
+      "s": "The car is staying put today."
+    },
+    {
+      "t": "Die neuen Busse fahren elektrisch.",
+      "s": "The new buses are electric."
+    },
+    {
+      "t": "Das Schienennetz muss ausgebaut werden.",
+      "s": "The rail network has to be expanded."
+    },
+    {
+      "t": "Auf dem Land fehlen Busse.",
+      "s": "There is a lack of buses in the countryside."
+    },
+    {
+      "t": "Wo kann ich mein Auto laden?",
+      "s": "Where can I charge my car?"
+    },
+    {
+      "t": "Die Umstellung braucht Zeit.",
+      "s": "The changeover takes time."
+    },
+    {
+      "t": "Er hat es mir gestern erzählt.",
+      "s": "He told me about it yesterday."
+    }
+  ],
+  "speaking": {
+    "title": {
+      "t": "Mein Weg zur Arbeit",
+      "s": "My way to work"
+    },
+    "lines": [
+      {
+        "t": "Ich fahre jeden Morgen mit dem Fahrrad zum Bahnhof.",
+        "s": "Every morning I cycle to the station."
+      },
+      {
+        "t": "Von dort nehme ich wegen der besseren Verbindung den Regionalzug statt der S-Bahn.",
+        "s": "From there I take the regional train instead of the suburban train because of the better connection."
+      },
+      {
+        "t": "Insgesamt bin ich etwa fünfzig Minuten unterwegs.",
+        "s": "In all, the journey takes me about fifty minutes."
+      },
+      {
+        "t": "Mit dem Auto wäre ich kaum schneller, weil ich täglich im Stau stünde.",
+        "s": "By car I would hardly be faster because I would be stuck in traffic every day."
+      },
+      {
+        "t": "Im Zug kann ich außerdem in Ruhe lesen oder Vokabeln wiederholen.",
+        "s": "On the train I can also read in peace or review vocabulary."
+      },
+      {
+        "t": "Ärgerlich sind allerdings die häufigen Verspätungen im Winter.",
+        "s": "The frequent delays in winter are annoying, though."
+      },
+      {
+        "t": "Ein eigenes Auto würde ich mir nur anschaffen, wenn ich aufs Land zöge.",
+        "s": "I would get a car of my own only if I moved to the countryside."
+      }
+    ],
+    "prompts": [
+      {
+        "q": {
+          "t": "Wie kommen Sie zur Arbeit oder zur Universität?",
+          "s": "How do you get to work or to the university?"
+        },
+        "a": {
+          "t": "Ich fahre meistens mit der U-Bahn, weil sie alle fünf Minuten kommt. Bei schönem Wetter nehme ich das Fahrrad und brauche dafür kaum länger.",
+          "s": "I mostly take the subway because it comes every five minutes. In fine weather I take my bike and it hardly takes me any longer."
+        },
+        "h": "die Taktung · mit der U-Bahn"
+      },
+      {
+        "q": {
+          "t": "Könnten Sie ohne Auto leben?",
+          "s": "Could you live without a car?"
+        },
+        "a": {
+          "t": "In der Stadt problemlos, weil alles mit Bus und Bahn erreichbar ist. Auf dem Land wäre ich dagegen auf ein Auto angewiesen.",
+          "s": "In the city without any problem, because everything can be reached by bus and train. In the countryside, by contrast, I would depend on a car."
+        },
+        "h": "der Individualverkehr · angewiesen sein auf"
+      },
+      {
+        "q": {
+          "t": "Wie sieht der Verkehr in zwanzig Jahren aus?",
+          "s": "What will transport look like in twenty years?"
+        },
+        "a": {
+          "t": "Ich vermute, dass die meisten Autos elektrisch fahren und viele sich selbst steuern. Hoffentlich gibt es in den Innenstädten dann mehr Platz für Fußgänger und Radfahrer.",
+          "s": "I suspect that most cars will be electric and many will drive themselves. I hope there will then be more room for pedestrians and cyclists in the city centers."
+        },
+        "h": "das autonome Fahren · die Elektromobilität"
+      }
+    ]
+  }
+}

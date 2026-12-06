@@ -1,0 +1,672 @@
+{
+  "id": "u17",
+  "level": "C1",
+  "emoji": "🕯",
+  "title": {
+    "t": "Geschichte und Erinnerungskultur",
+    "s": "History and the culture of remembrance"
+  },
+  "goals": [
+    "Talk about how Germany remembers the crimes of the Nazi period",
+    "Discuss why and how a society should remember",
+    "Shorten sentences with participial phrases"
+  ],
+  "words": [
+    {
+      "id": "w01",
+      "t": "die Erinnerungskultur",
+      "s": "culture of remembrance",
+      "emoji": "",
+      "ex": {
+        "t": "Die deutsche Erinnerungskultur gilt international als vorbildlich, ist aber nicht unumstritten.",
+        "s": "The German culture of remembrance is regarded internationally as exemplary but is not uncontested."
+      }
+    },
+    {
+      "id": "w02",
+      "t": "die Aufarbeitung",
+      "s": "coming to terms with, critical reappraisal (of the past)",
+      "emoji": "",
+      "ex": {
+        "t": "Die Aufarbeitung der Diktatur begann erst Jahrzehnte nach ihrem Ende.",
+        "s": "The reappraisal of the dictatorship began only decades after its end."
+      }
+    },
+    {
+      "id": "w03",
+      "t": "die Gedenkstätte",
+      "s": "memorial site",
+      "emoji": "",
+      "ex": {
+        "t": "Jedes Jahr besuchen Hunderttausende Schüler eine Gedenkstätte.",
+        "s": "Every year hundreds of thousands of schoolchildren visit a memorial site."
+      }
+    },
+    {
+      "id": "w04",
+      "t": "das Mahnmal",
+      "s": "memorial (as a warning to future generations)",
+      "emoji": "🕯",
+      "ex": {
+        "t": "Das Mahnmal im Zentrum Berlins besteht aus fast dreitausend Betonblöcken.",
+        "s": "The memorial in the center of Berlin consists of almost three thousand concrete blocks."
+      },
+      "sym": true
+    },
+    {
+      "id": "w05",
+      "t": "der Nationalsozialismus",
+      "s": "National Socialism, Nazism",
+      "emoji": "",
+      "ex": {
+        "t": "Die Zeit des Nationalsozialismus dauerte von 1933 bis 1945.",
+        "s": "The period of National Socialism lasted from 1933 to 1945."
+      }
+    },
+    {
+      "id": "w06",
+      "t": "die Verfolgung",
+      "s": "persecution",
+      "emoji": "",
+      "ex": {
+        "t": "Millionen Menschen fielen der Verfolgung zum Opfer.",
+        "s": "Millions of people fell victim to the persecution."
+      }
+    },
+    {
+      "id": "w07",
+      "t": "der Widerstand",
+      "s": "resistance",
+      "emoji": "",
+      "ex": {
+        "t": "Nur wenige wagten es, offenen Widerstand zu leisten.",
+        "s": "Only a few dared to offer open resistance."
+      }
+    },
+    {
+      "id": "w08",
+      "t": "die Schuld",
+      "s": "guilt; debt",
+      "emoji": "",
+      "ex": {
+        "t": "Die Frage nach der Schuld des Einzelnen wurde lange verdrängt.",
+        "s": "The question of the individual's guilt was repressed for a long time."
+      }
+    },
+    {
+      "id": "w09",
+      "t": "das Verbrechen",
+      "s": "crime (plural: die Verbrechen)",
+      "emoji": "",
+      "ex": {
+        "t": "Die Verbrechen jener Jahre dürfen nicht in Vergessenheit geraten.",
+        "s": "The crimes of those years must not be forgotten."
+      }
+    },
+    {
+      "id": "w10",
+      "t": "der Stolperstein",
+      "s": "\"stumbling stone\" (small brass plaque in the sidewalk commemorating a victim)",
+      "emoji": "",
+      "ex": {
+        "t": "Vor unserem Haus erinnert ein Stolperstein an eine ermordete Familie.",
+        "s": "In front of our building a stumbling stone commemorates a murdered family."
+      }
+    },
+    {
+      "id": "w11",
+      "t": "die Überlieferung",
+      "s": "tradition, what has been handed down",
+      "emoji": "",
+      "ex": {
+        "t": "Unser Wissen über diese Zeit beruht auf schriftlicher und mündlicher Überlieferung.",
+        "s": "Our knowledge of this period is based on written and oral tradition."
+      }
+    },
+    {
+      "id": "w12",
+      "t": "etw. verdrängen",
+      "s": "to repress something, to push something out of one's mind",
+      "emoji": "",
+      "ex": {
+        "t": "In der Nachkriegszeit wollten viele die Vergangenheit verdrängen.",
+        "s": "In the postwar period many wanted to repress the past."
+      }
+    },
+    {
+      "id": "w13",
+      "t": "etw. verharmlosen",
+      "s": "to play something down, to trivialize something",
+      "emoji": "",
+      "ex": {
+        "t": "Wer diese Verbrechen verharmlost, macht sich in Deutschland strafbar.",
+        "s": "Anyone who trivializes these crimes is liable to prosecution in Germany."
+      }
+    },
+    {
+      "id": "w14",
+      "t": "die Lehre (aus + D)",
+      "s": "lesson (from)",
+      "emoji": "",
+      "ex": {
+        "t": "Aus der Geschichte lassen sich Lehren für die Gegenwart ziehen.",
+        "s": "Lessons for the present can be drawn from history."
+      }
+    },
+    {
+      "id": "w15",
+      "t": "der Überlebende",
+      "s": "survivor (ein Überlebender / eine Überlebende)",
+      "emoji": "",
+      "ex": {
+        "t": "Die letzten Überlebenden sind heute über neunzig Jahre alt.",
+        "s": "The last survivors are over ninety years old today."
+      }
+    },
+    {
+      "id": "w16",
+      "t": "die Geschichtsschreibung",
+      "s": "historiography, the writing of history",
+      "emoji": "",
+      "ex": {
+        "t": "Die Geschichtsschreibung hat die Rolle der Frauen lange vernachlässigt.",
+        "s": "Historiography long neglected the role of women."
+      }
+    }
+  ],
+  "phrases": [
+    {
+      "id": "p01",
+      "t": "Das darf sich niemals wiederholen.",
+      "s": "That must never be repeated."
+    },
+    {
+      "id": "p02",
+      "t": "Wir tragen keine Schuld, aber Verantwortung.",
+      "s": "We bear no guilt, but we do bear responsibility."
+    },
+    {
+      "id": "p03",
+      "t": "Darüber wurde zu Hause nie gesprochen.",
+      "s": "That was never spoken about at home."
+    },
+    {
+      "id": "p04",
+      "t": "Wehret den Anfängen!",
+      "s": "Resist the beginnings!"
+    },
+    {
+      "id": "p05",
+      "t": "Die Vergangenheit lässt sich nicht ungeschehen machen.",
+      "s": "The past cannot be undone."
+    },
+    {
+      "id": "p06",
+      "t": "Man muss die Erinnerung wachhalten.",
+      "s": "The memory must be kept alive."
+    },
+    {
+      "id": "p07",
+      "t": "Das hat mich tief erschüttert.",
+      "s": "That shook me deeply."
+    },
+    {
+      "id": "p08",
+      "t": "Geschichte wiederholt sich nicht, aber sie reimt sich.",
+      "s": "History does not repeat itself, but it rhymes."
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "t": "Der Stein vor dem Haus",
+      "s": "The stone in front of the house"
+    },
+    "speakers": {
+      "A": {
+        "name": "Marie",
+        "voice": "f"
+      },
+      "B": {
+        "name": "Friedrich",
+        "voice": "m"
+      }
+    },
+    "lines": [
+      {
+        "sp": "A",
+        "t": "Opa, vor unserem Haus wurde heute ein kleiner Messingstein in den Gehweg eingelassen. Weißt du, was es damit auf sich hat?",
+        "s": "Grandpa, a small brass stone was set into the sidewalk in front of our building today. Do you know what it is about?"
+      },
+      {
+        "sp": "B",
+        "t": "Das ist ein Stolperstein. Er erinnert an einen Menschen, der hier gewohnt hat und von den Nationalsozialisten ermordet wurde.",
+        "s": "That is a stumbling stone. It commemorates a person who lived here and was murdered by the Nazis."
+      },
+      {
+        "sp": "A",
+        "t": "Auf dem Stein steht der Name Rosa Blumenthal, geboren 1898. Hast du sie gekannt?",
+        "s": "The stone bears the name Rosa Blumenthal, born 1898. Did you know her?"
+      },
+      {
+        "sp": "B",
+        "t": "Nein, ich bin erst nach dem Krieg geboren. Aber meine Mutter hat sie gekannt, sie waren Nachbarinnen.",
+        "s": "No, I was born only after the war. But my mother knew her; they were neighbors."
+      },
+      {
+        "sp": "A",
+        "t": "Und was hat deine Mutter erzählt?",
+        "s": "And what did your mother tell you?"
+      },
+      {
+        "sp": "B",
+        "t": "Lange gar nichts. Darüber wurde bei uns zu Hause geschwiegen.",
+        "s": "For a long time nothing at all. In our home there was silence about it."
+      },
+      {
+        "sp": "A",
+        "t": "Warum denn? Hat sie sich geschämt?",
+        "s": "But why? Was she ashamed?"
+      },
+      {
+        "sp": "B",
+        "t": "Vermutlich. Erst kurz vor ihrem Tod sagte sie, sie habe am Fenster gestanden, als Frau Blumenthal abgeholt wurde, und nichts getan.",
+        "s": "Presumably. Only shortly before her death did she say that she had been standing at the window when Mrs. Blumenthal was taken away, and had done nothing."
+      },
+      {
+        "sp": "A",
+        "t": "Das ist schwer auszuhalten. Bist du deshalb heute Morgen bei der Verlegung dabei gewesen?",
+        "s": "That is hard to bear. Is that why you were there this morning when it was laid?"
+      },
+      {
+        "sp": "B",
+        "t": "Ja. Schuld trage ich keine, aber ich finde, wir schulden ihr wenigstens, dass ihr Name nicht vergessen wird.",
+        "s": "Yes. I bear no guilt, but I think we owe her at least that her name is not forgotten."
+      }
+    ]
+  },
+  "grammar": [
+    {
+      "id": "g01",
+      "title": {
+        "t": "In Berlin angekommen, …",
+        "s": "Participial phrases"
+      },
+      "explain": "Written German can **shorten a subordinate clause** to a phrase built around a **participle**. The phrase has no subject of its own: it refers to the **subject of the main clause** and is usually set off by a comma; after short fixed expressions such as *genau genommen* the comma is often left out.\n**Past participle** (completed or passive action): *Nachdem sie in Berlin angekommen war,* suchte sie das Archiv auf. → **In Berlin angekommen,** suchte sie das Archiv auf. · *Weil er von den Berichten erschüttert war,* schrieb er ein Buch. → **Von den Berichten erschüttert,** schrieb er ein Buch.\n**Present participle** (action at the same time, active): *Während sie leise weinte,* las sie die Namen vor. → **Leise weinend,** las sie die Namen vor.\nThe participle stands at the **end of its phrase**. The phrase can express time, reason, manner or condition; the exact meaning follows from the context: **Genau betrachtet,** ist die Frage komplizierter. (= wenn man sie genau betrachtet)\nSome participial phrases have become fixed expressions: **streng genommen, offen gesagt, verglichen mit, abgesehen von, davon ausgehend, kurz gesagt**.",
+      "examples": [
+        {
+          "t": "Im Jahr 1933 geboren, erlebte sie den Krieg als Kind.",
+          "s": "Born in 1933, she experienced the war as a child."
+        },
+        {
+          "t": "Von den Fotos tief bewegt, verließen die Schüler schweigend den Raum.",
+          "s": "Deeply moved by the photos, the students left the room in silence."
+        },
+        {
+          "t": "Streng genommen, begann die Aufarbeitung erst in den sechziger Jahren.",
+          "s": "Strictly speaking, the reappraisal began only in the 1960s."
+        },
+        {
+          "t": "Verglichen mit anderen Ländern, geht Deutschland sehr offen mit seiner Geschichte um.",
+          "s": "Compared with other countries, Germany deals very openly with its history."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "choice",
+          "t": "Von der Führung durch die Gedenkstätte tief ___, schrieb sie einen langen Brief.",
+          "options": [
+            "bewegend",
+            "bewegt",
+            "bewegen"
+          ],
+          "answer": 1,
+          "s": "Deeply moved by the tour of the memorial site, she wrote a long letter.",
+          "why": "She was moved (passive, completed) → past participle bewegt."
+        },
+        {
+          "type": "choice",
+          "t": "Auf den Bus ___, lasen die Schüler die Tafel am Eingang.",
+          "options": [
+            "gewartet",
+            "warten",
+            "wartend"
+          ],
+          "answer": 2,
+          "s": "While waiting for the bus, the students read the plaque at the entrance.",
+          "why": "An active action at the same time → present participle wartend."
+        },
+        {
+          "type": "choice",
+          "t": "___ genommen, ist das keine Entschuldigung, sondern eine Ausrede.",
+          "options": [
+            "Streng",
+            "Strenge",
+            "Strengend"
+          ],
+          "answer": 0,
+          "s": "Strictly speaking, that is not an apology but an excuse.",
+          "why": "The fixed participial phrase is streng genommen."
+        },
+        {
+          "type": "type",
+          "t": "In der Heimatstadt ihrer Großmutter ___, suchte sie zuerst das alte Wohnhaus.",
+          "answer": [
+            "angekommen"
+          ],
+          "s": "Having arrived in her grandmother's hometown, she first looked for the old house.",
+          "why": "A completed action before the main clause → past participle angekommen.",
+          "hint": "ankommen"
+        },
+        {
+          "type": "type",
+          "t": "Offen ___, wusste ich bis heute nichts von der Geschichte dieses Hauses.",
+          "answer": [
+            "gesagt"
+          ],
+          "s": "Frankly, I knew nothing about the history of this building until today.",
+          "why": "The fixed phrase is offen gesagt (= to be frank)."
+        },
+        {
+          "type": "order",
+          "t": "Genau genommen stimmt das nicht.",
+          "s": "Strictly speaking, that is not true."
+        },
+        {
+          "type": "type",
+          "task": "Shorten the clause to a participial phrase.",
+          "cue": "Nachdem er aus dem Exil zurückgekehrt war, gründete er eine Zeitung.",
+          "t": "Aus dem Exil ___, gründete er eine Zeitung.",
+          "answer": [
+            "zurückgekehrt"
+          ],
+          "s": "Having returned from exile, he founded a newspaper.",
+          "why": "Drop nachdem, the subject and the auxiliary; the past participle stays at the end of the phrase."
+        },
+        {
+          "type": "choice",
+          "task": "Which sentence means the same?",
+          "cue": "Weil sie von den Berichten der Überlebenden erschüttert war, begann sie zu forschen.",
+          "t": "___",
+          "options": [
+            "Von den Berichten der Überlebenden erschüttert, begann sie zu forschen.",
+            "Von den Berichten der Überlebenden erschütternd, begann sie zu forschen.",
+            "Die Berichte der Überlebenden erschüttert, begann sie zu forschen."
+          ],
+          "answer": 0,
+          "s": "Shaken by the survivors' accounts, she began to do research.",
+          "why": "She was shaken (passive state) → past participle erschüttert at the end of the phrase."
+        }
+      ],
+      "table": [
+        [
+          "clause",
+          "participial phrase"
+        ],
+        [
+          "Nachdem er zurückgekehrt war, …",
+          "Zurückgekehrt, …"
+        ],
+        [
+          "Weil sie von der Rede beeindruckt war, …",
+          "Von der Rede beeindruckt, …"
+        ],
+        [
+          "Während er auf Antwort wartete, …",
+          "Auf Antwort wartend, …"
+        ],
+        [
+          "Wenn man es genau nimmt, …",
+          "Genau genommen, …"
+        ]
+      ],
+      "thead": true
+    }
+  ],
+  "reading": {
+    "title": {
+      "t": "Erinnern ohne Zeitzeugen",
+      "s": "Remembering without witnesses"
+    },
+    "text": [
+      {
+        "t": "Wer durch eine deutsche Stadt geht, begegnet der Vergangenheit auf Schritt und Tritt.",
+        "s": "Anyone who walks through a German city encounters the past at every turn."
+      },
+      {
+        "t": "Gedenktafeln an Hauswänden, Mahnmale auf zentralen Plätzen und mehr als hunderttausend Stolpersteine in den Gehwegen erinnern an die Opfer des Nationalsozialismus.",
+        "s": "Commemorative plaques on the walls of buildings, memorials in central squares and more than a hundred thousand stumbling stones in the sidewalks commemorate the victims of National Socialism."
+      },
+      {
+        "t": "Dass diese Erinnerung heute so selbstverständlich wirkt, täuscht über ihre schwierige Entstehung hinweg.",
+        "s": "The fact that this remembrance seems so natural today obscures its difficult origins."
+      },
+      {
+        "t": "In den ersten Jahrzehnten nach 1945 herrschte in den meisten Familien Schweigen.",
+        "s": "In the first decades after 1945 there was silence in most families."
+      },
+      {
+        "t": "Man sprach vom eigenen Leid, von Bombennächten und Vertreibung, kaum jedoch von den Verbrechen, die im deutschen Namen begangen worden waren.",
+        "s": "People spoke of their own suffering, of nights of bombing and expulsion, but hardly of the crimes that had been committed in Germany's name."
+      },
+      {
+        "t": "Erst die Generation der Kinder stellte in den sechziger Jahren unbequeme Fragen an Eltern und Lehrer.",
+        "s": "Only the children's generation asked their parents and teachers uncomfortable questions in the 1960s."
+      },
+      {
+        "t": "Große Gerichtsprozesse, eine amerikanische Fernsehserie und schließlich die Arbeit zahlloser lokaler Initiativen brachen das Schweigen nach und nach auf.",
+        "s": "Major trials, an American television series and finally the work of countless local initiatives gradually broke the silence."
+      },
+      {
+        "t": "Heute gehört der Besuch einer Gedenkstätte in fast allen Bundesländern zum Lehrplan.",
+        "s": "Today a visit to a memorial site is part of the curriculum in almost all federal states."
+      },
+      {
+        "t": "Dennoch steht die Erinnerungskultur vor einem tiefgreifenden Wandel.",
+        "s": "Nevertheless, the culture of remembrance is facing profound change."
+      },
+      {
+        "t": "Die letzten Überlebenden, die in Schulen von ihren Erfahrungen berichten konnten, sterben.",
+        "s": "The last survivors who were able to tell of their experiences in schools are dying."
+      },
+      {
+        "t": "Kein Schulbuch ersetzt die Wirkung eines Menschen, der sagt: Das habe ich erlebt.",
+        "s": "No textbook can replace the effect of a person who says: I experienced that."
+      },
+      {
+        "t": "Museen experimentieren deshalb mit aufgezeichneten Interviews, die auf Fragen des Publikums zu antworten scheinen.",
+        "s": "Museums are therefore experimenting with recorded interviews that seem to respond to the audience's questions."
+      },
+      {
+        "t": "Hinzu kommt, dass ein wachsender Teil der Jugendlichen aus Familien stammt, deren Vorfahren zur fraglichen Zeit gar nicht in Deutschland lebten.",
+        "s": "In addition, a growing proportion of young people come from families whose ancestors were not living in Germany at all at the time in question."
+      },
+      {
+        "t": "Für sie ist diese Geschichte nicht die der eigenen Großeltern.",
+        "s": "For them this history is not that of their own grandparents."
+      },
+      {
+        "t": "Pädagogen sehen darin weniger ein Hindernis als eine Chance.",
+        "s": "Educators see this less as an obstacle than as an opportunity."
+      },
+      {
+        "t": "Statt nach Schuld zu fragen, könne man gemeinsam untersuchen, wie aus Nachbarn Verfolgte und aus Mitläufern Täter wurden.",
+        "s": "Instead of asking about guilt, they say, one can investigate together how neighbors became the persecuted and how followers became perpetrators."
+      },
+      {
+        "t": "Solche Fragen betreffen jede Gesellschaft, unabhängig von der Herkunft ihrer Mitglieder.",
+        "s": "Such questions concern every society, regardless of the origins of its members."
+      },
+      {
+        "t": "Erinnerung, so verstanden, ist kein Ritual, sondern eine Schule der Urteilskraft.",
+        "s": "Remembrance, understood in this way, is not a ritual but a school of judgment."
+      }
+    ],
+    "questions": [
+      {
+        "q": {
+          "t": "Was fällt in deutschen Städten auf?",
+          "s": "What is noticeable in German cities?"
+        },
+        "options": [
+          "dass viele Orte an die Opfer des Nationalsozialismus erinnern",
+          "dass es kaum Denkmäler gibt",
+          "dass alte Gebäude abgerissen wurden"
+        ],
+        "answer": 0
+      },
+      {
+        "q": {
+          "t": "Wie gingen die meisten Familien nach 1945 mit der Vergangenheit um?",
+          "s": "How did most families deal with the past after 1945?"
+        },
+        "options": [
+          "Sie sprachen offen über die Verbrechen.",
+          "Sie schwiegen über die Verbrechen.",
+          "Sie besuchten gemeinsam Gedenkstätten."
+        ],
+        "answer": 1
+      },
+      {
+        "q": {
+          "t": "Wer brach das Schweigen zuerst?",
+          "s": "Who first broke the silence?"
+        },
+        "options": [
+          "die Politiker der Nachkriegszeit",
+          "die Überlebenden selbst",
+          "die Generation der Kinder in den sechziger Jahren"
+        ],
+        "answer": 2
+      },
+      {
+        "q": {
+          "t": "Vor welchem Problem steht die Erinnerungskultur heute?",
+          "s": "What problem does the culture of remembrance face today?"
+        },
+        "options": [
+          "Die Gedenkstätten haben zu viele Besucher.",
+          "Die letzten Zeitzeugen sterben.",
+          "Die Schulen dürfen das Thema nicht mehr behandeln."
+        ],
+        "answer": 1
+      },
+      {
+        "q": {
+          "t": "Wie sehen Pädagogen die Vielfalt der Herkunft in den Klassen?",
+          "s": "How do educators view the diversity of origins in classrooms?"
+        },
+        "options": [
+          "als Chance, allgemeine Fragen zu stellen",
+          "als Grund, das Thema zu streichen",
+          "als Gefahr für den Unterricht"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  "sentences": [
+    {
+      "t": "So etwas darf nie wieder geschehen.",
+      "s": "Something like that must never happen again."
+    },
+    {
+      "t": "Die Verbrechen wurden lange verdrängt.",
+      "s": "The crimes were repressed for a long time."
+    },
+    {
+      "t": "Vor dem Haus liegt ein Stolperstein.",
+      "s": "There is a stumbling stone in front of the building."
+    },
+    {
+      "t": "Wir haben eine Gedenkstätte besucht.",
+      "s": "We visited a memorial site."
+    },
+    {
+      "t": "Genau genommen ist das falsch.",
+      "s": "Strictly speaking, that is wrong."
+    },
+    {
+      "t": "Die letzten Überlebenden sind sehr alt.",
+      "s": "The last survivors are very old."
+    },
+    {
+      "t": "Man darf nichts verharmlosen.",
+      "s": "Nothing must be played down."
+    },
+    {
+      "t": "Aus der Geschichte kann man Lehren ziehen.",
+      "s": "Lessons can be drawn from history."
+    }
+  ],
+  "speaking": {
+    "title": {
+      "t": "Warum erinnern?",
+      "s": "Why remember?"
+    },
+    "lines": [
+      {
+        "t": "Gelegentlich wird gefordert, man solle die Vergangenheit endlich ruhen lassen.",
+        "s": "Occasionally there are calls to finally let the past rest."
+      },
+      {
+        "t": "Ich halte diese Forderung für falsch und möchte das kurz begründen.",
+        "s": "I consider this demand wrong and would like to explain briefly why."
+      },
+      {
+        "t": "Die heutigen Generationen tragen keine Schuld an den Verbrechen von damals.",
+        "s": "Today's generations bear no guilt for the crimes of that time."
+      },
+      {
+        "t": "Sie tragen jedoch Verantwortung dafür, dass sich Ähnliches nicht wiederholt.",
+        "s": "They do, however, bear responsibility for ensuring that nothing similar happens again."
+      },
+      {
+        "t": "Wer weiß, wie Ausgrenzung beginnt, erkennt die Warnzeichen früher.",
+        "s": "Those who know how exclusion begins recognize the warning signs sooner."
+      },
+      {
+        "t": "Genau betrachtet, geht es also weniger um die Vergangenheit als um die Gegenwart.",
+        "s": "Looked at closely, it is therefore less about the past than about the present."
+      },
+      {
+        "t": "Erinnerung ist für mich deshalb keine Last, sondern ein Schutz.",
+        "s": "For me, remembrance is therefore not a burden but a protection."
+      }
+    ],
+    "prompts": [
+      {
+        "q": {
+          "t": "Wie wird in Ihrem Heimatland an schwierige Kapitel der Geschichte erinnert?",
+          "s": "How are difficult chapters of history remembered in your home country?"
+        },
+        "a": {
+          "t": "In meinem Heimatland gibt es Gedenktage und Museen, über manche Ereignisse wird jedoch kaum gesprochen. Offen gesagt, wünsche ich mir dort eine ehrlichere Aufarbeitung.",
+          "s": "In my home country there are days of remembrance and museums, but some events are hardly spoken about. Frankly, I would like to see a more honest reappraisal there."
+        },
+        "h": "die Aufarbeitung · offen gesagt"
+      },
+      {
+        "q": {
+          "t": "Haben Sie eine Gedenkstätte besucht? Was hat Sie beeindruckt?",
+          "s": "Have you visited a memorial site? What impressed you?"
+        },
+        "a": {
+          "t": "Ja, ich habe eine Gedenkstätte in der Nähe von Berlin besucht. Am meisten haben mich die persönlichen Gegenstände der Opfer erschüttert, mehr als alle Zahlen.",
+          "s": "Yes, I visited a memorial site near Berlin. What shook me most were the victims' personal belongings, more than all the figures."
+        },
+        "h": "die Gedenkstätte · erschüttert"
+      },
+      {
+        "q": {
+          "t": "Wie kann man junge Menschen für Geschichte interessieren?",
+          "s": "How can young people be made interested in history?"
+        },
+        "a": {
+          "t": "Meines Erachtens wirken Einzelschicksale stärker als abstrakte Daten. Wer die Geschichte eines Menschen aus der eigenen Straße kennt, vergisst sie nicht so leicht.",
+          "s": "In my opinion, individual fates have a stronger effect than abstract data. Those who know the story of a person from their own street do not forget it so easily."
+        },
+        "h": "das Einzelschicksal · der Stolperstein"
+      }
+    ]
+  }
+}

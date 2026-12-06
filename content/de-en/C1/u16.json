@@ -1,0 +1,684 @@
+{
+  "id": "u16",
+  "level": "C1",
+  "emoji": "🧭",
+  "title": {
+    "t": "Freiheit und Verantwortung",
+    "s": "Freedom and responsibility"
+  },
+  "goals": [
+    "Discuss moral dilemmas and where personal freedom ends",
+    "Justify a position and respond to objections",
+    "Form conditional clauses without wenn: verb first, sofern, vorausgesetzt, es sei denn"
+  ],
+  "words": [
+    {
+      "id": "w01",
+      "t": "die Verantwortung",
+      "s": "responsibility; Verantwortung übernehmen für + A = to take responsibility for",
+      "emoji": "",
+      "ex": {
+        "t": "Wer Freiheit will, muss auch Verantwortung übernehmen.",
+        "s": "Those who want freedom must also take responsibility."
+      }
+    },
+    {
+      "id": "w02",
+      "t": "das Gewissen",
+      "s": "conscience",
+      "emoji": "",
+      "ex": {
+        "t": "Er konnte die Entscheidung nicht mit seinem Gewissen vereinbaren.",
+        "s": "He could not reconcile the decision with his conscience."
+      }
+    },
+    {
+      "id": "w03",
+      "t": "der Grundsatz",
+      "s": "principle (plural: die Grundsätze)",
+      "emoji": "",
+      "ex": {
+        "t": "Sie blieb ihren Grundsätzen auch unter Druck treu.",
+        "s": "She remained true to her principles even under pressure."
+      }
+    },
+    {
+      "id": "w04",
+      "t": "das Dilemma",
+      "s": "dilemma",
+      "emoji": "",
+      "ex": {
+        "t": "Die Ärztin stand vor einem Dilemma, für das es keine richtige Lösung gab.",
+        "s": "The doctor faced a dilemma for which there was no right solution."
+      }
+    },
+    {
+      "id": "w05",
+      "t": "die Tugend",
+      "s": "virtue",
+      "emoji": "",
+      "ex": {
+        "t": "Geduld gilt in vielen Kulturen als Tugend.",
+        "s": "Patience is regarded as a virtue in many cultures."
+      }
+    },
+    {
+      "id": "w06",
+      "t": "die Selbstbestimmung",
+      "s": "self-determination",
+      "emoji": "",
+      "ex": {
+        "t": "Das Recht auf Selbstbestimmung endet dort, wo andere gefährdet werden.",
+        "s": "The right to self-determination ends where others are endangered."
+      }
+    },
+    {
+      "id": "w07",
+      "t": "das Gemeinwohl",
+      "s": "the common good",
+      "emoji": "",
+      "ex": {
+        "t": "Politiker sollten dem Gemeinwohl dienen und nicht einzelnen Interessen.",
+        "s": "Politicians should serve the common good and not individual interests."
+      }
+    },
+    {
+      "id": "w08",
+      "t": "der Eigennutz",
+      "s": "self-interest",
+      "emoji": "",
+      "ex": {
+        "t": "Hilfsbereitschaft aus reinem Eigennutz verdient kaum Bewunderung.",
+        "s": "Helpfulness out of pure self-interest hardly deserves admiration."
+      }
+    },
+    {
+      "id": "w09",
+      "t": "etw. rechtfertigen",
+      "s": "to justify something",
+      "emoji": "",
+      "ex": {
+        "t": "Der Zweck rechtfertigt nicht jedes Mittel.",
+        "s": "The end does not justify every means."
+      }
+    },
+    {
+      "id": "w10",
+      "t": "etw. verantworten",
+      "s": "to answer for something, to take responsibility for something",
+      "emoji": "",
+      "ex": {
+        "t": "Diese Entscheidung kann ich vor meinen Mitarbeitern nicht verantworten.",
+        "s": "I cannot answer for this decision to my staff."
+      }
+    },
+    {
+      "id": "w11",
+      "t": "die Willensfreiheit",
+      "s": "free will",
+      "emoji": "",
+      "ex": {
+        "t": "Ob der Mensch Willensfreiheit besitzt, ist unter Hirnforschern umstritten.",
+        "s": "Whether humans possess free will is disputed among brain researchers."
+      }
+    },
+    {
+      "id": "w12",
+      "t": "die Gleichgültigkeit",
+      "s": "indifference",
+      "emoji": "",
+      "ex": {
+        "t": "Schlimmer als offene Ablehnung ist oft die Gleichgültigkeit.",
+        "s": "Indifference is often worse than open rejection."
+      }
+    },
+    {
+      "id": "w13",
+      "t": "die Zivilcourage",
+      "s": "moral courage, civil courage",
+      "emoji": "",
+      "ex": {
+        "t": "Es erfordert Zivilcourage, einzugreifen, wenn jemand beleidigt wird.",
+        "s": "It takes moral courage to step in when someone is being insulted."
+      }
+    },
+    {
+      "id": "w14",
+      "t": "etw. hinterfragen",
+      "s": "to question something critically",
+      "emoji": "",
+      "ex": {
+        "t": "Man sollte auch die eigenen Überzeugungen regelmäßig hinterfragen.",
+        "s": "You should regularly question your own convictions too."
+      }
+    },
+    {
+      "id": "w15",
+      "t": "die Vernunft",
+      "s": "reason (the faculty of rational thought)",
+      "emoji": "",
+      "ex": {
+        "t": "Die Aufklärung setzte auf die Vernunft statt auf den Glauben an Autoritäten.",
+        "s": "The Enlightenment relied on reason rather than on belief in authorities."
+      }
+    },
+    {
+      "id": "w16",
+      "t": "die Einsicht",
+      "s": "insight, realization, understanding",
+      "emoji": "",
+      "ex": {
+        "t": "Die Einsicht, einen Fehler gemacht zu haben, kam leider zu spät.",
+        "s": "The realization that he had made a mistake unfortunately came too late."
+      }
+    }
+  ],
+  "phrases": [
+    {
+      "id": "p01",
+      "t": "Das kann ich mit meinem Gewissen nicht vereinbaren.",
+      "s": "I cannot reconcile that with my conscience."
+    },
+    {
+      "id": "p02",
+      "t": "Wo hört Freiheit auf?",
+      "s": "Where does freedom end?"
+    },
+    {
+      "id": "p03",
+      "t": "Das muss jeder für sich selbst entscheiden.",
+      "s": "Everyone has to decide that for themselves."
+    },
+    {
+      "id": "p04",
+      "t": "Der Zweck heiligt nicht die Mittel.",
+      "s": "The end does not justify the means."
+    },
+    {
+      "id": "p05",
+      "t": "Schweigen ist auch eine Entscheidung.",
+      "s": "Remaining silent is also a decision."
+    },
+    {
+      "id": "p06",
+      "t": "Dafür stehe ich gerade.",
+      "s": "I'll take the blame for that; I answer for it."
+    },
+    {
+      "id": "p07",
+      "t": "Das ist eine Frage des Prinzips.",
+      "s": "That is a matter of principle."
+    },
+    {
+      "id": "p08",
+      "t": "Es kommt auf die Umstände an.",
+      "s": "It depends on the circumstances."
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "t": "Wegsehen oder eingreifen?",
+      "s": "Look away or step in?"
+    },
+    "speakers": {
+      "A": {
+        "name": "Dorothea",
+        "voice": "f"
+      },
+      "B": {
+        "name": "Malte",
+        "voice": "m"
+      }
+    },
+    "lines": [
+      {
+        "sp": "A",
+        "t": "Malte, du wirkst so nachdenklich. Ist heute in der Bahn etwas vorgefallen?",
+        "s": "Malte, you seem so thoughtful. Did something happen on the train today?"
+      },
+      {
+        "sp": "B",
+        "t": "Ja. Zwei Männer haben eine junge Frau belästigt, und der ganze Wagen hat geschwiegen. Ich auch.",
+        "s": "Yes. Two men harassed a young woman, and the whole car stayed silent. Me too."
+      },
+      {
+        "sp": "A",
+        "t": "Und nun machst du dir Vorwürfe.",
+        "s": "And now you're blaming yourself."
+      },
+      {
+        "sp": "B",
+        "t": "Allerdings. Hätte ich etwas gesagt, wären vielleicht andere aufgestanden.",
+        "s": "Indeed. Had I said something, others might perhaps have stood up."
+      },
+      {
+        "sp": "A",
+        "t": "Vielleicht. Es hätte aber auch gefährlich werden können. Niemand ist verpflichtet, den Helden zu spielen.",
+        "s": "Perhaps. But it could also have become dangerous. Nobody is obliged to play the hero."
+      },
+      {
+        "sp": "B",
+        "t": "Mag sein. Doch Gleichgültigkeit lässt sich damit nicht rechtfertigen.",
+        "s": "Maybe. Yet indifference cannot be justified by that."
+      },
+      {
+        "sp": "A",
+        "t": "Zwischen Heldentum und Gleichgültigkeit gibt es einiges: den Fahrer verständigen, die Frau ansprechen, andere um Hilfe bitten.",
+        "s": "Between heroism and indifference there is quite a lot: informing the driver, speaking to the woman, asking others for help."
+      },
+      {
+        "sp": "B",
+        "t": "Daran habe ich in dem Moment gar nicht gedacht. Ich war wie gelähmt.",
+        "s": "I didn't think of that at all in that moment. I was as if paralyzed."
+      },
+      {
+        "sp": "A",
+        "t": "Das geht den meisten so. Je mehr Menschen anwesend sind, desto weniger fühlt sich der Einzelne zuständig.",
+        "s": "That happens to most people. The more people are present, the less responsible the individual feels."
+      },
+      {
+        "sp": "B",
+        "t": "Sollte ich noch einmal in eine solche Lage geraten, werde ich wenigstens den Notruf wählen.",
+        "s": "Should I get into such a situation again, I will at least call the emergency number."
+      }
+    ]
+  },
+  "grammar": [
+    {
+      "id": "g01",
+      "title": {
+        "t": "Hätte ich etwas gesagt, …",
+        "s": "Conditions without wenn"
+      },
+      "explain": "A condition does not have to begin with **wenn**. Formal and written German offers several alternatives.\n**Verb first:** drop *wenn* and put the conjugated verb at the beginning. The main clause often starts with **so** or **dann**: **Hätte** ich etwas gesagt, (so) wären andere aufgestanden. · **Sollte** es Probleme geben, rufen Sie mich an. (*sollte* = if by any chance) · **Kommt** er nicht, fangen wir ohne ihn an.\n**falls** (in case), **sofern** (provided that) and **solange** (as long as) introduce a subordinate clause with the verb at the end: **Sofern** niemand gefährdet **wird**, darf jeder frei entscheiden.\n**vorausgesetzt, (dass)** and **angenommen, (dass)**: with *dass* the verb goes to the end; without *dass* a normal main clause follows: **Vorausgesetzt,** alle stimmen zu, beginnen wir morgen.\n**es sei denn, (dass)** = unless: Ich greife ein, **es sei denn,** es ist zu gefährlich.\n**andernfalls / sonst** = otherwise, in a main clause: Wir müssen handeln, **andernfalls** machen wir uns mitschuldig.",
+      "examples": [
+        {
+          "t": "Hätte sie geschwiegen, wäre der Betrug nie entdeckt worden.",
+          "s": "Had she remained silent, the fraud would never have been discovered."
+        },
+        {
+          "t": "Sollten Sie Zeuge einer Straftat werden, wählen Sie den Notruf.",
+          "s": "Should you witness a crime, call the emergency number."
+        },
+        {
+          "t": "Jeder darf seine Meinung äußern, sofern er niemanden beleidigt.",
+          "s": "Everyone may express their opinion, provided they insult nobody."
+        },
+        {
+          "t": "Ich helfe dir, es sei denn, du verlangst etwas Unrechtes.",
+          "s": "I'll help you unless you ask for something wrong."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "choice",
+          "t": "___ ich davon gewusst, hätte ich sofort etwas unternommen.",
+          "options": [
+            "Wäre",
+            "Hätte",
+            "Würde"
+          ],
+          "answer": 1,
+          "s": "Had I known about it, I would have done something immediately.",
+          "why": "wissen forms the perfect with haben; unreal past condition with the verb first → Hätte ich … gewusst."
+        },
+        {
+          "type": "choice",
+          "t": "___ Sie Fragen haben, wenden Sie sich bitte an die Leitung.",
+          "options": [
+            "Sollten",
+            "Sollen",
+            "Hätten"
+          ],
+          "answer": 0,
+          "s": "Should you have any questions, please contact the management.",
+          "why": "A possible condition with the verb first uses sollte(n) + infinitive."
+        },
+        {
+          "type": "choice",
+          "t": "Wir veröffentlichen den Bericht, ___ die Betroffenen widersprechen.",
+          "options": [
+            "sonst",
+            "es sei denn,",
+            "andernfalls"
+          ],
+          "answer": 1,
+          "s": "We will publish the report unless those affected object.",
+          "why": "Unless = es sei denn, followed by a clause with normal word order."
+        },
+        {
+          "type": "type",
+          "t": "Du kannst frei entscheiden, ___ du die Folgen selbst trägst.",
+          "answer": [
+            "sofern",
+            "solange",
+            "falls",
+            "vorausgesetzt, dass"
+          ],
+          "s": "You can decide freely provided you bear the consequences yourself.",
+          "why": "Provided that, with the verb at the end → sofern (also solange, falls)."
+        },
+        {
+          "type": "type",
+          "t": "Wir müssen jetzt handeln, ___ ist es zu spät.",
+          "answer": [
+            "sonst",
+            "andernfalls"
+          ],
+          "s": "We have to act now; otherwise it will be too late.",
+          "why": "Otherwise in a main clause, with the verb right after it → sonst / andernfalls."
+        },
+        {
+          "type": "order",
+          "t": "Sollte er anrufen, sag mir Bescheid.",
+          "s": "Should he call, let me know."
+        },
+        {
+          "type": "type",
+          "task": "Say it without wenn.",
+          "cue": "Wenn ich mutiger gewesen wäre, hätte ich eingegriffen.",
+          "t": "___ ich mutiger gewesen, hätte ich eingegriffen.",
+          "answer": [
+            "Wäre"
+          ],
+          "s": "Had I been braver, I would have stepped in.",
+          "why": "Drop wenn and move the conjugated verb to the beginning: Wäre ich … gewesen."
+        },
+        {
+          "type": "choice",
+          "task": "Which sentence means the same?",
+          "cue": "Wenn du Hilfe brauchst, melde dich.",
+          "t": "___",
+          "options": [
+            "Solltest du Hilfe brauchen, melde dich.",
+            "Sollst du Hilfe brauchen, melde dich.",
+            "Solltest du Hilfe zu brauchen, melde dich."
+          ],
+          "answer": 0,
+          "s": "Should you need help, get in touch.",
+          "why": "A possible condition without wenn: Konjunktiv II solltest + infinitive without zu."
+        }
+      ],
+      "table": [
+        [
+          "form",
+          "meaning",
+          "example"
+        ],
+        [
+          "verb first",
+          "if",
+          "Wäre ich dort gewesen, hätte ich geholfen."
+        ],
+        [
+          "sollte + infinitive",
+          "if by any chance",
+          "Sollte er anrufen, sag mir Bescheid."
+        ],
+        [
+          "sofern / falls",
+          "provided that / in case",
+          "Sofern Sie einverstanden sind, …"
+        ],
+        [
+          "es sei denn",
+          "unless",
+          "…, es sei denn, es regnet."
+        ],
+        [
+          "andernfalls / sonst",
+          "otherwise",
+          "…, andernfalls verlieren wir Zeit."
+        ]
+      ],
+      "thead": true
+    }
+  ],
+  "reading": {
+    "title": {
+      "t": "Die Straßenbahn und das Gewissen",
+      "s": "The streetcar and the conscience"
+    },
+    "text": [
+      {
+        "t": "Eine Straßenbahn rast führerlos auf fünf Arbeiter zu, die auf den Gleisen stehen.",
+        "s": "A runaway streetcar is racing toward five workers who are standing on the tracks."
+      },
+      {
+        "t": "Sie können eine Weiche umstellen und den Wagen auf ein Nebengleis lenken, auf dem sich allerdings ein einzelner Arbeiter befindet.",
+        "s": "You can throw a switch and divert the car onto a siding, on which, however, there is a single worker."
+      },
+      {
+        "t": "Würden Sie es tun?",
+        "s": "Would you do it?"
+      },
+      {
+        "t": "Dieses Gedankenexperiment, das die britische Philosophin Philippa Foot 1967 entwarf, beschäftigt Ethiker bis heute.",
+        "s": "This thought experiment, devised by the British philosopher Philippa Foot in 1967, still occupies ethicists today."
+      },
+      {
+        "t": "In Befragungen erklären rund neunzig Prozent der Teilnehmer, sie würden die Weiche umstellen.",
+        "s": "In surveys around ninety percent of participants say they would throw the switch."
+      },
+      {
+        "t": "Ein Leben zu opfern, um fünf zu retten, erscheint den meisten vernünftig.",
+        "s": "Sacrificing one life in order to save five seems reasonable to most people."
+      },
+      {
+        "t": "Ganz anders fällt das Ergebnis aus, sobald man die Situation leicht verändert.",
+        "s": "The result is quite different as soon as the situation is changed slightly."
+      },
+      {
+        "t": "Nun steht man auf einer Brücke über den Gleisen, neben einem sehr schweren Mann.",
+        "s": "Now you are standing on a bridge over the tracks, next to a very heavy man."
+      },
+      {
+        "t": "Stieße man ihn hinunter, käme der Wagen zum Stehen, und die fünf Arbeiter wären gerettet.",
+        "s": "If you pushed him off, the car would come to a halt, and the five workers would be saved."
+      },
+      {
+        "t": "Rein rechnerisch hat sich nichts geändert, dennoch lehnt die große Mehrheit diese Handlung entschieden ab.",
+        "s": "In purely arithmetical terms nothing has changed, yet the great majority firmly rejects this act."
+      },
+      {
+        "t": "Warum wir so unterschiedlich urteilen, erklären zwei klassische Denkschulen.",
+        "s": "Why we judge so differently is explained by two classical schools of thought."
+      },
+      {
+        "t": "Wer allein auf die Folgen schaut, muss in beiden Fällen den einen opfern, weil das Ergebnis zählt.",
+        "s": "Those who look solely at the consequences must sacrifice the one in both cases, because the outcome counts."
+      },
+      {
+        "t": "Wer dagegen von festen Grundsätzen ausgeht, hält es für unzulässig, einen Menschen als bloßes Mittel zu benutzen, selbst wenn dadurch andere gerettet würden.",
+        "s": "Those who, by contrast, start from fixed principles consider it impermissible to use a person as a mere means, even if others would be saved thereby."
+      },
+      {
+        "t": "Offenbar folgen die meisten von uns keiner der beiden Lehren konsequent.",
+        "s": "Evidently most of us follow neither of the two doctrines consistently."
+      },
+      {
+        "t": "Lange galt das Problem als reine Spielerei für Seminare.",
+        "s": "For a long time the problem was regarded as a mere intellectual game for seminars."
+      },
+      {
+        "t": "Inzwischen hat es eine überraschend praktische Bedeutung gewonnen, denn selbstfahrende Autos müssen für solche Fälle programmiert werden.",
+        "s": "It has since acquired surprisingly practical significance, because self-driving cars have to be programmed for such cases."
+      },
+      {
+        "t": "Eine deutsche Ethikkommission hat dazu einen klaren Grundsatz formuliert: Menschenleben dürfen nicht gegeneinander aufgerechnet werden, und Merkmale wie das Alter dürfen keine Rolle spielen.",
+        "s": "A German ethics commission has formulated a clear principle on this: human lives must not be weighed against one another, and characteristics such as age must play no role."
+      },
+      {
+        "t": "Ob sich diese Vorgabe technisch umsetzen lässt, ist allerdings eine offene Frage.",
+        "s": "Whether this requirement can be implemented technically is, however, an open question."
+      }
+    ],
+    "questions": [
+      {
+        "q": {
+          "t": "Wie entscheiden sich die meisten Menschen im ersten Fall?",
+          "s": "How do most people decide in the first case?"
+        },
+        "options": [
+          "Sie würden nichts tun.",
+          "Sie würden die Weiche umstellen.",
+          "Sie würden die Arbeiter warnen."
+        ],
+        "answer": 1
+      },
+      {
+        "q": {
+          "t": "Was ändert sich im zweiten Fall?",
+          "s": "What changes in the second case?"
+        },
+        "options": [
+          "Man müsste einen Menschen eigenhändig hinunterstoßen.",
+          "Es sind mehr Arbeiter in Gefahr.",
+          "Die Straßenbahn fährt langsamer."
+        ],
+        "answer": 0
+      },
+      {
+        "q": {
+          "t": "Was sagt die Denkschule, die auf feste Grundsätze setzt?",
+          "s": "What does the school of thought that relies on fixed principles say?"
+        },
+        "options": [
+          "Nur das Ergebnis einer Handlung zählt.",
+          "Man soll immer möglichst viele retten.",
+          "Ein Mensch darf nicht als bloßes Mittel benutzt werden."
+        ],
+        "answer": 2
+      },
+      {
+        "q": {
+          "t": "Warum ist das Problem heute praktisch wichtig?",
+          "s": "Why is the problem practically important today?"
+        },
+        "options": [
+          "wegen der Programmierung selbstfahrender Autos",
+          "wegen neuer Straßenbahnen",
+          "wegen häufiger Unfälle auf Brücken"
+        ],
+        "answer": 0
+      },
+      {
+        "q": {
+          "t": "Was folgt aus den unterschiedlichen Antworten in beiden Fällen?",
+          "s": "What follows from the different answers in the two cases?"
+        },
+        "options": [
+          "Menschen entscheiden rein rechnerisch.",
+          "Unser moralisches Urteil folgt keiner einzigen Regel.",
+          "Die meisten Menschen kennen die Philosophie gut."
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  "sentences": [
+    {
+      "t": "Jeder trägt Verantwortung für sein Handeln.",
+      "s": "Everyone bears responsibility for their actions."
+    },
+    {
+      "t": "Mein Gewissen lässt das nicht zu.",
+      "s": "My conscience does not allow that."
+    },
+    {
+      "t": "Das kann niemand rechtfertigen.",
+      "s": "Nobody can justify that."
+    },
+    {
+      "t": "Das ist ein echtes Dilemma.",
+      "s": "That is a real dilemma."
+    },
+    {
+      "t": "Sollte er anrufen, bin ich nicht da.",
+      "s": "Should he call, I'm not here."
+    },
+    {
+      "t": "Zivilcourage erfordert Mut.",
+      "s": "Moral courage takes courage."
+    },
+    {
+      "t": "Gleichgültigkeit ist keine Lösung.",
+      "s": "Indifference is no solution."
+    },
+    {
+      "t": "Man muss vieles hinterfragen.",
+      "s": "You have to question many things."
+    }
+  ],
+  "speaking": {
+    "title": {
+      "t": "Wo endet meine Freiheit?",
+      "s": "Where does my freedom end?"
+    },
+    "lines": [
+      {
+        "t": "Ich möchte zu der Frage Stellung nehmen, wo die persönliche Freiheit endet.",
+        "s": "I'd like to comment on the question of where personal freedom ends."
+      },
+      {
+        "t": "Grundsätzlich sollte jeder Mensch selbst bestimmen dürfen, wie er lebt.",
+        "s": "In principle, every person should be allowed to determine for themselves how they live."
+      },
+      {
+        "t": "Dieses Recht auf Selbstbestimmung hat jedoch eine Grenze.",
+        "s": "This right to self-determination has a limit, however."
+      },
+      {
+        "t": "Sie verläuft dort, wo mein Handeln anderen schadet oder das Gemeinwohl gefährdet.",
+        "s": "It runs where my actions harm others or endanger the common good."
+      },
+      {
+        "t": "Wer etwa viel zu schnell durch ein Wohngebiet fährt, kann sich nicht auf seine Freiheit berufen.",
+        "s": "Someone who drives far too fast through a residential area, for instance, cannot invoke their freedom."
+      },
+      {
+        "t": "Schwieriger sind Fälle, in denen jemand nur sich selbst gefährdet.",
+        "s": "More difficult are cases in which someone endangers only themselves."
+      },
+      {
+        "t": "Hier würde ich dem Einzelnen die Entscheidung überlassen, sofern er die Folgen kennt und selbst trägt.",
+        "s": "Here I would leave the decision to the individual, provided they know the consequences and bear them themselves."
+      }
+    ],
+    "prompts": [
+      {
+        "q": {
+          "t": "Würden Sie in einer gefährlichen Situation eingreifen, um einem Fremden zu helfen?",
+          "s": "Would you step in to help a stranger in a dangerous situation?"
+        },
+        "a": {
+          "t": "Das hängt von den Umständen ab. Sollte ich mich selbst in Gefahr bringen, würde ich zumindest die Polizei rufen und andere um Hilfe bitten.",
+          "s": "That depends on the circumstances. Should I be putting myself in danger, I would at least call the police and ask others for help."
+        },
+        "h": "eingreifen · die Zivilcourage"
+      },
+      {
+        "q": {
+          "t": "Darf man lügen, um jemanden zu schützen?",
+          "s": "Is it permissible to lie in order to protect someone?"
+        },
+        "a": {
+          "t": "In Ausnahmefällen halte ich das für vertretbar, etwa wenn dadurch ein Mensch vor Gewalt geschützt wird. Im Alltag sollte Ehrlichkeit jedoch der Grundsatz bleiben.",
+          "s": "In exceptional cases I consider it justifiable, for instance if a person is thereby protected from violence. In everyday life, however, honesty should remain the principle."
+        },
+        "h": "vertretbar · der Grundsatz"
+      },
+      {
+        "q": {
+          "t": "Trägt der Einzelne Verantwortung für die Gesellschaft?",
+          "s": "Does the individual bear responsibility for society?"
+        },
+        "a": {
+          "t": "Davon bin ich überzeugt. Wer von einer Gemeinschaft profitiert, sollte auch etwas zum Gemeinwohl beitragen, sei es durch Steuern, Engagement oder Zivilcourage.",
+          "s": "I am convinced of that. Those who benefit from a community should also contribute something to the common good, be it through taxes, commitment or moral courage."
+        },
+        "h": "das Gemeinwohl · beitragen zu"
+      }
+    ]
+  }
+}

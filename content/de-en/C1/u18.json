@@ -1,0 +1,681 @@
+{
+  "id": "u18",
+  "level": "C1",
+  "emoji": "🏙",
+  "title": {
+    "t": "Stadtentwicklung und Wohnungsnot",
+    "s": "Urban development and the housing shortage"
+  },
+  "goals": [
+    "Discuss causes of the housing shortage and possible remedies",
+    "Weigh up the interests of tenants, owners and the city",
+    "Use adjectives with fixed prepositions"
+  ],
+  "words": [
+    {
+      "id": "w01",
+      "t": "die Wohnungsnot",
+      "s": "housing shortage",
+      "emoji": "",
+      "ex": {
+        "t": "In den Großstädten hat sich die Wohnungsnot in den letzten Jahren verschärft.",
+        "s": "In the big cities the housing shortage has worsened in recent years."
+      }
+    },
+    {
+      "id": "w02",
+      "t": "der Wohnraum",
+      "s": "living space, housing",
+      "emoji": "",
+      "ex": {
+        "t": "Es fehlt vor allem an günstigem Wohnraum für Familien.",
+        "s": "There is a shortage above all of affordable housing for families."
+      }
+    },
+    {
+      "id": "w03",
+      "t": "bezahlbar",
+      "s": "affordable",
+      "emoji": "",
+      "ex": {
+        "t": "Bezahlbare Wohnungen findet man in der Innenstadt kaum noch.",
+        "s": "Affordable apartments can hardly be found in the city center anymore."
+      }
+    },
+    {
+      "id": "w04",
+      "t": "die Gentrifizierung",
+      "s": "gentrification",
+      "emoji": "",
+      "ex": {
+        "t": "Die Gentrifizierung hat das ehemalige Arbeiterviertel völlig verändert.",
+        "s": "Gentrification has completely changed the former working-class neighborhood."
+      }
+    },
+    {
+      "id": "w05",
+      "t": "die Verdrängung",
+      "s": "displacement",
+      "emoji": "",
+      "ex": {
+        "t": "Die Verdrängung alteingesessener Mieter stößt auf heftigen Protest.",
+        "s": "The displacement of long-established tenants is meeting with fierce protest."
+      }
+    },
+    {
+      "id": "w06",
+      "t": "der soziale Wohnungsbau",
+      "s": "social housing construction, public housing",
+      "emoji": "",
+      "ex": {
+        "t": "Der soziale Wohnungsbau wurde jahrzehntelang vernachlässigt.",
+        "s": "Social housing construction was neglected for decades."
+      }
+    },
+    {
+      "id": "w07",
+      "t": "die Mietpreisbremse",
+      "s": "rent control (cap on rent increases for new leases)",
+      "emoji": "",
+      "ex": {
+        "t": "Trotz der Mietpreisbremse steigen die Mieten bei Neuvermietungen weiter.",
+        "s": "Despite the rent cap, rents for new leases continue to rise."
+      }
+    },
+    {
+      "id": "w08",
+      "t": "der Leerstand",
+      "s": "vacancy (empty properties)",
+      "emoji": "",
+      "ex": {
+        "t": "Während in den Städten Wohnungen fehlen, wächst auf dem Land der Leerstand.",
+        "s": "While apartments are lacking in the cities, vacancy is growing in the countryside."
+      }
+    },
+    {
+      "id": "w09",
+      "t": "die Nachverdichtung",
+      "s": "infill development, densification",
+      "emoji": "",
+      "ex": {
+        "t": "Durch Nachverdichtung entstehen neue Wohnungen auf bereits bebauten Grundstücken.",
+        "s": "Through infill development, new apartments are created on plots that are already built on."
+      }
+    },
+    {
+      "id": "w10",
+      "t": "die Spekulation",
+      "s": "speculation",
+      "emoji": "",
+      "ex": {
+        "t": "Die Spekulation mit Bauland treibt die Preise zusätzlich in die Höhe.",
+        "s": "Speculation in building land drives prices up even further."
+      }
+    },
+    {
+      "id": "w11",
+      "t": "die Sanierung",
+      "s": "renovation, refurbishment",
+      "emoji": "",
+      "ex": {
+        "t": "Nach der Sanierung wurde die Miete um ein Drittel erhöht.",
+        "s": "After the renovation the rent was raised by a third."
+      }
+    },
+    {
+      "id": "w12",
+      "t": "die Zersiedelung",
+      "s": "urban sprawl",
+      "emoji": "",
+      "ex": {
+        "t": "Neue Einfamilienhäuser am Stadtrand fördern die Zersiedelung der Landschaft.",
+        "s": "New single-family homes on the outskirts promote urban sprawl."
+      }
+    },
+    {
+      "id": "w13",
+      "t": "der Investor",
+      "s": "investor (plural: die Investoren)",
+      "emoji": "📈",
+      "ex": {
+        "t": "Ein ausländischer Investor hat den gesamten Häuserblock gekauft.",
+        "s": "A foreign investor has bought the entire block of buildings."
+      },
+      "sym": true
+    },
+    {
+      "id": "w14",
+      "t": "die Eigentumswohnung",
+      "s": "owner-occupied apartment, condominium",
+      "emoji": "",
+      "ex": {
+        "t": "Viele Mietwohnungen wurden in Eigentumswohnungen umgewandelt.",
+        "s": "Many rental apartments were converted into condominiums."
+      }
+    },
+    {
+      "id": "w15",
+      "t": "etw. ausweisen",
+      "s": "to designate something (e.g. land for building)",
+      "emoji": "",
+      "ex": {
+        "t": "Die Stadt will am Stadtrand neues Bauland ausweisen.",
+        "s": "The city wants to designate new building land on the outskirts."
+      }
+    },
+    {
+      "id": "w16",
+      "t": "die Bürgerinitiative",
+      "s": "citizens' initiative, citizens' action group",
+      "emoji": "",
+      "ex": {
+        "t": "Eine Bürgerinitiative sammelte Unterschriften gegen den Abriss.",
+        "s": "A citizens' initiative collected signatures against the demolition."
+      }
+    }
+  ],
+  "phrases": [
+    {
+      "id": "p01",
+      "t": "Die Mieten sind kaum noch zu bezahlen.",
+      "s": "The rents are hardly affordable anymore."
+    },
+    {
+      "id": "p02",
+      "t": "Wohnen ist ein Grundbedürfnis.",
+      "s": "Housing is a basic need."
+    },
+    {
+      "id": "p03",
+      "t": "Hier wird am Bedarf vorbei gebaut.",
+      "s": "What is being built here does not meet the need."
+    },
+    {
+      "id": "p04",
+      "t": "Das Viertel ist kaum wiederzuerkennen.",
+      "s": "The neighborhood is hardly recognizable."
+    },
+    {
+      "id": "p05",
+      "t": "Dagegen regt sich Widerstand.",
+      "s": "There is growing resistance to that."
+    },
+    {
+      "id": "p06",
+      "t": "Der Markt allein wird es nicht richten.",
+      "s": "The market alone will not fix it."
+    },
+    {
+      "id": "p07",
+      "t": "Wer es sich leisten kann, zieht weg.",
+      "s": "Those who can afford it move away."
+    },
+    {
+      "id": "p08",
+      "t": "Eigentum verpflichtet.",
+      "s": "Property entails obligations."
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "t": "Die Modernisierung",
+      "s": "The modernization"
+    },
+    "speakers": {
+      "A": {
+        "name": "Theresa",
+        "voice": "f"
+      },
+      "B": {
+        "name": "Georg",
+        "voice": "m"
+      }
+    },
+    "lines": [
+      {
+        "sp": "A",
+        "t": "Herr Lehmann, ich komme wegen des Schreibens, das alle Mieter letzte Woche erhalten haben.",
+        "s": "Mr. Lehmann, I've come about the letter that all tenants received last week."
+      },
+      {
+        "sp": "B",
+        "t": "Guten Tag, Frau Yilmaz. Sie meinen die Ankündigung der Modernisierung.",
+        "s": "Good afternoon, Ms. Yilmaz. You mean the announcement of the modernization."
+      },
+      {
+        "sp": "A",
+        "t": "Genau. Danach soll meine Miete um zweihundert Euro steigen. Dazu bin ich nicht in der Lage.",
+        "s": "Exactly. According to it, my rent is to go up by two hundred euros. I am not in a position to pay that."
+      },
+      {
+        "sp": "B",
+        "t": "Das bedaure ich. Das Haus ist allerdings dringend auf neue Fenster und eine neue Heizung angewiesen.",
+        "s": "I regret that. However, the building urgently needs new windows and a new heating system."
+      },
+      {
+        "sp": "A",
+        "t": "Dagegen habe ich nichts. Aber ich wohne seit zweiundzwanzig Jahren hier und bin an dieses Viertel gewöhnt.",
+        "s": "I have nothing against that. But I have lived here for twenty-two years and am used to this neighborhood."
+      },
+      {
+        "sp": "B",
+        "t": "Das ist mir bewusst. Ich bin als Eigentümer jedoch für den Zustand des Gebäudes verantwortlich.",
+        "s": "I am aware of that. As the owner, however, I am responsible for the condition of the building."
+      },
+      {
+        "sp": "A",
+        "t": "Sind Sie denn zu einem Kompromiss bereit? Die Nachbarn sind ebenso besorgt wie ich.",
+        "s": "Are you prepared to compromise, then? The neighbors are just as worried as I am."
+      },
+      {
+        "sp": "B",
+        "t": "Worauf wollen Sie hinaus?",
+        "s": "What are you getting at?"
+      },
+      {
+        "sp": "A",
+        "t": "Auf eine Erhöhung in mehreren Schritten und auf eine Obergrenze für Mieter mit geringem Einkommen.",
+        "s": "A raise in several stages and a cap for tenants with low incomes."
+      },
+      {
+        "sp": "B",
+        "t": "Darüber lässt sich reden. Ich bin durchaus an langjährigen, zuverlässigen Mietern interessiert.",
+        "s": "That is something we can talk about. I am certainly interested in long-standing, reliable tenants."
+      }
+    ]
+  },
+  "grammar": [
+    {
+      "id": "g01",
+      "title": {
+        "t": "Angewiesen auf, bereit zu, verantwortlich für",
+        "s": "Adjectives with fixed prepositions"
+      },
+      "explain": "Like verbs, many **adjectives require a fixed preposition** with a fixed case. They are usually used with **sein** or **werden**; the prepositional phrase often stands **before** the adjective: Ich bin **an** diesem Viertel sehr **interessiert**.\n**+ accusative:** angewiesen **auf**, gewöhnt **an**, stolz **auf**, verantwortlich **für**, zuständig **für**, dankbar **für**, besorgt **um**, empört **über**, verärgert **über**.\n**+ dative:** abhängig **von**, überzeugt **von**, enttäuscht **von**, begeistert **von**, interessiert **an**, beteiligt **an**, schuld **an**, bereit **zu**, fähig **zu**, zufrieden **mit**, einverstanden **mit**, vergleichbar **mit**.\nWhen a clause follows, use **da(r)- + preposition**: Ich bin **dazu** bereit, mehr zu zahlen. Er ist **davon** überzeugt, **dass** die Mieten weiter steigen. In questions about things use **wo(r)-**: **Worauf** sind Sie angewiesen? About people: **Auf wen** …?",
+      "examples": [
+        {
+          "t": "Viele Familien sind auf eine günstige Wohnung angewiesen.",
+          "s": "Many families depend on an inexpensive apartment."
+        },
+        {
+          "t": "Die Stadt ist für den Bau von Sozialwohnungen zuständig.",
+          "s": "The city is responsible for the construction of social housing."
+        },
+        {
+          "t": "Die Anwohner sind über die Pläne des Investors empört.",
+          "s": "The residents are outraged at the investor's plans."
+        },
+        {
+          "t": "Sie ist davon überzeugt, dass nur der Staat das Problem lösen kann.",
+          "s": "She is convinced that only the state can solve the problem."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "choice",
+          "t": "Die Bewohner sind stolz ___ ihr Viertel und seine lange Geschichte.",
+          "options": [
+            "über",
+            "auf",
+            "an"
+          ],
+          "answer": 1,
+          "s": "The residents are proud of their neighborhood and its long history.",
+          "why": "stolz takes auf + accusative."
+        },
+        {
+          "type": "choice",
+          "t": "Der Eigentümer ist ___ den Zustand des Hauses verantwortlich.",
+          "options": [
+            "für",
+            "an",
+            "von"
+          ],
+          "answer": 0,
+          "s": "The owner is responsible for the condition of the building.",
+          "why": "verantwortlich takes für + accusative."
+        },
+        {
+          "type": "choice",
+          "t": "Die Stadt war nicht ___ bereit, das Grundstück zu verkaufen.",
+          "options": [
+            "davon",
+            "darauf",
+            "dazu"
+          ],
+          "answer": 2,
+          "s": "The city was not prepared to sell the plot.",
+          "why": "bereit takes zu; before an infinitive clause this becomes dazu."
+        },
+        {
+          "type": "type",
+          "t": "Ältere Menschen sind oft ___ die Hilfe ihrer Nachbarn angewiesen.",
+          "answer": [
+            "auf"
+          ],
+          "s": "Older people often depend on the help of their neighbors.",
+          "why": "angewiesen takes auf + accusative."
+        },
+        {
+          "type": "type",
+          "t": "Ich bin ___ überzeugt, dass mehr gebaut werden muss.",
+          "answer": [
+            "davon"
+          ],
+          "s": "I am convinced that more has to be built.",
+          "why": "überzeugt von → before a dass-clause: davon."
+        },
+        {
+          "type": "order",
+          "t": "Wir sind an einer Lösung interessiert.",
+          "s": "We are interested in a solution."
+        },
+        {
+          "type": "type",
+          "task": "Complete the question with the right wo(r)-word.",
+          "cue": "Die Bürgerinitiative ist über den geplanten Abriss empört.",
+          "t": "___ ist die Bürgerinitiative empört?",
+          "answer": [
+            "Worüber"
+          ],
+          "s": "What is the citizens' initiative outraged about?",
+          "why": "empört über → question about a thing: wo + r + über = worüber."
+        },
+        {
+          "type": "choice",
+          "task": "Which sentence is correct?",
+          "cue": "Eine Mieterin spricht über ihr Viertel.",
+          "t": "___",
+          "options": [
+            "Ich bin an die Nachbarschaft gewöhnt und möchte nicht wegziehen.",
+            "Ich bin auf die Nachbarschaft gewöhnt und möchte nicht wegziehen.",
+            "Ich bin mit die Nachbarschaft gewöhnt und möchte nicht wegziehen."
+          ],
+          "answer": 0,
+          "s": "I'm used to the neighborhood and don't want to move away.",
+          "why": "gewöhnt takes an + accusative."
+        }
+      ],
+      "table": [
+        [
+          "adjective",
+          "preposition + case",
+          "meaning"
+        ],
+        [
+          "angewiesen",
+          "auf + accusative",
+          "dependent on"
+        ],
+        [
+          "verantwortlich",
+          "für + accusative",
+          "responsible for"
+        ],
+        [
+          "interessiert",
+          "an + dative",
+          "interested in"
+        ],
+        [
+          "überzeugt",
+          "von + dative",
+          "convinced of"
+        ],
+        [
+          "bereit",
+          "zu + dative",
+          "prepared to"
+        ]
+      ],
+      "thead": true
+    }
+  ],
+  "reading": {
+    "title": {
+      "t": "Wem gehört die Stadt?",
+      "s": "Who does the city belong to?"
+    },
+    "text": [
+      {
+        "t": "In kaum einem Lebensbereich hat sich die Lage in deutschen Großstädten so zugespitzt wie beim Wohnen.",
+        "s": "In hardly any area of life has the situation in German cities come to such a head as in housing."
+      },
+      {
+        "t": "In München, Frankfurt oder Berlin geben viele Haushalte inzwischen mehr als vierzig Prozent ihres Einkommens für die Miete aus.",
+        "s": "In Munich, Frankfurt or Berlin many households now spend more than forty percent of their income on rent."
+      },
+      {
+        "t": "Krankenschwestern, Busfahrer und Erzieherinnen, auf die jede Stadt angewiesen ist, können sich das Leben in ihr kaum noch leisten.",
+        "s": "Nurses, bus drivers and childcare workers, on whom every city depends, can hardly afford to live in it anymore."
+      },
+      {
+        "t": "Die Ursachen sind vielfältig.",
+        "s": "The causes are manifold."
+      },
+      {
+        "t": "Seit Jahren ziehen mehr Menschen in die Ballungsräume, als dort Wohnungen entstehen.",
+        "s": "For years more people have been moving to the conurbations than apartments are being built there."
+      },
+      {
+        "t": "Gleichzeitig hat sich der Staat aus dem sozialen Wohnungsbau weitgehend zurückgezogen.",
+        "s": "At the same time the state has largely withdrawn from social housing construction."
+      },
+      {
+        "t": "Gab es Ende der achtziger Jahre noch rund drei Millionen Sozialwohnungen, so ist es heute nur noch gut eine Million.",
+        "s": "Whereas there were still around three million social housing units at the end of the 1980s, today there are only just over one million."
+      },
+      {
+        "t": "Hinzu kommt, dass Immobilien in Zeiten niedriger Zinsen zu einer begehrten Geldanlage wurden.",
+        "s": "In addition, real estate became a sought-after investment in times of low interest rates."
+      },
+      {
+        "t": "Internationale Investoren kauften ganze Häuserblöcke, sanierten sie aufwendig und vermieteten sie anschließend deutlich teurer.",
+        "s": "International investors bought entire blocks of buildings, refurbished them at great expense and then rented them out at considerably higher prices."
+      },
+      {
+        "t": "Für die bisherigen Bewohner bedeutete das häufig die Verdrängung an den Stadtrand.",
+        "s": "For the previous residents this often meant displacement to the outskirts."
+      },
+      {
+        "t": "Über die richtigen Gegenmittel wird erbittert gestritten.",
+        "s": "There is bitter dispute over the right remedies."
+      },
+      {
+        "t": "Die einen fordern strengere Regeln, etwa eine wirksamere Mietpreisbremse oder sogar die Enteignung großer Wohnungskonzerne.",
+        "s": "Some call for stricter rules, such as a more effective rent cap or even the expropriation of large housing corporations."
+      },
+      {
+        "t": "Die anderen halten dagegen, dass Regulierung keinen einzigen Quadratmeter neuen Wohnraum schaffe.",
+        "s": "Others counter that regulation does not create a single square meter of new housing."
+      },
+      {
+        "t": "Nötig sei vielmehr, schneller und günstiger zu bauen, wofür Vorschriften abgebaut und mehr Bauland ausgewiesen werden müssten.",
+        "s": "What is needed instead, they say, is to build faster and more cheaply, for which regulations would have to be reduced and more building land designated."
+      },
+      {
+        "t": "Als Vorbild wird häufig Wien genannt.",
+        "s": "Vienna is often cited as a model."
+      },
+      {
+        "t": "Dort wohnt mehr als die Hälfte der Bevölkerung in geförderten oder städtischen Wohnungen, die dauerhaft günstig bleiben.",
+        "s": "There more than half of the population lives in subsidized or municipal apartments that remain inexpensive permanently."
+      },
+      {
+        "t": "Die Stadt hat ihre Grundstücke nie in großem Stil verkauft und baut seit hundert Jahren selbst.",
+        "s": "The city has never sold its land on a large scale and has been building itself for a hundred years."
+      },
+      {
+        "t": "Ein solches Modell lässt sich nicht über Nacht kopieren, zeigt aber, dass bezahlbares Wohnen in einer attraktiven Großstadt eine Frage politischer Entscheidungen ist.",
+        "s": "Such a model cannot be copied overnight, but it shows that affordable housing in an attractive city is a matter of political decisions."
+      }
+    ],
+    "questions": [
+      {
+        "q": {
+          "t": "Wer kann sich das Leben in vielen Großstädten kaum noch leisten?",
+          "s": "Who can hardly afford to live in many big cities anymore?"
+        },
+        "options": [
+          "Menschen in Berufen, die eine Stadt dringend braucht",
+          "internationale Investoren",
+          "Rentner mit Wohneigentum"
+        ],
+        "answer": 0
+      },
+      {
+        "q": {
+          "t": "Wie hat sich die Zahl der Sozialwohnungen entwickelt?",
+          "s": "How has the number of social housing units developed?"
+        },
+        "options": [
+          "Sie hat sich verdreifacht.",
+          "Sie ist auf etwa ein Drittel gesunken.",
+          "Sie ist gleich geblieben."
+        ],
+        "answer": 1
+      },
+      {
+        "q": {
+          "t": "Warum wurden Immobilien für Investoren interessant?",
+          "s": "Why did real estate become interesting to investors?"
+        },
+        "options": [
+          "wegen strengerer Mietgesetze",
+          "wegen sinkender Baukosten",
+          "wegen niedriger Zinsen"
+        ],
+        "answer": 2
+      },
+      {
+        "q": {
+          "t": "Was wenden Kritiker gegen strengere Regeln ein?",
+          "s": "What do critics object to stricter rules?"
+        },
+        "options": [
+          "Sie schaffen keine neuen Wohnungen.",
+          "Sie sind zu teuer für die Mieter.",
+          "Sie gelten nur in Wien."
+        ],
+        "answer": 0
+      },
+      {
+        "q": {
+          "t": "Was soll das Beispiel Wien zeigen?",
+          "s": "What is the example of Vienna meant to show?"
+        },
+        "options": [
+          "dass günstiges Wohnen von politischen Entscheidungen abhängt",
+          "dass Städte ihre Grundstücke verkaufen sollten",
+          "dass Mieten überall gleich sein müssen"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  "sentences": [
+    {
+      "t": "Die Mieten steigen immer weiter.",
+      "s": "Rents keep going up."
+    },
+    {
+      "t": "Es fehlt an bezahlbarem Wohnraum.",
+      "s": "There is a shortage of affordable housing."
+    },
+    {
+      "t": "Wir sind auf günstige Wohnungen angewiesen.",
+      "s": "We depend on inexpensive apartments."
+    },
+    {
+      "t": "Das Viertel hat sich stark verändert.",
+      "s": "The neighborhood has changed a great deal."
+    },
+    {
+      "t": "Wer ist dafür verantwortlich?",
+      "s": "Who is responsible for that?"
+    },
+    {
+      "t": "Nach der Sanierung stieg die Miete.",
+      "s": "After the renovation the rent went up."
+    },
+    {
+      "t": "Viele Mieter fürchten die Verdrängung.",
+      "s": "Many tenants fear displacement."
+    },
+    {
+      "t": "Die Stadt will neues Bauland ausweisen.",
+      "s": "The city wants to designate new building land."
+    }
+  ],
+  "speaking": {
+    "title": {
+      "t": "Was tun gegen die Wohnungsnot?",
+      "s": "What can be done about the housing shortage?"
+    },
+    "lines": [
+      {
+        "t": "Die Wohnungsnot in den Großstädten gehört meiner Ansicht nach zu den drängendsten sozialen Fragen.",
+        "s": "In my view, the housing shortage in the big cities is among the most pressing social issues."
+      },
+      {
+        "t": "Wer eine Stadt am Laufen hält, sollte es sich leisten können, in ihr zu wohnen.",
+        "s": "Those who keep a city running should be able to afford to live in it."
+      },
+      {
+        "t": "Ich bin davon überzeugt, dass der Markt allein dieses Problem nicht löst.",
+        "s": "I am convinced that the market alone will not solve this problem."
+      },
+      {
+        "t": "Notwendig ist zum einen, dass Städte und Gemeinden wieder selbst bauen.",
+        "s": "What is needed, for one thing, is for cities and municipalities to build themselves again."
+      },
+      {
+        "t": "Zum anderen müssten die Genehmigungen deutlich schneller erteilt werden.",
+        "s": "For another, permits would have to be granted considerably faster."
+      },
+      {
+        "t": "Eine strengere Mietpreisbremse halte ich für sinnvoll, sie schafft jedoch keinen neuen Wohnraum.",
+        "s": "I consider a stricter rent cap sensible, but it does not create new housing."
+      },
+      {
+        "t": "Entscheidend ist letztlich, ob die Politik zu langfristigen Investitionen bereit ist.",
+        "s": "What is ultimately decisive is whether politicians are prepared to make long-term investments."
+      }
+    ],
+    "prompts": [
+      {
+        "q": {
+          "t": "Wie ist die Wohnsituation in Ihrer Stadt?",
+          "s": "What is the housing situation like in your city?"
+        },
+        "a": {
+          "t": "In meiner Stadt sind die Mieten in den letzten Jahren stark gestiegen. Besonders junge Familien sind auf Hilfe angewiesen, wenn sie eine größere Wohnung suchen.",
+          "s": "In my city rents have risen sharply in recent years. Young families in particular depend on help when they are looking for a bigger apartment."
+        },
+        "h": "angewiesen auf · die Miete"
+      },
+      {
+        "q": {
+          "t": "Sollte der Staat die Höhe der Mieten begrenzen?",
+          "s": "Should the state limit the level of rents?"
+        },
+        "a": {
+          "t": "Ich halte eine Begrenzung für vertretbar, sofern gleichzeitig mehr gebaut wird. Andernfalls ziehen sich die Eigentümer zurück, und der Wohnraum wird noch knapper.",
+          "s": "I consider a limit justifiable provided that more is built at the same time. Otherwise the owners will withdraw, and housing will become even scarcer."
+        },
+        "h": "die Mietpreisbremse · der Wohnraum"
+      },
+      {
+        "q": {
+          "t": "Würden Sie lieber mieten oder kaufen? Warum?",
+          "s": "Would you rather rent or buy? Why?"
+        },
+        "a": {
+          "t": "Grundsätzlich wäre ich an einer Eigentumswohnung interessiert, weil sie Sicherheit im Alter bietet. Solange ich beruflich flexibel bleiben muss, ist Mieten jedoch praktischer.",
+          "s": "In principle I would be interested in owning an apartment because it offers security in old age. As long as I have to remain flexible professionally, however, renting is more practical."
+        },
+        "h": "interessiert an · die Eigentumswohnung"
+      }
+    ]
+  }
+}

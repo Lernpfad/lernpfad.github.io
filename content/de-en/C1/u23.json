@@ -1,0 +1,683 @@
+{
+  "id": "u23",
+  "level": "C1",
+  "emoji": "🗣",
+  "title": {
+    "t": "Sprache im Wandel",
+    "s": "Language in flux"
+  },
+  "goals": [
+    "Talk about how and why a language changes",
+    "Give your opinion on English words in German",
+    "Use English loanwords correctly: gender, plural and verb forms"
+  ],
+  "words": [
+    {
+      "id": "w01",
+      "t": "der Sprachwandel",
+      "s": "language change",
+      "emoji": "",
+      "ex": {
+        "t": "Sprachwandel verläuft so langsam, dass man ihn im Alltag kaum bemerkt.",
+        "s": "Language change proceeds so slowly that one hardly notices it in everyday life."
+      }
+    },
+    {
+      "id": "w02",
+      "t": "das Lehnwort",
+      "s": "loanword (plural: die Lehnwörter)",
+      "emoji": "",
+      "ex": {
+        "t": "Das Wort Fenster ist ein Lehnwort aus dem Lateinischen.",
+        "s": "The word Fenster is a loanword from Latin."
+      }
+    },
+    {
+      "id": "w03",
+      "t": "der Anglizismus",
+      "s": "anglicism (plural: die Anglizismen)",
+      "emoji": "",
+      "ex": {
+        "t": "In der Werbung wimmelt es von Anglizismen.",
+        "s": "Advertising is teeming with anglicisms."
+      }
+    },
+    {
+      "id": "w04",
+      "t": "die Redewendung",
+      "s": "idiom, figure of speech",
+      "emoji": "",
+      "ex": {
+        "t": "Viele Redewendungen lassen sich nicht in andere Sprachen übertragen.",
+        "s": "Many idioms cannot be carried over into other languages."
+      }
+    },
+    {
+      "id": "w05",
+      "t": "das Sprichwort",
+      "s": "proverb (plural: die Sprichwörter)",
+      "emoji": "",
+      "ex": {
+        "t": "Ein altes Sprichwort sagt: Reden ist Silber, Schweigen ist Gold.",
+        "s": "An old proverb says: Speech is silver, silence is golden."
+      }
+    },
+    {
+      "id": "w06",
+      "t": "die Jugendsprache",
+      "s": "youth slang",
+      "emoji": "",
+      "ex": {
+        "t": "Die Jugendsprache ändert sich so schnell, dass Eltern kaum mitkommen.",
+        "s": "Youth slang changes so fast that parents can hardly keep up."
+      }
+    },
+    {
+      "id": "w07",
+      "t": "die Rechtschreibung",
+      "s": "spelling, orthography",
+      "emoji": "",
+      "ex": {
+        "t": "Die Reform der Rechtschreibung wurde jahrelang heftig diskutiert.",
+        "s": "The spelling reform was hotly debated for years."
+      }
+    },
+    {
+      "id": "w08",
+      "t": "die gendergerechte Sprache",
+      "s": "gender-inclusive language",
+      "emoji": "",
+      "ex": {
+        "t": "Über gendergerechte Sprache wird in Deutschland leidenschaftlich gestritten.",
+        "s": "There is passionate argument in Germany about gender-inclusive language."
+      }
+    },
+    {
+      "id": "w09",
+      "t": "der Wortschatz",
+      "s": "vocabulary",
+      "emoji": "🗣",
+      "ex": {
+        "t": "Wer viel liest, erweitert seinen Wortschatz ganz nebenbei.",
+        "s": "Those who read a lot expand their vocabulary quite incidentally."
+      },
+      "sym": true
+    },
+    {
+      "id": "w10",
+      "t": "die Bedeutungsverschiebung",
+      "s": "shift in meaning",
+      "emoji": "",
+      "ex": {
+        "t": "Das Wort toll bedeutete früher verrückt, ein klassischer Fall von Bedeutungsverschiebung.",
+        "s": "The word toll used to mean crazy, a classic case of a shift in meaning."
+      }
+    },
+    {
+      "id": "w11",
+      "t": "veraltet",
+      "s": "outdated, obsolete",
+      "emoji": "",
+      "ex": {
+        "t": "Die Anrede Fräulein gilt heute als veraltet.",
+        "s": "The form of address Fräulein is regarded as outdated today."
+      }
+    },
+    {
+      "id": "w12",
+      "t": "geläufig",
+      "s": "common, familiar",
+      "emoji": "",
+      "ex": {
+        "t": "Dieser Begriff ist nur Fachleuten geläufig.",
+        "s": "This term is familiar only to specialists."
+      }
+    },
+    {
+      "id": "w13",
+      "t": "etw. wörtlich nehmen",
+      "s": "to take something literally",
+      "emoji": "",
+      "ex": {
+        "t": "Kinder nehmen Redensarten oft wörtlich.",
+        "s": "Children often take figures of speech literally."
+      }
+    },
+    {
+      "id": "w14",
+      "t": "im übertragenen Sinn",
+      "s": "in a figurative sense",
+      "emoji": "",
+      "ex": {
+        "t": "Im übertragenen Sinn bedeutet eine Brücke bauen, jemandem entgegenzukommen.",
+        "s": "In a figurative sense, building a bridge means meeting someone halfway."
+      }
+    },
+    {
+      "id": "w15",
+      "t": "der Sprachgebrauch",
+      "s": "(language) usage",
+      "emoji": "",
+      "ex": {
+        "t": "Im allgemeinen Sprachgebrauch werden die beiden Begriffe nicht unterschieden.",
+        "s": "In general usage no distinction is made between the two terms."
+      }
+    },
+    {
+      "id": "w16",
+      "t": "sich einbürgern",
+      "s": "to become established, to come into common use",
+      "emoji": "",
+      "ex": {
+        "t": "Der Ausdruck Homeoffice hat sich in kurzer Zeit eingebürgert.",
+        "s": "The expression Homeoffice has become established in a short time."
+      }
+    }
+  ],
+  "phrases": [
+    {
+      "id": "p01",
+      "t": "Das sagt man heute nicht mehr.",
+      "s": "People don't say that anymore."
+    },
+    {
+      "id": "p02",
+      "t": "Wie sagt man das auf gut Deutsch?",
+      "s": "How do you put that in plain German?"
+    },
+    {
+      "id": "p03",
+      "t": "Das ist nur so eine Redensart.",
+      "s": "That's just a figure of speech."
+    },
+    {
+      "id": "p04",
+      "t": "Das darfst du nicht so wörtlich nehmen.",
+      "s": "You mustn't take that so literally."
+    },
+    {
+      "id": "p05",
+      "t": "Mir fehlen die Worte.",
+      "s": "Words fail me."
+    },
+    {
+      "id": "p06",
+      "t": "Das klingt ziemlich altmodisch.",
+      "s": "That sounds rather old-fashioned."
+    },
+    {
+      "id": "p07",
+      "t": "Wo kommt das Wort eigentlich her?",
+      "s": "Where does the word actually come from?"
+    },
+    {
+      "id": "p08",
+      "t": "Dafür gibt es kein deutsches Wort.",
+      "s": "There's no German word for that."
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "t": "Meeting oder Besprechung?",
+      "s": "Meeting or Besprechung?"
+    },
+    "speakers": {
+      "A": {
+        "name": "Edith",
+        "voice": "f"
+      },
+      "B": {
+        "name": "Jannik",
+        "voice": "m"
+      }
+    },
+    "lines": [
+      {
+        "sp": "A",
+        "t": "Jannik, was hast du da eben am Telefon gesagt? Ich habe kein Wort verstanden.",
+        "s": "Jannik, what did you just say on the phone? I didn't understand a word."
+      },
+      {
+        "sp": "B",
+        "t": "Ich habe nur gesagt, dass ich das Meeting gecancelt habe, weil die Deadline verschoben wurde.",
+        "s": "I only said that I've canceled the meeting because the deadline was moved."
+      },
+      {
+        "sp": "A",
+        "t": "Kann man das nicht auf Deutsch sagen? Du hast die Besprechung abgesagt, weil der Termin verschoben wurde.",
+        "s": "Can't that be said in German? You called off the meeting because the date was postponed."
+      },
+      {
+        "sp": "B",
+        "t": "Könnte man. Aber in der Firma reden alle so, das hat sich einfach eingebürgert.",
+        "s": "It could be. But everyone at the company talks like that; it has simply become the norm."
+      },
+      {
+        "sp": "A",
+        "t": "Ich finde es schade. Die deutsche Sprache hat doch einen so reichen Wortschatz.",
+        "s": "I think it's a pity. After all, the German language has such a rich vocabulary."
+      },
+      {
+        "sp": "B",
+        "t": "Mama, du sagst selbst Friseur, Portemonnaie und Balkon. Das ist auch nicht gerade urdeutsch.",
+        "s": "Mom, you yourself say Friseur, Portemonnaie and Balkon. Those aren't exactly ancient German either."
+      },
+      {
+        "sp": "A",
+        "t": "Das ist etwas anderes. Diese Wörter gibt es schon seit Jahrhunderten.",
+        "s": "That's different. Those words have existed for centuries."
+      },
+      {
+        "sp": "B",
+        "t": "Eben. Damals hat sich bestimmt auch jemand darüber aufgeregt.",
+        "s": "Exactly. Somebody surely got upset about them back then, too."
+      },
+      {
+        "sp": "A",
+        "t": "Mag sein. Trotzdem musst du mir versprechen, dass du mit deiner Großmutter nicht so redest.",
+        "s": "Maybe. All the same, you must promise me that you won't talk like that to your grandmother."
+      },
+      {
+        "sp": "B",
+        "t": "Versprochen. Mit Oma chille ich höchstens ein bisschen auf dem Sofa.",
+        "s": "I promise. With Grandma, the most I do is chill on the sofa a little."
+      }
+    ]
+  },
+  "grammar": [
+    {
+      "id": "g01",
+      "title": {
+        "t": "Das Meeting, die Hobbys, gegoogelt",
+        "s": "English words in German grammar"
+      },
+      "explain": "English words that enter German are fitted into **German grammar**.\n**Gender.** Every noun needs an article. It often follows the **German equivalent** (die E-Mail ← die Post, der Job ← der Beruf) or the **ending**: nouns in **-er** are masculine (der Computer, der Manager), nouns in **-ing** and nouns made from verbs are neuter (das Meeting, das Training, das Feedback, das Update), nouns in **-ion** and **-ness** are feminine (die Präsentation, die Fitness). A few vary: der or das Blog.\n**Plural.** Most take **-s**: die Teams, die Jobs, die Meetings. Nouns in **-er** have **no ending**: die Computer, die Manager. Nouns in **-y** simply add **-s**: die Hobb**ys**, die Part**ys** (never -ies).\n**Verbs** are regular: ich google, du googelst; the participle has **ge-** and **-t**: **gegoogelt, gechattet, gepostet, gemanagt, gesurft**.\n**Adjectives** take normal endings: ein fair**er** Preis, das cool**e** Design.\nAll nouns are **capitalized**; compounds are written as one word or with a hyphen: das Onlinebanking, der Homeoffice-Tag.",
+      "examples": [
+        {
+          "t": "Ich habe den ganzen Abend im Internet gesurft.",
+          "s": "I surfed the internet all evening."
+        },
+        {
+          "t": "Die Firma sucht zwei erfahrene Manager.",
+          "s": "The firm is looking for two experienced managers."
+        },
+        {
+          "t": "Das Team trifft sich jeden Montag zu einem kurzen Meeting.",
+          "s": "The team meets every Monday for a short meeting."
+        },
+        {
+          "t": "Unsere Kinder haben ganz unterschiedliche Hobbys.",
+          "s": "Our children have quite different hobbies."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "choice",
+          "t": "Hast du die Adresse schon ___?",
+          "options": [
+            "gegoogelt",
+            "gegoogled",
+            "googelt"
+          ],
+          "answer": 0,
+          "s": "Have you googled the address yet?",
+          "why": "English verbs become regular German verbs: ge- + stem + -t."
+        },
+        {
+          "type": "choice",
+          "t": "Ich habe heute drei ___ hintereinander.",
+          "options": [
+            "Meeting",
+            "Meetings",
+            "Meetingen"
+          ],
+          "answer": 1,
+          "s": "I have three meetings in a row today.",
+          "why": "Most English nouns form the plural with -s."
+        },
+        {
+          "type": "choice",
+          "t": "Im Urlaub habe ich zwei neue ___ entdeckt: Tauchen und Segeln.",
+          "options": [
+            "Hobbies",
+            "Hobbyen",
+            "Hobbys"
+          ],
+          "answer": 2,
+          "s": "On vacation I discovered two new hobbies: diving and sailing.",
+          "why": "In German, nouns in -y simply add -s: die Hobbys."
+        },
+        {
+          "type": "type",
+          "t": "Gestern haben wir bis Mitternacht mit Freunden in Kanada ___.",
+          "answer": [
+            "gechattet"
+          ],
+          "s": "Yesterday we chatted with friends in Canada until midnight.",
+          "why": "Regular participle: ge- + chatt + -et.",
+          "hint": "chatten"
+        },
+        {
+          "type": "type",
+          "t": "Die beiden neuen ___ haben sich heute vorgestellt.",
+          "answer": [
+            "Manager"
+          ],
+          "s": "The two new managers introduced themselves today.",
+          "why": "Nouns in -er have no plural ending.",
+          "hint": "der Manager"
+        },
+        {
+          "type": "order",
+          "t": "Das war ein faires Angebot.",
+          "s": "That was a fair offer."
+        },
+        {
+          "type": "type",
+          "task": "Put the sentence into the perfect.",
+          "cue": "Sie postet jeden Tag ein Foto.",
+          "t": "Sie hat jeden Tag ein Foto ___.",
+          "answer": [
+            "gepostet"
+          ],
+          "s": "She posted a photo every day.",
+          "why": "posten is regular: ge- + post + -et."
+        },
+        {
+          "type": "choice",
+          "task": "Which sentence is correct?",
+          "cue": "Jemand erzählt von der Arbeit.",
+          "t": "___",
+          "options": [
+            "Unser Team hat das Projekt gut gemanagt.",
+            "Unsere Team hat das Projekt gut gemanaged.",
+            "Unser Team hat das Projekt gut managt."
+          ],
+          "answer": 0,
+          "s": "Our team managed the project well.",
+          "why": "das Team is neuter (unser Team), and the participle is gemanagt with ge- and -t."
+        }
+      ],
+      "table": [
+        [
+          "area",
+          "rule",
+          "examples"
+        ],
+        [
+          "gender",
+          "German equivalent or ending",
+          "der Computer, die E-Mail, das Meeting"
+        ],
+        [
+          "plural",
+          "usually -s; none after -er",
+          "die Teams, die Jobs, die Computer"
+        ],
+        [
+          "nouns in -y",
+          "plural -ys",
+          "die Hobbys, die Partys"
+        ],
+        [
+          "verbs",
+          "regular, participle ge…t",
+          "gegoogelt, gechattet, gepostet"
+        ],
+        [
+          "adjectives",
+          "normal endings",
+          "ein fairer Preis, das coole Design"
+        ]
+      ],
+      "thead": true
+    }
+  ],
+  "reading": {
+    "title": {
+      "t": "Stirbt das Deutsche aus?",
+      "s": "Is German dying out?"
+    },
+    "text": [
+      {
+        "t": "Die Klage über den Verfall der deutschen Sprache ist beinahe so alt wie die Sprache selbst.",
+        "s": "The complaint about the decline of the German language is almost as old as the language itself."
+      },
+      {
+        "t": "Heute sind es englische Ausdrücke wie Meeting, Feedback oder Deadline, an denen sich viele stören.",
+        "s": "Today it is English expressions such as meeting, feedback or deadline that many people object to."
+      },
+      {
+        "t": "Vor dreihundert Jahren war es das Französische, das an den Höfen als vornehm galt und den Wortschatz prägte.",
+        "s": "Three hundred years ago it was French that was considered refined at the courts and shaped the vocabulary."
+      },
+      {
+        "t": "Schon damals versuchten Sprachfreunde, fremde Wörter durch deutsche zu ersetzen.",
+        "s": "Even then lovers of the language tried to replace foreign words with German ones."
+      },
+      {
+        "t": "Dem Dichter Philipp von Zesen verdanken wir Wörter wie Anschrift, Leidenschaft und Augenblick, die neben Adresse, Passion und Moment bis heute geläufig sind.",
+        "s": "To the poet Philipp von Zesen we owe words such as Anschrift, Leidenschaft and Augenblick, which are still common today alongside Adresse, Passion and Moment."
+      },
+      {
+        "t": "Andere seiner Vorschläge, etwa Tageleuchter für Fenster, setzten sich dagegen nie durch.",
+        "s": "Others of his suggestions, such as Tageleuchter for window, by contrast never caught on."
+      },
+      {
+        "t": "Dabei ist auch das Wort Fenster kein ursprünglich deutsches, sondern stammt wie Mauer, Wein und Straße aus dem Lateinischen.",
+        "s": "Yet the word Fenster is not originally German either but, like Mauer, Wein and Straße, comes from Latin."
+      },
+      {
+        "t": "Nach einigen Jahrhunderten empfindet niemand mehr solche Lehnwörter als fremd.",
+        "s": "After a few centuries nobody perceives such loanwords as foreign anymore."
+      },
+      {
+        "t": "Sprachwissenschaftler sehen die heutigen Anglizismen deshalb gelassen.",
+        "s": "Linguists therefore take a relaxed view of today's anglicisms."
+      },
+      {
+        "t": "Ihr Anteil am gesamten Wortschatz beträgt nur wenige Prozent, auch wenn sie in Werbung und Wirtschaft besonders auffallen.",
+        "s": "Their share of the total vocabulary amounts to only a few percent, even if they are particularly conspicuous in advertising and business."
+      },
+      {
+        "t": "Zudem werden englische Wörter rasch den deutschen Regeln angepasst: Man sagt, man habe etwas gegoogelt, und spricht von den Hobbys der Kinder.",
+        "s": "Moreover, English words are quickly adapted to German rules: people say they have googled something and talk about the children's hobbies."
+      },
+      {
+        "t": "Manche vermeintlich englischen Wörter sind sogar deutsche Erfindungen.",
+        "s": "Some supposedly English words are even German inventions."
+      },
+      {
+        "t": "Ein Handy heißt in Großbritannien anders, und unter einem Oldtimer versteht man dort keinen alten Wagen, sondern einen alten Menschen.",
+        "s": "A Handy has a different name in Britain, and there an Oldtimer is understood to be not an old car but an old person."
+      },
+      {
+        "t": "Umgekehrt hat das Deutsche dem Englischen Wörter wie Kindergarten, Zeitgeist und Wanderlust geschenkt.",
+        "s": "Conversely, German has given English words such as kindergarten, zeitgeist and wanderlust."
+      },
+      {
+        "t": "Tiefer als der Wortschatz verändert sich auf lange Sicht die Grammatik.",
+        "s": "In the long run grammar changes more profoundly than vocabulary."
+      },
+      {
+        "t": "Nach wegen hört man im Alltag meist den Dativ, und nach weil steht in der gesprochenen Sprache oft die Wortstellung des Hauptsatzes.",
+        "s": "After wegen one mostly hears the dative in everyday life, and after weil spoken language often has main-clause word order."
+      },
+      {
+        "t": "Ob man das bedauert oder nicht: Eine Sprache, die sich nicht mehr wandelt, wird von niemandem mehr gesprochen.",
+        "s": "Whether one regrets it or not: a language that no longer changes is no longer spoken by anyone."
+      },
+      {
+        "t": "Wandel ist also kein Zeichen von Verfall, sondern von Leben.",
+        "s": "Change is therefore a sign not of decline but of life."
+      }
+    ],
+    "questions": [
+      {
+        "q": {
+          "t": "Welche Sprache beeinflusste das Deutsche vor dreihundert Jahren besonders?",
+          "s": "Which language particularly influenced German three hundred years ago?"
+        },
+        "options": [
+          "das Englische",
+          "das Französische",
+          "das Italienische"
+        ],
+        "answer": 1
+      },
+      {
+        "q": {
+          "t": "Was gelang Philipp von Zesen?",
+          "s": "What did Philipp von Zesen achieve?"
+        },
+        "options": [
+          "Einige seiner Ersatzwörter werden bis heute verwendet.",
+          "Er schaffte alle Fremdwörter ab.",
+          "Er führte englische Wörter ein."
+        ],
+        "answer": 0
+      },
+      {
+        "q": {
+          "t": "Warum bleiben Sprachwissenschaftler gelassen?",
+          "s": "Why do linguists remain relaxed?"
+        },
+        "options": [
+          "Weil Anglizismen bald wieder verschwinden.",
+          "Weil niemand Anglizismen benutzt.",
+          "Weil Anglizismen nur einen kleinen Teil des Wortschatzes ausmachen."
+        ],
+        "answer": 2
+      },
+      {
+        "q": {
+          "t": "Was ist an dem Wort Handy besonders?",
+          "s": "What is special about the word Handy?"
+        },
+        "options": [
+          "Es klingt englisch, wird im Englischen aber nicht so verwendet.",
+          "Es stammt aus dem Lateinischen.",
+          "Es wurde von Zesen erfunden."
+        ],
+        "answer": 0
+      },
+      {
+        "q": {
+          "t": "Was folgt aus dem Schluss des Textes?",
+          "s": "What follows from the end of the text?"
+        },
+        "options": [
+          "Sprachwandel sollte verhindert werden.",
+          "Nur tote Sprachen verändern sich nicht mehr.",
+          "Die Grammatik bleibt immer gleich."
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  "sentences": [
+    {
+      "t": "Sprache verändert sich ständig.",
+      "s": "Language is constantly changing."
+    },
+    {
+      "t": "Dieses Wort ist längst veraltet.",
+      "s": "This word has long been obsolete."
+    },
+    {
+      "t": "Der Ausdruck ist sehr geläufig.",
+      "s": "The expression is very common."
+    },
+    {
+      "t": "Ich habe das Wort gegoogelt.",
+      "s": "I googled the word."
+    },
+    {
+      "t": "Viele Wörter stammen aus dem Lateinischen.",
+      "s": "Many words come from Latin."
+    },
+    {
+      "t": "Das meine ich im übertragenen Sinn.",
+      "s": "I mean that in a figurative sense."
+    },
+    {
+      "t": "Die Jugendsprache verstehe ich kaum.",
+      "s": "I hardly understand youth slang."
+    },
+    {
+      "t": "Das Wort hat sich längst eingebürgert.",
+      "s": "The word has long since become established."
+    }
+  ],
+  "speaking": {
+    "title": {
+      "t": "Meine Sprachen",
+      "s": "My languages"
+    },
+    "lines": [
+      {
+        "t": "Ich spreche drei Sprachen und mische sie im Alltag häufiger, als mir lieb ist.",
+        "s": "I speak three languages and mix them in everyday life more often than I would like."
+      },
+      {
+        "t": "Mit meinen Geschwistern beginne ich einen Satz in der einen Sprache und beende ihn in der anderen.",
+        "s": "With my siblings I start a sentence in one language and finish it in the other."
+      },
+      {
+        "t": "Manche Leute halten das für schlechten Stil, ich sehe darin eher einen Reichtum.",
+        "s": "Some people consider that bad style; I see it rather as a richness."
+      },
+      {
+        "t": "An Anglizismen im Deutschen störe ich mich kaum, solange alle verstehen, was gemeint ist.",
+        "s": "Anglicisms in German hardly bother me as long as everyone understands what is meant."
+      },
+      {
+        "t": "Problematisch wird es erst, wenn Fremdwörter dazu dienen, andere auszuschließen.",
+        "s": "It becomes a problem only when foreign words serve to exclude others."
+      },
+      {
+        "t": "Besonders gern mag ich deutsche Redewendungen, die man nicht wörtlich nehmen darf.",
+        "s": "I am especially fond of German idioms that must not be taken literally."
+      },
+      {
+        "t": "Dass jemand nur Bahnhof versteht, fand ich anfangs rätselhaft und heute einfach wunderbar.",
+        "s": "That someone \"understands only train station\" I found puzzling at first and simply wonderful today."
+      }
+    ],
+    "prompts": [
+      {
+        "q": {
+          "t": "Welche Wörter aus anderen Sprachen gibt es in Ihrer Muttersprache?",
+          "s": "What words from other languages are there in your native language?"
+        },
+        "a": {
+          "t": "In meiner Muttersprache gibt es viele Lehnwörter aus dem Französischen und Arabischen. Die meisten sind so geläufig, dass man ihre Herkunft gar nicht mehr bemerkt.",
+          "s": "In my native language there are many loanwords from French and Arabic. Most are so common that one no longer notices their origin at all."
+        },
+        "h": "das Lehnwort · geläufig"
+      },
+      {
+        "q": {
+          "t": "Stören Sie englische Wörter im Deutschen?",
+          "s": "Do English words in German bother you?"
+        },
+        "a": {
+          "t": "Im Alltag stören sie mich nicht, zumal viele kürzer sind als die deutschen Entsprechungen. In offiziellen Texten finde ich sie allerdings oft überflüssig.",
+          "s": "In everyday life they don't bother me, especially since many are shorter than the German equivalents. In official texts, however, I often find them superfluous."
+        },
+        "h": "der Anglizismus · überflüssig"
+      },
+      {
+        "q": {
+          "t": "Welche deutsche Redewendung gefällt Ihnen besonders?",
+          "s": "Which German idiom do you particularly like?"
+        },
+        "a": {
+          "t": "Mir gefällt die Redewendung, jemandem die Daumen zu drücken. Im übertragenen Sinn bedeutet sie, dass man jemandem Glück wünscht.",
+          "s": "I like the idiom of pressing one's thumbs for someone. In a figurative sense it means wishing someone luck."
+        },
+        "h": "die Redewendung · im übertragenen Sinn"
+      }
+    ]
+  }
+}

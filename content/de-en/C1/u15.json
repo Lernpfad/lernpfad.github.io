@@ -1,0 +1,685 @@
+{
+  "id": "u15",
+  "level": "C1",
+  "emoji": "📰",
+  "title": {
+    "t": "Medien und Öffentlichkeit",
+    "s": "Media and the public sphere"
+  },
+  "goals": [
+    "Discuss the role of journalism, press freedom and disinformation",
+    "Assess how reliable a source is",
+    "Name your source with laut, zufolge, nach and so"
+  ],
+  "words": [
+    {
+      "id": "w01",
+      "t": "die Öffentlichkeit",
+      "s": "the public, the public sphere",
+      "emoji": "",
+      "ex": {
+        "t": "Der Bericht wurde erst nach Monaten der Öffentlichkeit zugänglich gemacht.",
+        "s": "The report was made available to the public only after months."
+      }
+    },
+    {
+      "id": "w02",
+      "t": "die Pressefreiheit",
+      "s": "freedom of the press",
+      "emoji": "",
+      "ex": {
+        "t": "Die Pressefreiheit ist im Grundgesetz garantiert.",
+        "s": "Freedom of the press is guaranteed in the Basic Law."
+      }
+    },
+    {
+      "id": "w03",
+      "t": "der öffentlich-rechtliche Rundfunk",
+      "s": "public service broadcasting",
+      "emoji": "📺",
+      "ex": {
+        "t": "Der öffentlich-rechtliche Rundfunk finanziert sich über einen Beitrag aller Haushalte.",
+        "s": "Public service broadcasting is financed by a fee paid by all households."
+      },
+      "sym": true
+    },
+    {
+      "id": "w04",
+      "t": "die Desinformation",
+      "s": "disinformation",
+      "emoji": "",
+      "ex": {
+        "t": "Gezielte Desinformation soll das Vertrauen in demokratische Institutionen untergraben.",
+        "s": "Targeted disinformation is intended to undermine trust in democratic institutions."
+      }
+    },
+    {
+      "id": "w05",
+      "t": "die Filterblase",
+      "s": "filter bubble",
+      "emoji": "",
+      "ex": {
+        "t": "In einer Filterblase begegnet man fast nur noch Meinungen, die man ohnehin teilt.",
+        "s": "In a filter bubble you encounter almost only opinions that you share anyway."
+      }
+    },
+    {
+      "id": "w06",
+      "t": "die Zuspitzung",
+      "s": "exaggeration, sharpening, escalation",
+      "emoji": "",
+      "ex": {
+        "t": "Die Zuspitzung in der Überschrift wird dem differenzierten Artikel nicht gerecht.",
+        "s": "The pointed wording of the headline does not do justice to the nuanced article."
+      }
+    },
+    {
+      "id": "w07",
+      "t": "die Empörung",
+      "s": "outrage, indignation",
+      "emoji": "",
+      "ex": {
+        "t": "Die Äußerung des Ministers löste eine Welle der Empörung aus.",
+        "s": "The minister's remark triggered a wave of outrage."
+      }
+    },
+    {
+      "id": "w08",
+      "t": "die Glaubwürdigkeit",
+      "s": "credibility",
+      "emoji": "",
+      "ex": {
+        "t": "Jeder Fehler, der nicht korrigiert wird, kostet eine Redaktion Glaubwürdigkeit.",
+        "s": "Every error that is not corrected costs an editorial team credibility."
+      }
+    },
+    {
+      "id": "w09",
+      "t": "die Recherche",
+      "s": "research, investigation (journalistic)",
+      "emoji": "🔍",
+      "ex": {
+        "t": "Die Recherche zu dem Skandal dauerte fast zwei Jahre.",
+        "s": "The investigation into the scandal took almost two years."
+      },
+      "sym": true
+    },
+    {
+      "id": "w10",
+      "t": "unabhängig",
+      "s": "independent",
+      "emoji": "",
+      "ex": {
+        "t": "Unabhängiger Journalismus kostet Geld, das immer weniger Leser zahlen wollen.",
+        "s": "Independent journalism costs money that fewer and fewer readers are willing to pay."
+      }
+    },
+    {
+      "id": "w11",
+      "t": "die Reichweite",
+      "s": "reach (audience size); range",
+      "emoji": "",
+      "ex": {
+        "t": "Mit emotionalen Beiträgen erzielt man in sozialen Netzwerken die größte Reichweite.",
+        "s": "Emotional posts achieve the greatest reach on social networks."
+      }
+    },
+    {
+      "id": "w12",
+      "t": "die Zensur",
+      "s": "censorship",
+      "emoji": "",
+      "ex": {
+        "t": "In vielen Ländern unterliegen die Medien einer strengen Zensur.",
+        "s": "In many countries the media are subject to strict censorship."
+      }
+    },
+    {
+      "id": "w13",
+      "t": "etw. einordnen",
+      "s": "to put something into context, to classify something",
+      "emoji": "",
+      "ex": {
+        "t": "Guter Journalismus berichtet nicht nur, er ordnet die Ereignisse auch ein.",
+        "s": "Good journalism does not merely report; it also puts events into context."
+      }
+    },
+    {
+      "id": "w14",
+      "t": "die Medienkompetenz",
+      "s": "media literacy",
+      "emoji": "",
+      "ex": {
+        "t": "Medienkompetenz sollte schon in der Grundschule vermittelt werden.",
+        "s": "Media literacy should be taught as early as elementary school."
+      }
+    },
+    {
+      "id": "w15",
+      "t": "reißerisch",
+      "s": "sensationalist, lurid",
+      "emoji": "",
+      "ex": {
+        "t": "Die reißerische Schlagzeile hatte mit dem Inhalt des Artikels wenig zu tun.",
+        "s": "The sensationalist headline had little to do with the content of the article."
+      }
+    },
+    {
+      "id": "w16",
+      "t": "etw. verbreiten",
+      "s": "to spread something, to disseminate something",
+      "emoji": "",
+      "ex": {
+        "t": "Falschmeldungen verbreiten sich schneller als ihre Richtigstellung.",
+        "s": "False reports spread faster than their correction."
+      }
+    }
+  ],
+  "phrases": [
+    {
+      "id": "p01",
+      "t": "Ist diese Quelle seriös?",
+      "s": "Is this source reliable?"
+    },
+    {
+      "id": "p02",
+      "t": "Das ist aus dem Zusammenhang gerissen.",
+      "s": "That has been taken out of context."
+    },
+    {
+      "id": "p03",
+      "t": "Die Quelle halte ich für wenig vertrauenswürdig.",
+      "s": "I consider the source not very trustworthy."
+    },
+    {
+      "id": "p04",
+      "t": "Das wurde inzwischen widerlegt.",
+      "s": "That has since been disproved."
+    },
+    {
+      "id": "p05",
+      "t": "Hier werden Meinung und Bericht vermischt.",
+      "s": "Opinion and reporting are being mixed here."
+    },
+    {
+      "id": "p06",
+      "t": "Man sollte beide Seiten hören.",
+      "s": "One should hear both sides."
+    },
+    {
+      "id": "p07",
+      "t": "Das ging durch alle Medien.",
+      "s": "That was all over the media."
+    },
+    {
+      "id": "p08",
+      "t": "Dafür gibt es keinerlei Belege.",
+      "s": "There is no evidence whatsoever for that."
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "t": "Schneller als die Wahrheit",
+      "s": "Faster than the truth"
+    },
+    "speakers": {
+      "A": {
+        "name": "Miriam",
+        "voice": "f"
+      },
+      "B": {
+        "name": "Jonathan",
+        "voice": "m"
+      }
+    },
+    "lines": [
+      {
+        "sp": "A",
+        "t": "Jonathan, du hast gestern einen Beitrag über das angebliche Bargeldverbot geteilt. Hast du die Quelle geprüft?",
+        "s": "Jonathan, yesterday you shared a post about the alleged ban on cash. Did you check the source?"
+      },
+      {
+        "sp": "B",
+        "t": "Ehrlich gesagt nicht. Laut dem Beitrag soll die Regierung das schon beschlossen haben.",
+        "s": "To be honest, no. According to the post, the government is said to have already decided on it."
+      },
+      {
+        "sp": "A",
+        "t": "Davon stimmt nichts. Dem Finanzministerium zufolge ist lediglich eine Obergrenze für sehr hohe Barzahlungen im Gespräch.",
+        "s": "None of that is true. According to the finance ministry, only an upper limit for very large cash payments is under discussion."
+      },
+      {
+        "sp": "B",
+        "t": "Tatsächlich? Der Beitrag wirkte seriös, mit Logo und allem.",
+        "s": "Really? The post looked reputable, with a logo and everything."
+      },
+      {
+        "sp": "A",
+        "t": "Genau darauf setzen solche Seiten. Hast du gesehen, wie viele Leute sich darunter empört haben?",
+        "s": "That is exactly what such sites count on. Did you see how many people expressed outrage below it?"
+      },
+      {
+        "sp": "B",
+        "t": "Ja, Tausende. Deshalb dachte ich, es müsse etwas dran sein.",
+        "s": "Yes, thousands. That's why I thought there must be something to it."
+      },
+      {
+        "sp": "A",
+        "t": "Reichweite ist kein Beleg für Glaubwürdigkeit. Empörung verbreitet sich einfach schneller als Fakten.",
+        "s": "Reach is no proof of credibility. Outrage simply spreads faster than facts."
+      },
+      {
+        "sp": "B",
+        "t": "Das ist mir jetzt peinlich. Soll ich den Beitrag löschen?",
+        "s": "That's embarrassing for me now. Should I delete the post?"
+      },
+      {
+        "sp": "A",
+        "t": "Besser wäre eine kurze Richtigstellung mit einem Link zur Originalquelle.",
+        "s": "A short correction with a link to the original source would be better."
+      },
+      {
+        "sp": "B",
+        "t": "Du hast recht. Künftig lese ich mehr als die Überschrift, bevor ich etwas teile.",
+        "s": "You're right. In future I'll read more than the headline before I share anything."
+      }
+    ]
+  },
+  "grammar": [
+    {
+      "id": "g01",
+      "title": {
+        "t": "Laut einer Studie, der Polizei zufolge",
+        "s": "Naming the source"
+      },
+      "explain": "News language constantly signals **where a statement comes from**. Besides reported speech with the Konjunktiv, German uses short prepositional phrases.\n**laut** + dative (or genitive in formal style) stands **before** the noun, often without an article: **laut Polizei**, **laut einer Studie**, **laut dem Bericht**.\n**zufolge** + dative stands **after** the noun: **der Polizei zufolge**, **einem Bericht zufolge**.\n**nach** + dative: **nach Angaben** des Ministeriums, **nach Auffassung** der Kritiker, **nach** Ansicht vieler Experten. *nach* can also follow its noun in fixed phrases: **meiner Meinung nach**.\n**gemäß** + dative is used for rules and laws: **gemäß** Paragraf fünf.\n**so** + name is inserted after a quotation: Die Lage sei ernst, **so** der Minister.\nAfter these phrases the verb is usually in the **indicative**, because the source is already named: **Laut** Polizei **wurden** drei Personen verletzt. The adverb **angeblich** marks an unconfirmed claim and signals the speaker's doubt.",
+      "examples": [
+        {
+          "t": "Laut einer aktuellen Umfrage vertraut nur jeder Zweite den Medien.",
+          "s": "According to a recent survey, only one in two people trusts the media."
+        },
+        {
+          "t": "Dem Bericht zufolge wurden Tausende gefälschte Konten gelöscht.",
+          "s": "According to the report, thousands of fake accounts were deleted."
+        },
+        {
+          "t": "Nach Angaben der Redaktion wurde der Fehler sofort korrigiert.",
+          "s": "According to the editorial team, the error was corrected immediately."
+        },
+        {
+          "t": "Die Pressefreiheit sei in Gefahr, so die Organisation.",
+          "s": "Press freedom is in danger, according to the organization."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "choice",
+          "t": "Der Polizei ___ gab es bei der Demonstration keine Verletzten.",
+          "options": [
+            "laut",
+            "zufolge",
+            "nach"
+          ],
+          "answer": 1,
+          "s": "According to the police, there were no injuries at the demonstration.",
+          "why": "The expression follows the noun, so it must be zufolge."
+        },
+        {
+          "type": "choice",
+          "t": "___ einer neuen Studie lesen Jugendliche kaum noch Zeitung.",
+          "options": [
+            "Laut",
+            "Zufolge",
+            "So"
+          ],
+          "answer": 0,
+          "s": "According to a new study, young people hardly read newspapers anymore.",
+          "why": "Before the noun you use laut + dative."
+        },
+        {
+          "type": "choice",
+          "t": "Nach ___ des Senders wurde die Sendung von zwei Millionen Menschen gesehen.",
+          "options": [
+            "Angabe zu",
+            "Angaben",
+            "angeblich"
+          ],
+          "answer": 1,
+          "s": "According to the broadcaster, the program was watched by two million people.",
+          "why": "The fixed phrase is nach Angaben + genitive."
+        },
+        {
+          "type": "type",
+          "t": "Der Beitrag sei frei erfunden, ___ die Sprecherin des Ministeriums.",
+          "answer": [
+            "so"
+          ],
+          "s": "The post was completely made up, according to the ministry's spokeswoman.",
+          "why": "After a quotation the source is added with so + name."
+        },
+        {
+          "type": "type",
+          "t": "Der Mann soll ___ mehrere Zeitungen bestochen haben, Beweise gibt es bisher nicht.",
+          "answer": [
+            "angeblich"
+          ],
+          "s": "The man is alleged to have bribed several newspapers; there is no proof so far.",
+          "why": "An unconfirmed claim is marked with angeblich."
+        },
+        {
+          "type": "order",
+          "t": "Laut Polizei wurde niemand verletzt.",
+          "s": "According to the police, nobody was injured."
+        },
+        {
+          "type": "type",
+          "task": "Name the same source with zufolge.",
+          "cue": "Laut dem Wetterdienst wird es morgen stürmisch.",
+          "t": "Dem Wetterdienst ___ wird es morgen stürmisch.",
+          "answer": [
+            "zufolge"
+          ],
+          "s": "According to the weather service, it will be stormy tomorrow.",
+          "why": "laut stands before the noun, zufolge after it; both take the dative."
+        },
+        {
+          "type": "choice",
+          "task": "Which sentence is correct?",
+          "cue": "Eine Journalistin nennt ihre Quelle.",
+          "t": "___",
+          "options": [
+            "Einem internen Bericht zufolge wusste die Firma von dem Problem.",
+            "Zufolge einem internen Bericht wusste die Firma von dem Problem.",
+            "Einen internen Bericht zufolge wusste die Firma von dem Problem."
+          ],
+          "answer": 0,
+          "s": "According to an internal report, the company knew about the problem.",
+          "why": "zufolge follows its noun and takes the dative: einem Bericht zufolge."
+        }
+      ],
+      "table": [
+        [
+          "expression",
+          "position and case",
+          "example"
+        ],
+        [
+          "laut",
+          "before the noun, dative",
+          "laut einer Umfrage"
+        ],
+        [
+          "zufolge",
+          "after the noun, dative",
+          "einer Umfrage zufolge"
+        ],
+        [
+          "nach Angaben / Ansicht",
+          "before a genitive",
+          "nach Angaben der Polizei"
+        ],
+        [
+          "so",
+          "after a quotation",
+          "…, so die Sprecherin."
+        ]
+      ],
+      "thead": true
+    }
+  ],
+  "reading": {
+    "title": {
+      "t": "Die Ökonomie der Empörung",
+      "s": "The economy of outrage"
+    },
+    "text": [
+      {
+        "t": "Noch nie war es so einfach, sich zu informieren, und noch nie war es so schwer, Wichtiges von Unwichtigem und Wahres von Falschem zu unterscheiden.",
+        "s": "Never has it been so easy to get information, and never has it been so hard to distinguish the important from the unimportant and the true from the false."
+      },
+      {
+        "t": "Früher entschieden Redaktionen, welche Nachrichten die Öffentlichkeit erreichten.",
+        "s": "In the past, editorial teams decided which news reached the public."
+      },
+      {
+        "t": "Heute übernehmen diese Auswahl zunehmend Algorithmen, deren einziges Kriterium die Aufmerksamkeit ist.",
+        "s": "Today this selection is increasingly made by algorithms whose sole criterion is attention."
+      },
+      {
+        "t": "Was häufig angeklickt, kommentiert und geteilt wird, bekommen noch mehr Menschen zu sehen.",
+        "s": "Whatever is frequently clicked on, commented on and shared is shown to even more people."
+      },
+      {
+        "t": "Einer Untersuchung einer amerikanischen Universität zufolge verbreiten sich falsche Meldungen in sozialen Netzwerken sechsmal so schnell wie zutreffende.",
+        "s": "According to a study by an American university, false reports spread six times as fast on social networks as accurate ones."
+      },
+      {
+        "t": "Der Grund liegt weniger in böser Absicht als in der menschlichen Natur.",
+        "s": "The reason lies less in malicious intent than in human nature."
+      },
+      {
+        "t": "Überraschende und empörende Inhalte lösen stärkere Gefühle aus, und was uns aufregt, teilen wir bereitwilliger.",
+        "s": "Surprising and outrageous content triggers stronger feelings, and we share more readily what upsets us."
+      },
+      {
+        "t": "Für seriöse Medien entsteht daraus ein Dilemma.",
+        "s": "This creates a dilemma for reputable media."
+      },
+      {
+        "t": "Sorgfältige Recherche kostet Zeit und Geld, während eine reißerische Überschrift in Sekunden geschrieben ist.",
+        "s": "Careful research costs time and money, whereas a sensationalist headline is written in seconds."
+      },
+      {
+        "t": "Wer um Klicks konkurriert, gerät in Versuchung, selbst zuzuspitzen und zu vereinfachen.",
+        "s": "Those who compete for clicks are tempted to exaggerate and simplify themselves."
+      },
+      {
+        "t": "Der öffentlich-rechtliche Rundfunk ist von diesem Druck zwar weniger abhängig, muss sich aber den Vorwurf gefallen lassen, zu einseitig zu berichten.",
+        "s": "Public service broadcasting is admittedly less dependent on this pressure but has to put up with the accusation of reporting too one-sidedly."
+      },
+      {
+        "t": "Hinzu kommt, dass viele Menschen Nachrichten nur noch in ihrer Filterblase wahrnehmen.",
+        "s": "In addition, many people now take in news only within their filter bubble."
+      },
+      {
+        "t": "Wer überwiegend Beiträge sieht, die die eigene Meinung bestätigen, hält Andersdenkende leicht für uninformiert oder böswillig.",
+        "s": "People who mostly see posts that confirm their own opinion easily regard those who think differently as uninformed or malicious."
+      },
+      {
+        "t": "Gegen diese Entwicklung gibt es kein einfaches Mittel.",
+        "s": "There is no simple remedy against this development."
+      },
+      {
+        "t": "Technische Lösungen wie automatische Filter erkennen Ironie und Zitate bislang nur unzuverlässig.",
+        "s": "Technical solutions such as automatic filters have so far recognized irony and quotations only unreliably."
+      },
+      {
+        "t": "Gesetze, die Plattformen zum Löschen verpflichten, geraten schnell in Konflikt mit der Meinungsfreiheit.",
+        "s": "Laws that oblige platforms to delete content quickly come into conflict with freedom of expression."
+      },
+      {
+        "t": "Viele Fachleute setzen deshalb auf Medienkompetenz.",
+        "s": "Many experts therefore rely on media literacy."
+      },
+      {
+        "t": "In Finnland lernen bereits Grundschüler, Quellen zu prüfen und Werbung von Berichten zu unterscheiden.",
+        "s": "In Finland, even elementary school pupils learn to check sources and to distinguish advertising from reporting."
+      },
+      {
+        "t": "Das Land gilt in Vergleichsstudien seit Jahren als besonders widerstandsfähig gegen Desinformation.",
+        "s": "In comparative studies the country has for years been considered particularly resistant to disinformation."
+      },
+      {
+        "t": "Am Ende, so der Medienforscher Klaus Reinhardt, sei jeder Einzelne gefragt, vor dem Teilen einen Moment innezuhalten.",
+        "s": "In the end, according to the media researcher Klaus Reinhardt, it is up to each individual to pause for a moment before sharing."
+      }
+    ],
+    "questions": [
+      {
+        "q": {
+          "t": "Wer wählt heute zunehmend aus, welche Nachrichten wir sehen?",
+          "s": "Who increasingly selects which news we see today?"
+        },
+        "options": [
+          "Redaktionen",
+          "Algorithmen",
+          "staatliche Behörden"
+        ],
+        "answer": 1
+      },
+      {
+        "q": {
+          "t": "Warum verbreiten sich falsche Meldungen schneller?",
+          "s": "Why do false reports spread faster?"
+        },
+        "options": [
+          "Weil sie stärkere Gefühle auslösen.",
+          "Weil sie von Redaktionen bevorzugt werden.",
+          "Weil sie kürzer sind."
+        ],
+        "answer": 0
+      },
+      {
+        "q": {
+          "t": "Worin besteht das Dilemma seriöser Medien?",
+          "s": "What is the dilemma of reputable media?"
+        },
+        "options": [
+          "Sie dürfen keine Meinungen veröffentlichen.",
+          "Sie haben keinen Zugang zu sozialen Netzwerken.",
+          "Gründliche Arbeit ist teuer, während Zuspitzung Klicks bringt."
+        ],
+        "answer": 2
+      },
+      {
+        "q": {
+          "t": "Warum sind Löschgesetze umstritten?",
+          "s": "Why are deletion laws controversial?"
+        },
+        "options": [
+          "Weil sie zu teuer sind.",
+          "Weil sie die Meinungsfreiheit berühren.",
+          "Weil Plattformen sie ignorieren."
+        ],
+        "answer": 1
+      },
+      {
+        "q": {
+          "t": "Was lässt sich aus dem finnischen Beispiel schließen?",
+          "s": "What can be concluded from the Finnish example?"
+        },
+        "options": [
+          "Frühe Medienbildung macht eine Gesellschaft widerstandsfähiger.",
+          "Soziale Netzwerke sollten verboten werden.",
+          "Grundschüler sollten keine Nachrichten lesen."
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  "sentences": [
+    {
+      "t": "Die Quelle ist nicht vertrauenswürdig.",
+      "s": "The source is not trustworthy."
+    },
+    {
+      "t": "Laut Polizei gab es keine Verletzten.",
+      "s": "According to the police, there were no injuries."
+    },
+    {
+      "t": "Empörung verbreitet sich schnell.",
+      "s": "Outrage spreads quickly."
+    },
+    {
+      "t": "Die Pressefreiheit ist ein Grundrecht.",
+      "s": "Freedom of the press is a fundamental right."
+    },
+    {
+      "t": "Das wurde längst widerlegt.",
+      "s": "That was disproved long ago."
+    },
+    {
+      "t": "Guter Journalismus ordnet ein.",
+      "s": "Good journalism puts things into context."
+    },
+    {
+      "t": "Die Schlagzeile ist reißerisch.",
+      "s": "The headline is sensationalist."
+    },
+    {
+      "t": "Wir brauchen unabhängige Medien.",
+      "s": "We need independent media."
+    }
+  ],
+  "speaking": {
+    "title": {
+      "t": "Wie ich mich informiere",
+      "s": "How I keep myself informed"
+    },
+    "lines": [
+      {
+        "t": "Ich möchte kurz schildern, wie ich mich über das Tagesgeschehen informiere.",
+        "s": "I'd like to describe briefly how I keep up with current events."
+      },
+      {
+        "t": "Morgens höre ich die Nachrichten im öffentlich-rechtlichen Rundfunk, weil ich sie für zuverlässig halte.",
+        "s": "In the morning I listen to the news on public radio because I consider it reliable."
+      },
+      {
+        "t": "Bei wichtigen Themen lese ich zusätzlich zwei Zeitungen mit unterschiedlicher politischer Ausrichtung.",
+        "s": "On important topics I additionally read two newspapers with different political leanings."
+      },
+      {
+        "t": "So merke ich schnell, wo berichtet und wo bereits bewertet wird.",
+        "s": "That way I quickly notice where there is reporting and where there is already evaluation."
+      },
+      {
+        "t": "Sozialen Netzwerken begegne ich mit Vorsicht, denn dort verbreitet sich Empörung schneller als Fakten.",
+        "s": "I approach social networks with caution because outrage spreads faster than facts there."
+      },
+      {
+        "t": "Bevor ich etwas teile, prüfe ich grundsätzlich die ursprüngliche Quelle.",
+        "s": "Before I share anything, I check the original source as a matter of principle."
+      },
+      {
+        "t": "Das kostet Zeit, schützt mich aber davor, selbst Falschmeldungen zu verbreiten.",
+        "s": "That takes time, but it protects me from spreading false reports myself."
+      }
+    ],
+    "prompts": [
+      {
+        "q": {
+          "t": "Welchen Medien vertrauen Sie und warum?",
+          "s": "Which media do you trust, and why?"
+        },
+        "a": {
+          "t": "Am meisten vertraue ich Medien, die ihre Quellen offenlegen und Fehler öffentlich korrigieren. Reißerische Schlagzeilen machen mich dagegen misstrauisch.",
+          "s": "I trust most those media that disclose their sources and correct errors publicly. Sensationalist headlines, by contrast, make me suspicious."
+        },
+        "h": "die Quelle · die Glaubwürdigkeit"
+      },
+      {
+        "q": {
+          "t": "Wie erkennt man eine Falschmeldung?",
+          "s": "How can you recognize a false report?"
+        },
+        "a": {
+          "t": "Verdächtig ist eine Meldung, wenn keine Quelle genannt wird und sie starke Empörung auslösen soll. Dann prüfe ich, ob seriöse Redaktionen ebenfalls darüber berichten.",
+          "s": "A report is suspicious if no source is named and it is meant to trigger strong outrage. Then I check whether reputable editorial teams are reporting on it too."
+        },
+        "h": "die Empörung · etw. prüfen"
+      },
+      {
+        "q": {
+          "t": "Sollten soziale Netzwerke stärker kontrolliert werden?",
+          "s": "Should social networks be controlled more strictly?"
+        },
+        "a": {
+          "t": "Einerseits halte ich Regeln gegen gezielte Desinformation für notwendig. Andererseits darf daraus keine Zensur werden, die die Meinungsfreiheit einschränkt.",
+          "s": "On the one hand, I consider rules against targeted disinformation necessary. On the other hand, this must not turn into censorship that restricts freedom of expression."
+        },
+        "h": "die Desinformation · die Zensur"
+      }
+    ]
+  }
+}

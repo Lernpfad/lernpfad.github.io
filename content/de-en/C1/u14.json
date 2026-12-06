@@ -1,0 +1,672 @@
+{
+  "id": "u14",
+  "level": "C1",
+  "emoji": "📜",
+  "title": {
+    "t": "Recht und Gerechtigkeit",
+    "s": "Law and justice"
+  },
+  "goals": [
+    "Understand how courts and trials work in Germany",
+    "Discuss whether a ruling is just",
+    "Use zu + present participle and sein + zu + infinitive in formal language"
+  ],
+  "words": [
+    {
+      "id": "w01",
+      "t": "die Rechtsprechung",
+      "s": "case law, jurisdiction, administration of justice",
+      "emoji": "",
+      "ex": {
+        "t": "Die Rechtsprechung zu diesem Thema hat sich in den letzten Jahren gewandelt.",
+        "s": "Case law on this subject has changed in recent years."
+      }
+    },
+    {
+      "id": "w02",
+      "t": "das Urteil",
+      "s": "judgment, verdict, ruling",
+      "emoji": "",
+      "ex": {
+        "t": "Das Urteil wird am kommenden Dienstag verkündet.",
+        "s": "The verdict will be announced next Tuesday."
+      }
+    },
+    {
+      "id": "w03",
+      "t": "das Grundgesetz",
+      "s": "the Basic Law (German constitution)",
+      "emoji": "📜",
+      "ex": {
+        "t": "Das Grundgesetz trat im Mai 1949 in Kraft.",
+        "s": "The Basic Law came into force in May 1949."
+      },
+      "sym": true
+    },
+    {
+      "id": "w04",
+      "t": "das Grundrecht",
+      "s": "fundamental right, basic right (plural: die Grundrechte)",
+      "emoji": "",
+      "ex": {
+        "t": "Die Meinungsfreiheit gehört zu den wichtigsten Grundrechten.",
+        "s": "Freedom of expression is one of the most important fundamental rights."
+      }
+    },
+    {
+      "id": "w05",
+      "t": "die Klage",
+      "s": "lawsuit, legal action",
+      "emoji": "",
+      "ex": {
+        "t": "Die Klage der Anwohner wurde vom Gericht abgewiesen.",
+        "s": "The residents' lawsuit was dismissed by the court."
+      }
+    },
+    {
+      "id": "w06",
+      "t": "jdn. verklagen",
+      "s": "to sue someone",
+      "emoji": "",
+      "ex": {
+        "t": "Der Kunde verklagte den Hersteller auf Schadenersatz.",
+        "s": "The customer sued the manufacturer for damages."
+      }
+    },
+    {
+      "id": "w07",
+      "t": "der Angeklagte",
+      "s": "defendant, the accused (ein Angeklagter / eine Angeklagte)",
+      "emoji": "",
+      "ex": {
+        "t": "Der Angeklagte bestritt die Tat bis zuletzt.",
+        "s": "The defendant denied the offense to the very end."
+      }
+    },
+    {
+      "id": "w08",
+      "t": "die Verteidigung",
+      "s": "defense",
+      "emoji": "",
+      "ex": {
+        "t": "Die Verteidigung forderte einen Freispruch aus Mangel an Beweisen.",
+        "s": "The defense demanded an acquittal for lack of evidence."
+      }
+    },
+    {
+      "id": "w09",
+      "t": "die Staatsanwaltschaft",
+      "s": "public prosecutor's office",
+      "emoji": "",
+      "ex": {
+        "t": "Die Staatsanwaltschaft ermittelt wegen des Verdachts auf Betrug.",
+        "s": "The public prosecutor's office is investigating on suspicion of fraud."
+      }
+    },
+    {
+      "id": "w10",
+      "t": "der Freispruch",
+      "s": "acquittal",
+      "emoji": "",
+      "ex": {
+        "t": "Das Verfahren endete überraschend mit einem Freispruch.",
+        "s": "The proceedings surprisingly ended in an acquittal."
+      }
+    },
+    {
+      "id": "w11",
+      "t": "die Berufung",
+      "s": "appeal; Berufung einlegen = to lodge an appeal",
+      "emoji": "",
+      "ex": {
+        "t": "Gegen das Urteil kann innerhalb einer Woche Berufung eingelegt werden.",
+        "s": "An appeal against the judgment can be lodged within one week."
+      }
+    },
+    {
+      "id": "w12",
+      "t": "die Unschuldsvermutung",
+      "s": "presumption of innocence",
+      "emoji": "",
+      "ex": {
+        "t": "Bis zu einem rechtskräftigen Urteil gilt die Unschuldsvermutung.",
+        "s": "The presumption of innocence applies until a final judgment."
+      }
+    },
+    {
+      "id": "w13",
+      "t": "verhältnismäßig",
+      "s": "proportionate; relatively",
+      "emoji": "",
+      "ex": {
+        "t": "Eine Strafe muss in jedem Fall verhältnismäßig sein.",
+        "s": "A punishment must be proportionate in every case."
+      }
+    },
+    {
+      "id": "w14",
+      "t": "rechtskräftig",
+      "s": "final, legally binding",
+      "emoji": "",
+      "ex": {
+        "t": "Das Urteil ist noch nicht rechtskräftig.",
+        "s": "The judgment is not yet final."
+      }
+    },
+    {
+      "id": "w15",
+      "t": "gegen etw. verstoßen",
+      "s": "to violate something, to breach something",
+      "emoji": "",
+      "ex": {
+        "t": "Die Regelung verstößt nach Ansicht des Gerichts gegen das Grundgesetz.",
+        "s": "In the court's view, the regulation violates the Basic Law."
+      }
+    },
+    {
+      "id": "w16",
+      "t": "die Rechtssicherheit",
+      "s": "legal certainty",
+      "emoji": "",
+      "ex": {
+        "t": "Unternehmen brauchen Rechtssicherheit, um langfristig planen zu können.",
+        "s": "Companies need legal certainty in order to be able to plan for the long term."
+      }
+    }
+  ],
+  "phrases": [
+    {
+      "id": "p01",
+      "t": "Im Zweifel für den Angeklagten.",
+      "s": "When in doubt, for the accused."
+    },
+    {
+      "id": "p02",
+      "t": "Recht haben und Recht bekommen sind zweierlei.",
+      "s": "Being in the right and being proved right in court are two different things."
+    },
+    {
+      "id": "p03",
+      "t": "Das ist rechtlich nicht haltbar.",
+      "s": "That is not legally tenable."
+    },
+    {
+      "id": "p04",
+      "t": "Dagegen werde ich Einspruch einlegen.",
+      "s": "I will lodge an objection against that."
+    },
+    {
+      "id": "p05",
+      "t": "Unwissenheit schützt vor Strafe nicht.",
+      "s": "Ignorance of the law is no excuse."
+    },
+    {
+      "id": "p06",
+      "t": "Das Urteil hat mich fassungslos gemacht.",
+      "s": "The verdict left me stunned."
+    },
+    {
+      "id": "p07",
+      "t": "Hier steht Aussage gegen Aussage.",
+      "s": "It is one person's word against another's here."
+    },
+    {
+      "id": "p08",
+      "t": "Das muss ein Gericht klären.",
+      "s": "A court has to settle that."
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "t": "Ein mildes Urteil?",
+      "s": "A lenient verdict?"
+    },
+    "speakers": {
+      "A": {
+        "name": "Paulina",
+        "voice": "f"
+      },
+      "B": {
+        "name": "Richard",
+        "voice": "m"
+      }
+    },
+    "lines": [
+      {
+        "sp": "A",
+        "t": "Hast du von dem Urteil gegen den Raser gelesen? Zwei Jahre auf Bewährung, obwohl ein Mensch schwer verletzt wurde!",
+        "s": "Have you read about the verdict against the speeding driver? A two-year suspended sentence, although a person was seriously injured!"
+      },
+      {
+        "sp": "B",
+        "t": "Ich habe den Fall verfolgt. Empörend klingt es, aber juristisch ist das Urteil nachvollziehbar.",
+        "s": "I followed the case. It sounds outrageous, but legally the verdict is understandable."
+      },
+      {
+        "sp": "A",
+        "t": "Nachvollziehbar? Der Mann ist mit hundert durch die Innenstadt gefahren!",
+        "s": "Understandable? The man drove through the city center at a hundred!"
+      },
+      {
+        "sp": "B",
+        "t": "Gewiss. Aber das Gericht hatte zu prüfen, ob er die Folgen bewusst in Kauf genommen hat, und das ließ sich nicht beweisen.",
+        "s": "Certainly. But the court had to examine whether he knowingly accepted the consequences, and that could not be proved."
+      },
+      {
+        "sp": "A",
+        "t": "Für das Opfer muss das wie Hohn klingen.",
+        "s": "To the victim that must sound like mockery."
+      },
+      {
+        "sp": "B",
+        "t": "Das verstehe ich. Doch ein Urteil soll kein Bedürfnis nach Rache befriedigen, es muss verhältnismäßig sein.",
+        "s": "I understand that. Yet a verdict is not meant to satisfy a desire for revenge; it has to be proportionate."
+      },
+      {
+        "sp": "A",
+        "t": "Und wenn er es wieder tut?",
+        "s": "And what if he does it again?"
+      },
+      {
+        "sp": "B",
+        "t": "Dann muss er die Strafe absitzen. Außerdem ist der Führerschein für fünf Jahre entzogen.",
+        "s": "Then he has to serve the sentence. Besides, his driver's license has been revoked for five years."
+      },
+      {
+        "sp": "A",
+        "t": "Trotzdem bleibt bei mir das Gefühl, dass Recht und Gerechtigkeit hier auseinanderfallen.",
+        "s": "Still, I'm left with the feeling that law and justice diverge here."
+      },
+      {
+        "sp": "B",
+        "t": "Das Gefühl kenne ich. Übrigens hat die Staatsanwaltschaft Berufung eingelegt, rechtskräftig ist also noch nichts.",
+        "s": "I know that feeling. Incidentally, the public prosecutor's office has lodged an appeal, so nothing is final yet."
+      }
+    ]
+  },
+  "grammar": [
+    {
+      "id": "g01",
+      "title": {
+        "t": "Die zu prüfenden Unterlagen",
+        "s": "zu + present participle and sein / haben + zu"
+      },
+      "explain": "Legal and official German uses three compact ways to express **must, can or should** without a modal verb.\n**sein + zu + infinitive** has a **passive** meaning: Der Antrag **ist** bis Freitag **einzureichen**. (= muss eingereicht werden) · Das Urteil **ist** nicht mehr **anzufechten**. (= kann nicht angefochten werden). Whether it means *must* or *can* follows from the context.\n**haben + zu + infinitive** has an **active** meaning (*must*): Das Gericht **hat** die Beweise **zu prüfen**. (= muss prüfen)\n**zu + present participle** (the Gerundivum) puts the same idea **before a noun** as an adjective with endings: die **zu prüfenden** Unterlagen (= die Unterlagen, die geprüft werden müssen) · eine nicht **zu unterschätzende** Gefahr (= die nicht unterschätzt werden darf). With separable verbs, *zu* stands in the middle: die **einzureichenden** Dokumente.\nThese forms are typical of laws, contracts and administrative letters; in conversation, use *müssen* or *können* with the passive.",
+      "examples": [
+        {
+          "t": "Die Gebühr ist innerhalb von vierzehn Tagen zu zahlen.",
+          "s": "The fee is to be paid within fourteen days."
+        },
+        {
+          "t": "Der Angeklagte hat vor Gericht zu erscheinen.",
+          "s": "The defendant has to appear in court."
+        },
+        {
+          "t": "Die noch zu klärenden Fragen werden morgen besprochen.",
+          "s": "The questions still to be clarified will be discussed tomorrow."
+        },
+        {
+          "t": "Dieses Risiko ist nicht zu unterschätzen.",
+          "s": "This risk is not to be underestimated."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "choice",
+          "t": "Alle Unterlagen ___ bis zum fünfzehnten Mai einzureichen.",
+          "options": [
+            "haben",
+            "sind",
+            "werden"
+          ],
+          "answer": 1,
+          "s": "All documents are to be submitted by May fifteenth.",
+          "why": "Passive meaning (must be submitted) → sein + zu + infinitive."
+        },
+        {
+          "type": "choice",
+          "t": "Der Zeuge ___ die Wahrheit zu sagen.",
+          "options": [
+            "hat",
+            "ist",
+            "wird"
+          ],
+          "answer": 0,
+          "s": "The witness has to tell the truth.",
+          "why": "Active meaning (he must tell) → haben + zu + infinitive."
+        },
+        {
+          "type": "choice",
+          "t": "Die ___ Strafe beträgt fünfhundert Euro.",
+          "options": [
+            "zu zahlende",
+            "zahlende",
+            "zu gezahlte"
+          ],
+          "answer": 0,
+          "s": "The fine to be paid amounts to five hundred euros.",
+          "why": "That must be paid = zu + present participle + ending → die zu zahlende Strafe."
+        },
+        {
+          "type": "type",
+          "t": "Das Urteil ist nicht mehr ___ ändern.",
+          "answer": [
+            "zu"
+          ],
+          "s": "The judgment can no longer be changed.",
+          "why": "sein + zu + infinitive: ist nicht mehr zu ändern = can no longer be changed."
+        },
+        {
+          "type": "type",
+          "t": "Die ___ Dokumente finden Sie in der Anlage.",
+          "answer": [
+            "auszufüllenden"
+          ],
+          "s": "You will find the documents to be filled in in the attachment.",
+          "why": "Separable verb: zu stands in the middle, plus participle and plural ending → die auszufüllenden Dokumente.",
+          "hint": "ausfüllen"
+        },
+        {
+          "type": "order",
+          "t": "Die Frist ist unbedingt einzuhalten.",
+          "s": "The deadline must be met without fail."
+        },
+        {
+          "type": "type",
+          "task": "Say it with sein + zu + infinitive.",
+          "cue": "Der Vertrag muss bis Montag unterschrieben werden.",
+          "t": "Der Vertrag ist bis Montag ___.",
+          "answer": [
+            "zu unterschreiben"
+          ],
+          "s": "The contract is to be signed by Monday.",
+          "why": "muss … werden (passive) = ist … zu + infinitive."
+        },
+        {
+          "type": "choice",
+          "task": "Which sentence means the same?",
+          "cue": "Das sind die Fragen, die noch geklärt werden müssen.",
+          "t": "___",
+          "options": [
+            "Das sind die noch zu klärenden Fragen.",
+            "Das sind die noch klärenden Fragen.",
+            "Das sind die noch geklärten Fragen."
+          ],
+          "answer": 0,
+          "s": "Those are the questions still to be clarified.",
+          "why": "Must be clarified = zu + present participle: die zu klärenden Fragen."
+        }
+      ],
+      "table": [
+        [
+          "form",
+          "meaning",
+          "example"
+        ],
+        [
+          "sein + zu + infinitive",
+          "must / can be done",
+          "Die Frist ist einzuhalten."
+        ],
+        [
+          "haben + zu + infinitive",
+          "must do",
+          "Der Zeuge hat zu erscheinen."
+        ],
+        [
+          "zu + participle I + ending",
+          "that must / can be done",
+          "die zu zahlende Strafe"
+        ]
+      ],
+      "thead": true
+    }
+  ],
+  "reading": {
+    "title": {
+      "t": "Wenn das Urteil nicht gefällt",
+      "s": "When the verdict does not please"
+    },
+    "text": [
+      {
+        "t": "Kaum eine Woche vergeht, in der nicht ein Gerichtsurteil öffentliche Empörung auslöst.",
+        "s": "Hardly a week goes by without a court ruling triggering public outrage."
+      },
+      {
+        "t": "Mal erscheint eine Strafe zu milde, mal wird ein Angeklagter freigesprochen, den viele längst für schuldig halten.",
+        "s": "Sometimes a sentence seems too lenient; sometimes a defendant whom many have long considered guilty is acquitted."
+      },
+      {
+        "t": "In den sozialen Medien ist dann schnell von einer Justiz die Rede, die das Gerechtigkeitsempfinden der Bürger missachte.",
+        "s": "On social media there is then quickly talk of a justice system that disregards citizens' sense of justice."
+      },
+      {
+        "t": "Juristen halten dem entgegen, dass ein Gericht nicht die Aufgabe hat, Stimmungen zu folgen.",
+        "s": "Lawyers counter that it is not a court's task to follow moods."
+      },
+      {
+        "t": "In einem Rechtsstaat darf nur verurteilt werden, wem die Tat zweifelsfrei nachgewiesen wurde.",
+        "s": "Under the rule of law, only those whose offense has been proved beyond doubt may be convicted."
+      },
+      {
+        "t": "Bleiben Zweifel, so ist der Angeklagte freizusprechen, selbst wenn vieles gegen ihn spricht.",
+        "s": "If doubts remain, the defendant is to be acquitted, even if much speaks against him."
+      },
+      {
+        "t": "Dieser Grundsatz mag im Einzelfall schwer zu ertragen sein, schützt aber jeden Bürger davor, unschuldig verurteilt zu werden.",
+        "s": "This principle may be hard to bear in an individual case, but it protects every citizen from being convicted when innocent."
+      },
+      {
+        "t": "Auch bei der Höhe der Strafe sind den Richtern Grenzen gesetzt.",
+        "s": "The judges are also subject to limits with regard to the severity of the sentence."
+      },
+      {
+        "t": "Sie haben nicht nur die Tat zu berücksichtigen, sondern ebenso das Vorleben des Täters, sein Geständnis und die Aussicht, dass er sich künftig an die Gesetze hält.",
+        "s": "They have to take into account not only the offense but also the offender's past life, his confession and the prospect that he will abide by the law in future."
+      },
+      {
+        "t": "Das deutsche Strafrecht zielt nämlich weniger auf Vergeltung als darauf, weitere Taten zu verhindern.",
+        "s": "German criminal law aims less at retribution than at preventing further offenses."
+      },
+      {
+        "t": "Dass diese Logik Opfern und Angehörigen oft kalt erscheint, bestreiten auch Richter nicht.",
+        "s": "Even judges do not deny that this logic often seems cold to victims and their families."
+      },
+      {
+        "t": "Die Hamburger Richterin Annette Vogel plädiert deshalb dafür, Urteile verständlicher zu begründen.",
+        "s": "The Hamburg judge Annette Vogel therefore argues for explaining verdicts more comprehensibly."
+      },
+      {
+        "t": "Viele Entscheidungen würden abgelehnt, weil niemand die Gründe kenne, nicht weil sie falsch seien.",
+        "s": "Many decisions are rejected, she says, because nobody knows the reasons, not because they are wrong."
+      },
+      {
+        "t": "In einigen Bundesländern erläutern Gerichte ihre Urteile inzwischen in kurzen, allgemein verständlichen Mitteilungen.",
+        "s": "In some federal states, courts now explain their rulings in short, generally comprehensible statements."
+      },
+      {
+        "t": "Erste Untersuchungen deuten darauf hin, dass dies das Vertrauen in die Justiz stärkt.",
+        "s": "Initial studies indicate that this strengthens trust in the justice system."
+      },
+      {
+        "t": "Kritik an Urteilen bleibt gleichwohl legitim und sogar notwendig.",
+        "s": "Criticism of rulings nevertheless remains legitimate and even necessary."
+      },
+      {
+        "t": "Problematisch wird sie erst dort, wo Richter persönlich bedroht werden oder Politiker die Unabhängigkeit der Gerichte in Frage stellen.",
+        "s": "It only becomes problematic where judges are personally threatened or politicians call the independence of the courts into question."
+      },
+      {
+        "t": "Denn ein Gericht, das nach Beifall urteilt, wäre keines mehr.",
+        "s": "For a court that rules according to applause would no longer be a court."
+      }
+    ],
+    "questions": [
+      {
+        "q": {
+          "t": "Was löst laut Text häufig Empörung aus?",
+          "s": "According to the text, what frequently triggers outrage?"
+        },
+        "options": [
+          "zu lange Gerichtsverfahren",
+          "Urteile, die als zu milde empfunden werden",
+          "zu hohe Kosten für Anwälte"
+        ],
+        "answer": 1
+      },
+      {
+        "q": {
+          "t": "Was gilt, wenn Zweifel an der Schuld bleiben?",
+          "s": "What applies if doubts about guilt remain?"
+        },
+        "options": [
+          "Der Angeklagte muss freigesprochen werden.",
+          "Das Verfahren wird wiederholt.",
+          "Die Strafe wird halbiert."
+        ],
+        "answer": 0
+      },
+      {
+        "q": {
+          "t": "Worauf zielt das deutsche Strafrecht vor allem?",
+          "s": "What does German criminal law mainly aim at?"
+        },
+        "options": [
+          "auf möglichst harte Strafen",
+          "auf Vergeltung für die Opfer",
+          "auf die Verhinderung weiterer Taten"
+        ],
+        "answer": 2
+      },
+      {
+        "q": {
+          "t": "Was schlägt die Richterin Annette Vogel vor?",
+          "s": "What does the judge Annette Vogel propose?"
+        },
+        "options": [
+          "Urteile strenger zu fassen",
+          "Urteile verständlicher zu erklären",
+          "Urteile nicht mehr zu veröffentlichen"
+        ],
+        "answer": 1
+      },
+      {
+        "q": {
+          "t": "Wann wird Kritik an Gerichten laut Text problematisch?",
+          "s": "According to the text, when does criticism of courts become problematic?"
+        },
+        "options": [
+          "wenn Richter bedroht werden oder ihre Unabhängigkeit angegriffen wird",
+          "wenn Zeitungen über Urteile berichten",
+          "wenn Bürger ein Urteil nicht verstehen"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  "sentences": [
+    {
+      "t": "Ist das Urteil schon rechtskräftig?",
+      "s": "Is the verdict final yet?"
+    },
+    {
+      "t": "Der Angeklagte bestreitet alles.",
+      "s": "The defendant denies everything."
+    },
+    {
+      "t": "Die Frist ist einzuhalten.",
+      "s": "The deadline must be met."
+    },
+    {
+      "t": "Er hat Berufung eingelegt.",
+      "s": "He has lodged an appeal."
+    },
+    {
+      "t": "Das verstößt gegen das Grundgesetz.",
+      "s": "That violates the Basic Law."
+    },
+    {
+      "t": "Die Strafe muss verhältnismäßig sein.",
+      "s": "The punishment must be proportionate."
+    },
+    {
+      "t": "Der Prozess endete mit einem Freispruch.",
+      "s": "The trial ended in an acquittal."
+    },
+    {
+      "t": "Sie will die Firma verklagen.",
+      "s": "She wants to sue the company."
+    }
+  ],
+  "speaking": {
+    "title": {
+      "t": "Recht ist nicht gleich Gerechtigkeit",
+      "s": "Law is not the same as justice"
+    },
+    "lines": [
+      {
+        "t": "Die Begriffe Recht und Gerechtigkeit werden oft gleichgesetzt, bedeuten aber nicht dasselbe.",
+        "s": "The terms law and justice are often equated, but they do not mean the same thing."
+      },
+      {
+        "t": "Recht ist das, was in den Gesetzen steht und von den Gerichten angewendet wird.",
+        "s": "Law is what is written in the statutes and applied by the courts."
+      },
+      {
+        "t": "Gerechtigkeit dagegen ist ein Ideal, über das Menschen unterschiedlich denken.",
+        "s": "Justice, by contrast, is an ideal about which people think differently."
+      },
+      {
+        "t": "Deshalb kann ein Urteil juristisch einwandfrei sein und dennoch als ungerecht empfunden werden.",
+        "s": "That is why a verdict can be legally flawless and still be perceived as unjust."
+      },
+      {
+        "t": "Ich halte es trotzdem für richtig, dass Gerichte nicht nach der öffentlichen Stimmung entscheiden.",
+        "s": "I nevertheless think it is right that courts do not decide according to the public mood."
+      },
+      {
+        "t": "Die Unschuldsvermutung schützt schließlich jeden von uns vor einer falschen Verurteilung.",
+        "s": "After all, the presumption of innocence protects each of us from a wrongful conviction."
+      },
+      {
+        "t": "Wünschenswert wäre allerdings, dass Urteile verständlicher erklärt werden.",
+        "s": "It would be desirable, however, for verdicts to be explained more comprehensibly."
+      }
+    ],
+    "prompts": [
+      {
+        "q": {
+          "t": "Haben Sie schon einmal ein Urteil als ungerecht empfunden?",
+          "s": "Have you ever felt that a verdict was unjust?"
+        },
+        "a": {
+          "t": "Ja, bei einem Fall von Steuerbetrug erschien mir die Strafe viel zu milde. Als ich die Begründung las, konnte ich die Entscheidung allerdings besser nachvollziehen.",
+          "s": "Yes, in a case of tax fraud the sentence seemed far too lenient to me. When I read the reasoning, however, I was better able to understand the decision."
+        },
+        "h": "das Urteil · nachvollziehen"
+      },
+      {
+        "q": {
+          "t": "Sollten Strafen Ihrer Meinung nach härter sein?",
+          "s": "In your opinion, should punishments be harsher?"
+        },
+        "a": {
+          "t": "Härtere Strafen schrecken nach meiner Überzeugung kaum ab. Wichtiger ist, dass Taten schnell aufgeklärt werden und die Strafe verhältnismäßig bleibt.",
+          "s": "In my conviction, harsher punishments are hardly a deterrent. It is more important that offenses are solved quickly and that the punishment remains proportionate."
+        },
+        "h": "verhältnismäßig · abschrecken"
+      },
+      {
+        "q": {
+          "t": "Warum ist die Unabhängigkeit der Gerichte wichtig?",
+          "s": "Why is the independence of the courts important?"
+        },
+        "a": {
+          "t": "Nur unabhängige Gerichte können auch gegen den Staat oder gegen Mächtige entscheiden. Ohne sie gäbe es keine Rechtssicherheit für die Bürger.",
+          "s": "Only independent courts can also rule against the state or against the powerful. Without them there would be no legal certainty for citizens."
+        },
+        "h": "die Unabhängigkeit · die Rechtssicherheit"
+      }
+    ]
+  }
+}
