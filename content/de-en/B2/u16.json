@@ -1,0 +1,697 @@
+{
+  "id": "u16",
+  "level": "B2",
+  "emoji": "✈",
+  "title": {
+    "t": "Unterwegs in der Welt",
+    "s": "Out in the world"
+  },
+  "goals": [
+    "Talk about travel abroad, customs and culture shock",
+    "Tell a travel story in the simple past",
+    "Use the simple past of irregular verbs"
+  ],
+  "words": [
+    {
+      "id": "w01",
+      "t": "das Fernweh",
+      "s": "wanderlust, longing to travel far away",
+      "emoji": "",
+      "ex": {
+        "t": "Wenn ich Flugzeuge am Himmel sehe, bekomme ich Fernweh.",
+        "s": "When I see airplanes in the sky, I get wanderlust."
+      }
+    },
+    {
+      "id": "w02",
+      "t": "das Heimweh",
+      "s": "homesickness",
+      "emoji": "",
+      "ex": {
+        "t": "In den ersten Wochen im Ausland hatte sie starkes Heimweh.",
+        "s": "In her first weeks abroad she was very homesick."
+      }
+    },
+    {
+      "id": "w03",
+      "t": "der Kulturschock",
+      "s": "culture shock",
+      "emoji": "",
+      "ex": {
+        "t": "Nach dem Umzug nach Tokio erlebte er einen richtigen Kulturschock.",
+        "s": "After moving to Tokyo he experienced a real culture shock."
+      }
+    },
+    {
+      "id": "w04",
+      "t": "die Sitte",
+      "s": "custom (plural: die Sitten)",
+      "emoji": "",
+      "ex": {
+        "t": "Andere Länder, andere Sitten.",
+        "s": "Other countries, other customs."
+      }
+    },
+    {
+      "id": "w05",
+      "t": "die Gastfreundschaft",
+      "s": "hospitality",
+      "emoji": "🍵",
+      "ex": {
+        "t": "Die Gastfreundschaft der Menschen im Iran hat uns sehr beeindruckt.",
+        "s": "The hospitality of the people in Iran impressed us very much."
+      },
+      "sym": true
+    },
+    {
+      "id": "w06",
+      "t": "sich anpassen an + A",
+      "s": "to adapt to, to adjust to",
+      "emoji": "",
+      "ex": {
+        "t": "Man muss sich im Ausland an neue Gewohnheiten anpassen.",
+        "s": "Abroad you have to adapt to new habits."
+      }
+    },
+    {
+      "id": "w07",
+      "t": "fremd",
+      "s": "foreign, strange, unfamiliar",
+      "emoji": "",
+      "ex": {
+        "t": "Am Anfang war mir in der neuen Stadt alles fremd.",
+        "s": "At first everything in the new city was unfamiliar to me."
+      }
+    },
+    {
+      "id": "w08",
+      "t": "die Grenzkontrolle",
+      "s": "border control",
+      "emoji": "",
+      "ex": {
+        "t": "An der Grenzkontrolle mussten wir fast eine Stunde warten.",
+        "s": "We had to wait almost an hour at border control."
+      }
+    },
+    {
+      "id": "w09",
+      "t": "das Visum",
+      "s": "visa (plural: die Visa)",
+      "emoji": "🪪",
+      "ex": {
+        "t": "Für die Reise nach Indien brauchen Sie ein Visum.",
+        "s": "You need a visa for the trip to India."
+      },
+      "sym": true
+    },
+    {
+      "id": "w10",
+      "t": "der Aufenthalt",
+      "s": "stay",
+      "emoji": "",
+      "ex": {
+        "t": "Während unseres Aufenthalts in Wien haben wir drei Museen besucht.",
+        "s": "During our stay in Vienna we visited three museums."
+      }
+    },
+    {
+      "id": "w11",
+      "t": "die Impfung",
+      "s": "vaccination",
+      "emoji": "💉",
+      "ex": {
+        "t": "Für manche Länder ist eine Impfung gegen Gelbfieber vorgeschrieben.",
+        "s": "For some countries a vaccination against yellow fever is required."
+      }
+    },
+    {
+      "id": "w12",
+      "t": "einheimisch",
+      "s": "local, native; die Einheimischen = the locals",
+      "emoji": "",
+      "ex": {
+        "t": "Am besten fragt man die Einheimischen nach einem guten Restaurant.",
+        "s": "It's best to ask the locals for a good restaurant."
+      }
+    },
+    {
+      "id": "w13",
+      "t": "die Währung",
+      "s": "currency",
+      "emoji": "💶",
+      "ex": {
+        "t": "In der Schweiz ist die Währung nicht der Euro, sondern der Franken.",
+        "s": "In Switzerland the currency is not the euro but the franc."
+      },
+      "sym": true
+    },
+    {
+      "id": "w14",
+      "t": "Geld wechseln",
+      "s": "to change money",
+      "emoji": "",
+      "ex": {
+        "t": "Ich muss am Flughafen noch Geld wechseln.",
+        "s": "I still have to change money at the airport."
+      }
+    },
+    {
+      "id": "w15",
+      "t": "das Abenteuer",
+      "s": "adventure",
+      "emoji": "",
+      "ex": {
+        "t": "Die Reise mit dem Fahrrad durch die Türkei war ein großes Abenteuer.",
+        "s": "The bike trip through Turkey was a great adventure."
+      }
+    },
+    {
+      "id": "w16",
+      "t": "abgelegen",
+      "s": "remote, isolated",
+      "emoji": "",
+      "ex": {
+        "t": "Wir haben in einem abgelegenen Dorf in den Bergen übernachtet.",
+        "s": "We spent the night in a remote village in the mountains."
+      }
+    }
+  ],
+  "phrases": [
+    {
+      "id": "p01",
+      "t": "Ich bin zum ersten Mal hier.",
+      "s": "It's my first time here."
+    },
+    {
+      "id": "p02",
+      "t": "Könnten Sie das bitte aufschreiben?",
+      "s": "Could you write that down, please?"
+    },
+    {
+      "id": "p03",
+      "t": "Ist das bei Ihnen so üblich?",
+      "s": "Is that customary where you live?"
+    },
+    {
+      "id": "p04",
+      "t": "Das ist bei uns ganz anders.",
+      "s": "That's completely different where I come from."
+    },
+    {
+      "id": "p05",
+      "t": "Ich möchte niemanden beleidigen.",
+      "s": "I don't want to offend anyone."
+    },
+    {
+      "id": "p06",
+      "t": "Wir haben uns mit Händen und Füßen verständigt.",
+      "s": "We communicated with gestures."
+    },
+    {
+      "id": "p07",
+      "t": "Daran muss ich mich erst gewöhnen.",
+      "s": "I have to get used to that first."
+    },
+    {
+      "id": "p08",
+      "t": "Ich habe mich sofort wie zu Hause gefühlt.",
+      "s": "I felt at home right away."
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "t": "Ein Jahr in Kanada",
+      "s": "A year in Canada"
+    },
+    "speakers": {
+      "A": {
+        "name": "Shadi",
+        "voice": "f"
+      },
+      "B": {
+        "name": "Simon",
+        "voice": "m"
+      }
+    },
+    "lines": [
+      {
+        "sp": "A",
+        "t": "Simon, du bist wieder da! Wie war dein Jahr in Kanada?",
+        "s": "Simon, you're back! How was your year in Canada?"
+      },
+      {
+        "sp": "B",
+        "t": "Unglaublich. Ich blieb erst drei Monate in Toronto und zog dann in ein abgelegenes Dorf im Norden.",
+        "s": "Incredible. I first stayed in Toronto for three months and then moved to a remote village in the north."
+      },
+      {
+        "sp": "A",
+        "t": "Das klingt nach einem Abenteuer. Hattest du am Anfang kein Heimweh?",
+        "s": "That sounds like an adventure. Weren't you homesick at first?"
+      },
+      {
+        "sp": "B",
+        "t": "Doch, sehr sogar. In den ersten Wochen kam mir alles fremd vor.",
+        "s": "Yes, very much so. In the first weeks everything seemed strange to me."
+      },
+      {
+        "sp": "A",
+        "t": "Was war denn der größte Kulturschock für dich?",
+        "s": "What was the biggest culture shock for you?"
+      },
+      {
+        "sp": "B",
+        "t": "Die Entfernungen! Zum nächsten Supermarkt fuhren wir fast zwei Stunden.",
+        "s": "The distances! We drove almost two hours to the nearest supermarket."
+      },
+      {
+        "sp": "A",
+        "t": "Und wie waren die Menschen dort?",
+        "s": "And what were the people there like?"
+      },
+      {
+        "sp": "B",
+        "t": "Sehr herzlich. Die Nachbarn luden mich gleich am ersten Abend zum Essen ein.",
+        "s": "Very warm. The neighbors invited me to dinner on the very first evening."
+      },
+      {
+        "sp": "A",
+        "t": "So eine Gastfreundschaft erlebt man nicht überall. Würdest du wieder hinfahren?",
+        "s": "You don't experience hospitality like that everywhere. Would you go there again?"
+      },
+      {
+        "sp": "B",
+        "t": "Sofort. Ehrlich gesagt habe ich jetzt schon wieder Fernweh.",
+        "s": "Right away. To be honest, I already have wanderlust again."
+      }
+    ]
+  },
+  "grammar": [
+    {
+      "id": "g01",
+      "title": {
+        "t": "Er kam, sah und blieb",
+        "s": "The simple past of irregular verbs"
+      },
+      "explain": "The **simple past (Präteritum)** is the tense for **telling stories** and for written reports. In speech you mostly use the perfect, but with *sein, haben*, the modal verbs and in longer stories the simple past is normal.\n**Regular verbs** add **-te**: reisen → ich reis**te**, wir reis**ten**. **Irregular (strong) verbs** change their vowel and have **no ending in the ich- and er-forms**: kommen → ich **kam**, er **kam**, wir **kamen**; fahren → **fuhr**; bleiben → **blieb**; fliegen → **flog**; sehen → **sah**; gehen → **ging**; finden → **fand**; nehmen → **nahm**; ziehen → **zog**; einladen → **lud ein**.\n**Mixed verbs** change the vowel and still add -te: bringen → **brachte**, denken → **dachte**, kennen → **kannte**, wissen → **wusste**.\nSeparable prefixes go to the end as usual: Wir **kamen** um Mitternacht **an**.",
+      "examples": [
+        {
+          "t": "Wir flogen von Frankfurt nach Lissabon.",
+          "s": "We flew from Frankfurt to Lisbon."
+        },
+        {
+          "t": "Sie blieb zwei Jahre im Ausland.",
+          "s": "She stayed abroad for two years."
+        },
+        {
+          "t": "Am Flughafen fand ich meinen Pass nicht mehr.",
+          "s": "At the airport I couldn't find my passport anymore."
+        },
+        {
+          "t": "Er dachte oft an seine Familie und schrieb ihr jede Woche.",
+          "s": "He often thought of his family and wrote to them every week."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "choice",
+          "t": "Letzten Sommer ___ wir mit dem Zug durch Italien.",
+          "options": [
+            "fahrten",
+            "fuhren",
+            "führen"
+          ],
+          "answer": 1,
+          "s": "Last summer we traveled through Italy by train.",
+          "why": "fahren is irregular: the simple past stem is fuhr- → wir fuhren."
+        },
+        {
+          "type": "choice",
+          "t": "Der Bus ___ erst um Mitternacht im Dorf an.",
+          "options": [
+            "kam",
+            "kamte",
+            "kommte"
+          ],
+          "answer": 0,
+          "s": "The bus didn't arrive in the village until midnight.",
+          "why": "ankommen is irregular: er kam … an, without an ending."
+        },
+        {
+          "type": "choice",
+          "t": "Ich ___ nicht, dass man dort ein Visum braucht.",
+          "options": [
+            "wisste",
+            "wusste",
+            "weißte"
+          ],
+          "answer": 1,
+          "s": "I didn't know that you need a visa there.",
+          "why": "wissen is a mixed verb: vowel change and -te → wusste."
+        },
+        {
+          "type": "type",
+          "t": "Die Familie ___ uns zum Tee ein.",
+          "answer": [
+            "lud"
+          ],
+          "s": "The family invited us to tea.",
+          "why": "einladen is irregular: er lud … ein.",
+          "hint": "einladen"
+        },
+        {
+          "type": "type",
+          "t": "Nach dem Studium ___ sie für ein Jahr nach Spanien.",
+          "answer": [
+            "ging"
+          ],
+          "s": "After her studies she went to Spain for a year.",
+          "why": "gehen is irregular: ich ging, sie ging.",
+          "hint": "gehen"
+        },
+        {
+          "type": "order",
+          "t": "Wir blieben drei Wochen in Istanbul.",
+          "s": "We stayed in Istanbul for three weeks."
+        },
+        {
+          "type": "type",
+          "task": "Tell it in the simple past.",
+          "cue": "Er nimmt den Nachtzug nach Wien.",
+          "t": "Er ___ den Nachtzug nach Wien.",
+          "answer": [
+            "nahm"
+          ],
+          "s": "He took the night train to Vienna.",
+          "why": "nehmen is irregular: the simple past is nahm, without an ending in the er-form."
+        },
+        {
+          "type": "choice",
+          "task": "Which sentence continues the story correctly?",
+          "cue": "Am ersten Tag verloren wir unseren Stadtplan.",
+          "t": "___",
+          "options": [
+            "Zum Glück half uns eine einheimische Frau.",
+            "Zum Glück helfte uns eine einheimische Frau.",
+            "Zum Glück hilf uns eine einheimische Frau."
+          ],
+          "answer": 0,
+          "s": "Luckily a local woman helped us.",
+          "why": "helfen is irregular: the simple past is half."
+        }
+      ],
+      "table": [
+        [
+          "",
+          "kommen",
+          "fahren",
+          "bleiben"
+        ],
+        [
+          "ich",
+          "kam",
+          "fuhr",
+          "blieb"
+        ],
+        [
+          "du",
+          "kamst",
+          "fuhrst",
+          "bliebst"
+        ],
+        [
+          "er / sie / es",
+          "kam",
+          "fuhr",
+          "blieb"
+        ],
+        [
+          "wir",
+          "kamen",
+          "fuhren",
+          "blieben"
+        ],
+        [
+          "ihr",
+          "kamt",
+          "fuhrt",
+          "bliebt"
+        ],
+        [
+          "sie / Sie",
+          "kamen",
+          "fuhren",
+          "blieben"
+        ]
+      ],
+      "thead": true
+    }
+  ],
+  "reading": {
+    "title": {
+      "t": "Der Tee in Isfahan",
+      "s": "The tea in Isfahan"
+    },
+    "text": [
+      {
+        "t": "Vor einigen Jahren reiste die Kölner Studentin Lea Winter zum ersten Mal allein in ein Land, dessen Sprache sie nicht sprach.",
+        "s": "A few years ago, Lea Winter, a student from Cologne, traveled alone for the first time to a country whose language she didn't speak."
+      },
+      {
+        "t": "Sie flog nach Teheran und fuhr von dort mit dem Bus weiter nach Isfahan.",
+        "s": "She flew to Tehran and from there continued by bus to Isfahan."
+      },
+      {
+        "t": "Schon an der Grenzkontrolle war sie nervös, denn sie wusste nicht, ob ihr Visum in Ordnung war.",
+        "s": "She was already nervous at border control because she didn't know whether her visa was in order."
+      },
+      {
+        "t": "Der Beamte lächelte jedoch nur, stempelte ihren Pass und wünschte ihr eine gute Reise.",
+        "s": "The officer, however, just smiled, stamped her passport and wished her a good trip."
+      },
+      {
+        "t": "In Isfahan verlief sie sich gleich am ersten Abend in den engen Gassen der Altstadt.",
+        "s": "In Isfahan she got lost in the narrow alleys of the old town on the very first evening."
+      },
+      {
+        "t": "Ihr Telefon hatte keinen Empfang, und es wurde langsam dunkel.",
+        "s": "Her phone had no reception, and it was slowly getting dark."
+      },
+      {
+        "t": "Eine ältere Frau bemerkte, dass Lea Hilfe brauchte, und sprach sie auf Persisch an.",
+        "s": "An elderly woman noticed that Lea needed help and spoke to her in Persian."
+      },
+      {
+        "t": "Die beiden verstanden kein Wort voneinander und verständigten sich mit Händen und Füßen.",
+        "s": "The two didn't understand a word the other said and communicated with gestures."
+      },
+      {
+        "t": "Statt ihr nur den Weg zu zeigen, nahm die Frau sie mit zu sich nach Hause.",
+        "s": "Instead of just showing her the way, the woman took her home with her."
+      },
+      {
+        "t": "Dort saß die ganze Familie auf dem Teppich, und sofort stand ein Glas Tee vor Lea.",
+        "s": "There the whole family was sitting on the carpet, and at once there was a glass of tea in front of Lea."
+      },
+      {
+        "t": "Die Tochter sprach etwas Englisch und erklärte, dass ein Gast im Iran als Geschenk gilt.",
+        "s": "The daughter spoke a little English and explained that in Iran a guest is considered a gift."
+      },
+      {
+        "t": "Lea blieb zum Abendessen, und später brachte der Sohn sie mit dem Auto zu ihrem Hotel.",
+        "s": "Lea stayed for dinner, and later the son drove her to her hotel."
+      },
+      {
+        "t": "Als sie etwas bezahlen wollte, lehnte die Familie höflich, aber bestimmt ab.",
+        "s": "When she wanted to pay something, the family refused politely but firmly."
+      },
+      {
+        "t": "Am nächsten Tag kam Lea mit Blumen zurück und trank noch einmal Tee mit ihnen.",
+        "s": "The next day Lea came back with flowers and had tea with them once more."
+      },
+      {
+        "t": "Diese Gastfreundschaft war für sie der schönste Kulturschock ihres Lebens.",
+        "s": "This hospitality was the most beautiful culture shock of her life."
+      },
+      {
+        "t": "In Deutschland, dachte sie, hätte man einer Fremden wohl nur kurz den Weg erklärt.",
+        "s": "In Germany, she thought, people would probably just have briefly explained the way to a stranger."
+      },
+      {
+        "t": "Seit dieser Reise spricht Lea selbst Touristen an, die in Köln ratlos auf ihren Stadtplan schauen.",
+        "s": "Since that trip Lea herself has been approaching tourists who look helplessly at their city map in Cologne."
+      },
+      {
+        "t": "Mit der Familie in Isfahan schreibt sie sich bis heute.",
+        "s": "She still writes to the family in Isfahan today."
+      }
+    ],
+    "questions": [
+      {
+        "q": {
+          "t": "Warum war Lea an der Grenzkontrolle nervös?",
+          "s": "Why was Lea nervous at border control?"
+        },
+        "options": [
+          "Weil sie ihren Pass verloren hatte.",
+          "Weil sie unsicher wegen ihres Visums war.",
+          "Weil der Beamte unfreundlich war."
+        ],
+        "answer": 1
+      },
+      {
+        "q": {
+          "t": "Was passierte am ersten Abend in Isfahan?",
+          "s": "What happened on the first evening in Isfahan?"
+        },
+        "options": [
+          "Sie verlief sich in der Altstadt.",
+          "Sie verpasste den Bus.",
+          "Sie fand kein Hotel."
+        ],
+        "answer": 0
+      },
+      {
+        "q": {
+          "t": "Wie verständigten sich Lea und die ältere Frau?",
+          "s": "How did Lea and the elderly woman communicate?"
+        },
+        "options": [
+          "auf Englisch",
+          "auf Persisch",
+          "mit Händen und Füßen"
+        ],
+        "answer": 2
+      },
+      {
+        "q": {
+          "t": "Wie reagierte die Familie, als Lea bezahlen wollte?",
+          "s": "How did the family react when Lea wanted to pay?"
+        },
+        "options": [
+          "Sie nahm das Geld dankbar an.",
+          "Sie lehnte höflich ab.",
+          "Sie war beleidigt und bat Lea zu gehen."
+        ],
+        "answer": 1
+      },
+      {
+        "q": {
+          "t": "Wie hat die Reise Leas Verhalten verändert?",
+          "s": "How did the trip change Lea's behavior?"
+        },
+        "options": [
+          "Sie hilft jetzt selbst Fremden in ihrer Stadt.",
+          "Sie reist nicht mehr allein.",
+          "Sie lernt jetzt Persisch an der Universität."
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  "sentences": [
+    {
+      "t": "Jedes Land hat seine eigenen Sitten.",
+      "s": "Every country has its own customs."
+    },
+    {
+      "t": "Ich hatte am Anfang großes Heimweh.",
+      "s": "At first I was very homesick."
+    },
+    {
+      "t": "Wir blieben eine Woche in Lissabon.",
+      "s": "We stayed in Lisbon for a week."
+    },
+    {
+      "t": "Wo kann ich hier Geld wechseln?",
+      "s": "Where can I change money here?"
+    },
+    {
+      "t": "Für dieses Land brauchen Sie ein Visum.",
+      "s": "You need a visa for this country."
+    },
+    {
+      "t": "Die Reise war ein echtes Abenteuer.",
+      "s": "The trip was a real adventure."
+    },
+    {
+      "t": "Das Dorf liegt sehr abgelegen.",
+      "s": "The village is very remote."
+    },
+    {
+      "t": "Die Einheimischen waren sehr freundlich.",
+      "s": "The locals were very friendly."
+    }
+  ],
+  "speaking": {
+    "title": {
+      "t": "Meine schönste Reise",
+      "s": "My most beautiful trip"
+    },
+    "lines": [
+      {
+        "t": "Meine schönste Reise machte ich vor drei Jahren nach Portugal.",
+        "s": "I took my most beautiful trip three years ago, to Portugal."
+      },
+      {
+        "t": "Ich flog zuerst nach Lissabon und fuhr dann mit dem Zug an die Küste.",
+        "s": "I first flew to Lisbon and then took the train to the coast."
+      },
+      {
+        "t": "Dort blieb ich zwei Wochen in einem kleinen, abgelegenen Fischerdorf.",
+        "s": "There I stayed for two weeks in a small, remote fishing village."
+      },
+      {
+        "t": "Am Anfang war mir vieles fremd, zum Beispiel das späte Abendessen.",
+        "s": "At first many things were unfamiliar to me, for example the late dinner."
+      },
+      {
+        "t": "Aber ich passte mich schnell an und fühlte mich bald wie zu Hause.",
+        "s": "But I adapted quickly and soon felt at home."
+      },
+      {
+        "t": "Am meisten beeindruckte mich die Gastfreundschaft der Einheimischen.",
+        "s": "What impressed me most was the hospitality of the locals."
+      },
+      {
+        "t": "Seit dieser Reise habe ich jedes Jahr im Frühling Fernweh.",
+        "s": "Since that trip I have had wanderlust every spring."
+      }
+    ],
+    "prompts": [
+      {
+        "q": {
+          "t": "Erzählen Sie von einer Reise, die Sie nie vergessen werden.",
+          "s": "Tell us about a trip you will never forget."
+        },
+        "a": {
+          "t": "Vor zwei Jahren fuhr ich mit einem Freund durch die Türkei. Wir übernachteten in kleinen Dörfern, und überall luden uns die Menschen zum Tee ein.",
+          "s": "Two years ago I traveled through Turkey with a friend. We stayed overnight in small villages, and everywhere people invited us to tea."
+        },
+        "h": "fuhr · übernachteten · luden ein"
+      },
+      {
+        "q": {
+          "t": "Was war für Sie in Deutschland am Anfang fremd?",
+          "s": "What was unfamiliar to you in Germany at first?"
+        },
+        "a": {
+          "t": "Am Anfang war mir fremd, dass die Geschäfte am Sonntag geschlossen sind. Auch an die Pünktlichkeit musste ich mich erst gewöhnen.",
+          "s": "At first it was unfamiliar to me that the stores are closed on Sundays. I also had to get used to the punctuality first."
+        },
+        "h": "fremd · sich gewöhnen an"
+      },
+      {
+        "q": {
+          "t": "Was sollte man vor einer Reise in ein fremdes Land vorbereiten?",
+          "s": "What should you prepare before a trip to a foreign country?"
+        },
+        "a": {
+          "t": "Man sollte sich rechtzeitig um das Visum und die nötigen Impfungen kümmern. Außerdem ist es gut, etwas über die Sitten des Landes zu lesen.",
+          "s": "You should take care of the visa and the necessary vaccinations in good time. It is also good to read something about the country's customs."
+        },
+        "h": "das Visum · die Impfung · die Sitten"
+      }
+    ]
+  }
+}

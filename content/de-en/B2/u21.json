@@ -1,0 +1,703 @@
+{
+  "id": "u21",
+  "level": "B2",
+  "emoji": "🎒",
+  "title": {
+    "t": "Schule und Erziehung",
+    "s": "School and bringing up children"
+  },
+  "goals": [
+    "Describe the German school system and compare it with other countries",
+    "Talk about bringing up children and give advice",
+    "Give polite advice with the Konjunktiv II: an deiner Stelle würde ich …"
+  ],
+  "words": [
+    {
+      "id": "w01",
+      "t": "das Schulsystem",
+      "s": "school system",
+      "emoji": "🏫",
+      "ex": {
+        "t": "Das deutsche Schulsystem ist in jedem Bundesland etwas anders.",
+        "s": "The German school system is a little different in every federal state."
+      },
+      "sym": true
+    },
+    {
+      "id": "w02",
+      "t": "das Gymnasium",
+      "s": "academic high school leading to university (plural: die Gymnasien)",
+      "emoji": "",
+      "ex": {
+        "t": "Nach der vierten Klasse wechselt sie auf das Gymnasium.",
+        "s": "After fourth grade she is moving on to the Gymnasium."
+      }
+    },
+    {
+      "id": "w03",
+      "t": "die Gesamtschule",
+      "s": "comprehensive school",
+      "emoji": "",
+      "ex": {
+        "t": "An einer Gesamtschule lernen alle Kinder länger gemeinsam.",
+        "s": "At a comprehensive school all children learn together for longer."
+      }
+    },
+    {
+      "id": "w04",
+      "t": "das Abitur",
+      "s": "high school diploma that qualifies for university",
+      "emoji": "🎓",
+      "ex": {
+        "t": "Mit dem Abitur kann man an einer Universität studieren.",
+        "s": "With the Abitur you can study at a university."
+      },
+      "sym": true
+    },
+    {
+      "id": "w05",
+      "t": "die Note",
+      "s": "grade, mark (plural: die Noten)",
+      "emoji": "",
+      "ex": {
+        "t": "In Deutschland ist die Eins die beste Note und die Sechs die schlechteste.",
+        "s": "In Germany, one is the best grade and six the worst."
+      }
+    },
+    {
+      "id": "w06",
+      "t": "sitzen bleiben",
+      "s": "to repeat a year, to be held back",
+      "emoji": "",
+      "ex": {
+        "t": "Wer zu viele schlechte Noten hat, bleibt sitzen.",
+        "s": "Anyone with too many bad grades has to repeat the year."
+      }
+    },
+    {
+      "id": "w07",
+      "t": "die Nachhilfe",
+      "s": "private tutoring",
+      "emoji": "",
+      "ex": {
+        "t": "Unser Sohn bekommt einmal pro Woche Nachhilfe in Mathematik.",
+        "s": "Our son gets tutoring in math once a week."
+      }
+    },
+    {
+      "id": "w08",
+      "t": "der Elternabend",
+      "s": "parents' evening, parent-teacher meeting",
+      "emoji": "",
+      "ex": {
+        "t": "Beim Elternabend stellt sich die neue Klassenlehrerin vor.",
+        "s": "At the parents' evening the new class teacher introduces herself."
+      }
+    },
+    {
+      "id": "w09",
+      "t": "die Ganztagsschule",
+      "s": "all-day school",
+      "emoji": "",
+      "ex": {
+        "t": "In einer Ganztagsschule bleiben die Kinder bis sechzehn Uhr.",
+        "s": "At an all-day school the children stay until four p.m."
+      }
+    },
+    {
+      "id": "w10",
+      "t": "die Schulpflicht",
+      "s": "compulsory schooling",
+      "emoji": "",
+      "ex": {
+        "t": "In Deutschland beginnt die Schulpflicht mit sechs Jahren.",
+        "s": "In Germany compulsory schooling begins at the age of six."
+      }
+    },
+    {
+      "id": "w11",
+      "t": "die Klassenarbeit",
+      "s": "written class test",
+      "emoji": "",
+      "ex": {
+        "t": "Morgen schreiben wir eine Klassenarbeit in Englisch.",
+        "s": "Tomorrow we're having a written test in English."
+      }
+    },
+    {
+      "id": "w12",
+      "t": "der Lehrplan",
+      "s": "curriculum, syllabus",
+      "emoji": "📋",
+      "ex": {
+        "t": "Im Lehrplan stehen die Themen für jedes Schuljahr.",
+        "s": "The curriculum lists the topics for each school year."
+      },
+      "sym": true
+    },
+    {
+      "id": "w13",
+      "t": "loben",
+      "s": "to praise",
+      "emoji": "",
+      "ex": {
+        "t": "Kinder lernen besser, wenn man sie für ihre Mühe lobt.",
+        "s": "Children learn better when you praise them for their effort."
+      }
+    },
+    {
+      "id": "w14",
+      "t": "schimpfen",
+      "s": "to scold, to tell off; schimpfen mit + D",
+      "emoji": "",
+      "ex": {
+        "t": "Die Mutter schimpfte mit ihm, weil er schon wieder zu spät kam.",
+        "s": "His mother scolded him because he was late yet again."
+      }
+    },
+    {
+      "id": "w15",
+      "t": "Grenzen setzen",
+      "s": "to set limits, to set boundaries",
+      "emoji": "",
+      "ex": {
+        "t": "Eltern müssen ihren Kindern auch Grenzen setzen.",
+        "s": "Parents also have to set limits for their children."
+      }
+    },
+    {
+      "id": "w16",
+      "t": "fördern",
+      "s": "to support, to promote, to foster",
+      "emoji": "",
+      "ex": {
+        "t": "Die Schule fördert begabte Kinder mit zusätzlichen Kursen.",
+        "s": "The school supports gifted children with additional courses."
+      }
+    }
+  ],
+  "phrases": [
+    {
+      "id": "p01",
+      "t": "Wie läuft es in der Schule?",
+      "s": "How are things going at school?"
+    },
+    {
+      "id": "p02",
+      "t": "Er hat Schwierigkeiten in Mathe.",
+      "s": "He is having difficulties in math."
+    },
+    {
+      "id": "p03",
+      "t": "An deiner Stelle würde ich mit der Lehrerin sprechen.",
+      "s": "If I were you, I would talk to the teacher."
+    },
+    {
+      "id": "p04",
+      "t": "Jedes Kind lernt in seinem eigenen Tempo.",
+      "s": "Every child learns at their own pace."
+    },
+    {
+      "id": "p05",
+      "t": "Das Zeugnis war besser als erwartet.",
+      "s": "The report card was better than expected."
+    },
+    {
+      "id": "p06",
+      "t": "Mach dir keinen Druck.",
+      "s": "Don't put pressure on yourself."
+    },
+    {
+      "id": "p07",
+      "t": "Wir sollten ihm mehr zutrauen.",
+      "s": "We should have more confidence in him."
+    },
+    {
+      "id": "p08",
+      "t": "Da bin ich ganz anderer Meinung.",
+      "s": "I have a completely different opinion on that."
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "t": "Die Schulempfehlung",
+      "s": "The school recommendation"
+    },
+    "speakers": {
+      "A": {
+        "name": "Nora",
+        "voice": "f"
+      },
+      "B": {
+        "name": "Theo",
+        "voice": "m"
+      }
+    },
+    "lines": [
+      {
+        "sp": "A",
+        "t": "Theo, die Lehrerin hat heute die Empfehlung für Ben geschrieben: Gymnasium.",
+        "s": "Theo, the teacher wrote the recommendation for Ben today: Gymnasium."
+      },
+      {
+        "sp": "B",
+        "t": "Das ist doch wunderbar! Warum klingst du so unsicher?",
+        "s": "But that's wonderful! Why do you sound so unsure?"
+      },
+      {
+        "sp": "A",
+        "t": "Ich frage mich, ob der Druck dort nicht zu groß für ihn wird.",
+        "s": "I wonder whether the pressure there won't be too much for him."
+      },
+      {
+        "sp": "B",
+        "t": "Seine Noten sind gut, und er lernt gern. Ich würde es an deiner Stelle versuchen.",
+        "s": "His grades are good, and he likes learning. If I were you, I would try it."
+      },
+      {
+        "sp": "A",
+        "t": "Aber sein bester Freund geht auf die Gesamtschule. Ben möchte unbedingt bei ihm bleiben.",
+        "s": "But his best friend is going to the comprehensive school. Ben really wants to stay with him."
+      },
+      {
+        "sp": "B",
+        "t": "Das verstehe ich. Wir könnten uns beide Schulen am Tag der offenen Tür ansehen.",
+        "s": "I understand that. We could look at both schools on the open day."
+      },
+      {
+        "sp": "A",
+        "t": "Gute Idee. Auf der Gesamtschule kann er später schließlich auch das Abitur machen.",
+        "s": "Good idea. After all, he can also do the Abitur later at the comprehensive school."
+      },
+      {
+        "sp": "B",
+        "t": "Eben. Und wir sollten Ben selbst fragen, was er sich wünscht.",
+        "s": "Exactly. And we should ask Ben himself what he wants."
+      },
+      {
+        "sp": "A",
+        "t": "Du hast recht. Es wäre falsch, über seinen Kopf hinweg zu entscheiden.",
+        "s": "You're right. It would be wrong to decide over his head."
+      },
+      {
+        "sp": "B",
+        "t": "Dann reden wir heute Abend zu dritt darüber, ganz in Ruhe.",
+        "s": "Then the three of us will talk about it tonight, nice and calmly."
+      }
+    ]
+  },
+  "grammar": [
+    {
+      "id": "g01",
+      "title": {
+        "t": "An deiner Stelle würde ich …",
+        "s": "Advice and polite suggestions with the Konjunktiv II"
+      },
+      "explain": "The **Konjunktiv II** makes advice, suggestions and wishes sound **polite and careful**.\nMost verbs use **würde + infinitive**: An deiner Stelle **würde** ich mit der Lehrerin **sprechen**.\nA few very common verbs have their own short form: sein → **wäre**, haben → **hätte**, können → **könnte**, sollen → **sollte**, müssen → **müsste**, dürfen → **dürfte**, wissen → **wüsste**, geben → es **gäbe**.\nUseful patterns: **Du solltest** mehr schlafen. (advice) · **Wir könnten** beide Schulen ansehen. (suggestion) · **Es wäre gut, wenn** du früher anfangen würdest. · **Wie wäre es, wenn** wir ihn selbst fragen? · **Wenn ich du wäre, würde ich** nicht so streng sein.\nCompare: *Du sollst mehr lernen!* (an order) – *Du solltest mehr lernen.* (friendly advice).",
+      "examples": [
+        {
+          "t": "Du solltest ihn öfter loben.",
+          "s": "You should praise him more often."
+        },
+        {
+          "t": "An Ihrer Stelle würde ich zuerst mit dem Kind sprechen.",
+          "s": "If I were you, I would talk to the child first."
+        },
+        {
+          "t": "Es wäre besser, wenn er Nachhilfe bekäme.",
+          "s": "It would be better if he got tutoring."
+        },
+        {
+          "t": "Wir könnten die Hausaufgaben gemeinsam ansehen.",
+          "s": "We could look at the homework together."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "choice",
+          "t": "An deiner Stelle ___ ich nicht so viel schimpfen.",
+          "options": [
+            "werde",
+            "würde",
+            "wurde"
+          ],
+          "answer": 1,
+          "s": "If I were you, I wouldn't scold so much.",
+          "why": "Advice with an deiner Stelle needs the Konjunktiv II: würde + infinitive."
+        },
+        {
+          "type": "choice",
+          "t": "Du ___ mit der Klassenlehrerin über das Problem sprechen.",
+          "options": [
+            "solltest",
+            "sollst",
+            "sollest"
+          ],
+          "answer": 0,
+          "s": "You should talk to the class teacher about the problem.",
+          "why": "Friendly advice uses the Konjunktiv II of sollen: du solltest."
+        },
+        {
+          "type": "choice",
+          "t": "Es ___ gut, wenn ihr ihm mehr Zeit geben würdet.",
+          "options": [
+            "wäre",
+            "würde",
+            "wird"
+          ],
+          "answer": 0,
+          "s": "It would be good if you gave him more time.",
+          "why": "sein has its own Konjunktiv II form: es wäre."
+        },
+        {
+          "type": "type",
+          "t": "Wie ___ es, wenn wir die Schule gemeinsam besuchen?",
+          "answer": [
+            "wäre"
+          ],
+          "s": "How about visiting the school together?",
+          "why": "The fixed pattern for a suggestion is Wie wäre es, wenn …?"
+        },
+        {
+          "type": "type",
+          "t": "Wir ___ ihn selbst fragen, was er möchte.",
+          "answer": [
+            "könnten"
+          ],
+          "s": "We could ask him himself what he wants.",
+          "why": "A careful suggestion: Konjunktiv II of können → wir könnten.",
+          "hint": "können"
+        },
+        {
+          "type": "order",
+          "t": "Du solltest ihm mehr zutrauen.",
+          "s": "You should have more confidence in him."
+        },
+        {
+          "type": "type",
+          "task": "Turn the order into friendly advice.",
+          "cue": "Du sollst früher ins Bett gehen!",
+          "t": "Du ___ früher ins Bett gehen.",
+          "answer": [
+            "solltest"
+          ],
+          "s": "You should go to bed earlier.",
+          "why": "sollst is an order; the Konjunktiv II solltest sounds like friendly advice."
+        },
+        {
+          "type": "choice",
+          "task": "Which reply fits?",
+          "cue": "Mein Sohn hat Angst vor der Klassenarbeit. Was soll ich tun?",
+          "t": "___",
+          "options": [
+            "Ich würde mit ihm zusammen üben und ihn beruhigen.",
+            "Ich werde mit ihm zusammen üben und ihn beruhigt.",
+            "Ich wäre mit ihm zusammen üben und ihn beruhigen."
+          ],
+          "answer": 0,
+          "s": "I would practice with him and reassure him.",
+          "why": "Advice: würde + infinitive at the end (üben, beruhigen)."
+        }
+      ],
+      "table": [
+        [
+          "",
+          "sein",
+          "haben",
+          "können",
+          "werden"
+        ],
+        [
+          "ich",
+          "wäre",
+          "hätte",
+          "könnte",
+          "würde"
+        ],
+        [
+          "du",
+          "wärst",
+          "hättest",
+          "könntest",
+          "würdest"
+        ],
+        [
+          "er / sie / es",
+          "wäre",
+          "hätte",
+          "könnte",
+          "würde"
+        ],
+        [
+          "wir",
+          "wären",
+          "hätten",
+          "könnten",
+          "würden"
+        ],
+        [
+          "ihr",
+          "wärt",
+          "hättet",
+          "könntet",
+          "würdet"
+        ],
+        [
+          "sie / Sie",
+          "wären",
+          "hätten",
+          "könnten",
+          "würden"
+        ]
+      ],
+      "thead": true
+    }
+  ],
+  "reading": {
+    "title": {
+      "t": "Vier Jahre zusammen, dann getrennt",
+      "s": "Four years together, then separated"
+    },
+    "text": [
+      {
+        "t": "In den meisten Ländern der Welt gehen Kinder acht oder neun Jahre lang gemeinsam zur Schule.",
+        "s": "In most countries of the world, children go to school together for eight or nine years."
+      },
+      {
+        "t": "In Deutschland ist das anders, denn in den meisten Bundesländern dauert die Grundschule nur vier Jahre.",
+        "s": "In Germany this is different, because in most federal states elementary school lasts only four years."
+      },
+      {
+        "t": "Danach, im Alter von etwa zehn Jahren, werden die Kinder auf verschiedene Schulformen verteilt.",
+        "s": "After that, at the age of about ten, the children are distributed among different types of school."
+      },
+      {
+        "t": "Wer gute Noten hat, wechselt meistens auf das Gymnasium und macht nach acht oder neun Jahren das Abitur.",
+        "s": "Those with good grades usually move on to the Gymnasium and take the Abitur after eight or nine years."
+      },
+      {
+        "t": "Andere Kinder besuchen eine Realschule oder eine Gesamtschule und beginnen danach oft eine Berufsausbildung.",
+        "s": "Other children attend a Realschule or a comprehensive school and often begin vocational training afterward."
+      },
+      {
+        "t": "Die Grundschullehrer schreiben für jedes Kind eine Empfehlung, aber in vielen Bundesländern entscheiden am Ende die Eltern.",
+        "s": "The elementary school teachers write a recommendation for each child, but in many federal states the parents decide in the end."
+      },
+      {
+        "t": "Über dieses System wird seit Jahrzehnten gestritten.",
+        "s": "This system has been argued about for decades."
+      },
+      {
+        "t": "Die Befürworter sagen, dass Kinder in Gruppen mit ähnlicher Leistung besser gefördert werden können.",
+        "s": "Its supporters say that children can be supported better in groups of similar ability."
+      },
+      {
+        "t": "Starke Schüler langweilen sich nicht, und schwächere bekommen mehr Unterstützung.",
+        "s": "Strong students don't get bored, and weaker ones get more support."
+      },
+      {
+        "t": "Die Kritiker halten dagegen, dass zehn Jahre viel zu früh sind, um über die Zukunft eines Kindes zu entscheiden.",
+        "s": "The critics counter that ten is far too early to decide on a child's future."
+      },
+      {
+        "t": "Manche Kinder entwickeln sich einfach später als andere.",
+        "s": "Some children simply develop later than others."
+      },
+      {
+        "t": "Studien zeigen außerdem, dass die Herkunft der Eltern eine große Rolle spielt.",
+        "s": "Studies also show that the parents' background plays a big role."
+      },
+      {
+        "t": "Kinder von Akademikern gehen bei gleichen Noten viel häufiger aufs Gymnasium als Kinder aus ärmeren Familien.",
+        "s": "With the same grades, children of university graduates go to the Gymnasium much more often than children from poorer families."
+      },
+      {
+        "t": "Ein Grund dafür ist, dass diese Eltern öfter Nachhilfe bezahlen und bei den Hausaufgaben helfen können.",
+        "s": "One reason for this is that these parents can more often pay for tutoring and help with homework."
+      },
+      {
+        "t": "In den letzten Jahren hat sich allerdings einiges verändert.",
+        "s": "In recent years, however, quite a lot has changed."
+      },
+      {
+        "t": "Es gibt mehr Gesamtschulen und Ganztagsschulen, und der Wechsel zwischen den Schulformen ist leichter geworden.",
+        "s": "There are more comprehensive schools and all-day schools, and changing between the types of school has become easier."
+      },
+      {
+        "t": "Auch ohne Abitur kann man heute nach einer Ausbildung und einigen Jahren im Beruf studieren.",
+        "s": "Even without the Abitur, you can now study after vocational training and a few years in a job."
+      },
+      {
+        "t": "Der Weg, den ein Kind mit zehn Jahren beginnt, ist also keine Einbahnstraße mehr.",
+        "s": "So the path a child starts on at ten is no longer a one-way street."
+      }
+    ],
+    "questions": [
+      {
+        "q": {
+          "t": "Was ist am deutschen Schulsystem besonders?",
+          "s": "What is special about the German school system?"
+        },
+        "options": [
+          "Die Kinder werden schon nach vier Jahren verteilt.",
+          "Alle Kinder lernen neun Jahre gemeinsam.",
+          "Die Schule beginnt erst mit acht Jahren."
+        ],
+        "answer": 0
+      },
+      {
+        "q": {
+          "t": "Wer entscheidet in vielen Bundesländern über die Schulform?",
+          "s": "Who decides on the type of school in many federal states?"
+        },
+        "options": [
+          "allein die Lehrer",
+          "am Ende die Eltern",
+          "die Kinder selbst"
+        ],
+        "answer": 1
+      },
+      {
+        "q": {
+          "t": "Welches Argument nennen die Befürworter?",
+          "s": "What argument do the supporters give?"
+        },
+        "options": [
+          "Kinder können in ähnlichen Leistungsgruppen besser gefördert werden.",
+          "Das System ist billiger für den Staat.",
+          "Kinder sollen früh arbeiten gehen."
+        ],
+        "answer": 0
+      },
+      {
+        "q": {
+          "t": "Was zeigen Studien über die Herkunft der Kinder?",
+          "s": "What do studies show about the children's background?"
+        },
+        "options": [
+          "Sie spielt keine Rolle mehr.",
+          "Kinder aus ärmeren Familien haben bessere Noten.",
+          "Kinder von Akademikern gehen bei gleichen Noten öfter aufs Gymnasium."
+        ],
+        "answer": 2
+      },
+      {
+        "q": {
+          "t": "Was bedeutet der letzte Satz des Textes?",
+          "s": "What does the last sentence of the text mean?"
+        },
+        "options": [
+          "Man kann den Bildungsweg später noch ändern.",
+          "Kinder müssen immer auf derselben Schule bleiben.",
+          "Der Schulweg ist für Kinder gefährlich."
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  "sentences": [
+    {
+      "t": "Morgen schreiben wir eine Klassenarbeit.",
+      "s": "Tomorrow we're having a written test."
+    },
+    {
+      "t": "Sie macht nächstes Jahr das Abitur.",
+      "s": "She is taking the Abitur next year."
+    },
+    {
+      "t": "Lob ist wichtiger als Kritik.",
+      "s": "Praise is more important than criticism."
+    },
+    {
+      "t": "Er bekommt Nachhilfe in Englisch.",
+      "s": "He gets tutoring in English."
+    },
+    {
+      "t": "Wann ist der nächste Elternabend?",
+      "s": "When is the next parents' evening?"
+    },
+    {
+      "t": "Kinder brauchen klare Grenzen.",
+      "s": "Children need clear limits."
+    },
+    {
+      "t": "Seine Noten sind besser geworden.",
+      "s": "His grades have improved."
+    },
+    {
+      "t": "Die Schule fördert jedes Kind.",
+      "s": "The school supports every child."
+    }
+  ],
+  "speaking": {
+    "title": {
+      "t": "Meine Schulzeit",
+      "s": "My school days"
+    },
+    "lines": [
+      {
+        "t": "Ich möchte kurz von meiner Schulzeit erzählen.",
+        "s": "I'd like to tell you briefly about my school days."
+      },
+      {
+        "t": "Ich bin in einem anderen Land zur Schule gegangen, deshalb war vieles anders als hier.",
+        "s": "I went to school in another country, so many things were different from here."
+      },
+      {
+        "t": "Wir hatten jeden Tag bis zum Nachmittag Unterricht und trugen eine Schuluniform.",
+        "s": "We had lessons until the afternoon every day and wore a school uniform."
+      },
+      {
+        "t": "Die Lehrer waren ziemlich streng und schimpften oft, aber sie lobten uns auch für gute Leistungen.",
+        "s": "The teachers were quite strict and often scolded us, but they also praised us for good work."
+      },
+      {
+        "t": "Mein Lieblingsfach war Mathematik, in Sport dagegen hatte ich immer schlechte Noten.",
+        "s": "My favorite subject was math; in PE, on the other hand, I always had bad grades."
+      },
+      {
+        "t": "Wenn ich heute noch einmal Schüler wäre, würde ich mehr Fremdsprachen lernen.",
+        "s": "If I were a student again today, I would learn more foreign languages."
+      },
+      {
+        "t": "Trotzdem denke ich gern an diese Zeit zurück.",
+        "s": "Still, I like to think back on that time."
+      }
+    ],
+    "prompts": [
+      {
+        "q": {
+          "t": "Wie war Ihre Schulzeit? Was hat Ihnen gefallen, was nicht?",
+          "s": "What were your school days like? What did you like, and what didn't you like?"
+        },
+        "a": {
+          "t": "Meine Schulzeit war insgesamt schön. Mir haben die Fächer Geschichte und Englisch gefallen, aber die vielen Klassenarbeiten fand ich anstrengend.",
+          "s": "My school days were nice overall. I liked the subjects history and English, but I found the many tests exhausting."
+        },
+        "h": "das Fach · die Klassenarbeit"
+      },
+      {
+        "q": {
+          "t": "Was würden Sie am Schulsystem ändern?",
+          "s": "What would you change about the school system?"
+        },
+        "a": {
+          "t": "Ich würde die Kinder länger gemeinsam lernen lassen. Außerdem sollte es weniger Druck durch Noten geben.",
+          "s": "I would let the children learn together for longer. Besides, there should be less pressure from grades."
+        },
+        "h": "würde · sollte · der Druck"
+      },
+      {
+        "q": {
+          "t": "Sollten Eltern streng sein? Was meinen Sie?",
+          "s": "Should parents be strict? What do you think?"
+        },
+        "a": {
+          "t": "Meiner Meinung nach sollten Eltern klare Grenzen setzen, aber nicht ständig schimpfen. Kinder brauchen vor allem Lob und Vertrauen.",
+          "s": "In my opinion, parents should set clear limits but not scold all the time. Children need praise and trust above all."
+        },
+        "h": "Grenzen setzen · loben"
+      }
+    ]
+  }
+}

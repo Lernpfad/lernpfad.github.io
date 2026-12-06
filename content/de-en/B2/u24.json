@@ -1,0 +1,686 @@
+{
+  "id": "u24",
+  "level": "B2",
+  "emoji": "🔬",
+  "title": {
+    "t": "Wissenschaft im Alltag",
+    "s": "Science in everyday life"
+  },
+  "goals": [
+    "Talk about research, experiments and discoveries",
+    "Explain causes and effects in simple terms",
+    "Use man, einen, einem, jemand, niemand and irgend- correctly"
+  ],
+  "words": [
+    {
+      "id": "w01",
+      "t": "das Experiment",
+      "s": "experiment",
+      "emoji": "🧪",
+      "ex": {
+        "t": "In der Schule haben wir ein Experiment mit Wasser und Öl gemacht.",
+        "s": "At school we did an experiment with water and oil."
+      }
+    },
+    {
+      "id": "w02",
+      "t": "der Wissenschaftler",
+      "s": "scientist (female: die Wissenschaftlerin)",
+      "emoji": "🔬",
+      "ex": {
+        "t": "Die Wissenschaftlerin erforscht seit zwanzig Jahren das Klima.",
+        "s": "The scientist has been researching the climate for twenty years."
+      },
+      "sym": true
+    },
+    {
+      "id": "w03",
+      "t": "die Entdeckung",
+      "s": "discovery",
+      "emoji": "",
+      "ex": {
+        "t": "Die Entdeckung des Penicillins hat Millionen Menschen das Leben gerettet.",
+        "s": "The discovery of penicillin has saved millions of lives."
+      }
+    },
+    {
+      "id": "w04",
+      "t": "entdecken",
+      "s": "to discover",
+      "emoji": "",
+      "ex": {
+        "t": "Forscher haben im Regenwald eine neue Pflanze entdeckt.",
+        "s": "Researchers have discovered a new plant in the rainforest."
+      }
+    },
+    {
+      "id": "w05",
+      "t": "erforschen",
+      "s": "to research, to explore, to investigate",
+      "emoji": "",
+      "ex": {
+        "t": "Das Institut erforscht, wie Kinder Sprachen lernen.",
+        "s": "The institute is researching how children learn languages."
+      }
+    },
+    {
+      "id": "w06",
+      "t": "das Labor",
+      "s": "laboratory (plural: die Labore)",
+      "emoji": "",
+      "ex": {
+        "t": "Im Labor müssen alle eine Schutzbrille tragen.",
+        "s": "Everyone has to wear safety glasses in the laboratory."
+      }
+    },
+    {
+      "id": "w07",
+      "t": "die Studie",
+      "s": "study (plural: die Studien)",
+      "emoji": "📄",
+      "ex": {
+        "t": "Laut einer neuen Studie schlafen die Deutschen zu wenig.",
+        "s": "According to a new study, Germans sleep too little."
+      },
+      "sym": true
+    },
+    {
+      "id": "w08",
+      "t": "beweisen",
+      "s": "to prove",
+      "emoji": "",
+      "ex": {
+        "t": "Man konnte nie beweisen, dass er den Fehler gemacht hatte.",
+        "s": "It could never be proved that he had made the mistake."
+      }
+    },
+    {
+      "id": "w09",
+      "t": "der Beweis",
+      "s": "proof, evidence (plural: die Beweise)",
+      "emoji": "",
+      "ex": {
+        "t": "Für diese Behauptung gibt es bisher keinen Beweis.",
+        "s": "So far there is no proof for this claim."
+      }
+    },
+    {
+      "id": "w10",
+      "t": "die Ursache",
+      "s": "cause",
+      "emoji": "",
+      "ex": {
+        "t": "Die Ursache des Brandes ist noch unbekannt.",
+        "s": "The cause of the fire is still unknown."
+      }
+    },
+    {
+      "id": "w11",
+      "t": "die Wirkung",
+      "s": "effect",
+      "emoji": "",
+      "ex": {
+        "t": "Das Medikament zeigt schon nach einer Stunde Wirkung.",
+        "s": "The medicine takes effect after just one hour."
+      }
+    },
+    {
+      "id": "w12",
+      "t": "messen",
+      "s": "to measure",
+      "emoji": "🌡",
+      "ex": {
+        "t": "Die Geräte messen die Temperatur jede Minute.",
+        "s": "The devices measure the temperature every minute."
+      },
+      "sym": true
+    },
+    {
+      "id": "w13",
+      "t": "das Ergebnis",
+      "s": "result (plural: die Ergebnisse)",
+      "emoji": "",
+      "ex": {
+        "t": "Die Ergebnisse der Untersuchung werden nächste Woche veröffentlicht.",
+        "s": "The results of the investigation will be published next week."
+      }
+    },
+    {
+      "id": "w14",
+      "t": "die Theorie",
+      "s": "theory (plural: die Theorien)",
+      "emoji": "",
+      "ex": {
+        "t": "In der Theorie klingt das einfach, in der Praxis ist es schwierig.",
+        "s": "In theory that sounds simple; in practice it is difficult."
+      }
+    },
+    {
+      "id": "w15",
+      "t": "neugierig",
+      "s": "curious",
+      "emoji": "🔍",
+      "ex": {
+        "t": "Kinder sind von Natur aus neugierig und fragen ständig warum.",
+        "s": "Children are naturally curious and constantly ask why."
+      },
+      "sym": true
+    },
+    {
+      "id": "w16",
+      "t": "das Weltall",
+      "s": "space, the universe",
+      "emoji": "",
+      "ex": {
+        "t": "Aus dem Weltall sieht die Erde wie eine blaue Kugel aus.",
+        "s": "From space the earth looks like a blue ball."
+      }
+    }
+  ],
+  "phrases": [
+    {
+      "id": "p01",
+      "t": "Wie funktioniert das eigentlich?",
+      "s": "How does that actually work?"
+    },
+    {
+      "id": "p02",
+      "t": "Das ist wissenschaftlich bewiesen.",
+      "s": "That is scientifically proven."
+    },
+    {
+      "id": "p03",
+      "t": "Woher weiß man das?",
+      "s": "How do we know that?"
+    },
+    {
+      "id": "p04",
+      "t": "Das hängt von vielen Faktoren ab.",
+      "s": "That depends on many factors."
+    },
+    {
+      "id": "p05",
+      "t": "Das ist noch nicht ganz geklärt.",
+      "s": "That hasn't been fully clarified yet."
+    },
+    {
+      "id": "p06",
+      "t": "Einfach gesagt bedeutet das …",
+      "s": "Simply put, that means …"
+    },
+    {
+      "id": "p07",
+      "t": "Daran wird noch geforscht.",
+      "s": "Research on that is still ongoing."
+    },
+    {
+      "id": "p08",
+      "t": "Das war reiner Zufall.",
+      "s": "That was pure chance."
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "t": "Warum ist der Himmel blau?",
+      "s": "Why is the sky blue?"
+    },
+    "speakers": {
+      "A": {
+        "name": "Ida",
+        "voice": "f"
+      },
+      "B": {
+        "name": "Ben",
+        "voice": "m"
+      }
+    },
+    "lines": [
+      {
+        "sp": "A",
+        "t": "Papa, warum ist der Himmel eigentlich blau?",
+        "s": "Dad, why is the sky actually blue?"
+      },
+      {
+        "sp": "B",
+        "t": "Gute Frage. Das hat irgendetwas mit dem Licht der Sonne zu tun.",
+        "s": "Good question. It has something to do with the light of the sun."
+      },
+      {
+        "sp": "A",
+        "t": "Aber das Sonnenlicht ist doch weiß und nicht blau!",
+        "s": "But sunlight is white, not blue!"
+      },
+      {
+        "sp": "B",
+        "t": "Es sieht nur weiß aus. In Wirklichkeit besteht es aus allen Farben, wie bei einem Regenbogen.",
+        "s": "It only looks white. In reality it consists of all the colors, as in a rainbow."
+      },
+      {
+        "sp": "A",
+        "t": "Und wie kommt dann das Blau an den Himmel?",
+        "s": "And how does the blue get into the sky then?"
+      },
+      {
+        "sp": "B",
+        "t": "Wenn das Licht auf die Luft trifft, wird das blaue Licht am stärksten in alle Richtungen gestreut.",
+        "s": "When the light hits the air, the blue light is scattered most strongly in all directions."
+      },
+      {
+        "sp": "A",
+        "t": "Das verstehe ich nicht ganz. Kann man das irgendwie sehen?",
+        "s": "I don't quite understand that. Can you see it somehow?"
+      },
+      {
+        "sp": "B",
+        "t": "Ja, mit einem Experiment. Man braucht nur ein Glas Wasser, etwas Milch und eine Taschenlampe.",
+        "s": "Yes, with an experiment. You only need a glass of water, a little milk and a flashlight."
+      },
+      {
+        "sp": "A",
+        "t": "Toll, das probieren wir gleich aus! Und warum ist der Himmel abends rot?",
+        "s": "Great, let's try that right now! And why is the sky red in the evening?"
+      },
+      {
+        "sp": "B",
+        "t": "Du bist aber neugierig. Das erkläre ich dir nach dem Experiment.",
+        "s": "You really are curious. I'll explain that to you after the experiment."
+      }
+    ]
+  },
+  "grammar": [
+    {
+      "id": "g01",
+      "title": {
+        "t": "Man weiß nie, was einem passiert",
+        "s": "man, jemand, niemand, irgend-"
+      },
+      "explain": "**man** means *people in general, you, one*. The verb is in the **third person singular**: **Man braucht** nur ein Glas Wasser. *man* exists only in the nominative. In the accusative you use **einen**, in the dative **einem**: Diese Frage macht **einen** neugierig. Das kann **einem** niemand erklären. The possessive is **sein**: Man sollte **seine** Ergebnisse prüfen. Do not replace *man* with *er* later in the sentence: Wenn **man** müde ist, macht **man** Fehler.\n**jemand** (someone) and **niemand** (no one) can take endings in the accusative (**jemanden**) and dative (**jemandem**); in everyday speech they are often left out.\n**irgend-** makes something indefinite: **irgendwann** (at some point), **irgendwo** (somewhere), **irgendwie** (somehow), **irgendetwas** (something or other), **irgendjemand** (someone or other), **irgendein** (some … or other): **Irgendwann** werden wir es wissen.",
+      "examples": [
+        {
+          "t": "Man kann die Wirkung schon nach wenigen Minuten messen.",
+          "s": "You can measure the effect after just a few minutes."
+        },
+        {
+          "t": "Solche Entdeckungen machen einen sprachlos.",
+          "s": "Discoveries like that leave you speechless."
+        },
+        {
+          "t": "Hat jemand die Ergebnisse überprüft?",
+          "s": "Has anyone checked the results?"
+        },
+        {
+          "t": "Irgendwann wird man die Ursache finden.",
+          "s": "At some point the cause will be found."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "choice",
+          "t": "In diesem Labor ___ man immer eine Schutzbrille tragen.",
+          "options": [
+            "müssen",
+            "muss",
+            "musst"
+          ],
+          "answer": 1,
+          "s": "In this laboratory you always have to wear safety glasses.",
+          "why": "man takes the verb in the third person singular → man muss."
+        },
+        {
+          "type": "choice",
+          "t": "So ein Erfolg macht ___ natürlich stolz.",
+          "options": [
+            "man",
+            "einem",
+            "einen"
+          ],
+          "answer": 2,
+          "s": "A success like that naturally makes you proud.",
+          "why": "machen takes the accusative, and the accusative of man is einen."
+        },
+        {
+          "type": "choice",
+          "t": "Die Ärzte konnten ___ nicht sagen, woher die Krankheit kam.",
+          "options": [
+            "einem",
+            "einen",
+            "man"
+          ],
+          "answer": 0,
+          "s": "The doctors couldn't tell you where the illness came from.",
+          "why": "sagen takes the dative of the person, and the dative of man is einem."
+        },
+        {
+          "type": "type",
+          "t": "Ich habe das ___ schon einmal gelesen, aber ich weiß nicht mehr wo.",
+          "answer": [
+            "irgendwo"
+          ],
+          "s": "I've read that somewhere before, but I no longer know where.",
+          "why": "An unknown place = irgendwo."
+        },
+        {
+          "type": "type",
+          "t": "Im Labor war ___, alle waren schon nach Hause gegangen.",
+          "answer": [
+            "niemand"
+          ],
+          "s": "There was no one in the laboratory; everyone had already gone home.",
+          "why": "No one = niemand."
+        },
+        {
+          "type": "order",
+          "t": "Man lernt nie aus.",
+          "s": "You never stop learning."
+        },
+        {
+          "type": "type",
+          "task": "Say it in general with man.",
+          "cue": "Die Leute wissen heute viel mehr über das Weltall.",
+          "t": "___ weiß heute viel mehr über das Weltall.",
+          "answer": [
+            "Man"
+          ],
+          "s": "We know much more about space today.",
+          "why": "People in general = man, with the verb in the third person singular (weiß)."
+        },
+        {
+          "type": "choice",
+          "task": "Which sentence is correct?",
+          "cue": "Ein Lehrer erklärt eine Regel im Labor.",
+          "t": "___",
+          "options": [
+            "Wenn man ein Experiment macht, muss man genau messen.",
+            "Wenn man ein Experiment macht, muss er genau messen.",
+            "Wenn man ein Experiment machen, müssen man genau messen."
+          ],
+          "answer": 0,
+          "s": "When you do an experiment, you have to measure exactly.",
+          "why": "man is repeated (never replaced by er), and the verb stays in the third person singular."
+        }
+      ],
+      "table": [
+        [
+          "",
+          "man",
+          "jemand",
+          "niemand"
+        ],
+        [
+          "nominative",
+          "man",
+          "jemand",
+          "niemand"
+        ],
+        [
+          "accusative",
+          "einen",
+          "jemand(en)",
+          "niemand(en)"
+        ],
+        [
+          "dative",
+          "einem",
+          "jemand(em)",
+          "niemand(em)"
+        ]
+      ],
+      "thead": true
+    }
+  ],
+  "reading": {
+    "title": {
+      "t": "Der Zufall im Labor",
+      "s": "Chance in the laboratory"
+    },
+    "text": [
+      {
+        "t": "Viele Menschen stellen sich Forschung als genau geplante Arbeit vor.",
+        "s": "Many people imagine research as precisely planned work."
+      },
+      {
+        "t": "In Wirklichkeit verdanken wir einige der wichtigsten Entdeckungen dem Zufall.",
+        "s": "In reality we owe some of the most important discoveries to chance."
+      },
+      {
+        "t": "Das bekannteste Beispiel ist die Geschichte des schottischen Arztes Alexander Fleming.",
+        "s": "The best-known example is the story of the Scottish physician Alexander Fleming."
+      },
+      {
+        "t": "Im Sommer 1928 fuhr er in den Urlaub und ließ in seinem Labor einige Schalen mit Bakterien stehen.",
+        "s": "In the summer of 1928 he went on vacation and left a few dishes of bacteria standing in his laboratory."
+      },
+      {
+        "t": "Als er zurückkam, war in einer Schale Schimmel gewachsen.",
+        "s": "When he came back, mold had grown in one of the dishes."
+      },
+      {
+        "t": "Ein anderer Forscher hätte die Schale vermutlich einfach weggeworfen.",
+        "s": "Another researcher would probably simply have thrown the dish away."
+      },
+      {
+        "t": "Fleming aber war neugierig und sah genauer hin.",
+        "s": "But Fleming was curious and took a closer look."
+      },
+      {
+        "t": "Er bemerkte, dass rund um den Schimmel alle Bakterien gestorben waren.",
+        "s": "He noticed that all the bacteria around the mold had died."
+      },
+      {
+        "t": "Der Pilz produzierte offenbar einen Stoff, der Bakterien tötet.",
+        "s": "The fungus apparently produced a substance that kills bacteria."
+      },
+      {
+        "t": "Fleming nannte diesen Stoff Penicillin und veröffentlichte seine Ergebnisse.",
+        "s": "Fleming called this substance penicillin and published his results."
+      },
+      {
+        "t": "Zunächst interessierte sich jedoch kaum jemand dafür.",
+        "s": "At first, however, hardly anyone was interested in it."
+      },
+      {
+        "t": "Erst mehr als zehn Jahre später gelang es anderen Wissenschaftlern, aus dem Stoff ein Medikament herzustellen.",
+        "s": "Only more than ten years later did other scientists succeed in producing a medicine from the substance."
+      },
+      {
+        "t": "Seitdem hat das Penicillin unzählige Menschen vor dem Tod durch Infektionen gerettet.",
+        "s": "Since then penicillin has saved countless people from death by infection."
+      },
+      {
+        "t": "Fleming erhielt dafür 1945 zusammen mit zwei Kollegen den Nobelpreis für Medizin.",
+        "s": "For this, Fleming received the Nobel Prize in Medicine in 1945 together with two colleagues."
+      },
+      {
+        "t": "Ähnliche Geschichten gibt es viele: Auch die Röntgenstrahlen und die Mikrowelle wurden zufällig entdeckt.",
+        "s": "There are many similar stories: X-rays and the microwave oven were also discovered by chance."
+      },
+      {
+        "t": "In allen diesen Fällen suchten die Forscher eigentlich nach etwas ganz anderem.",
+        "s": "In all these cases the researchers were actually looking for something completely different."
+      },
+      {
+        "t": "Trotzdem wäre es falsch zu glauben, dass man für solche Erfolge nur Glück braucht.",
+        "s": "Still, it would be wrong to believe that all you need for such successes is luck."
+      },
+      {
+        "t": "Der Zufall hilft nur demjenigen, der gut vorbereitet ist und erkennt, was er sieht.",
+        "s": "Chance helps only the person who is well prepared and recognizes what they are seeing."
+      },
+      {
+        "t": "Fleming hatte jahrelang Bakterien erforscht und wusste deshalb sofort, dass er etwas Ungewöhnliches vor sich hatte.",
+        "s": "Fleming had researched bacteria for years and therefore knew immediately that he had something unusual in front of him."
+      },
+      {
+        "t": "Ohne Wissen und Neugier wäre die Schale einfach im Müll gelandet.",
+        "s": "Without knowledge and curiosity the dish would simply have ended up in the trash."
+      }
+    ],
+    "questions": [
+      {
+        "q": {
+          "t": "Wie stellen sich viele Menschen Forschung vor?",
+          "s": "How do many people imagine research?"
+        },
+        "options": [
+          "als genau geplante Arbeit",
+          "als reines Glücksspiel",
+          "als langweilige Büroarbeit"
+        ],
+        "answer": 0
+      },
+      {
+        "q": {
+          "t": "Was fand Fleming nach seinem Urlaub?",
+          "s": "What did Fleming find after his vacation?"
+        },
+        "options": [
+          "Alle Schalen waren zerbrochen.",
+          "In einer Schale war Schimmel gewachsen.",
+          "Seine Notizen waren verschwunden."
+        ],
+        "answer": 1
+      },
+      {
+        "q": {
+          "t": "Was war das Besondere an dem Schimmel?",
+          "s": "What was special about the mold?"
+        },
+        "options": [
+          "Er wuchs besonders schnell.",
+          "Er hatte eine ungewöhnliche Farbe.",
+          "Er tötete die Bakterien in seiner Nähe."
+        ],
+        "answer": 2
+      },
+      {
+        "q": {
+          "t": "Wann wurde aus Penicillin ein Medikament?",
+          "s": "When did penicillin become a medicine?"
+        },
+        "options": [
+          "noch im selben Sommer",
+          "mehr als zehn Jahre später",
+          "erst nach Flemings Tod"
+        ],
+        "answer": 1
+      },
+      {
+        "q": {
+          "t": "Welche Aussage passt zur Meinung des Textes?",
+          "s": "Which statement fits the opinion of the text?"
+        },
+        "options": [
+          "Zufall hilft nur dem, der gut vorbereitet ist.",
+          "Gute Forscher brauchen vor allem Glück.",
+          "Geplante Forschung ist überflüssig."
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  "sentences": [
+    {
+      "t": "Das Experiment ist gelungen.",
+      "s": "The experiment was successful."
+    },
+    {
+      "t": "Die Ursache ist noch unbekannt.",
+      "s": "The cause is still unknown."
+    },
+    {
+      "t": "Dafür gibt es keinen Beweis.",
+      "s": "There is no proof of that."
+    },
+    {
+      "t": "Man lernt aus Fehlern.",
+      "s": "You learn from mistakes."
+    },
+    {
+      "t": "Die Ergebnisse haben alle überrascht.",
+      "s": "The results surprised everyone."
+    },
+    {
+      "t": "Kinder sind sehr neugierig.",
+      "s": "Children are very curious."
+    },
+    {
+      "t": "Wer hat das Penicillin entdeckt?",
+      "s": "Who discovered penicillin?"
+    },
+    {
+      "t": "Irgendwann finden wir die Lösung.",
+      "s": "At some point we'll find the solution."
+    }
+  ],
+  "speaking": {
+    "title": {
+      "t": "Eine Entdeckung, die mich fasziniert",
+      "s": "A discovery that fascinates me"
+    },
+    "lines": [
+      {
+        "t": "Ich möchte über eine Entdeckung sprechen, die mich fasziniert.",
+        "s": "I'd like to talk about a discovery that fascinates me."
+      },
+      {
+        "t": "Es geht um das Penicillin, das vor fast hundert Jahren entdeckt wurde.",
+        "s": "It is about penicillin, which was discovered almost a hundred years ago."
+      },
+      {
+        "t": "Der Forscher fand es nicht durch einen Plan, sondern durch einen Zufall im Labor.",
+        "s": "The researcher found it not through a plan but by chance in the laboratory."
+      },
+      {
+        "t": "Er war neugierig genug, um eine verschimmelte Schale genauer zu untersuchen.",
+        "s": "He was curious enough to examine a moldy dish more closely."
+      },
+      {
+        "t": "Man kann sich heute kaum vorstellen, wie gefährlich einfache Infektionen früher waren.",
+        "s": "Today you can hardly imagine how dangerous simple infections used to be."
+      },
+      {
+        "t": "Durch diese Entdeckung wurden Millionen Menschen gerettet.",
+        "s": "Millions of people were saved by this discovery."
+      },
+      {
+        "t": "Für mich zeigt die Geschichte, wie wichtig Neugier in der Wissenschaft ist.",
+        "s": "For me the story shows how important curiosity is in science."
+      }
+    ],
+    "prompts": [
+      {
+        "q": {
+          "t": "Welche Entdeckung oder Erfindung finden Sie besonders wichtig?",
+          "s": "Which discovery or invention do you consider particularly important?"
+        },
+        "a": {
+          "t": "Besonders wichtig finde ich die Erfindung des Internets. Man kann heute in wenigen Sekunden Informationen aus der ganzen Welt finden.",
+          "s": "I consider the invention of the internet particularly important. Today you can find information from all over the world in a few seconds."
+        },
+        "h": "die Erfindung · man kann"
+      },
+      {
+        "q": {
+          "t": "Interessieren Sie sich für Wissenschaft? Für welches Gebiet?",
+          "s": "Are you interested in science? In which field?"
+        },
+        "a": {
+          "t": "Ja, ich interessiere mich vor allem für das Weltall. Ich lese gern Artikel darüber, was Forscher auf anderen Planeten entdeckt haben.",
+          "s": "Yes, I'm interested above all in space. I like reading articles about what researchers have discovered on other planets."
+        },
+        "h": "das Weltall · entdecken"
+      },
+      {
+        "q": {
+          "t": "Sollte der Staat mehr Geld für Forschung ausgeben?",
+          "s": "Should the government spend more money on research?"
+        },
+        "a": {
+          "t": "Meiner Meinung nach ja, denn ohne Forschung gäbe es keine neuen Medikamente. Allerdings sollte man die Ergebnisse immer verständlich erklären.",
+          "s": "In my opinion yes, because without research there would be no new medicines. However, the results should always be explained in an understandable way."
+        },
+        "h": "die Forschung · das Ergebnis"
+      }
+    ]
+  }
+}

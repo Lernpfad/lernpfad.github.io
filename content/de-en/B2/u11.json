@@ -1,0 +1,675 @@
+{
+  "id": "u11",
+  "level": "B2",
+  "emoji": "🎭",
+  "title": {
+    "t": "Gefühle und Charakter",
+    "s": "Feelings and character"
+  },
+  "goals": [
+    "Describe moods and feelings in detail",
+    "Describe a person's character with its strengths and weaknesses",
+    "Use adjectives as nouns: der Bekannte, etwas Neues"
+  ],
+  "words": [
+    {
+      "id": "w01",
+      "t": "die Stimmung",
+      "s": "mood, atmosphere",
+      "emoji": "",
+      "ex": {
+        "t": "Nach der guten Nachricht war die Stimmung im ganzen Büro ausgezeichnet.",
+        "s": "After the good news, the mood in the whole office was excellent."
+      }
+    },
+    {
+      "id": "w02",
+      "t": "die Laune",
+      "s": "mood (of one person); gute / schlechte Laune haben = to be in a good / bad mood",
+      "emoji": "",
+      "ex": {
+        "t": "Morgens vor dem ersten Kaffee hat mein Bruder immer schlechte Laune.",
+        "s": "In the morning, before his first coffee, my brother is always in a bad mood."
+      }
+    },
+    {
+      "id": "w03",
+      "t": "die Eigenschaft",
+      "s": "characteristic, quality",
+      "emoji": "",
+      "ex": {
+        "t": "Ehrlichkeit ist für mich die wichtigste Eigenschaft eines Freundes.",
+        "s": "For me, honesty is the most important quality in a friend."
+      }
+    },
+    {
+      "id": "w04",
+      "t": "zuverlässig",
+      "s": "reliable",
+      "emoji": "",
+      "ex": {
+        "t": "Auf Jonas kann man sich verlassen, er ist absolut zuverlässig.",
+        "s": "You can count on Jonas; he is absolutely reliable."
+      }
+    },
+    {
+      "id": "w05",
+      "t": "geduldig",
+      "s": "patient",
+      "emoji": "",
+      "ex": {
+        "t": "Eine gute Lehrerin bleibt geduldig, auch wenn sie etwas dreimal erklären muss.",
+        "s": "A good teacher stays patient even when she has to explain something three times."
+      }
+    },
+    {
+      "id": "w06",
+      "t": "ehrgeizig",
+      "s": "ambitious",
+      "emoji": "",
+      "ex": {
+        "t": "Sie ist sehr ehrgeizig und will in zwei Jahren Abteilungsleiterin sein.",
+        "s": "She is very ambitious and wants to be head of department in two years."
+      }
+    },
+    {
+      "id": "w07",
+      "t": "schüchtern",
+      "s": "shy",
+      "emoji": "",
+      "ex": {
+        "t": "Als Kind war ich so schüchtern, dass ich in der Schule kaum gesprochen habe.",
+        "s": "As a child I was so shy that I hardly spoke at school."
+      }
+    },
+    {
+      "id": "w08",
+      "t": "großzügig",
+      "s": "generous",
+      "emoji": "",
+      "ex": {
+        "t": "Mein Onkel ist großzügig: Er lädt immer die ganze Familie zum Essen ein.",
+        "s": "My uncle is generous: he always invites the whole family out to eat."
+      }
+    },
+    {
+      "id": "w09",
+      "t": "neidisch",
+      "s": "envious, jealous (of what someone has); neidisch sein auf + A",
+      "emoji": "",
+      "ex": {
+        "t": "Viele Kollegen waren neidisch auf ihren Erfolg.",
+        "s": "Many colleagues were envious of her success."
+      }
+    },
+    {
+      "id": "w10",
+      "t": "enttäuscht",
+      "s": "disappointed; enttäuscht sein von + D",
+      "emoji": "",
+      "ex": {
+        "t": "Ich war enttäuscht von dem Film, weil das Ende so langweilig war.",
+        "s": "I was disappointed by the movie because the ending was so boring."
+      }
+    },
+    {
+      "id": "w11",
+      "t": "erleichtert",
+      "s": "relieved",
+      "emoji": "",
+      "ex": {
+        "t": "Wir waren alle erleichtert, als das Ergebnis der Untersuchung gut war.",
+        "s": "We were all relieved when the result of the examination was good."
+      }
+    },
+    {
+      "id": "w12",
+      "t": "begeistert sein von + D",
+      "s": "to be enthusiastic about, to be thrilled by",
+      "emoji": "",
+      "ex": {
+        "t": "Die Kinder waren von dem Ausflug in den Zoo total begeistert.",
+        "s": "The children were absolutely thrilled by the trip to the zoo."
+      }
+    },
+    {
+      "id": "w13",
+      "t": "sich aufregen über + A",
+      "s": "to get upset about, to get worked up about",
+      "emoji": "",
+      "ex": {
+        "t": "Reg dich nicht über jede Kleinigkeit auf, das lohnt sich nicht.",
+        "s": "Don't get upset about every little thing; it isn't worth it."
+      }
+    },
+    {
+      "id": "w14",
+      "t": "die Sehnsucht",
+      "s": "longing, yearning; Sehnsucht haben nach + D",
+      "emoji": "",
+      "ex": {
+        "t": "Im Winter habe ich oft Sehnsucht nach der Sonne und dem Meer.",
+        "s": "In winter I often long for the sun and the sea."
+      }
+    },
+    {
+      "id": "w15",
+      "t": "verlegen",
+      "s": "embarrassed, self-conscious",
+      "emoji": "",
+      "ex": {
+        "t": "Er wurde ganz verlegen, als alle für ihn gesungen haben.",
+        "s": "He got quite embarrassed when everyone sang for him."
+      }
+    },
+    {
+      "id": "w16",
+      "t": "das Selbstbewusstsein",
+      "s": "self-confidence",
+      "emoji": "",
+      "ex": {
+        "t": "Seit sie die Prüfung bestanden hat, hat sie viel mehr Selbstbewusstsein.",
+        "s": "Since she passed the exam, she has had much more self-confidence."
+      }
+    }
+  ],
+  "phrases": [
+    {
+      "id": "p01",
+      "t": "Ich bin gerade nicht gut drauf.",
+      "s": "I'm not in a good mood right now."
+    },
+    {
+      "id": "p02",
+      "t": "Das hat mich wirklich gefreut.",
+      "s": "That really made me happy."
+    },
+    {
+      "id": "p03",
+      "t": "Das geht mir auf die Nerven.",
+      "s": "That gets on my nerves."
+    },
+    {
+      "id": "p04",
+      "t": "Ich mache mir Sorgen um dich.",
+      "s": "I'm worried about you."
+    },
+    {
+      "id": "p05",
+      "t": "Nimm es nicht persönlich.",
+      "s": "Don't take it personally."
+    },
+    {
+      "id": "p06",
+      "t": "Da fällt mir ein Stein vom Herzen.",
+      "s": "That's a load off my mind."
+    },
+    {
+      "id": "p07",
+      "t": "Ich an deiner Stelle wäre auch sauer.",
+      "s": "If I were you, I'd be angry too."
+    },
+    {
+      "id": "p08",
+      "t": "Er ist ein Mensch, auf den man sich verlassen kann.",
+      "s": "He is someone you can rely on."
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "t": "Was ist denn mit dir los?",
+      "s": "What's the matter with you?"
+    },
+    "speakers": {
+      "A": {
+        "name": "Paula",
+        "voice": "f"
+      },
+      "B": {
+        "name": "Stefan",
+        "voice": "m"
+      }
+    },
+    "lines": [
+      {
+        "sp": "A",
+        "t": "Stefan, du siehst so bedrückt aus. Was ist denn mit dir los?",
+        "s": "Stefan, you look so down. What's the matter with you?"
+      },
+      {
+        "sp": "B",
+        "t": "Ach, ich habe mich gestern furchtbar über meinen Chef aufgeregt.",
+        "s": "Oh, I got terribly upset about my boss yesterday."
+      },
+      {
+        "sp": "A",
+        "t": "Was ist denn passiert?",
+        "s": "What happened?"
+      },
+      {
+        "sp": "B",
+        "t": "Er hat mein Projekt einem neuen Kollegen gegeben, ohne vorher mit mir zu sprechen.",
+        "s": "He gave my project to a new colleague without talking to me first."
+      },
+      {
+        "sp": "A",
+        "t": "Das verstehe ich. Ich an deiner Stelle wäre auch enttäuscht.",
+        "s": "I understand that. If I were you, I'd be disappointed too."
+      },
+      {
+        "sp": "B",
+        "t": "Das Schlimme ist: Ich habe monatelang daran gearbeitet und war so stolz darauf.",
+        "s": "The bad thing is: I worked on it for months and was so proud of it."
+      },
+      {
+        "sp": "A",
+        "t": "Hast du ihm gesagt, wie du dich fühlst?",
+        "s": "Have you told him how you feel?"
+      },
+      {
+        "sp": "B",
+        "t": "Noch nicht. Ich bin leider zu schüchtern für solche Gespräche.",
+        "s": "Not yet. Unfortunately, I'm too shy for conversations like that."
+      },
+      {
+        "sp": "A",
+        "t": "Sprich ruhig mit ihm. Du bist zuverlässig und fleißig, das weiß er genau.",
+        "s": "Go ahead and talk to him. You are reliable and hard-working, and he knows that very well."
+      },
+      {
+        "sp": "B",
+        "t": "Du hast recht. Danke, jetzt bin ich schon etwas erleichtert.",
+        "s": "You're right. Thanks, I already feel a bit relieved."
+      }
+    ]
+  },
+  "grammar": [
+    {
+      "id": "g01",
+      "title": {
+        "t": "Der Bekannte, etwas Neues, das Gute",
+        "s": "Adjectives used as nouns"
+      },
+      "explain": "Many adjectives and participles can be used as **nouns**. They get a capital letter, but they keep their **adjective endings**: **der Bekannte** (the male acquaintance), **die Bekannte** (the female acquaintance), **ein Bekannter**, **eine Bekannte**, **die Bekannten** (plural), **mit einem Bekannten**.\nCommon examples for people: der/die **Deutsche**, **Angestellte**, **Erwachsene**, **Jugendliche**, **Verwandte**, **Kranke**, **Fremde**, **Arbeitslose**.\nNeuter forms describe something abstract: **das Gute**, **das Schlimme**, **das Wichtigste**. After **etwas, nichts, viel, wenig** the word ends in **-es**: **etwas Neues**, **nichts Besonderes**, **viel Gutes**. After **alles** it ends in **-e**: **alles Gute**.",
+      "examples": [
+        {
+          "t": "Ein Bekannter von mir arbeitet bei der Stadt.",
+          "s": "An acquaintance of mine works for the city."
+        },
+        {
+          "t": "Das Schlimme ist, dass er nie zuhört.",
+          "s": "The bad thing is that he never listens."
+        },
+        {
+          "t": "Hast du am Wochenende etwas Schönes gemacht?",
+          "s": "Did you do anything nice on the weekend?"
+        },
+        {
+          "t": "Die Jugendlichen im Verein sind sehr ehrgeizig.",
+          "s": "The young people in the club are very ambitious."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "choice",
+          "t": "Gestern habe ich einen alten ___ im Supermarkt getroffen.",
+          "options": [
+            "Bekannte",
+            "Bekannten",
+            "Bekannter"
+          ],
+          "answer": 1,
+          "s": "Yesterday I met an old acquaintance at the supermarket.",
+          "why": "Accusative masculine after einen: the adjective noun ends in -en → einen Bekannten."
+        },
+        {
+          "type": "choice",
+          "t": "Ein ___ hat mir auf der Straße den Weg gezeigt.",
+          "options": [
+            "Fremder",
+            "Fremde",
+            "Fremden"
+          ],
+          "answer": 0,
+          "s": "A stranger showed me the way on the street.",
+          "why": "Nominative masculine after ein: the ending shows the gender → ein Fremder."
+        },
+        {
+          "type": "choice",
+          "t": "Gibt es in der Firma etwas ___?",
+          "options": [
+            "Neue",
+            "Neuen",
+            "Neues"
+          ],
+          "answer": 2,
+          "s": "Is there anything new at the company?",
+          "why": "After etwas the adjective noun is neuter and ends in -es → etwas Neues."
+        },
+        {
+          "type": "type",
+          "t": "Ich wünsche dir alles ___ zum Geburtstag!",
+          "answer": [
+            "Gute"
+          ],
+          "s": "I wish you all the best for your birthday!",
+          "why": "After alles the adjective noun ends in -e → alles Gute."
+        },
+        {
+          "type": "type",
+          "t": "Meine Schwester ist mit einem ___ verheiratet.",
+          "answer": [
+            "Deutschen"
+          ],
+          "s": "My sister is married to a German.",
+          "why": "Dative masculine after einem: ending -en → mit einem Deutschen.",
+          "hint": "deutsch"
+        },
+        {
+          "type": "order",
+          "t": "Das Wichtigste ist die Gesundheit.",
+          "s": "The most important thing is health."
+        },
+        {
+          "type": "type",
+          "task": "Shorten it with an adjective noun.",
+          "cue": "Am Wochenende haben wir etwas gemacht, das besonders war.",
+          "t": "Am Wochenende haben wir etwas ___ gemacht.",
+          "answer": [
+            "Besonderes"
+          ],
+          "s": "On the weekend we did something special.",
+          "why": "etwas + adjective noun with -es and a capital letter → etwas Besonderes."
+        },
+        {
+          "type": "choice",
+          "task": "Which sentence is correct?",
+          "cue": "Sie sprechen über die Leute, die im Büro angestellt sind.",
+          "t": "___",
+          "options": [
+            "Die Angestellten sind mit der Stimmung im Büro zufrieden.",
+            "Die Angestellte sind mit der Stimmung im Büro zufrieden.",
+            "Die Angestellter sind mit der Stimmung im Büro zufrieden."
+          ],
+          "answer": 0,
+          "s": "The employees are happy with the mood in the office.",
+          "why": "Plural with the definite article: the adjective noun ends in -en → die Angestellten."
+        }
+      ],
+      "table": [
+        [
+          "",
+          "masculine",
+          "feminine",
+          "plural"
+        ],
+        [
+          "nominative",
+          "der Bekannte / ein Bekannter",
+          "die Bekannte / eine Bekannte",
+          "die Bekannten / Bekannte"
+        ],
+        [
+          "accusative",
+          "den Bekannten / einen Bekannten",
+          "die Bekannte / eine Bekannte",
+          "die Bekannten / Bekannte"
+        ],
+        [
+          "dative",
+          "dem Bekannten / einem Bekannten",
+          "der Bekannten / einer Bekannten",
+          "den Bekannten / Bekannten"
+        ]
+      ],
+      "thead": true
+    }
+  ],
+  "reading": {
+    "title": {
+      "t": "Der stille Kollege",
+      "s": "The quiet colleague"
+    },
+    "text": [
+      {
+        "t": "Als Jana vor einem Jahr in der neuen Firma anfing, fiel ihr ein Kollege sofort auf: Herr Brandt.",
+        "s": "When Jana started at the new company a year ago, one colleague caught her attention right away: Mr. Brandt."
+      },
+      {
+        "t": "Er sagte in Besprechungen fast nie etwas und aß mittags meistens allein.",
+        "s": "He hardly ever said anything in meetings and usually ate lunch alone."
+      },
+      {
+        "t": "Die anderen hielten ihn für arrogant, und auch Jana fand ihn am Anfang unfreundlich.",
+        "s": "The others thought he was arrogant, and at first Jana also found him unfriendly."
+      },
+      {
+        "t": "Dann musste sie mit ihm zusammen ein schwieriges Projekt übernehmen.",
+        "s": "Then she had to take on a difficult project together with him."
+      },
+      {
+        "t": "Schon in der ersten Woche merkte sie, wie falsch ihr Eindruck gewesen war.",
+        "s": "In the very first week she noticed how wrong her impression had been."
+      },
+      {
+        "t": "Herr Brandt war nicht arrogant, sondern einfach sehr schüchtern.",
+        "s": "Mr. Brandt was not arrogant but simply very shy."
+      },
+      {
+        "t": "Er hörte geduldig zu, erklärte ihr alles zweimal und blieb abends länger, wenn sie Hilfe brauchte.",
+        "s": "He listened patiently, explained everything to her twice and stayed longer in the evening when she needed help."
+      },
+      {
+        "t": "Jana erfuhr auch, warum er mittags allein aß: Er telefonierte in der Pause jeden Tag mit seiner kranken Mutter.",
+        "s": "Jana also learned why he ate alone at lunchtime: during the break he called his sick mother every day."
+      },
+      {
+        "t": "Niemand in der Abteilung hatte ihn je danach gefragt.",
+        "s": "Nobody in the department had ever asked him about it."
+      },
+      {
+        "t": "Als das Projekt fast gescheitert wäre, regte er sich nicht auf, sondern suchte ruhig nach einer Lösung.",
+        "s": "When the project almost failed, he did not get upset but calmly looked for a solution."
+      },
+      {
+        "t": "Zwei Abende lang prüfte er jede Zahl, bis er den Fehler in der Planung gefunden hatte.",
+        "s": "For two evenings he checked every number until he had found the mistake in the planning."
+      },
+      {
+        "t": "Am Ende lobte die Chefin das Team, und Herr Brandt wurde ganz verlegen.",
+        "s": "In the end the boss praised the team, and Mr. Brandt got quite embarrassed."
+      },
+      {
+        "t": "Jana war erleichtert und auch ein bisschen stolz.",
+        "s": "Jana was relieved and also a little proud."
+      },
+      {
+        "t": "Heute essen die beiden oft zusammen zu Mittag, und er erzählt sogar von seiner Familie.",
+        "s": "Today the two of them often have lunch together, and he even talks about his family."
+      },
+      {
+        "t": "Auch die anderen Kollegen haben ihre Meinung inzwischen geändert und bitten ihn oft um Rat.",
+        "s": "The other colleagues have also changed their minds by now and often ask him for advice."
+      },
+      {
+        "t": "Jana hat aus dieser Erfahrung etwas Wichtiges gelernt.",
+        "s": "Jana learned something important from this experience."
+      },
+      {
+        "t": "Man sollte einen Menschen nicht nach dem ersten Eindruck beurteilen.",
+        "s": "You should not judge a person by the first impression."
+      },
+      {
+        "t": "Hinter einem stillen Gesicht steckt manchmal der zuverlässigste Kollege der ganzen Abteilung.",
+        "s": "Behind a quiet face there is sometimes the most reliable colleague in the whole department."
+      }
+    ],
+    "questions": [
+      {
+        "q": {
+          "t": "Wie fanden die Kollegen Herrn Brandt am Anfang?",
+          "s": "What did the colleagues think of Mr. Brandt at first?"
+        },
+        "options": [
+          "Sie hielten ihn für arrogant.",
+          "Sie fanden ihn sehr lustig.",
+          "Sie hielten ihn für faul."
+        ],
+        "answer": 0
+      },
+      {
+        "q": {
+          "t": "Warum sprach Herr Brandt in Besprechungen so wenig?",
+          "s": "Why did Mr. Brandt speak so little in meetings?"
+        },
+        "options": [
+          "Weil er die Kollegen nicht mochte.",
+          "Weil er schüchtern war.",
+          "Weil er kein Deutsch konnte."
+        ],
+        "answer": 1
+      },
+      {
+        "q": {
+          "t": "Wie reagierte er, als es im Projekt Probleme gab?",
+          "s": "How did he react when there were problems in the project?"
+        },
+        "options": [
+          "Er regte sich furchtbar auf.",
+          "Er gab das Projekt ab.",
+          "Er blieb ruhig und suchte eine Lösung."
+        ],
+        "answer": 2
+      },
+      {
+        "q": {
+          "t": "Was hat sich zwischen Jana und Herrn Brandt verändert?",
+          "s": "What has changed between Jana and Mr. Brandt?"
+        },
+        "options": [
+          "Sie arbeiten nicht mehr zusammen.",
+          "Sie verstehen sich jetzt gut.",
+          "Sie streiten sich häufiger."
+        ],
+        "answer": 1
+      },
+      {
+        "q": {
+          "t": "Was möchte der Text vor allem zeigen?",
+          "s": "What does the text mainly want to show?"
+        },
+        "options": [
+          "Dass stille Menschen schlechte Kollegen sind.",
+          "Dass Projekte oft scheitern.",
+          "Dass der erste Eindruck täuschen kann."
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  "sentences": [
+    {
+      "t": "Ich habe heute richtig gute Laune.",
+      "s": "I'm in a really good mood today."
+    },
+    {
+      "t": "Sie ist geduldig und zuverlässig.",
+      "s": "She is patient and reliable."
+    },
+    {
+      "t": "Reg dich bitte nicht so auf!",
+      "s": "Please don't get so upset!"
+    },
+    {
+      "t": "Er war von dem Konzert begeistert.",
+      "s": "He was thrilled by the concert."
+    },
+    {
+      "t": "Wir waren alle sehr erleichtert.",
+      "s": "We were all very relieved."
+    },
+    {
+      "t": "Mein Nachbar ist ein großzügiger Mensch.",
+      "s": "My neighbor is a generous person."
+    },
+    {
+      "t": "Sei nicht neidisch auf deine Schwester.",
+      "s": "Don't be envious of your sister."
+    },
+    {
+      "t": "Ich wünsche dir alles Gute.",
+      "s": "I wish you all the best."
+    }
+  ],
+  "speaking": {
+    "title": {
+      "t": "Meine beste Freundin",
+      "s": "My best friend"
+    },
+    "lines": [
+      {
+        "t": "Ich möchte euch heute meine beste Freundin vorstellen.",
+        "s": "Today I'd like to introduce my best friend to you."
+      },
+      {
+        "t": "Sie heißt Carla, und wir kennen uns seit der Schulzeit.",
+        "s": "Her name is Carla, and we have known each other since our school days."
+      },
+      {
+        "t": "Ihre wichtigste Eigenschaft ist, dass sie absolut zuverlässig ist.",
+        "s": "Her most important quality is that she is absolutely reliable."
+      },
+      {
+        "t": "Wenn ich schlechte Laune habe, bleibt sie geduldig und hört mir einfach zu.",
+        "s": "When I'm in a bad mood, she stays patient and simply listens to me."
+      },
+      {
+        "t": "Sie ist außerdem sehr großzügig und teilt alles mit ihren Freunden.",
+        "s": "She is also very generous and shares everything with her friends."
+      },
+      {
+        "t": "Manchmal regt sie sich zu schnell über Kleinigkeiten auf, aber das dauert nie lange.",
+        "s": "Sometimes she gets upset about little things too quickly, but it never lasts long."
+      },
+      {
+        "t": "Ich bin sehr dankbar, dass ich einen Menschen wie sie kenne.",
+        "s": "I'm very grateful that I know a person like her."
+      }
+    ],
+    "prompts": [
+      {
+        "q": {
+          "t": "Welche Eigenschaften sind Ihnen bei Freunden wichtig?",
+          "s": "Which qualities are important to you in friends?"
+        },
+        "a": {
+          "t": "Am wichtigsten ist mir, dass ein Freund zuverlässig und ehrlich ist. Außerdem sollte er geduldig sein und zuhören können.",
+          "s": "What matters most to me is that a friend is reliable and honest. He should also be patient and able to listen."
+        },
+        "h": "zuverlässig · ehrlich · geduldig"
+      },
+      {
+        "q": {
+          "t": "Worüber regen Sie sich im Alltag auf?",
+          "s": "What do you get upset about in everyday life?"
+        },
+        "a": {
+          "t": "Ich rege mich oft über unpünktliche Züge auf. Auch laute Nachbarn gehen mir manchmal auf die Nerven.",
+          "s": "I often get upset about trains that are late. Loud neighbors also get on my nerves sometimes."
+        },
+        "h": "sich aufregen über · auf die Nerven gehen"
+      },
+      {
+        "q": {
+          "t": "Erzählen Sie von einem Moment, in dem Sie erleichtert waren.",
+          "s": "Tell us about a moment when you were relieved."
+        },
+        "a": {
+          "t": "Letztes Jahr hatte ich eine wichtige Prüfung. Als ich erfuhr, dass ich bestanden hatte, fiel mir ein Stein vom Herzen.",
+          "s": "Last year I had an important exam. When I learned that I had passed, it was a load off my mind."
+        },
+        "h": "erleichtert · ein Stein vom Herzen"
+      }
+    ]
+  }
+}

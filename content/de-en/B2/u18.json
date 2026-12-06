@@ -1,0 +1,671 @@
+{
+  "id": "u18",
+  "level": "B2",
+  "emoji": "⚖",
+  "title": {
+    "t": "Recht im Alltag",
+    "s": "Law in everyday life"
+  },
+  "goals": [
+    "Talk about rights, duties and contracts",
+    "Describe a legal problem and ask for advice",
+    "Give reasons and contrasts with weil, da, denn, deshalb, obwohl and trotzdem"
+  ],
+  "words": [
+    {
+      "id": "w01",
+      "t": "das Gesetz",
+      "s": "law, act (plural: die Gesetze)",
+      "emoji": "📜",
+      "ex": {
+        "t": "Vor dem Gesetz sind alle Menschen gleich.",
+        "s": "All people are equal before the law."
+      },
+      "sym": true
+    },
+    {
+      "id": "w02",
+      "t": "das Recht",
+      "s": "right; law (as a system); das Recht haben, etwas zu tun = to have the right to do something",
+      "emoji": "⚖",
+      "ex": {
+        "t": "Jeder Kunde hat das Recht, die Ware innerhalb von zwei Wochen zurückzuschicken.",
+        "s": "Every customer has the right to send the goods back within two weeks."
+      },
+      "sym": true
+    },
+    {
+      "id": "w03",
+      "t": "die Pflicht",
+      "s": "duty, obligation",
+      "emoji": "",
+      "ex": {
+        "t": "Eltern haben die Pflicht, ihre Kinder in die Schule zu schicken.",
+        "s": "Parents have the duty to send their children to school."
+      }
+    },
+    {
+      "id": "w04",
+      "t": "der Vertrag",
+      "s": "contract (plural: die Verträge)",
+      "emoji": "📄",
+      "ex": {
+        "t": "Lesen Sie den Vertrag genau, bevor Sie ihn unterschreiben.",
+        "s": "Read the contract carefully before you sign it."
+      },
+      "sym": true
+    },
+    {
+      "id": "w05",
+      "t": "der Anwalt",
+      "s": "lawyer (female: die Anwältin)",
+      "emoji": "",
+      "ex": {
+        "t": "Wir haben einen Anwalt gefragt, was wir tun können.",
+        "s": "We asked a lawyer what we can do."
+      }
+    },
+    {
+      "id": "w06",
+      "t": "vor Gericht gehen",
+      "s": "to go to court",
+      "emoji": "",
+      "ex": {
+        "t": "Wenn der Vermieter die Kaution nicht zurückzahlt, gehe ich vor Gericht.",
+        "s": "If the landlord doesn't pay back the deposit, I'll go to court."
+      }
+    },
+    {
+      "id": "w07",
+      "t": "der Zeuge",
+      "s": "witness (female: die Zeugin)",
+      "emoji": "👁",
+      "ex": {
+        "t": "Zum Glück gab es einen Zeugen, der den Unfall gesehen hatte.",
+        "s": "Luckily there was a witness who had seen the accident."
+      },
+      "sym": true
+    },
+    {
+      "id": "w08",
+      "t": "die Strafe",
+      "s": "punishment, penalty, fine",
+      "emoji": "",
+      "ex": {
+        "t": "Für Fahren ohne Fahrschein muss man sechzig Euro Strafe zahlen.",
+        "s": "For riding without a ticket you have to pay a sixty-euro fine."
+      }
+    },
+    {
+      "id": "w09",
+      "t": "das Bußgeld",
+      "s": "fine (for a traffic or administrative offense)",
+      "emoji": "",
+      "ex": {
+        "t": "Wer bei Rot über die Ampel fährt, bekommt ein hohes Bußgeld.",
+        "s": "Anyone who runs a red light gets a heavy fine."
+      }
+    },
+    {
+      "id": "w10",
+      "t": "Anzeige erstatten",
+      "s": "to report an offense to the police, to file charges",
+      "emoji": "",
+      "ex": {
+        "t": "Nach dem Einbruch hat sie bei der Polizei Anzeige erstattet.",
+        "s": "After the burglary she filed a report with the police."
+      }
+    },
+    {
+      "id": "w11",
+      "t": "der Diebstahl",
+      "s": "theft",
+      "emoji": "",
+      "ex": {
+        "t": "Der Diebstahl des Fahrrads wurde von einer Kamera gefilmt.",
+        "s": "The theft of the bicycle was filmed by a camera."
+      }
+    },
+    {
+      "id": "w12",
+      "t": "der Betrug",
+      "s": "fraud",
+      "emoji": "",
+      "ex": {
+        "t": "Der Anruf von der angeblichen Bank war ein Betrug.",
+        "s": "The call from the supposed bank was a fraud."
+      }
+    },
+    {
+      "id": "w13",
+      "t": "haften für + A",
+      "s": "to be liable for",
+      "emoji": "",
+      "ex": {
+        "t": "Eltern haften nicht immer für die Schäden, die ihre Kinder verursachen.",
+        "s": "Parents are not always liable for the damage their children cause."
+      }
+    },
+    {
+      "id": "w14",
+      "t": "die Widerrufsfrist",
+      "s": "cancellation period, cooling-off period",
+      "emoji": "",
+      "ex": {
+        "t": "Bei Käufen im Internet beträgt die Widerrufsfrist vierzehn Tage.",
+        "s": "For purchases on the internet the cancellation period is fourteen days."
+      }
+    },
+    {
+      "id": "w15",
+      "t": "das Kleingedruckte",
+      "s": "fine print",
+      "emoji": "",
+      "ex": {
+        "t": "Im Kleingedruckten stand, dass sich der Vertrag automatisch verlängert.",
+        "s": "The fine print said that the contract is extended automatically."
+      }
+    },
+    {
+      "id": "w16",
+      "t": "sich an die Regeln halten",
+      "s": "to follow the rules, to stick to the rules",
+      "emoji": "",
+      "ex": {
+        "t": "Im Straßenverkehr müssen sich alle an die Regeln halten.",
+        "s": "In road traffic everyone has to follow the rules."
+      }
+    }
+  ],
+  "phrases": [
+    {
+      "id": "p01",
+      "t": "Das ist gesetzlich verboten.",
+      "s": "That is prohibited by law."
+    },
+    {
+      "id": "p02",
+      "t": "Dazu bin ich nicht verpflichtet.",
+      "s": "I'm not obliged to do that."
+    },
+    {
+      "id": "p03",
+      "t": "Ich möchte den Vertrag kündigen.",
+      "s": "I'd like to cancel the contract."
+    },
+    {
+      "id": "p04",
+      "t": "Ich habe das Recht auf eine Erklärung.",
+      "s": "I have the right to an explanation."
+    },
+    {
+      "id": "p05",
+      "t": "Das lasse ich mir nicht gefallen.",
+      "s": "I won't put up with that."
+    },
+    {
+      "id": "p06",
+      "t": "Ich nehme mir einen Anwalt.",
+      "s": "I'm getting a lawyer."
+    },
+    {
+      "id": "p07",
+      "t": "Können Sie das beweisen?",
+      "s": "Can you prove that?"
+    },
+    {
+      "id": "p08",
+      "t": "Da kann man leider nichts machen.",
+      "s": "Unfortunately, nothing can be done about that."
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "t": "Der Vertrag im Fitnessstudio",
+      "s": "The gym contract"
+    },
+    "speakers": {
+      "A": {
+        "name": "Golnaz",
+        "voice": "f"
+      },
+      "B": {
+        "name": "Erik",
+        "voice": "m"
+      }
+    },
+    "lines": [
+      {
+        "sp": "A",
+        "t": "Erik, du kennst dich doch mit Verträgen aus. Darf ich dich etwas fragen?",
+        "s": "Erik, you know about contracts, don't you? May I ask you something?"
+      },
+      {
+        "sp": "B",
+        "t": "Natürlich. Worum geht es denn?",
+        "s": "Of course. What is it about?"
+      },
+      {
+        "sp": "A",
+        "t": "Ich wollte mein Fitnessstudio kündigen, weil ich nach Bonn ziehe. Aber die sagen, das geht nicht.",
+        "s": "I wanted to cancel my gym membership because I'm moving to Bonn. But they say that isn't possible."
+      },
+      {
+        "sp": "B",
+        "t": "Wie lange läuft dein Vertrag denn noch?",
+        "s": "How much longer does your contract run?"
+      },
+      {
+        "sp": "A",
+        "t": "Noch acht Monate. Obwohl ich gar nicht mehr hingehen kann, soll ich weiter zahlen.",
+        "s": "Another eight months. Although I can't go there anymore at all, I'm supposed to keep paying."
+      },
+      {
+        "sp": "B",
+        "t": "Das ist ärgerlich, aber leider normal. Ein Umzug ist kein Grund für eine sofortige Kündigung.",
+        "s": "That's annoying, but unfortunately normal. A move is no reason for immediate cancellation."
+      },
+      {
+        "sp": "A",
+        "t": "Im Ernst? Davon stand nichts im Vertrag.",
+        "s": "Seriously? There was nothing about that in the contract."
+      },
+      {
+        "sp": "B",
+        "t": "Doch, bestimmt im Kleingedruckten. Hast du es denn gelesen?",
+        "s": "Yes there was, surely in the fine print. Did you read it?"
+      },
+      {
+        "sp": "A",
+        "t": "Ehrlich gesagt nicht. Soll ich mir jetzt einen Anwalt nehmen?",
+        "s": "To be honest, no. Should I get a lawyer now?"
+      },
+      {
+        "sp": "B",
+        "t": "Das lohnt sich nicht. Frag lieber, ob jemand anderes deinen Vertrag übernehmen kann.",
+        "s": "That isn't worth it. Better ask whether someone else can take over your contract."
+      }
+    ]
+  },
+  "grammar": [
+    {
+      "id": "g01",
+      "title": {
+        "t": "Weil, da, denn, deshalb – obwohl, trotzdem",
+        "s": "Giving reasons and contrasts"
+      },
+      "explain": "**Reasons.** **weil** and **da** start a subordinate clause, so the verb goes to the **end**: Ich kündige, **weil** ich **umziehe**. *da* is more formal and often stands at the beginning: **Da** der Vertrag noch **läuft**, muss sie zahlen. **denn** joins two main clauses and does **not** change the word order: Ich kündige, **denn** ich **ziehe** um. **deshalb / deswegen / daher** stand in the clause with the **result**; the verb comes right after them: Ich ziehe um, **deshalb kündige** ich. **nämlich** gives a reason afterwards and stands after the verb: Ich kündige. Ich ziehe **nämlich** um.\n**Contrasts.** **obwohl** starts a subordinate clause (verb at the end): **Obwohl** ich nicht mehr **hingehe**, muss ich zahlen. **trotzdem / dennoch** stand in the main clause, verb right after: Ich gehe nicht mehr hin, **trotzdem muss** ich zahlen.\nWith a noun: **wegen** + genitive (because of), **trotz** + genitive (in spite of): **wegen** des Umzugs, **trotz** des Vertrags.",
+      "examples": [
+        {
+          "t": "Da es keine Zeugen gab, konnte die Polizei nichts tun.",
+          "s": "Since there were no witnesses, the police couldn't do anything."
+        },
+        {
+          "t": "Er hat den Vertrag unterschrieben, obwohl er das Kleingedruckte nicht gelesen hatte.",
+          "s": "He signed the contract although he hadn't read the fine print."
+        },
+        {
+          "t": "Sie fuhr zu schnell, deshalb bekam sie ein Bußgeld.",
+          "s": "She was driving too fast, so she got a fine."
+        },
+        {
+          "t": "Der Anwalt war teuer, trotzdem hat es sich gelohnt.",
+          "s": "The lawyer was expensive, but it was still worth it."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "choice",
+          "t": "Ich musste eine Strafe zahlen, ___ ich keinen Fahrschein hatte.",
+          "options": [
+            "denn",
+            "weil",
+            "deshalb"
+          ],
+          "answer": 1,
+          "s": "I had to pay a fine because I didn't have a ticket.",
+          "why": "The verb hatte is at the end, so it is a subordinate clause → weil."
+        },
+        {
+          "type": "choice",
+          "t": "Er hatte recht, ___ hat er vor Gericht verloren.",
+          "options": [
+            "obwohl",
+            "weil",
+            "trotzdem"
+          ],
+          "answer": 2,
+          "s": "He was right; nevertheless he lost in court.",
+          "why": "The verb comes right after the connector (main clause) and there is a contrast → trotzdem."
+        },
+        {
+          "type": "choice",
+          "t": "Wir haben Anzeige erstattet, ___ unser Auto wurde gestohlen.",
+          "options": [
+            "denn",
+            "weil",
+            "da"
+          ],
+          "answer": 0,
+          "s": "We filed a report because our car was stolen.",
+          "why": "The word order stays normal (verb second), so the connector is denn."
+        },
+        {
+          "type": "type",
+          "t": "___ sie den Vertrag gekündigt hatte, bekam sie weiter Rechnungen.",
+          "answer": [
+            "Obwohl"
+          ],
+          "s": "Although she had canceled the contract, she kept getting bills.",
+          "why": "A contrast in a subordinate clause (verb at the end) → obwohl."
+        },
+        {
+          "type": "type",
+          "t": "Die Widerrufsfrist war vorbei, ___ konnte er die Ware nicht zurückschicken.",
+          "answer": [
+            "deshalb",
+            "deswegen",
+            "daher"
+          ],
+          "s": "The cancellation period was over, so he couldn't send the goods back.",
+          "why": "The second clause gives the result and the verb follows directly → deshalb / deswegen / daher."
+        },
+        {
+          "type": "order",
+          "t": "Trotzdem muss ich weiter zahlen.",
+          "s": "Nevertheless I have to keep paying."
+        },
+        {
+          "type": "type",
+          "task": "Join the sentences with weil.",
+          "cue": "Ich kann nicht kündigen. Der Vertrag läuft noch ein Jahr.",
+          "t": "Ich kann nicht kündigen, weil der Vertrag noch ein Jahr ___.",
+          "answer": [
+            "läuft"
+          ],
+          "s": "I can't cancel because the contract runs for another year.",
+          "why": "After weil the conjugated verb goes to the end of the clause."
+        },
+        {
+          "type": "choice",
+          "task": "Which sentence is correct?",
+          "cue": "Jemand erklärt, warum er zum Anwalt geht.",
+          "t": "___",
+          "options": [
+            "Ich gehe zum Anwalt, weil ich Hilfe brauche.",
+            "Ich gehe zum Anwalt, weil ich brauche Hilfe.",
+            "Ich gehe zum Anwalt, denn ich Hilfe brauche."
+          ],
+          "answer": 0,
+          "s": "I'm going to the lawyer because I need help.",
+          "why": "weil sends the verb to the end; denn would keep the verb in second position."
+        }
+      ],
+      "table": [
+        [
+          "",
+          "subordinate clause (verb last)",
+          "main clause (verb second)"
+        ],
+        [
+          "reason",
+          "weil, da",
+          "denn, deshalb, deswegen, daher, nämlich"
+        ],
+        [
+          "contrast",
+          "obwohl",
+          "trotzdem, dennoch"
+        ]
+      ],
+      "thead": true
+    }
+  ],
+  "reading": {
+    "title": {
+      "t": "Bestellt, bezahlt, bereut",
+      "s": "Ordered, paid, regretted"
+    },
+    "text": [
+      {
+        "t": "Es war kurz vor Mitternacht, als Dennis Krämer im Internet ein Angebot entdeckte, das zu gut klang, um wahr zu sein.",
+        "s": "It was shortly before midnight when Dennis Krämer discovered an offer on the internet that sounded too good to be true."
+      },
+      {
+        "t": "Ein neues Markenhandy sollte nur dreihundert statt achthundert Euro kosten.",
+        "s": "A new brand-name cell phone was supposed to cost only three hundred instead of eight hundred euros."
+      },
+      {
+        "t": "Die Internetseite sah professionell aus, und angeblich waren nur noch fünf Geräte auf Lager.",
+        "s": "The website looked professional, and supposedly there were only five devices left in stock."
+      },
+      {
+        "t": "Dennis dachte nicht lange nach und überwies das Geld sofort.",
+        "s": "Dennis didn't think long and transferred the money right away."
+      },
+      {
+        "t": "Eine Woche später hatte er immer noch kein Paket bekommen.",
+        "s": "A week later he still hadn't received a package."
+      },
+      {
+        "t": "Auf seine Nachrichten antwortete niemand, und die Telefonnummer auf der Seite existierte nicht.",
+        "s": "Nobody answered his messages, and the phone number on the website didn't exist."
+      },
+      {
+        "t": "Kurz darauf war die ganze Internetseite verschwunden.",
+        "s": "Shortly afterward the whole website had disappeared."
+      },
+      {
+        "t": "Dennis ging zur Polizei und erstattete Anzeige wegen Betrugs.",
+        "s": "Dennis went to the police and filed a report for fraud."
+      },
+      {
+        "t": "Der Beamte erklärte ihm, dass solche Fälle sehr häufig sind und die Täter meistens im Ausland sitzen.",
+        "s": "The officer explained to him that such cases are very common and that the perpetrators are usually abroad."
+      },
+      {
+        "t": "Die Chancen, das Geld zurückzubekommen, seien deshalb leider gering.",
+        "s": "The chances of getting the money back were therefore unfortunately small, he said."
+      },
+      {
+        "t": "Bei der Verbraucherzentrale erfuhr Dennis, woran man unseriöse Angebote erkennt.",
+        "s": "At the consumer advice center Dennis learned how to recognize dubious offers."
+      },
+      {
+        "t": "Verdächtig ist es, wenn ein Preis viel niedriger ist als überall sonst und wenn man nur per Überweisung bezahlen kann.",
+        "s": "It is suspicious when a price is much lower than everywhere else and when you can pay only by bank transfer."
+      },
+      {
+        "t": "Auf einer seriösen Seite findet man außerdem immer eine vollständige Adresse und Informationen zur Widerrufsfrist.",
+        "s": "On a reputable site you will also always find a complete address and information about the cancellation period."
+      },
+      {
+        "t": "Bei Käufen im Internet hat man nämlich das Recht, die Ware innerhalb von vierzehn Tagen ohne Grund zurückzuschicken.",
+        "s": "For purchases on the internet you have the right to send the goods back within fourteen days without giving a reason."
+      },
+      {
+        "t": "Wer mit Kreditkarte oder über einen bekannten Zahlungsdienst bezahlt, kann sein Geld bei Betrug oft zurückholen.",
+        "s": "Anyone who pays by credit card or through a well-known payment service can often get their money back in the event of fraud."
+      },
+      {
+        "t": "Dennis hatte das alles nicht gewusst.",
+        "s": "Dennis hadn't known any of this."
+      },
+      {
+        "t": "Die dreihundert Euro waren weg, aber er hat seine Lektion gelernt.",
+        "s": "The three hundred euros were gone, but he has learned his lesson."
+      },
+      {
+        "t": "Heute liest er zuerst die Bewertungen und das Kleingedruckte, und bei besonders günstigen Angeboten wird er misstrauisch.",
+        "s": "Today he reads the reviews and the fine print first, and he becomes suspicious of particularly cheap offers."
+      }
+    ],
+    "questions": [
+      {
+        "q": {
+          "t": "Warum bestellte Dennis das Handy so schnell?",
+          "s": "Why did Dennis order the cell phone so quickly?"
+        },
+        "options": [
+          "Weil sein altes Handy kaputt war.",
+          "Weil der Preis sehr niedrig war und es angeblich nur wenige Geräte gab.",
+          "Weil ein Freund ihm die Seite empfohlen hatte."
+        ],
+        "answer": 1
+      },
+      {
+        "q": {
+          "t": "Was passierte nach der Überweisung?",
+          "s": "What happened after the transfer?"
+        },
+        "options": [
+          "Er bekam ein kaputtes Gerät.",
+          "Er bekam sein Geld sofort zurück.",
+          "Er bekam nichts, und die Seite verschwand."
+        ],
+        "answer": 2
+      },
+      {
+        "q": {
+          "t": "Was sagte die Polizei?",
+          "s": "What did the police say?"
+        },
+        "options": [
+          "Dass er sein Geld wahrscheinlich nicht zurückbekommt.",
+          "Dass die Täter schon gefasst sind.",
+          "Dass er selbst eine Strafe zahlen muss."
+        ],
+        "answer": 0
+      },
+      {
+        "q": {
+          "t": "Woran erkennt man laut Text eine seriöse Internetseite?",
+          "s": "According to the text, how do you recognize a reputable website?"
+        },
+        "options": [
+          "An besonders niedrigen Preisen.",
+          "An einer vollständigen Adresse und Informationen zum Widerruf.",
+          "Daran, dass man nur per Überweisung zahlen kann."
+        ],
+        "answer": 1
+      },
+      {
+        "q": {
+          "t": "Was macht Dennis heute anders?",
+          "s": "What does Dennis do differently today?"
+        },
+        "options": [
+          "Er prüft Angebote genauer, bevor er bestellt.",
+          "Er kauft nichts mehr im Internet.",
+          "Er bezahlt nur noch bar."
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  "sentences": [
+    {
+      "t": "Das ist gegen das Gesetz.",
+      "s": "That is against the law."
+    },
+    {
+      "t": "Ich habe den Vertrag schon unterschrieben.",
+      "s": "I have already signed the contract."
+    },
+    {
+      "t": "Wir brauchen einen guten Anwalt.",
+      "s": "We need a good lawyer."
+    },
+    {
+      "t": "Gab es Zeugen für den Unfall?",
+      "s": "Were there witnesses to the accident?"
+    },
+    {
+      "t": "Sie hat Anzeige bei der Polizei erstattet.",
+      "s": "She filed a report with the police."
+    },
+    {
+      "t": "Lies immer das Kleingedruckte!",
+      "s": "Always read the fine print!"
+    },
+    {
+      "t": "Er musste ein Bußgeld zahlen.",
+      "s": "He had to pay a fine."
+    },
+    {
+      "t": "Die Widerrufsfrist beträgt vierzehn Tage.",
+      "s": "The cancellation period is fourteen days."
+    }
+  ],
+  "speaking": {
+    "title": {
+      "t": "Ärger mit einem Vertrag",
+      "s": "Trouble with a contract"
+    },
+    "lines": [
+      {
+        "t": "Ich möchte von einem Problem erzählen, das ich letztes Jahr hatte.",
+        "s": "I'd like to tell you about a problem I had last year."
+      },
+      {
+        "t": "Ich hatte im Internet einen Handyvertrag abgeschlossen, weil das Angebot sehr günstig war.",
+        "s": "I had signed a cell phone contract on the internet because the offer was very cheap."
+      },
+      {
+        "t": "Leider hatte ich das Kleingedruckte nicht gelesen.",
+        "s": "Unfortunately I hadn't read the fine print."
+      },
+      {
+        "t": "Nach einem halben Jahr wurde der Vertrag deshalb plötzlich doppelt so teuer.",
+        "s": "After half a year the contract therefore suddenly became twice as expensive."
+      },
+      {
+        "t": "Ich wollte sofort kündigen, obwohl der Vertrag noch achtzehn Monate lief.",
+        "s": "I wanted to cancel right away although the contract ran for another eighteen months."
+      },
+      {
+        "t": "Die Firma lehnte ab, trotzdem habe ich nicht aufgegeben und die Verbraucherzentrale gefragt.",
+        "s": "The company refused; nevertheless I didn't give up and asked the consumer advice center."
+      },
+      {
+        "t": "Am Ende durfte ich kündigen, aber seitdem lese ich jeden Vertrag ganz genau.",
+        "s": "In the end I was allowed to cancel, but since then I have read every contract very carefully."
+      }
+    ],
+    "prompts": [
+      {
+        "q": {
+          "t": "Hatten Sie schon einmal Ärger mit einem Vertrag oder einer Rechnung?",
+          "s": "Have you ever had trouble with a contract or a bill?"
+        },
+        "a": {
+          "t": "Ja, einmal bekam ich eine Rechnung für etwas, das ich nie bestellt hatte. Ich habe sofort schriftlich widersprochen, deshalb musste ich nichts bezahlen.",
+          "s": "Yes, once I received a bill for something I had never ordered. I objected in writing right away, so I didn't have to pay anything."
+        },
+        "h": "die Rechnung · widersprechen · deshalb"
+      },
+      {
+        "q": {
+          "t": "Was sollte man beachten, bevor man einen Vertrag unterschreibt?",
+          "s": "What should you keep in mind before signing a contract?"
+        },
+        "a": {
+          "t": "Man sollte den ganzen Vertrag in Ruhe lesen, vor allem das Kleingedruckte. Wichtig ist auch, wie lange der Vertrag läuft und wie man kündigen kann.",
+          "s": "You should read the whole contract calmly, especially the fine print. It is also important how long the contract runs and how you can cancel."
+        },
+        "h": "das Kleingedruckte · kündigen"
+      },
+      {
+        "q": {
+          "t": "Finden Sie, dass sich die Menschen im Straßenverkehr an die Regeln halten?",
+          "s": "Do you think people follow the rules in road traffic?"
+        },
+        "a": {
+          "t": "Die meisten halten sich an die Regeln, obwohl viele zu schnell fahren. Ich finde es deshalb richtig, dass es Kontrollen und Bußgelder gibt.",
+          "s": "Most people follow the rules although many drive too fast. I therefore think it is right that there are checks and fines."
+        },
+        "h": "sich an die Regeln halten · das Bußgeld"
+      }
+    ]
+  }
+}

@@ -1,0 +1,684 @@
+{
+  "id": "u14",
+  "level": "B2",
+  "emoji": "🏘",
+  "title": {
+    "t": "Stadt und Land",
+    "s": "City and countryside"
+  },
+  "goals": [
+    "Compare life in the city and in the countryside",
+    "Give advantages and disadvantages and weigh them",
+    "Compare with als, wie, immer + comparative and the superlative"
+  ],
+  "words": [
+    {
+      "id": "w01",
+      "t": "die Großstadt",
+      "s": "big city",
+      "emoji": "🏙",
+      "ex": {
+        "t": "In einer Großstadt gibt es mehr Arbeitsplätze, aber auch mehr Lärm.",
+        "s": "In a big city there are more jobs but also more noise."
+      }
+    },
+    {
+      "id": "w02",
+      "t": "die Kleinstadt",
+      "s": "small town",
+      "emoji": "",
+      "ex": {
+        "t": "Sie ist in einer Kleinstadt mit zehntausend Einwohnern aufgewachsen.",
+        "s": "She grew up in a small town with ten thousand inhabitants."
+      }
+    },
+    {
+      "id": "w03",
+      "t": "der Vorort",
+      "s": "suburb",
+      "emoji": "",
+      "ex": {
+        "t": "Viele Familien ziehen in einen Vorort, weil die Wohnungen dort größer sind.",
+        "s": "Many families move to a suburb because the apartments there are bigger."
+      }
+    },
+    {
+      "id": "w04",
+      "t": "die Infrastruktur",
+      "s": "infrastructure",
+      "emoji": "",
+      "ex": {
+        "t": "Auf dem Land ist die Infrastruktur oft schlechter als in der Stadt.",
+        "s": "In the countryside the infrastructure is often worse than in the city."
+      }
+    },
+    {
+      "id": "w05",
+      "t": "die Anbindung",
+      "s": "connection, transport link",
+      "emoji": "",
+      "ex": {
+        "t": "Unser Dorf hat eine gute Anbindung: Der Zug nach Köln fährt jede halbe Stunde.",
+        "s": "Our village has a good connection: the train to Cologne runs every half hour."
+      }
+    },
+    {
+      "id": "w06",
+      "t": "der Einwohner",
+      "s": "inhabitant, resident",
+      "emoji": "",
+      "ex": {
+        "t": "Berlin hat fast vier Millionen Einwohner.",
+        "s": "Berlin has almost four million inhabitants."
+      }
+    },
+    {
+      "id": "w07",
+      "t": "das Stadtviertel",
+      "s": "neighborhood, district of a city",
+      "emoji": "🏘",
+      "ex": {
+        "t": "In unserem Stadtviertel gibt es viele kleine Cafés und Läden.",
+        "s": "In our neighborhood there are many small cafés and shops."
+      }
+    },
+    {
+      "id": "w08",
+      "t": "die Landflucht",
+      "s": "rural exodus, migration from the countryside to the cities",
+      "emoji": "",
+      "ex": {
+        "t": "Wegen der Landflucht stehen in manchen Dörfern viele Häuser leer.",
+        "s": "Because of the rural exodus, many houses stand empty in some villages."
+      }
+    },
+    {
+      "id": "w09",
+      "t": "die Ruhe",
+      "s": "quiet, peace",
+      "emoji": "",
+      "ex": {
+        "t": "Nach einer Woche in der Stadt genieße ich die Ruhe auf dem Land.",
+        "s": "After a week in the city, I enjoy the quiet of the countryside."
+      }
+    },
+    {
+      "id": "w10",
+      "t": "die Hektik",
+      "s": "hustle and bustle, rush",
+      "emoji": "",
+      "ex": {
+        "t": "Die Hektik am Hauptbahnhof macht mich jeden Morgen nervös.",
+        "s": "The hustle and bustle at the main station makes me nervous every morning."
+      }
+    },
+    {
+      "id": "w11",
+      "t": "die Gemeinde",
+      "s": "municipality, community",
+      "emoji": "",
+      "ex": {
+        "t": "Die Gemeinde baut im nächsten Jahr einen neuen Kindergarten.",
+        "s": "The municipality is building a new kindergarten next year."
+      }
+    },
+    {
+      "id": "w12",
+      "t": "das Grundstück",
+      "s": "plot of land, property",
+      "emoji": "",
+      "ex": {
+        "t": "Auf dem Land kostet ein Grundstück viel weniger als in der Stadt.",
+        "s": "In the countryside a plot of land costs much less than in the city."
+      }
+    },
+    {
+      "id": "w13",
+      "t": "der Bauernhof",
+      "s": "farm",
+      "emoji": "🐄",
+      "ex": {
+        "t": "Die Kinder verbringen die Ferien auf einem Bauernhof in Bayern.",
+        "s": "The children are spending the vacation on a farm in Bavaria."
+      }
+    },
+    {
+      "id": "w14",
+      "t": "anonym",
+      "s": "anonymous",
+      "emoji": "",
+      "ex": {
+        "t": "Manche finden das Leben in der Großstadt zu anonym.",
+        "s": "Some people find life in the big city too anonymous."
+      }
+    },
+    {
+      "id": "w15",
+      "t": "die Lebensqualität",
+      "s": "quality of life",
+      "emoji": "",
+      "ex": {
+        "t": "Für mich bedeutet Lebensqualität vor allem saubere Luft und wenig Verkehr.",
+        "s": "For me, quality of life means above all clean air and little traffic."
+      }
+    },
+    {
+      "id": "w16",
+      "t": "die Nachbarschaftshilfe",
+      "s": "neighborly help, neighborhood support",
+      "emoji": "",
+      "ex": {
+        "t": "Im Dorf funktioniert die Nachbarschaftshilfe: Jeder kennt jeden.",
+        "s": "In the village, neighborly help works: everyone knows everyone."
+      }
+    }
+  ],
+  "phrases": [
+    {
+      "id": "p01",
+      "t": "Beides hat seinen Reiz.",
+      "s": "Both have their appeal."
+    },
+    {
+      "id": "p02",
+      "t": "Auf der einen Seite …, auf der anderen Seite …",
+      "s": "On the one hand …, on the other hand …"
+    },
+    {
+      "id": "p03",
+      "t": "Ich könnte mir nicht vorstellen, auf dem Land zu leben.",
+      "s": "I couldn't imagine living in the countryside."
+    },
+    {
+      "id": "p04",
+      "t": "Hier ist nichts los.",
+      "s": "Nothing is going on here."
+    },
+    {
+      "id": "p05",
+      "t": "Man ist auf das Auto angewiesen.",
+      "s": "You depend on the car."
+    },
+    {
+      "id": "p06",
+      "t": "Alles ist zu Fuß erreichbar.",
+      "s": "Everything is within walking distance."
+    },
+    {
+      "id": "p07",
+      "t": "Dafür ist die Miete viel günstiger.",
+      "s": "On the other hand, the rent is much cheaper."
+    },
+    {
+      "id": "p08",
+      "t": "Das kommt darauf an.",
+      "s": "That depends."
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "t": "Raus aufs Land?",
+      "s": "Out to the countryside?"
+    },
+    "speakers": {
+      "A": {
+        "name": "Clara",
+        "voice": "f"
+      },
+      "B": {
+        "name": "Moritz",
+        "voice": "m"
+      }
+    },
+    "lines": [
+      {
+        "sp": "A",
+        "t": "Moritz, stimmt es, dass ihr aus Hamburg wegziehen wollt?",
+        "s": "Moritz, is it true that you want to move away from Hamburg?"
+      },
+      {
+        "sp": "B",
+        "t": "Ja, wir haben ein Haus in einer Kleinstadt gefunden, vierzig Kilometer von hier.",
+        "s": "Yes, we've found a house in a small town, forty kilometers from here."
+      },
+      {
+        "sp": "A",
+        "t": "Wirklich? Ich könnte mir nicht vorstellen, die Großstadt zu verlassen.",
+        "s": "Really? I couldn't imagine leaving the big city."
+      },
+      {
+        "sp": "B",
+        "t": "Die Mieten hier werden immer höher, und für das gleiche Geld bekommen wir dort ein Haus mit Garten.",
+        "s": "The rents here are getting higher and higher, and for the same money we get a house with a garden there."
+      },
+      {
+        "sp": "A",
+        "t": "Das verstehe ich. Aber ist dort nicht viel weniger los als hier?",
+        "s": "I understand that. But isn't there much less going on there than here?"
+      },
+      {
+        "sp": "B",
+        "t": "Auf der einen Seite schon. Auf der anderen Seite brauchen die Kinder mehr Platz und weniger Hektik.",
+        "s": "On the one hand, yes. On the other hand, the children need more space and less hustle and bustle."
+      },
+      {
+        "sp": "A",
+        "t": "Und wie kommst du dann zur Arbeit?",
+        "s": "And how will you get to work then?"
+      },
+      {
+        "sp": "B",
+        "t": "Die Anbindung ist gut. Mit dem Zug bin ich genauso schnell im Büro wie jetzt mit dem Bus.",
+        "s": "The connection is good. By train I'm at the office just as fast as I am now by bus."
+      },
+      {
+        "sp": "A",
+        "t": "Na dann! Aber du wirst das Kino und die Restaurants bestimmt vermissen.",
+        "s": "Well then! But you'll surely miss the movie theater and the restaurants."
+      },
+      {
+        "sp": "B",
+        "t": "Vielleicht. Dafür habe ich endlich Ruhe, und ihr besucht uns am Wochenende.",
+        "s": "Maybe. But in return I'll finally have peace and quiet, and you'll visit us on the weekend."
+      }
+    ]
+  },
+  "grammar": [
+    {
+      "id": "g01",
+      "title": {
+        "t": "Immer teurer, genauso schnell wie …",
+        "s": "Making comparisons"
+      },
+      "explain": "Use **so / genauso + adjective + wie** when two things are the same: Der Zug ist **genauso schnell wie** der Bus. Use **nicht so … wie** for a difference: Das Dorf ist **nicht so laut wie** die Stadt.\nUse the **comparative + als** when they are different: Die Miete ist **höher als** auf dem Land. Never mix them: *höher wie* is wrong in standard German.\n**immer + comparative** means *more and more*: Die Mieten werden **immer höher**. **viel / deutlich / etwas + comparative** shows how big the difference is: **viel günstiger**, **etwas ruhiger**.\nThe **superlative** has two forms: **am ruhigsten** (after a verb) and **der/die/das ruhigste …** (before a noun, with adjective endings). Irregular forms: gut – besser – am besten, viel – mehr – am meisten, gern – lieber – am liebsten, hoch – höher – am höchsten, nah – näher – am nächsten.",
+      "examples": [
+        {
+          "t": "Die Luft auf dem Land ist viel sauberer als in der Stadt.",
+          "s": "The air in the countryside is much cleaner than in the city."
+        },
+        {
+          "t": "Unser Vorort ist genauso gut angebunden wie die Innenstadt.",
+          "s": "Our suburb is just as well connected as the city center."
+        },
+        {
+          "t": "Immer mehr junge Leute ziehen in die Großstädte.",
+          "s": "More and more young people are moving to the big cities."
+        },
+        {
+          "t": "München ist die teuerste Stadt Deutschlands.",
+          "s": "Munich is the most expensive city in Germany."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "choice",
+          "t": "Ein Grundstück auf dem Land ist viel günstiger ___ in der Stadt.",
+          "options": [
+            "wie",
+            "als",
+            "so"
+          ],
+          "answer": 1,
+          "s": "A plot of land in the countryside is much cheaper than in the city.",
+          "why": "After a comparative (günstiger) you use als."
+        },
+        {
+          "type": "choice",
+          "t": "Das Leben im Dorf ist nicht so anonym ___ in der Großstadt.",
+          "options": [
+            "wie",
+            "als",
+            "denn"
+          ],
+          "answer": 0,
+          "s": "Life in the village is not as anonymous as in the big city.",
+          "why": "so + basic form of the adjective is followed by wie."
+        },
+        {
+          "type": "choice",
+          "t": "Die Mieten in der Innenstadt werden ___ höher.",
+          "options": [
+            "mehr",
+            "viel mehr",
+            "immer"
+          ],
+          "answer": 2,
+          "s": "The rents in the city center are getting higher and higher.",
+          "why": "immer + comparative = more and more."
+        },
+        {
+          "type": "type",
+          "t": "Von allen Stadtvierteln ist unseres am ___.",
+          "answer": [
+            "ruhigsten"
+          ],
+          "s": "Of all the neighborhoods, ours is the quietest.",
+          "why": "After the verb sein the superlative is am + -sten → am ruhigsten.",
+          "hint": "ruhig"
+        },
+        {
+          "type": "type",
+          "t": "Hamburg hat ___ Einwohner als Köln.",
+          "answer": [
+            "mehr"
+          ],
+          "s": "Hamburg has more inhabitants than Cologne.",
+          "why": "viel has an irregular comparative: mehr.",
+          "hint": "viel"
+        },
+        {
+          "type": "order",
+          "t": "Auf dem Land ist es am ruhigsten.",
+          "s": "It is quietest in the countryside."
+        },
+        {
+          "type": "type",
+          "task": "Say the same thing with a comparative and als.",
+          "cue": "Die Kleinstadt ist nicht so teuer wie die Großstadt.",
+          "t": "Die Kleinstadt ist ___ als die Großstadt.",
+          "answer": [
+            "günstiger",
+            "billiger",
+            "preiswerter"
+          ],
+          "s": "The small town is cheaper than the big city.",
+          "why": "nicht so teuer wie = cheaper than: comparative + als."
+        },
+        {
+          "type": "choice",
+          "task": "Which sentence is correct?",
+          "cue": "Zwei Freunde vergleichen ihre Wohnorte.",
+          "t": "___",
+          "options": [
+            "Bei uns ist die Anbindung besser als bei euch.",
+            "Bei uns ist die Anbindung besser wie bei euch.",
+            "Bei uns ist die Anbindung mehr gut als bei euch."
+          ],
+          "answer": 0,
+          "s": "Our connection is better than yours.",
+          "why": "gut → besser (never mehr gut), and after a comparative comes als."
+        }
+      ],
+      "table": [
+        [
+          "basic form",
+          "comparative",
+          "superlative"
+        ],
+        [
+          "ruhig",
+          "ruhiger",
+          "am ruhigsten"
+        ],
+        [
+          "teuer",
+          "teurer",
+          "am teuersten"
+        ],
+        [
+          "groß",
+          "größer",
+          "am größten"
+        ],
+        [
+          "hoch",
+          "höher",
+          "am höchsten"
+        ],
+        [
+          "gut",
+          "besser",
+          "am besten"
+        ]
+      ],
+      "thead": true
+    }
+  ],
+  "reading": {
+    "title": {
+      "t": "Zurück aufs Land",
+      "s": "Back to the countryside"
+    },
+    "text": [
+      {
+        "t": "Jahrzehntelang zogen junge Menschen in Deutschland vom Land in die Stadt.",
+        "s": "For decades, young people in Germany moved from the countryside to the city."
+      },
+      {
+        "t": "Dort gab es Universitäten, interessante Arbeitsplätze und ein großes kulturelles Angebot.",
+        "s": "There were universities, interesting jobs and a wide range of cultural activities there."
+      },
+      {
+        "t": "Viele Dörfer verloren dadurch einen großen Teil ihrer Einwohner.",
+        "s": "As a result, many villages lost a large part of their inhabitants."
+      },
+      {
+        "t": "Schulen, Arztpraxen und Geschäfte mussten schließen, und der Bus fuhr nur noch zweimal am Tag.",
+        "s": "Schools, doctors' offices and stores had to close, and the bus ran only twice a day."
+      },
+      {
+        "t": "Seit einigen Jahren beobachten Forscher jedoch eine neue Entwicklung.",
+        "s": "For some years, however, researchers have been observing a new development."
+      },
+      {
+        "t": "Immer mehr Familien verlassen die Großstädte und suchen ein Haus in einer Kleinstadt oder in einem Dorf.",
+        "s": "More and more families are leaving the big cities and looking for a house in a small town or a village."
+      },
+      {
+        "t": "Der wichtigste Grund sind die Wohnkosten, denn in Städten wie München oder Frankfurt kann sich eine normale Familie kaum noch eine große Wohnung leisten.",
+        "s": "The most important reason is the cost of housing, because in cities like Munich or Frankfurt a normal family can hardly afford a large apartment anymore."
+      },
+      {
+        "t": "Dazu kommt, dass viele Angestellte heute an zwei oder drei Tagen pro Woche von zu Hause arbeiten.",
+        "s": "In addition, many employees today work from home two or three days a week."
+      },
+      {
+        "t": "Wer nicht mehr täglich ins Büro fahren muss, kann auch weiter entfernt wohnen.",
+        "s": "People who no longer have to travel to the office every day can also live farther away."
+      },
+      {
+        "t": "Familie Sommer ist vor drei Jahren aus Berlin in ein Dorf in Brandenburg gezogen.",
+        "s": "The Sommer family moved from Berlin to a village in Brandenburg three years ago."
+      },
+      {
+        "t": "Die Kinder können dort allein mit dem Fahrrad zur Schule fahren, und die Nachbarn helfen sich gegenseitig.",
+        "s": "The children can ride their bikes to school on their own there, and the neighbors help one another."
+      },
+      {
+        "t": "Trotzdem ist nicht alles einfach, sagt Frau Sommer.",
+        "s": "Still, not everything is easy, says Mrs. Sommer."
+      },
+      {
+        "t": "Das Internet ist langsamer als in der Stadt, und zum nächsten Kinderarzt fährt man eine halbe Stunde.",
+        "s": "The internet is slower than in the city, and it takes half an hour to drive to the nearest pediatrician."
+      },
+      {
+        "t": "Ohne zwei Autos würde der Alltag der Familie nicht funktionieren.",
+        "s": "Without two cars the family's everyday life wouldn't work."
+      },
+      {
+        "t": "Fachleute warnen deshalb davor, das Landleben zu romantisch zu sehen.",
+        "s": "Experts therefore warn against seeing country life too romantically."
+      },
+      {
+        "t": "Die Gemeinden müssen in schnelles Internet, Busse und Ärzte investieren, wenn die neuen Einwohner bleiben sollen.",
+        "s": "The municipalities have to invest in fast internet, buses and doctors if the new residents are to stay."
+      },
+      {
+        "t": "Frau Sommer bereut den Umzug nicht.",
+        "s": "Mrs. Sommer doesn't regret the move."
+      },
+      {
+        "t": "Nur wenn ihre Freunde von einem Konzert in Berlin erzählen, wird sie manchmal ein bisschen wehmütig.",
+        "s": "Only when her friends tell her about a concert in Berlin does she sometimes get a little wistful."
+      }
+    ],
+    "questions": [
+      {
+        "q": {
+          "t": "Warum zogen früher viele junge Menschen in die Stadt?",
+          "s": "Why did many young people move to the city in the past?"
+        },
+        "options": [
+          "Wegen der günstigen Mieten.",
+          "Wegen Studium, Arbeit und Kultur.",
+          "Wegen der sauberen Luft."
+        ],
+        "answer": 1
+      },
+      {
+        "q": {
+          "t": "Was ist heute der wichtigste Grund, die Großstadt zu verlassen?",
+          "s": "What is the most important reason for leaving the big city today?"
+        },
+        "options": [
+          "die hohen Wohnkosten",
+          "der viele Verkehr",
+          "die schlechten Schulen"
+        ],
+        "answer": 0
+      },
+      {
+        "q": {
+          "t": "Warum können viele Menschen heute weiter entfernt vom Büro wohnen?",
+          "s": "Why can many people live farther from the office today?"
+        },
+        "options": [
+          "Weil die Züge schneller geworden sind.",
+          "Weil die Firmen aufs Land ziehen.",
+          "Weil sie teilweise von zu Hause arbeiten."
+        ],
+        "answer": 2
+      },
+      {
+        "q": {
+          "t": "Welches Problem hat Familie Sommer im Dorf?",
+          "s": "What problem does the Sommer family have in the village?"
+        },
+        "options": [
+          "Die Nachbarn sind unfreundlich.",
+          "Der Weg zum Arzt ist weit.",
+          "Die Schule ist zu teuer."
+        ],
+        "answer": 1
+      },
+      {
+        "q": {
+          "t": "Wie denkt Frau Sommer insgesamt über den Umzug?",
+          "s": "What does Mrs. Sommer think about the move overall?"
+        },
+        "options": [
+          "Sie ist zufrieden, vermisst aber manchmal die Stadt.",
+          "Sie möchte so schnell wie möglich zurück.",
+          "Sie findet das Landleben perfekt."
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  "sentences": [
+    {
+      "t": "In der Großstadt ist immer etwas los.",
+      "s": "There is always something going on in the big city."
+    },
+    {
+      "t": "Unser Vorort hat eine gute Anbindung.",
+      "s": "Our suburb has a good transport connection."
+    },
+    {
+      "t": "Auf dem Land ist es ruhiger als hier.",
+      "s": "It is quieter in the countryside than here."
+    },
+    {
+      "t": "Die Mieten werden immer höher.",
+      "s": "The rents are getting higher and higher."
+    },
+    {
+      "t": "Ich mag die Hektik der Stadt nicht.",
+      "s": "I don't like the hustle and bustle of the city."
+    },
+    {
+      "t": "Das Dorf hat nur achthundert Einwohner.",
+      "s": "The village has only eight hundred inhabitants."
+    },
+    {
+      "t": "Die Lebensqualität ist hier sehr hoch.",
+      "s": "The quality of life is very high here."
+    },
+    {
+      "t": "Wir suchen ein Grundstück am Stadtrand.",
+      "s": "We are looking for a plot of land on the outskirts."
+    }
+  ],
+  "speaking": {
+    "title": {
+      "t": "Stadt oder Land?",
+      "s": "City or countryside?"
+    },
+    "lines": [
+      {
+        "t": "Viele Menschen fragen sich, ob sie lieber in der Stadt oder auf dem Land leben möchten.",
+        "s": "Many people ask themselves whether they would rather live in the city or in the countryside."
+      },
+      {
+        "t": "Meiner Meinung nach hat beides Vor- und Nachteile.",
+        "s": "In my opinion, both have advantages and disadvantages."
+      },
+      {
+        "t": "In der Großstadt ist alles zu Fuß oder mit der Bahn erreichbar.",
+        "s": "In the big city everything can be reached on foot or by train."
+      },
+      {
+        "t": "Dafür sind die Mieten hoch, und die Hektik kann sehr anstrengend sein.",
+        "s": "On the other hand, the rents are high, and the hustle and bustle can be very exhausting."
+      },
+      {
+        "t": "Auf dem Land gibt es mehr Ruhe, mehr Platz und sauberere Luft.",
+        "s": "In the countryside there is more quiet, more space and cleaner air."
+      },
+      {
+        "t": "Allerdings ist man dort fast immer auf das Auto angewiesen.",
+        "s": "However, you almost always depend on the car there."
+      },
+      {
+        "t": "Ich persönlich würde am liebsten in einer Kleinstadt mit guter Anbindung wohnen.",
+        "s": "Personally, I would most like to live in a small town with a good transport connection."
+      }
+    ],
+    "prompts": [
+      {
+        "q": {
+          "t": "Wo wohnen Sie, und was gefällt Ihnen dort?",
+          "s": "Where do you live, and what do you like there?"
+        },
+        "a": {
+          "t": "Ich wohne in einem ruhigen Stadtviertel am Rand einer Großstadt. Mir gefällt, dass es viele Grünflächen gibt und die Anbindung trotzdem gut ist.",
+          "s": "I live in a quiet neighborhood on the edge of a big city. I like that there are many green spaces and that the connection is still good."
+        },
+        "h": "das Stadtviertel · die Anbindung"
+      },
+      {
+        "q": {
+          "t": "Welche Nachteile hat das Leben auf dem Land?",
+          "s": "What disadvantages does life in the countryside have?"
+        },
+        "a": {
+          "t": "Auf dem Land ist die Infrastruktur oft schlechter als in der Stadt. Man braucht ein Auto, und der Weg zum Arzt oder zum Supermarkt ist weiter.",
+          "s": "In the countryside the infrastructure is often worse than in the city. You need a car, and the way to the doctor or the supermarket is longer."
+        },
+        "h": "die Infrastruktur · schlechter als"
+      },
+      {
+        "q": {
+          "t": "Wo möchten Sie in zehn Jahren leben? Begründen Sie Ihre Meinung.",
+          "s": "Where would you like to live in ten years? Give reasons for your opinion."
+        },
+        "a": {
+          "t": "In zehn Jahren möchte ich in einer Kleinstadt leben, weil die Lebensqualität dort höher ist. Am wichtigsten sind mir Ruhe und ein kleiner Garten.",
+          "s": "In ten years I would like to live in a small town because the quality of life is higher there. Peace and quiet and a small garden are most important to me."
+        },
+        "h": "die Lebensqualität · am wichtigsten"
+      }
+    ]
+  }
+}

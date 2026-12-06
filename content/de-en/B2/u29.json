@@ -1,0 +1,678 @@
+{
+  "id": "u29",
+  "level": "B2",
+  "emoji": "🌅",
+  "title": {
+    "t": "Glück und Lebensziele",
+    "s": "Happiness and goals in life"
+  },
+  "goals": [
+    "Talk about happiness, decisions and goals in life",
+    "Describe a turning point and what you learned from it",
+    "Use infinitive constructions: ohne zu, statt zu, brauchen nicht zu, scheinen zu"
+  ],
+  "words": [
+    {
+      "id": "w01",
+      "t": "das Lebensziel",
+      "s": "goal in life (plural: die Lebensziele)",
+      "emoji": "",
+      "ex": {
+        "t": "Ihr größtes Lebensziel ist es, einmal ein eigenes Café zu eröffnen.",
+        "s": "Her biggest goal in life is to open her own café one day."
+      }
+    },
+    {
+      "id": "w02",
+      "t": "ein Ziel erreichen",
+      "s": "to reach a goal, to achieve a goal",
+      "emoji": "",
+      "ex": {
+        "t": "Mit Geduld und kleinen Schritten kann man fast jedes Ziel erreichen.",
+        "s": "With patience and small steps you can reach almost any goal."
+      }
+    },
+    {
+      "id": "w03",
+      "t": "die Entscheidung",
+      "s": "decision; eine Entscheidung treffen = to make a decision",
+      "emoji": "",
+      "ex": {
+        "t": "Der Umzug nach Deutschland war die schwerste Entscheidung meines Lebens.",
+        "s": "Moving to Germany was the hardest decision of my life."
+      }
+    },
+    {
+      "id": "w04",
+      "t": "die Herausforderung",
+      "s": "challenge",
+      "emoji": "",
+      "ex": {
+        "t": "Die neue Stelle ist eine große Herausforderung für mich.",
+        "s": "The new job is a big challenge for me."
+      }
+    },
+    {
+      "id": "w05",
+      "t": "scheitern",
+      "s": "to fail",
+      "emoji": "",
+      "ex": {
+        "t": "Sein erstes Geschäft ist gescheitert, aber er hat nicht aufgegeben.",
+        "s": "His first business failed, but he didn't give up."
+      }
+    },
+    {
+      "id": "w06",
+      "t": "der Rückschlag",
+      "s": "setback (plural: die Rückschläge)",
+      "emoji": "",
+      "ex": {
+        "t": "Nach jedem Rückschlag ist sie wieder aufgestanden.",
+        "s": "After every setback she got back up again."
+      }
+    },
+    {
+      "id": "w07",
+      "t": "der Mut",
+      "s": "courage",
+      "emoji": "🦁",
+      "ex": {
+        "t": "Es braucht Mut, mit vierzig noch einmal neu anzufangen.",
+        "s": "It takes courage to start over again at forty."
+      },
+      "sym": true
+    },
+    {
+      "id": "w08",
+      "t": "bereuen",
+      "s": "to regret",
+      "emoji": "",
+      "ex": {
+        "t": "Ich habe es nie bereut, diesen Beruf gewählt zu haben.",
+        "s": "I have never regretted choosing this profession."
+      }
+    },
+    {
+      "id": "w09",
+      "t": "dankbar",
+      "s": "grateful; dankbar sein für + A",
+      "emoji": "🙏",
+      "ex": {
+        "t": "Ich bin meinen Eltern dankbar für ihre Unterstützung.",
+        "s": "I'm grateful to my parents for their support."
+      },
+      "sym": true
+    },
+    {
+      "id": "w10",
+      "t": "der Sinn",
+      "s": "meaning, sense, purpose",
+      "emoji": "",
+      "ex": {
+        "t": "Viele Menschen suchen in ihrer Arbeit einen Sinn.",
+        "s": "Many people look for meaning in their work."
+      }
+    },
+    {
+      "id": "w11",
+      "t": "die Zuversicht",
+      "s": "confidence, optimism about the future",
+      "emoji": "",
+      "ex": {
+        "t": "Trotz aller Probleme blickt sie mit Zuversicht in die Zukunft.",
+        "s": "In spite of all the problems, she looks to the future with confidence."
+      }
+    },
+    {
+      "id": "w12",
+      "t": "verwirklichen",
+      "s": "to make something come true, to realize",
+      "emoji": "",
+      "ex": {
+        "t": "Mit sechzig hat er endlich seinen Traum verwirklicht und ein Buch geschrieben.",
+        "s": "At sixty he finally made his dream come true and wrote a book."
+      }
+    },
+    {
+      "id": "w13",
+      "t": "die Lebensfreude",
+      "s": "joy of living, zest for life",
+      "emoji": "",
+      "ex": {
+        "t": "Meine Großmutter hat ihre Lebensfreude bis ins hohe Alter behalten.",
+        "s": "My grandmother kept her zest for life into old age."
+      }
+    },
+    {
+      "id": "w14",
+      "t": "der Neuanfang",
+      "s": "new beginning, fresh start",
+      "emoji": "",
+      "ex": {
+        "t": "Der Umzug in eine andere Stadt war für ihn ein Neuanfang.",
+        "s": "Moving to another city was a fresh start for him."
+      }
+    },
+    {
+      "id": "w15",
+      "t": "sich etwas vornehmen",
+      "s": "to resolve to do something, to plan to do something",
+      "emoji": "",
+      "ex": {
+        "t": "Ich habe mir vorgenommen, dieses Jahr mehr zu lesen.",
+        "s": "I have resolved to read more this year."
+      }
+    },
+    {
+      "id": "w16",
+      "t": "aufgeben",
+      "s": "to give up",
+      "emoji": "",
+      "ex": {
+        "t": "Egal, was passiert: Gib deine Träume nicht auf.",
+        "s": "No matter what happens: don't give up your dreams."
+      }
+    }
+  ],
+  "phrases": [
+    {
+      "id": "p01",
+      "t": "Ich bin mit meinem Leben zufrieden.",
+      "s": "I'm happy with my life."
+    },
+    {
+      "id": "p02",
+      "t": "Das würde ich wieder so machen.",
+      "s": "I would do it the same way again."
+    },
+    {
+      "id": "p03",
+      "t": "Man lebt nur einmal.",
+      "s": "You only live once."
+    },
+    {
+      "id": "p04",
+      "t": "Es ist nie zu spät.",
+      "s": "It's never too late."
+    },
+    {
+      "id": "p05",
+      "t": "Ich habe einen Traum.",
+      "s": "I have a dream."
+    },
+    {
+      "id": "p06",
+      "t": "Das war ein Wendepunkt in meinem Leben.",
+      "s": "That was a turning point in my life."
+    },
+    {
+      "id": "p07",
+      "t": "Geld allein macht nicht glücklich.",
+      "s": "Money alone doesn't make you happy."
+    },
+    {
+      "id": "p08",
+      "t": "Ich blicke zuversichtlich in die Zukunft.",
+      "s": "I look to the future with confidence."
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "t": "Der Sprung ins kalte Wasser",
+      "s": "Taking the plunge"
+    },
+    "speakers": {
+      "A": {
+        "name": "Mona",
+        "voice": "f"
+      },
+      "B": {
+        "name": "Kai",
+        "voice": "m"
+      }
+    },
+    "lines": [
+      {
+        "sp": "A",
+        "t": "Kai, stimmt es, dass du deine Stelle bei der Bank gekündigt hast?",
+        "s": "Kai, is it true that you quit your job at the bank?"
+      },
+      {
+        "sp": "B",
+        "t": "Ja, nach zwölf Jahren. Ab März mache ich eine Ausbildung zum Tischler.",
+        "s": "Yes, after twelve years. Starting in March I'm training to be a carpenter."
+      },
+      {
+        "sp": "A",
+        "t": "Wow, das nenne ich einen Neuanfang! Hattest du keine Angst vor dieser Entscheidung?",
+        "s": "Wow, that's what I call a fresh start! Weren't you afraid of this decision?"
+      },
+      {
+        "sp": "B",
+        "t": "Doch, sehr. Ich habe monatelang überlegt, ohne mit jemandem darüber zu sprechen.",
+        "s": "Yes, very. I thought about it for months without talking to anyone about it."
+      },
+      {
+        "sp": "A",
+        "t": "Und was hat dir am Ende den Mut gegeben?",
+        "s": "And what gave you the courage in the end?"
+      },
+      {
+        "sp": "B",
+        "t": "Mein Vater. Er hat sein Leben lang von einer eigenen Werkstatt geträumt, statt es einfach zu versuchen.",
+        "s": "My father. He dreamed of his own workshop all his life instead of simply trying it."
+      },
+      {
+        "sp": "A",
+        "t": "Und du wolltest das nicht irgendwann bereuen.",
+        "s": "And you didn't want to regret that someday."
+      },
+      {
+        "sp": "B",
+        "t": "Genau. Ich verdiene jetzt viel weniger, aber die Arbeit scheint mich wirklich glücklich zu machen.",
+        "s": "Exactly. I earn much less now, but the work really seems to make me happy."
+      },
+      {
+        "sp": "A",
+        "t": "Das sieht man dir an. Du strahlst ja richtig!",
+        "s": "You can tell by looking at you. You're positively beaming!"
+      },
+      {
+        "sp": "B",
+        "t": "Danke. Vielleicht scheitere ich, aber dann habe ich es wenigstens versucht.",
+        "s": "Thanks. Maybe I'll fail, but then at least I'll have tried."
+      }
+    ]
+  },
+  "grammar": [
+    {
+      "id": "g01",
+      "title": {
+        "t": "Ohne zu fragen, statt zu warten",
+        "s": "Infinitive constructions"
+      },
+      "explain": "Several short constructions use **zu + infinitive**. They are possible when **both parts have the same subject**.\n**ohne … zu** = without doing something: Er kündigte, **ohne** lange **zu überlegen**. With different subjects you need **ohne dass**: Er kündigte, **ohne dass** seine Familie es **wusste**.\n**(an)statt … zu** = instead of doing something: **Statt** nur **zu träumen**, solltest du anfangen.\n**brauchen + nicht / nur + zu** = not need to / only need to: Du **brauchst** dir keine Sorgen **zu machen**. Du **brauchst** nur **anzurufen**.\n**scheinen + zu** = to seem to: Sie **scheint** sehr zufrieden **zu sein**.\nWith separable verbs, *zu* stands between the prefix and the verb: **anzufangen, aufzugeben**. For something that happened earlier, use the **perfect infinitive**: Er scheint es nicht **bereut zu haben**.",
+      "examples": [
+        {
+          "t": "Sie hat die Stelle angenommen, ohne lange nachzudenken.",
+          "s": "She accepted the job without thinking about it for long."
+        },
+        {
+          "t": "Statt sich zu beschweren, sucht er nach einer Lösung.",
+          "s": "Instead of complaining, he looks for a solution."
+        },
+        {
+          "t": "Du brauchst keine Angst zu haben.",
+          "s": "You don't need to be afraid."
+        },
+        {
+          "t": "Der Neuanfang scheint ihr gutzutun.",
+          "s": "The fresh start seems to be doing her good."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "choice",
+          "t": "Er hat gekündigt, ___ vorher mit seiner Frau zu sprechen.",
+          "options": [
+            "ohne",
+            "statt",
+            "um"
+          ],
+          "answer": 0,
+          "s": "He quit without talking to his wife beforehand.",
+          "why": "Without doing something = ohne … zu."
+        },
+        {
+          "type": "choice",
+          "t": "Statt immer nur zu planen, solltest du endlich ___.",
+          "options": [
+            "anfangen",
+            "angefangen",
+            "anzufangen"
+          ],
+          "answer": 0,
+          "s": "Instead of only ever planning, you should finally start.",
+          "why": "After the modal verb solltest comes a plain infinitive without zu."
+        },
+        {
+          "type": "choice",
+          "t": "Du ___ dich nicht zu entschuldigen.",
+          "options": [
+            "musst",
+            "brauchst",
+            "sollst"
+          ],
+          "answer": 1,
+          "s": "You don't need to apologize.",
+          "why": "Only brauchen is used with nicht + zu + infinitive."
+        },
+        {
+          "type": "type",
+          "t": "Sie scheint mit ihrer Entscheidung sehr zufrieden ___ sein.",
+          "answer": [
+            "zu"
+          ],
+          "s": "She seems to be very happy with her decision.",
+          "why": "scheinen takes zu + infinitive."
+        },
+        {
+          "type": "type",
+          "t": "Er ging nach Hause, ohne das Problem ___.",
+          "answer": [
+            "zu lösen"
+          ],
+          "s": "He went home without solving the problem.",
+          "why": "ohne … zu + infinitive at the end.",
+          "hint": "lösen"
+        },
+        {
+          "type": "order",
+          "t": "Sie scheint sehr glücklich zu sein.",
+          "s": "She seems to be very happy."
+        },
+        {
+          "type": "type",
+          "task": "Say it with statt … zu.",
+          "cue": "Er wartet nicht länger. Er handelt sofort.",
+          "t": "Statt länger ___, handelt er sofort.",
+          "answer": [
+            "zu warten"
+          ],
+          "s": "Instead of waiting any longer, he acts immediately.",
+          "why": "Instead of doing something = statt … zu + infinitive."
+        },
+        {
+          "type": "choice",
+          "task": "Which sentence is correct?",
+          "cue": "Mona spricht über Kais Entscheidung.",
+          "t": "___",
+          "options": [
+            "Er hat gekündigt, ohne es zu bereuen.",
+            "Er hat gekündigt, ohne es bereuen.",
+            "Er hat gekündigt, ohne zu es bereuen."
+          ],
+          "answer": 0,
+          "s": "He quit without regretting it.",
+          "why": "ohne … zu: zu stands directly before the infinitive at the end."
+        }
+      ],
+      "table": [
+        [
+          "construction",
+          "meaning",
+          "example"
+        ],
+        [
+          "ohne … zu",
+          "without doing",
+          "Sie ging, ohne sich zu verabschieden."
+        ],
+        [
+          "statt … zu",
+          "instead of doing",
+          "Statt zu klagen, handelt er."
+        ],
+        [
+          "brauchen nicht … zu",
+          "not need to",
+          "Du brauchst nicht zu warten."
+        ],
+        [
+          "scheinen … zu",
+          "to seem to",
+          "Er scheint glücklich zu sein."
+        ]
+      ],
+      "thead": true
+    }
+  ],
+  "reading": {
+    "title": {
+      "t": "Was Menschen am Ende bereuen",
+      "s": "What people regret in the end"
+    },
+    "text": [
+      {
+        "t": "Die australische Krankenschwester Bronnie Ware hat viele Jahre lang schwerkranke Menschen in ihren letzten Wochen begleitet.",
+        "s": "For many years the Australian nurse Bronnie Ware cared for seriously ill people in their final weeks."
+      },
+      {
+        "t": "In langen Gesprächen fragte sie ihre Patienten, was sie in ihrem Leben gern anders gemacht hätten.",
+        "s": "In long conversations she asked her patients what they would have liked to do differently in their lives."
+      },
+      {
+        "t": "Die Antworten ähnelten sich so sehr, dass sie später ein Buch darüber schrieb.",
+        "s": "The answers were so similar that she later wrote a book about them."
+      },
+      {
+        "t": "Am häufigsten hörte sie den Satz: Ich wünschte, ich hätte den Mut gehabt, mein eigenes Leben zu leben.",
+        "s": "The sentence she heard most often was: I wish I had had the courage to live my own life."
+      },
+      {
+        "t": "Viele hatten einen Beruf gewählt, den ihre Eltern wollten, oder Träume aufgegeben, um die Erwartungen anderer zu erfüllen.",
+        "s": "Many had chosen a profession their parents wanted or given up dreams in order to meet other people's expectations."
+      },
+      {
+        "t": "An zweiter Stelle stand der Wunsch, weniger gearbeitet zu haben.",
+        "s": "In second place was the wish to have worked less."
+      },
+      {
+        "t": "Vor allem Männer bereuten, dass sie die Kindheit ihrer Kinder verpasst hatten.",
+        "s": "Men above all regretted having missed their children's childhood."
+      },
+      {
+        "t": "Andere sagten, sie hätten ihre Gefühle zu selten gezeigt, um Streit zu vermeiden.",
+        "s": "Others said they had shown their feelings too rarely in order to avoid arguments."
+      },
+      {
+        "t": "Viele vermissten alte Freunde, zu denen sie den Kontakt verloren hatten.",
+        "s": "Many missed old friends with whom they had lost touch."
+      },
+      {
+        "t": "Und schließlich wünschten sich einige, sie hätten sich erlaubt, glücklicher zu sein.",
+        "s": "And finally, some wished they had allowed themselves to be happier."
+      },
+      {
+        "t": "Auffällig ist, was auf dieser Liste fehlt.",
+        "s": "What is striking is what is missing from this list."
+      },
+      {
+        "t": "Niemand bereute, zu wenig Geld verdient oder kein größeres Haus besessen zu haben.",
+        "s": "Nobody regretted having earned too little money or not having owned a bigger house."
+      },
+      {
+        "t": "Psychologen bestätigen diese Beobachtung.",
+        "s": "Psychologists confirm this observation."
+      },
+      {
+        "t": "Langfristig bereuen Menschen viel häufiger das, was sie nicht getan haben, als das, was sie getan haben.",
+        "s": "In the long run, people far more often regret what they did not do than what they did."
+      },
+      {
+        "t": "Eine Reise, die schiefging, oder eine Bewerbung, die abgelehnt wurde, vergisst man mit der Zeit.",
+        "s": "A trip that went wrong or an application that was rejected is forgotten over time."
+      },
+      {
+        "t": "Die Frage, was gewesen wäre, bleibt dagegen ein Leben lang.",
+        "s": "The question of what might have been, by contrast, stays with you for a lifetime."
+      },
+      {
+        "t": "Das bedeutet nicht, dass man jede verrückte Idee sofort verwirklichen sollte.",
+        "s": "That does not mean that you should make every crazy idea come true immediately."
+      },
+      {
+        "t": "Aber es lohnt sich, ab und zu innezuhalten und sich zu fragen, ob man wirklich das Leben führt, das man führen möchte.",
+        "s": "But it is worth pausing now and then and asking yourself whether you are really leading the life you want to lead."
+      }
+    ],
+    "questions": [
+      {
+        "q": {
+          "t": "Wen hat Bronnie Ware begleitet?",
+          "s": "Whom did Bronnie Ware care for?"
+        },
+        "options": [
+          "junge Eltern",
+          "schwerkranke Menschen am Ende ihres Lebens",
+          "erfolgreiche Unternehmer"
+        ],
+        "answer": 1
+      },
+      {
+        "q": {
+          "t": "Was bereuten die meisten Menschen?",
+          "s": "What did most people regret?"
+        },
+        "options": [
+          "dass sie nicht ihr eigenes Leben gelebt hatten",
+          "dass sie zu wenig verdient hatten",
+          "dass sie zu viel gereist waren"
+        ],
+        "answer": 0
+      },
+      {
+        "q": {
+          "t": "Was bereuten vor allem Männer?",
+          "s": "What did men above all regret?"
+        },
+        "options": [
+          "zu wenig Sport gemacht zu haben",
+          "keine Karriere gemacht zu haben",
+          "zu viel gearbeitet zu haben"
+        ],
+        "answer": 2
+      },
+      {
+        "q": {
+          "t": "Was fehlt auf der Liste?",
+          "s": "What is missing from the list?"
+        },
+        "options": [
+          "der Wunsch nach mehr Freunden",
+          "der Wunsch nach mehr Geld und Besitz",
+          "der Wunsch nach mehr Mut"
+        ],
+        "answer": 1
+      },
+      {
+        "q": {
+          "t": "Was empfiehlt der Text am Ende?",
+          "s": "What does the text recommend at the end?"
+        },
+        "options": [
+          "regelmäßig zu prüfen, ob man so lebt, wie man möchte",
+          "jede Idee sofort zu verwirklichen",
+          "weniger über das Leben nachzudenken"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  "sentences": [
+    {
+      "t": "Das war eine schwere Entscheidung.",
+      "s": "That was a difficult decision."
+    },
+    {
+      "t": "Ich bereue nichts.",
+      "s": "I regret nothing."
+    },
+    {
+      "t": "Sie hat ihr Ziel erreicht.",
+      "s": "She has reached her goal."
+    },
+    {
+      "t": "Gib nicht so schnell auf!",
+      "s": "Don't give up so quickly!"
+    },
+    {
+      "t": "Ich bin dankbar für diese Chance.",
+      "s": "I'm grateful for this chance."
+    },
+    {
+      "t": "Jeder Rückschlag macht dich stärker.",
+      "s": "Every setback makes you stronger."
+    },
+    {
+      "t": "Er scheint glücklich zu sein.",
+      "s": "He seems to be happy."
+    },
+    {
+      "t": "Ich habe mir viel vorgenommen.",
+      "s": "I have big plans for myself."
+    }
+  ],
+  "speaking": {
+    "title": {
+      "t": "Ein Wendepunkt in meinem Leben",
+      "s": "A turning point in my life"
+    },
+    "lines": [
+      {
+        "t": "Ich möchte von einem Wendepunkt in meinem Leben erzählen.",
+        "s": "I'd like to tell you about a turning point in my life."
+      },
+      {
+        "t": "Vor fünf Jahren habe ich mich entschieden, in ein anderes Land zu ziehen.",
+        "s": "Five years ago I decided to move to another country."
+      },
+      {
+        "t": "Diese Entscheidung habe ich getroffen, ohne genau zu wissen, was mich erwartet.",
+        "s": "I made this decision without knowing exactly what awaited me."
+      },
+      {
+        "t": "Am Anfang gab es viele Rückschläge, vor allem wegen der Sprache.",
+        "s": "In the beginning there were many setbacks, above all because of the language."
+      },
+      {
+        "t": "Statt aufzugeben, habe ich jeden Tag gelernt und neue Menschen kennengelernt.",
+        "s": "Instead of giving up, I studied every day and met new people."
+      },
+      {
+        "t": "Heute bin ich dankbar für diese Herausforderung, weil sie mich stärker gemacht hat.",
+        "s": "Today I'm grateful for this challenge because it made me stronger."
+      },
+      {
+        "t": "Ich habe es keinen Tag bereut.",
+        "s": "I haven't regretted it for a single day."
+      }
+    ],
+    "prompts": [
+      {
+        "q": {
+          "t": "Was bedeutet Glück für Sie?",
+          "s": "What does happiness mean to you?"
+        },
+        "a": {
+          "t": "Glück bedeutet für mich, gesund zu sein und Zeit mit meiner Familie zu verbringen. Geld ist wichtig, aber es allein macht nicht glücklich.",
+          "s": "For me, happiness means being healthy and spending time with my family. Money is important, but it alone doesn't make you happy."
+        },
+        "h": "das Glück · Zeit verbringen"
+      },
+      {
+        "q": {
+          "t": "Welches Ziel möchten Sie in den nächsten Jahren erreichen?",
+          "s": "Which goal would you like to achieve in the next few years?"
+        },
+        "a": {
+          "t": "Ich habe mir vorgenommen, mein Deutsch so zu verbessern, dass ich im Beruf alles verstehe. Außerdem möchte ich irgendwann ein eigenes Projekt leiten.",
+          "s": "I have resolved to improve my German so that I understand everything at work. Besides, I would like to lead a project of my own someday."
+        },
+        "h": "sich etwas vornehmen · ein Ziel erreichen"
+      },
+      {
+        "q": {
+          "t": "Gibt es etwas, das Sie gern früher gemacht hätten?",
+          "s": "Is there something you would have liked to do earlier?"
+        },
+        "a": {
+          "t": "Ich hätte gern früher eine Fremdsprache gelernt. Aber ich glaube, es ist nie zu spät, etwas Neues anzufangen.",
+          "s": "I would have liked to learn a foreign language earlier. But I believe it is never too late to start something new."
+        },
+        "h": "hätte gern · nie zu spät"
+      }
+    ]
+  }
+}

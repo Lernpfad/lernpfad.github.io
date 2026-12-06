@@ -1,0 +1,674 @@
+{
+  "id": "u27",
+  "level": "B2",
+  "emoji": "🚲",
+  "title": {
+    "t": "Stadtleben und Verkehr",
+    "s": "City life and traffic"
+  },
+  "goals": [
+    "Talk about traffic, cycling and public space in the city",
+    "Discuss plans for a car-free city center",
+    "Use relative clauses with was, wo and wer"
+  ],
+  "words": [
+    {
+      "id": "w01",
+      "t": "die Innenstadt",
+      "s": "city center, downtown",
+      "emoji": "🏙",
+      "ex": {
+        "t": "In der Innenstadt findet man samstags kaum einen Parkplatz.",
+        "s": "On Saturdays you can hardly find a parking space in the city center."
+      },
+      "sym": true
+    },
+    {
+      "id": "w02",
+      "t": "der Radweg",
+      "s": "bike path, cycle lane",
+      "emoji": "🚲",
+      "ex": {
+        "t": "Die Stadt will in den nächsten Jahren hundert Kilometer neue Radwege bauen.",
+        "s": "The city wants to build a hundred kilometers of new bike paths in the coming years."
+      },
+      "sym": true
+    },
+    {
+      "id": "w03",
+      "t": "die Fußgängerzone",
+      "s": "pedestrian zone",
+      "emoji": "",
+      "ex": {
+        "t": "In der Fußgängerzone dürfen keine Autos fahren.",
+        "s": "No cars are allowed in the pedestrian zone."
+      }
+    },
+    {
+      "id": "w04",
+      "t": "die Parkgebühr",
+      "s": "parking fee",
+      "emoji": "",
+      "ex": {
+        "t": "Die Parkgebühr beträgt hier drei Euro pro Stunde.",
+        "s": "The parking fee here is three euros per hour."
+      }
+    },
+    {
+      "id": "w05",
+      "t": "die Baustelle",
+      "s": "construction site, roadworks",
+      "emoji": "",
+      "ex": {
+        "t": "Wegen einer Baustelle ist die Straße bis Oktober gesperrt.",
+        "s": "Because of roadworks the street is closed until October."
+      }
+    },
+    {
+      "id": "w06",
+      "t": "der Berufsverkehr",
+      "s": "rush-hour traffic",
+      "emoji": "",
+      "ex": {
+        "t": "Im Berufsverkehr brauche ich für zehn Kilometer fast eine Stunde.",
+        "s": "In rush-hour traffic I need almost an hour for ten kilometers."
+      }
+    },
+    {
+      "id": "w07",
+      "t": "die Kreuzung",
+      "s": "intersection, crossroads",
+      "emoji": "",
+      "ex": {
+        "t": "An der nächsten Kreuzung müssen Sie links abbiegen.",
+        "s": "At the next intersection you have to turn left."
+      }
+    },
+    {
+      "id": "w08",
+      "t": "der Zebrastreifen",
+      "s": "crosswalk, zebra crossing",
+      "emoji": "🦓",
+      "ex": {
+        "t": "Am Zebrastreifen müssen Autos für Fußgänger anhalten.",
+        "s": "At the crosswalk cars have to stop for pedestrians."
+      },
+      "sym": true
+    },
+    {
+      "id": "w09",
+      "t": "das Tempolimit",
+      "s": "speed limit",
+      "emoji": "",
+      "ex": {
+        "t": "In vielen Wohngebieten gilt ein Tempolimit von dreißig Kilometern pro Stunde.",
+        "s": "In many residential areas a speed limit of thirty kilometers per hour applies."
+      }
+    },
+    {
+      "id": "w10",
+      "t": "der Bürgersteig",
+      "s": "sidewalk",
+      "emoji": "",
+      "ex": {
+        "t": "Fahrräder gehören auf die Straße und nicht auf den Bürgersteig.",
+        "s": "Bicycles belong on the street and not on the sidewalk."
+      }
+    },
+    {
+      "id": "w11",
+      "t": "die Grünfläche",
+      "s": "green space (plural: die Grünflächen)",
+      "emoji": "🌳",
+      "ex": {
+        "t": "Die Bürger wünschen sich mehr Grünflächen statt neuer Parkplätze.",
+        "s": "The citizens want more green spaces instead of new parking lots."
+      },
+      "sym": true
+    },
+    {
+      "id": "w12",
+      "t": "autofrei",
+      "s": "car-free",
+      "emoji": "",
+      "ex": {
+        "t": "Am Sonntag ist die ganze Altstadt autofrei.",
+        "s": "On Sunday the whole old town is car-free."
+      }
+    },
+    {
+      "id": "w13",
+      "t": "der E-Roller",
+      "s": "e-scooter",
+      "emoji": "",
+      "ex": {
+        "t": "Überall auf dem Bürgersteig stehen E-Roller herum.",
+        "s": "E-scooters are standing around everywhere on the sidewalk."
+      }
+    },
+    {
+      "id": "w14",
+      "t": "das Carsharing",
+      "s": "car sharing",
+      "emoji": "",
+      "ex": {
+        "t": "Seit wir Carsharing nutzen, brauchen wir kein eigenes Auto mehr.",
+        "s": "Since we started using car sharing, we no longer need a car of our own."
+      }
+    },
+    {
+      "id": "w15",
+      "t": "überqueren",
+      "s": "to cross (a street)",
+      "emoji": "",
+      "ex": {
+        "t": "Überqueren Sie die Straße nur an der Ampel.",
+        "s": "Cross the street only at the traffic light."
+      }
+    },
+    {
+      "id": "w16",
+      "t": "die Vorfahrt",
+      "s": "right of way",
+      "emoji": "",
+      "ex": {
+        "t": "Wer von rechts kommt, hat hier Vorfahrt.",
+        "s": "Whoever comes from the right has the right of way here."
+      }
+    }
+  ],
+  "phrases": [
+    {
+      "id": "p01",
+      "t": "Hier ist Parken verboten.",
+      "s": "Parking is prohibited here."
+    },
+    {
+      "id": "p02",
+      "t": "Ich stehe im Stau.",
+      "s": "I'm stuck in a traffic jam."
+    },
+    {
+      "id": "p03",
+      "t": "Wie komme ich am schnellsten ins Zentrum?",
+      "s": "What's the fastest way to the city center?"
+    },
+    {
+      "id": "p04",
+      "t": "Die Straße ist gesperrt.",
+      "s": "The street is closed."
+    },
+    {
+      "id": "p05",
+      "t": "Sie haben mir die Vorfahrt genommen!",
+      "s": "You took my right of way!"
+    },
+    {
+      "id": "p06",
+      "t": "Mit dem Rad bin ich schneller als mit dem Auto.",
+      "s": "I'm faster by bike than by car."
+    },
+    {
+      "id": "p07",
+      "t": "Steigen Sie am besten am Hauptbahnhof um.",
+      "s": "It's best to change at the main station."
+    },
+    {
+      "id": "p08",
+      "t": "Das ist nur für Anwohner.",
+      "s": "That is for residents only."
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "t": "Autofrei oder nicht?",
+      "s": "Car-free or not?"
+    },
+    "speakers": {
+      "A": {
+        "name": "Helena",
+        "voice": "f"
+      },
+      "B": {
+        "name": "Tarek",
+        "voice": "m"
+      }
+    },
+    "lines": [
+      {
+        "sp": "A",
+        "t": "Tarek, hast du gelesen, dass die Stadt die ganze Innenstadt autofrei machen will?",
+        "s": "Tarek, have you read that the city wants to make the whole city center car-free?"
+      },
+      {
+        "sp": "B",
+        "t": "Ja, und ich halte das für einen Fehler. Wer soll dann noch in meinem Laden einkaufen?",
+        "s": "Yes, and I think it's a mistake. Who is going to shop in my store then?"
+      },
+      {
+        "sp": "A",
+        "t": "In anderen Städten kommen seitdem sogar mehr Kunden. Alles, was man braucht, erreicht man zu Fuß.",
+        "s": "In other cities even more customers have come since then. You can reach everything you need on foot."
+      },
+      {
+        "sp": "B",
+        "t": "Mag sein. Aber viele meiner Kunden kommen aus den Vororten, wo kaum ein Bus fährt.",
+        "s": "Maybe. But many of my customers come from the suburbs, where hardly any bus runs."
+      },
+      {
+        "sp": "A",
+        "t": "Dafür sind neue Parkhäuser am Rand der Innenstadt geplant, und von dort fahren kostenlose Busse.",
+        "s": "That's why new parking garages are planned on the edge of the city center, and free buses run from there."
+      },
+      {
+        "sp": "B",
+        "t": "Und wie bekomme ich meine Waren geliefert?",
+        "s": "And how do I get my goods delivered?"
+      },
+      {
+        "sp": "A",
+        "t": "Lieferwagen dürfen morgens bis zehn Uhr hineinfahren. Das steht alles im Plan.",
+        "s": "Delivery vans are allowed to drive in until ten in the morning. It's all in the plan."
+      },
+      {
+        "sp": "B",
+        "t": "Hm. Ehrlich gesagt nervt mich der Berufsverkehr vor meiner Tür auch.",
+        "s": "Hmm. To be honest, the rush-hour traffic outside my door annoys me too."
+      },
+      {
+        "sp": "A",
+        "t": "Siehst du! Stell dir vor: weniger Lärm, breitere Bürgersteige und Tische vor deinem Laden.",
+        "s": "You see! Imagine: less noise, wider sidewalks and tables in front of your store."
+      },
+      {
+        "sp": "B",
+        "t": "Das klingt nicht schlecht. Vielleicht gehe ich doch zur Bürgerversammlung und höre mir alles an.",
+        "s": "That doesn't sound bad. Maybe I'll go to the town meeting after all and listen to everything."
+      }
+    ]
+  },
+  "grammar": [
+    {
+      "id": "g01",
+      "title": {
+        "t": "Alles, was … / dort, wo … / Wer …, der …",
+        "s": "Relative clauses with was, wo and wer"
+      },
+      "explain": "Normal relative clauses use **der, die, das**. In some cases German uses **was, wo** or **wer** instead.\n**was** refers to **alles, nichts, etwas, vieles, das** and to **superlatives used as nouns**: **Alles, was** man braucht, ist in der Nähe. Das ist **das Beste, was** der Stadt passieren konnte. *was* can also refer to a **whole sentence**: Die Straße ist gesperrt, **was** viele Anwohner ärgert.\n**wo** refers to **places**, and it is the only choice after city and country names: die Vororte, **wo** kaum ein Bus fährt · in Kopenhagen, **wo** fast jeder Rad fährt. With other nouns you can also use *in dem / in der*: die Stadt, **in der** ich wohne.\n**wer** (whoever) starts a general statement without a noun: **Wer** in der Innenstadt wohnt, (**der**) braucht kein Auto. The second part may begin with *der*; it is necessary when the case changes: **Wer** zu schnell fährt, **dem** droht ein Bußgeld.",
+      "examples": [
+        {
+          "t": "Es gibt nichts, was mich mehr ärgert als ein Stau.",
+          "s": "There is nothing that annoys me more than a traffic jam."
+        },
+        {
+          "t": "Das ist die Kreuzung, wo der Unfall passiert ist.",
+          "s": "That is the intersection where the accident happened."
+        },
+        {
+          "t": "Wer falsch parkt, muss mit einer Strafe rechnen.",
+          "s": "Anyone who parks illegally must expect a fine."
+        },
+        {
+          "t": "Die Busse fahren jetzt alle fünf Minuten, was den Verkehr deutlich entlastet.",
+          "s": "The buses now run every five minutes, which eases the traffic considerably."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "choice",
+          "t": "Das ist alles, ___ ich über die Pläne der Stadt weiß.",
+          "options": [
+            "das",
+            "was",
+            "wo"
+          ],
+          "answer": 1,
+          "s": "That is all I know about the city's plans.",
+          "why": "After alles the relative word is was."
+        },
+        {
+          "type": "choice",
+          "t": "Ich komme aus Münster, ___ fast jeder mit dem Fahrrad fährt.",
+          "options": [
+            "wo",
+            "was",
+            "das"
+          ],
+          "answer": 0,
+          "s": "I come from Münster, where almost everyone rides a bike.",
+          "why": "After a city name the relative word for the place is wo."
+        },
+        {
+          "type": "choice",
+          "t": "___ bei Rot über die Kreuzung fährt, bekommt ein Bußgeld.",
+          "options": [
+            "Was",
+            "Wo",
+            "Wer"
+          ],
+          "answer": 2,
+          "s": "Anyone who drives through the intersection on red gets a fine.",
+          "why": "A general statement about people begins with wer."
+        },
+        {
+          "type": "type",
+          "t": "Die Fußgängerzone wird größer, ___ die Geschäftsleute zuerst kritisierten.",
+          "answer": [
+            "was"
+          ],
+          "s": "The pedestrian zone is getting bigger, which the store owners criticized at first.",
+          "why": "The relative clause refers to the whole sentence, so you use was."
+        },
+        {
+          "type": "type",
+          "t": "Es gibt nichts, ___ gegen mehr Radwege spricht.",
+          "answer": [
+            "was"
+          ],
+          "s": "There is nothing to be said against more bike paths.",
+          "why": "After nichts the relative word is was."
+        },
+        {
+          "type": "order",
+          "t": "Wer Rad fährt, lebt gesünder.",
+          "s": "Those who cycle live more healthily."
+        },
+        {
+          "type": "type",
+          "task": "Join the two sentences with a relative clause.",
+          "cue": "Die Innenstadt wird autofrei. Das freut viele Anwohner.",
+          "t": "Die Innenstadt wird autofrei, ___ viele Anwohner freut.",
+          "answer": [
+            "was"
+          ],
+          "s": "The city center is becoming car-free, which pleases many residents.",
+          "why": "Das refers to the whole first sentence → relative word was, verb at the end."
+        },
+        {
+          "type": "choice",
+          "task": "Which sentence is correct?",
+          "cue": "Jemand beschreibt sein Stadtviertel.",
+          "t": "___",
+          "options": [
+            "Das ist das Viertel, wo ich aufgewachsen bin.",
+            "Das ist das Viertel, was ich aufgewachsen bin.",
+            "Das ist das Viertel, wer ich aufgewachsen bin."
+          ],
+          "answer": 0,
+          "s": "That is the neighborhood where I grew up.",
+          "why": "A place is taken up with wo (or in dem)."
+        }
+      ],
+      "table": [
+        [
+          "relative word",
+          "refers to",
+          "example"
+        ],
+        [
+          "was",
+          "alles, nichts, etwas, das, a whole sentence",
+          "Das ist alles, was ich weiß."
+        ],
+        [
+          "wo",
+          "places, city names",
+          "Berlin, wo ich studiert habe"
+        ],
+        [
+          "wer … (, der)",
+          "people in general",
+          "Wer Rad fährt, lebt gesünder."
+        ]
+      ],
+      "thead": true
+    }
+  ],
+  "reading": {
+    "title": {
+      "t": "Die Stadt der kurzen Wege",
+      "s": "The city of short distances"
+    },
+    "text": [
+      {
+        "t": "Jahrzehntelang wurden europäische Städte vor allem für das Auto geplant.",
+        "s": "For decades, European cities were planned mainly for the car."
+      },
+      {
+        "t": "Breite Straßen führten mitten durch die Zentren, und wo früher Plätze waren, entstanden Parkplätze.",
+        "s": "Wide roads led right through the centers, and where there used to be squares, parking lots were built."
+      },
+      {
+        "t": "Heute denken viele Stadtplaner um.",
+        "s": "Today many urban planners are rethinking this."
+      },
+      {
+        "t": "Ein Auto steht im Durchschnitt dreiundzwanzig Stunden am Tag ungenutzt herum und braucht dabei so viel Platz wie ein Kinderzimmer.",
+        "s": "On average a car stands around unused for twenty-three hours a day and takes up as much space as a child's bedroom."
+      },
+      {
+        "t": "Gleichzeitig leiden die Bewohner unter Lärm, schlechter Luft und gefährlichen Kreuzungen.",
+        "s": "At the same time, the residents suffer from noise, bad air and dangerous intersections."
+      },
+      {
+        "t": "Eine Idee, die immer mehr Anhänger findet, ist die sogenannte Stadt der kurzen Wege.",
+        "s": "One idea that is finding more and more supporters is the so-called city of short distances."
+      },
+      {
+        "t": "Alles, was man im Alltag braucht, soll in fünfzehn Minuten zu Fuß oder mit dem Rad erreichbar sein.",
+        "s": "Everything you need in everyday life should be reachable within fifteen minutes on foot or by bike."
+      },
+      {
+        "t": "Dazu gehören Arbeit, Schule, Arzt, Supermarkt und ein Park.",
+        "s": "This includes work, school, the doctor, the supermarket and a park."
+      },
+      {
+        "t": "In Paris wurden dafür in wenigen Jahren mehr als tausend Kilometer Radwege gebaut.",
+        "s": "In Paris, more than a thousand kilometers of bike paths were built for this in just a few years."
+      },
+      {
+        "t": "Straßen vor Schulen wurden für Autos gesperrt, und am Ufer der Seine, wo früher eine Schnellstraße verlief, gehen heute Familien spazieren.",
+        "s": "Streets in front of schools were closed to cars, and on the banks of the Seine, where an expressway used to run, families now go for walks."
+      },
+      {
+        "t": "Auch deutsche Städte probieren neue Lösungen aus.",
+        "s": "German cities are also trying out new solutions."
+      },
+      {
+        "t": "In Hamburg entsteht ein ganzes Stadtviertel fast ohne private Parkplätze, und in vielen Innenstädten gilt inzwischen ein Tempolimit von dreißig.",
+        "s": "In Hamburg a whole neighborhood is being built almost without private parking spaces, and in many city centers a speed limit of thirty now applies."
+      },
+      {
+        "t": "Nicht alle sind begeistert.",
+        "s": "Not everyone is enthusiastic."
+      },
+      {
+        "t": "Geschäftsleute fürchten, Kunden zu verlieren, und Handwerker fragen, wie sie mit schwerem Werkzeug zu ihren Aufträgen kommen sollen.",
+        "s": "Store owners fear losing customers, and tradespeople ask how they are supposed to get to their jobs with heavy tools."
+      },
+      {
+        "t": "Ältere Menschen, die schlecht zu Fuß sind, fühlen sich manchmal vergessen.",
+        "s": "Older people who have difficulty walking sometimes feel forgotten."
+      },
+      {
+        "t": "Die Erfahrung zeigt jedoch, dass der Widerstand meist nach einiger Zeit nachlässt.",
+        "s": "Experience shows, however, that the resistance usually fades after a while."
+      },
+      {
+        "t": "Wo Straßen ruhiger werden, steigen die Umsätze der Läden oft sogar.",
+        "s": "Where streets become quieter, the stores' sales often even go up."
+      },
+      {
+        "t": "Wer einmal auf einem Platz Kaffee getrunken hat, auf dem früher Autos parkten, möchte selten zurück.",
+        "s": "Anyone who has once had coffee in a square where cars used to park rarely wants to go back."
+      }
+    ],
+    "questions": [
+      {
+        "q": {
+          "t": "Wofür wurden Städte lange Zeit geplant?",
+          "s": "For a long time, what were cities planned for?"
+        },
+        "options": [
+          "für Fußgänger",
+          "für das Auto",
+          "für Radfahrer"
+        ],
+        "answer": 1
+      },
+      {
+        "q": {
+          "t": "Was bedeutet die Stadt der kurzen Wege?",
+          "s": "What does the city of short distances mean?"
+        },
+        "options": [
+          "Alles Wichtige ist in fünfzehn Minuten erreichbar.",
+          "Alle Straßen sind kürzer als fünfzehn Kilometer.",
+          "Man darf nur fünfzehn Minuten parken."
+        ],
+        "answer": 0
+      },
+      {
+        "q": {
+          "t": "Was hat Paris verändert?",
+          "s": "What has Paris changed?"
+        },
+        "options": [
+          "Es hat mehr Parkplätze gebaut.",
+          "Es hat den Busverkehr eingestellt.",
+          "Es hat viele Radwege gebaut und Straßen gesperrt."
+        ],
+        "answer": 2
+      },
+      {
+        "q": {
+          "t": "Welche Sorge haben Geschäftsleute?",
+          "s": "What worry do store owners have?"
+        },
+        "options": [
+          "dass die Mieten steigen",
+          "dass sie Kunden verlieren",
+          "dass es zu viele Radfahrer gibt"
+        ],
+        "answer": 1
+      },
+      {
+        "q": {
+          "t": "Was zeigt die Erfahrung laut Text?",
+          "s": "What does experience show, according to the text?"
+        },
+        "options": [
+          "Die meisten Menschen gewöhnen sich an die Veränderung und schätzen sie.",
+          "Die Läden müssen fast immer schließen.",
+          "Der Widerstand wird mit der Zeit stärker."
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  "sentences": [
+    {
+      "t": "Die Innenstadt ist heute gesperrt.",
+      "s": "The city center is closed today."
+    },
+    {
+      "t": "Hier gilt ein Tempolimit von dreißig.",
+      "s": "A speed limit of thirty applies here."
+    },
+    {
+      "t": "Wer hat an dieser Kreuzung Vorfahrt?",
+      "s": "Who has the right of way at this intersection?"
+    },
+    {
+      "t": "Im Berufsverkehr nehme ich das Rad.",
+      "s": "In rush-hour traffic I take my bike."
+    },
+    {
+      "t": "Bitte nicht auf dem Bürgersteig fahren!",
+      "s": "Please don't ride on the sidewalk!"
+    },
+    {
+      "t": "Das ist alles, was ich weiß.",
+      "s": "That is all I know."
+    },
+    {
+      "t": "Wir brauchen mehr Grünflächen.",
+      "s": "We need more green spaces."
+    },
+    {
+      "t": "Die Parkgebühren sind schon wieder gestiegen.",
+      "s": "The parking fees have gone up yet again."
+    }
+  ],
+  "speaking": {
+    "title": {
+      "t": "Verkehr in meiner Stadt",
+      "s": "Traffic in my city"
+    },
+    "lines": [
+      {
+        "t": "Ich möchte über den Verkehr in meiner Stadt sprechen.",
+        "s": "I'd like to talk about traffic in my city."
+      },
+      {
+        "t": "Morgens im Berufsverkehr stehen die Autos oft kilometerlang im Stau.",
+        "s": "In the morning rush hour the cars are often backed up for kilometers."
+      },
+      {
+        "t": "Deshalb fahre ich fast immer mit dem Fahrrad zur Arbeit.",
+        "s": "That's why I almost always ride my bike to work."
+      },
+      {
+        "t": "Leider gibt es noch zu wenige Radwege, was das Fahren manchmal gefährlich macht.",
+        "s": "Unfortunately there are still too few bike paths, which sometimes makes cycling dangerous."
+      },
+      {
+        "t": "Besonders an großen Kreuzungen muss man sehr aufpassen.",
+        "s": "You have to be very careful, especially at big intersections."
+      },
+      {
+        "t": "Ich fände es gut, wenn die Innenstadt autofrei wäre.",
+        "s": "I would like it if the city center were car-free."
+      },
+      {
+        "t": "Wer einmal eine ruhige Fußgängerzone erlebt hat, will keine lauten Straßen mehr.",
+        "s": "Anyone who has once experienced a quiet pedestrian zone no longer wants noisy streets."
+      }
+    ],
+    "prompts": [
+      {
+        "q": {
+          "t": "Wie kommen Sie zur Arbeit oder zum Unterricht?",
+          "s": "How do you get to work or to class?"
+        },
+        "a": {
+          "t": "Ich fahre mit der Straßenbahn, weil ich im Zentrum keinen Parkplatz finde. Bei gutem Wetter nehme ich manchmal das Fahrrad.",
+          "s": "I take the tram because I can't find a parking space downtown. In good weather I sometimes take my bike."
+        },
+        "h": "die Straßenbahn · der Parkplatz"
+      },
+      {
+        "q": {
+          "t": "Was halten Sie von autofreien Innenstädten?",
+          "s": "What do you think of car-free city centers?"
+        },
+        "a": {
+          "t": "Ich finde die Idee gut, weil es dann weniger Lärm und bessere Luft gibt. Wichtig ist aber, dass Busse und Bahnen oft genug fahren.",
+          "s": "I think the idea is good because there is then less noise and better air. But it is important that buses and trains run often enough."
+        },
+        "h": "autofrei · der Lärm"
+      },
+      {
+        "q": {
+          "t": "Was sollte Ihre Stadt für Radfahrer und Fußgänger tun?",
+          "s": "What should your city do for cyclists and pedestrians?"
+        },
+        "a": {
+          "t": "Die Stadt sollte breitere Radwege bauen und mehr Zebrastreifen einrichten. Außerdem wäre ein Tempolimit von dreißig in Wohngebieten sinnvoll.",
+          "s": "The city should build wider bike paths and put in more crosswalks. A speed limit of thirty in residential areas would also make sense."
+        },
+        "h": "der Radweg · das Tempolimit"
+      }
+    ]
+  }
+}

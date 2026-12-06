@@ -1,0 +1,684 @@
+{
+  "id": "u26",
+  "level": "B2",
+  "emoji": "💪",
+  "title": {
+    "t": "Körper, Schlaf und Fitness",
+    "s": "Body, sleep and fitness"
+  },
+  "goals": [
+    "Talk about sleep, posture and a healthy lifestyle",
+    "Describe complaints and give tips",
+    "Put dative and accusative objects in the right order"
+  ],
+  "words": [
+    {
+      "id": "w01",
+      "t": "der Kreislauf",
+      "s": "circulation",
+      "emoji": "",
+      "ex": {
+        "t": "Bei dieser Hitze habe ich Probleme mit dem Kreislauf.",
+        "s": "In this heat I have problems with my circulation."
+      }
+    },
+    {
+      "id": "w02",
+      "t": "das Immunsystem",
+      "s": "immune system",
+      "emoji": "🦠",
+      "ex": {
+        "t": "Viel Schlaf und frisches Obst stärken das Immunsystem.",
+        "s": "Plenty of sleep and fresh fruit strengthen the immune system."
+      },
+      "sym": true
+    },
+    {
+      "id": "w03",
+      "t": "die Abwehrkräfte",
+      "s": "(the body's) defenses, resistance (plural)",
+      "emoji": "",
+      "ex": {
+        "t": "Im Winter sind die Abwehrkräfte oft schwächer.",
+        "s": "In winter the body's defenses are often weaker."
+      }
+    },
+    {
+      "id": "w04",
+      "t": "ausgeschlafen",
+      "s": "well rested, having had enough sleep",
+      "emoji": "😊",
+      "ex": {
+        "t": "Wer ausgeschlafen ist, kann sich viel besser konzentrieren.",
+        "s": "Those who are well rested can concentrate much better."
+      },
+      "sym": true
+    },
+    {
+      "id": "w05",
+      "t": "die Schlafstörung",
+      "s": "sleep disorder, trouble sleeping (plural: die Schlafstörungen)",
+      "emoji": "",
+      "ex": {
+        "t": "Seit dem Jobwechsel leidet er unter Schlafstörungen.",
+        "s": "Since changing jobs he has been suffering from sleep problems."
+      }
+    },
+    {
+      "id": "w06",
+      "t": "die Entspannung",
+      "s": "relaxation",
+      "emoji": "🧘",
+      "ex": {
+        "t": "Ein warmes Bad am Abend sorgt für Entspannung.",
+        "s": "A warm bath in the evening helps you relax."
+      },
+      "sym": true
+    },
+    {
+      "id": "w07",
+      "t": "die Verspannung",
+      "s": "muscle tension, stiffness",
+      "emoji": "",
+      "ex": {
+        "t": "Vom vielen Sitzen bekomme ich Verspannungen im Nacken.",
+        "s": "Sitting so much gives me tension in my neck."
+      }
+    },
+    {
+      "id": "w08",
+      "t": "die Haltung",
+      "s": "posture",
+      "emoji": "",
+      "ex": {
+        "t": "Achten Sie am Schreibtisch auf eine gerade Haltung.",
+        "s": "Pay attention to an upright posture at your desk."
+      }
+    },
+    {
+      "id": "w09",
+      "t": "die Wirbelsäule",
+      "s": "spine",
+      "emoji": "",
+      "ex": {
+        "t": "Schwimmen ist gut für die Wirbelsäule.",
+        "s": "Swimming is good for the spine."
+      }
+    },
+    {
+      "id": "w10",
+      "t": "das Gelenk",
+      "s": "joint (plural: die Gelenke)",
+      "emoji": "🦵",
+      "ex": {
+        "t": "Bei kaltem Wetter tun mir die Gelenke weh.",
+        "s": "In cold weather my joints hurt."
+      },
+      "sym": true
+    },
+    {
+      "id": "w11",
+      "t": "das Übergewicht",
+      "s": "excess weight, being overweight",
+      "emoji": "",
+      "ex": {
+        "t": "Übergewicht erhöht das Risiko für viele Krankheiten.",
+        "s": "Being overweight increases the risk of many diseases."
+      }
+    },
+    {
+      "id": "w12",
+      "t": "abnehmen",
+      "s": "to lose weight",
+      "emoji": "",
+      "ex": {
+        "t": "Sie hat in einem halben Jahr acht Kilo abgenommen.",
+        "s": "She lost eight kilos in half a year."
+      }
+    },
+    {
+      "id": "w13",
+      "t": "zunehmen",
+      "s": "to gain weight; to increase",
+      "emoji": "",
+      "ex": {
+        "t": "Im Urlaub nehme ich jedes Mal zwei Kilo zu.",
+        "s": "On vacation I gain two kilos every time."
+      }
+    },
+    {
+      "id": "w14",
+      "t": "der Bewegungsmangel",
+      "s": "lack of exercise",
+      "emoji": "",
+      "ex": {
+        "t": "Bewegungsmangel ist eine der häufigsten Ursachen für Rückenschmerzen.",
+        "s": "Lack of exercise is one of the most common causes of back pain."
+      }
+    },
+    {
+      "id": "w15",
+      "t": "der Puls",
+      "s": "pulse",
+      "emoji": "💓",
+      "ex": {
+        "t": "Nach dem Treppensteigen war mein Puls bei hundertvierzig.",
+        "s": "After climbing the stairs my pulse was a hundred and forty."
+      }
+    },
+    {
+      "id": "w16",
+      "t": "sich schonen",
+      "s": "to take it easy, to rest (after illness or injury)",
+      "emoji": "🛌",
+      "ex": {
+        "t": "Nach der Operation müssen Sie sich zwei Wochen schonen.",
+        "s": "After the operation you have to take it easy for two weeks."
+      },
+      "sym": true
+    }
+  ],
+  "phrases": [
+    {
+      "id": "p01",
+      "t": "Ich bin völlig erschöpft.",
+      "s": "I'm completely exhausted."
+    },
+    {
+      "id": "p02",
+      "t": "Ich habe kein Auge zugemacht.",
+      "s": "I didn't sleep a wink."
+    },
+    {
+      "id": "p03",
+      "t": "Mir tut alles weh.",
+      "s": "Everything hurts."
+    },
+    {
+      "id": "p04",
+      "t": "Ich fühle mich wie neugeboren.",
+      "s": "I feel like a new person."
+    },
+    {
+      "id": "p05",
+      "t": "Das tut dem Rücken gut.",
+      "s": "That is good for your back."
+    },
+    {
+      "id": "p06",
+      "t": "Gönn dir eine Pause.",
+      "s": "Treat yourself to a break."
+    },
+    {
+      "id": "p07",
+      "t": "Bewegung ist die beste Medizin.",
+      "s": "Exercise is the best medicine."
+    },
+    {
+      "id": "p08",
+      "t": "Ich muss wieder fit werden.",
+      "s": "I have to get fit again."
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "t": "Schon wieder müde",
+      "s": "Tired again"
+    },
+    "speakers": {
+      "A": {
+        "name": "Carla",
+        "voice": "f"
+      },
+      "B": {
+        "name": "Arman",
+        "voice": "m"
+      }
+    },
+    "lines": [
+      {
+        "sp": "A",
+        "t": "Arman, du gähnst ja schon wieder. Hast du schlecht geschlafen?",
+        "s": "Arman, you're yawning again. Did you sleep badly?"
+      },
+      {
+        "sp": "B",
+        "t": "Ich habe kaum ein Auge zugemacht. Das geht schon seit Wochen so.",
+        "s": "I hardly slept a wink. It has been like this for weeks."
+      },
+      {
+        "sp": "A",
+        "t": "Das klingt nach einer richtigen Schlafstörung. Woran liegt es denn?",
+        "s": "That sounds like a real sleep disorder. What's causing it?"
+      },
+      {
+        "sp": "B",
+        "t": "Ich weiß es nicht genau. Abends bin ich todmüde, aber im Bett denke ich an die Arbeit.",
+        "s": "I don't know exactly. In the evening I'm dead tired, but in bed I think about work."
+      },
+      {
+        "sp": "A",
+        "t": "Schaust du vor dem Schlafen noch auf dein Handy?",
+        "s": "Do you still look at your phone before going to sleep?"
+      },
+      {
+        "sp": "B",
+        "t": "Ja, meistens lese ich noch die Nachrichten. Ist das so schlimm?",
+        "s": "Yes, usually I still read the news. Is that so bad?"
+      },
+      {
+        "sp": "A",
+        "t": "Mein Arzt hat es mir verboten. Das helle Licht hält das Gehirn wach.",
+        "s": "My doctor forbade me to do it. The bright light keeps the brain awake."
+      },
+      {
+        "sp": "B",
+        "t": "Und was empfiehlst du mir stattdessen?",
+        "s": "And what do you recommend to me instead?"
+      },
+      {
+        "sp": "A",
+        "t": "Ein Buch und eine Tasse Kräutertee. Und tagsüber mehr Bewegung, das hilft mir am meisten.",
+        "s": "A book and a cup of herbal tea. And more exercise during the day; that helps me most."
+      },
+      {
+        "sp": "B",
+        "t": "Gut, ich probiere es aus. Schlimmer kann es ja nicht werden.",
+        "s": "OK, I'll try it. After all, it can't get any worse."
+      }
+    ]
+  },
+  "grammar": [
+    {
+      "id": "g01",
+      "title": {
+        "t": "Ich empfehle es dir",
+        "s": "Dative and accusative objects"
+      },
+      "explain": "Many verbs have **two objects**: a person in the **dative** and a thing in the **accusative**: geben, zeigen, empfehlen, erklären, schicken, verbieten, erlauben, bringen, leihen, verschreiben.\n**Word order.** With **two nouns**, the dative comes first: Der Arzt verschreibt **dem Patienten** (D) **ein Medikament** (A). A **pronoun** comes before a noun, whatever its case: Der Arzt verschreibt **ihm** ein Medikament. Der Arzt verschreibt **es** dem Patienten. With **two pronouns**, the **accusative comes first**: Der Arzt verschreibt **es ihm**.\nSome verbs take **only a dative** object: **helfen, danken, gefallen, schaden, guttun, fehlen, wehtun, gehören, passen**: Bewegung tut **mir** gut. Rauchen schadet **der Gesundheit**. Was fehlt **Ihnen**?",
+      "examples": [
+        {
+          "t": "Die Ärztin erklärt dem Patienten die Übungen.",
+          "s": "The doctor explains the exercises to the patient."
+        },
+        {
+          "t": "Kannst du mir deine Yogamatte leihen?",
+          "s": "Can you lend me your yoga mat?"
+        },
+        {
+          "t": "Ich habe das Buch über gesunden Schlaf gelesen und empfehle es dir.",
+          "s": "I've read the book about healthy sleep and recommend it to you."
+        },
+        {
+          "t": "Langes Sitzen schadet der Wirbelsäule.",
+          "s": "Sitting for a long time harms the spine."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "choice",
+          "t": "Der Arzt hat ___ Tabletten gegen die Schmerzen verschrieben.",
+          "options": [
+            "mich",
+            "mir",
+            "ich"
+          ],
+          "answer": 1,
+          "s": "The doctor prescribed tablets for the pain for me.",
+          "why": "verschreiben: the person is in the dative → mir."
+        },
+        {
+          "type": "choice",
+          "t": "Das ist ein gutes Buch über Schlaf. Ich leihe ___ gern.",
+          "options": [
+            "es dir",
+            "dir es",
+            "dich es"
+          ],
+          "answer": 0,
+          "s": "That's a good book about sleep. I'll gladly lend it to you.",
+          "why": "With two pronouns the accusative (es) comes before the dative (dir)."
+        },
+        {
+          "type": "choice",
+          "t": "Zu wenig Schlaf schadet ___.",
+          "options": [
+            "das Immunsystem",
+            "des Immunsystems",
+            "dem Immunsystem"
+          ],
+          "answer": 2,
+          "s": "Too little sleep harms the immune system.",
+          "why": "schaden takes only a dative object → dem Immunsystem."
+        },
+        {
+          "type": "type",
+          "t": "Die Trainerin zeigt ___ Teilnehmern eine neue Übung.",
+          "answer": [
+            "den"
+          ],
+          "s": "The trainer shows the participants a new exercise.",
+          "why": "The people are the dative object; dative plural → den Teilnehmern."
+        },
+        {
+          "type": "type",
+          "t": "Der Spaziergang hat ___ gutgetan.",
+          "answer": [
+            "mir"
+          ],
+          "s": "The walk did me good.",
+          "why": "guttun takes the dative → mir.",
+          "hint": "ich"
+        },
+        {
+          "type": "order",
+          "t": "Ich empfehle dir einen Spaziergang.",
+          "s": "I recommend a walk to you."
+        },
+        {
+          "type": "type",
+          "task": "Replace both objects with pronouns.",
+          "cue": "Die Ärztin erklärt dem Patienten die Übung.",
+          "t": "Die Ärztin erklärt ___.",
+          "answer": [
+            "sie ihm"
+          ],
+          "s": "The doctor explains it to him.",
+          "why": "Two pronouns: accusative first (die Übung → sie), then dative (dem Patienten → ihm)."
+        },
+        {
+          "type": "choice",
+          "task": "Which reply fits?",
+          "cue": "Kannst du mir die Übungen noch einmal zeigen?",
+          "t": "___",
+          "options": [
+            "Klar, ich zeige sie dir gleich.",
+            "Klar, ich zeige dir sie gleich.",
+            "Klar, ich zeige dich sie gleich."
+          ],
+          "answer": 0,
+          "s": "Sure, I'll show them to you right away.",
+          "why": "With two pronouns the accusative (sie) comes before the dative (dir)."
+        }
+      ],
+      "table": [
+        [
+          "objects",
+          "order",
+          "example"
+        ],
+        [
+          "noun + noun",
+          "dative, then accusative",
+          "Ich gebe dem Kind den Tee."
+        ],
+        [
+          "pronoun + noun",
+          "pronoun first",
+          "Ich gebe ihm den Tee. / Ich gebe ihn dem Kind."
+        ],
+        [
+          "pronoun + pronoun",
+          "accusative, then dative",
+          "Ich gebe ihn ihm."
+        ]
+      ],
+      "thead": true
+    }
+  ],
+  "reading": {
+    "title": {
+      "t": "Die unterschätzte Nacht",
+      "s": "The underrated night"
+    },
+    "text": [
+      {
+        "t": "Ein Drittel unseres Lebens verbringen wir im Bett, und trotzdem nehmen viele Menschen den Schlaf nicht ernst.",
+        "s": "We spend a third of our lives in bed, and yet many people don't take sleep seriously."
+      },
+      {
+        "t": "Wer lange arbeitet und wenig schläft, gilt in manchen Firmen sogar als besonders fleißig.",
+        "s": "In some companies, people who work long hours and sleep little are even considered particularly hard-working."
+      },
+      {
+        "t": "Schlafforscher halten das für einen gefährlichen Irrtum.",
+        "s": "Sleep researchers consider this a dangerous mistake."
+      },
+      {
+        "t": "Während wir schlafen, arbeitet der Körper nämlich auf Hochtouren.",
+        "s": "While we sleep, the body is in fact working at full speed."
+      },
+      {
+        "t": "Das Gehirn sortiert die Eindrücke des Tages und speichert, was wir gelernt haben.",
+        "s": "The brain sorts the impressions of the day and stores what we have learned."
+      },
+      {
+        "t": "Das Immunsystem bildet neue Abwehrkräfte, und die Muskeln erholen sich.",
+        "s": "The immune system builds up new defenses, and the muscles recover."
+      },
+      {
+        "t": "Erwachsene brauchen dafür im Durchschnitt sieben bis acht Stunden pro Nacht.",
+        "s": "For this, adults need an average of seven to eight hours a night."
+      },
+      {
+        "t": "Wer regelmäßig weniger als sechs Stunden schläft, wird häufiger krank und nimmt leichter zu.",
+        "s": "People who regularly sleep less than six hours get ill more often and gain weight more easily."
+      },
+      {
+        "t": "Auch das Risiko für Herzkrankheiten und Unfälle steigt deutlich.",
+        "s": "The risk of heart disease and accidents also rises significantly."
+      },
+      {
+        "t": "Bei Kindern und Jugendlichen leiden außerdem die Noten, weil sie sich in der Schule schlechter konzentrieren können.",
+        "s": "In children and teenagers, grades suffer too because they find it harder to concentrate at school."
+      },
+      {
+        "t": "Trotzdem schläft in Deutschland etwa jeder Dritte schlecht.",
+        "s": "Nevertheless, about one in three people in Germany sleeps badly."
+      },
+      {
+        "t": "Als Ursachen nennen Fachleute Stress, Bewegungsmangel und vor allem Bildschirme.",
+        "s": "Experts name stress, lack of exercise and above all screens as the causes."
+      },
+      {
+        "t": "Das helle Licht von Handys und Tablets signalisiert dem Körper, dass noch Tag ist.",
+        "s": "The bright light from phones and tablets signals to the body that it is still day."
+      },
+      {
+        "t": "Für einen besseren Schlaf geben die Forscher einfache Empfehlungen.",
+        "s": "The researchers give simple recommendations for better sleep."
+      },
+      {
+        "t": "Man sollte jeden Tag zur gleichen Zeit ins Bett gehen und aufstehen, auch am Wochenende.",
+        "s": "You should go to bed and get up at the same time every day, even on the weekend."
+      },
+      {
+        "t": "Das Schlafzimmer sollte dunkel, ruhig und eher kühl sein.",
+        "s": "The bedroom should be dark, quiet and rather cool."
+      },
+      {
+        "t": "Schweres Essen und Kaffee am späten Abend machen das Einschlafen ebenfalls schwerer.",
+        "s": "Heavy meals and coffee late in the evening also make it harder to fall asleep."
+      },
+      {
+        "t": "Eine Stunde vor dem Schlafen legt man das Handy am besten in ein anderes Zimmer.",
+        "s": "An hour before going to sleep it is best to put your phone in another room."
+      },
+      {
+        "t": "Wer nach zwanzig Minuten noch wach liegt, sollte aufstehen und etwas Ruhiges tun, statt sich zu ärgern.",
+        "s": "If you are still lying awake after twenty minutes, you should get up and do something calm instead of getting annoyed."
+      },
+      {
+        "t": "Schlaf ist also kein Luxus und keine verlorene Zeit, sondern die Grundlage für einen gesunden Tag.",
+        "s": "So sleep is not a luxury and not lost time but the basis for a healthy day."
+      }
+    ],
+    "questions": [
+      {
+        "q": {
+          "t": "Wie sehen manche Firmen Mitarbeiter, die wenig schlafen?",
+          "s": "How do some companies see employees who sleep little?"
+        },
+        "options": [
+          "als faul",
+          "als besonders fleißig",
+          "als krank"
+        ],
+        "answer": 1
+      },
+      {
+        "q": {
+          "t": "Was passiert im Körper während des Schlafs?",
+          "s": "What happens in the body during sleep?"
+        },
+        "options": [
+          "Das Gehirn speichert, was man gelernt hat.",
+          "Der Körper macht eine vollständige Pause.",
+          "Die Muskeln werden schwächer."
+        ],
+        "answer": 0
+      },
+      {
+        "q": {
+          "t": "Welche Folge hat zu wenig Schlaf?",
+          "s": "What consequence does too little sleep have?"
+        },
+        "options": [
+          "Man lernt schneller.",
+          "Man nimmt leichter ab.",
+          "Man wird häufiger krank."
+        ],
+        "answer": 2
+      },
+      {
+        "q": {
+          "t": "Warum stören Handys den Schlaf?",
+          "s": "Why do phones disturb sleep?"
+        },
+        "options": [
+          "Weil die Nachrichten zu spannend sind.",
+          "Weil ihr Licht dem Körper Tag signalisiert.",
+          "Weil sie zu laut sind."
+        ],
+        "answer": 1
+      },
+      {
+        "q": {
+          "t": "Welche Haltung hat der Text zum Schlaf?",
+          "s": "What attitude does the text take toward sleep?"
+        },
+        "options": [
+          "Schlaf ist notwendig und wird unterschätzt.",
+          "Schlaf ist vor allem für Kinder wichtig.",
+          "Zu viel Schlaf ist gefährlich."
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  "sentences": [
+    {
+      "t": "Ich bin heute nicht ausgeschlafen.",
+      "s": "I haven't had enough sleep today."
+    },
+    {
+      "t": "Bewegung stärkt das Immunsystem.",
+      "s": "Exercise strengthens the immune system."
+    },
+    {
+      "t": "Achte auf deine Haltung!",
+      "s": "Watch your posture!"
+    },
+    {
+      "t": "Er will fünf Kilo abnehmen.",
+      "s": "He wants to lose five kilos."
+    },
+    {
+      "t": "Du musst dich noch schonen.",
+      "s": "You still have to take it easy."
+    },
+    {
+      "t": "Das tut meinem Rücken gut.",
+      "s": "That is good for my back."
+    },
+    {
+      "t": "Mein Puls ist zu hoch.",
+      "s": "My pulse is too high."
+    },
+    {
+      "t": "Ich habe Verspannungen im Nacken.",
+      "s": "I have tension in my neck."
+    }
+  ],
+  "speaking": {
+    "title": {
+      "t": "So bleibe ich gesund",
+      "s": "How I stay healthy"
+    },
+    "lines": [
+      {
+        "t": "Ich möchte erzählen, was ich für meine Gesundheit tue.",
+        "s": "I'd like to tell you what I do for my health."
+      },
+      {
+        "t": "Ich sitze bei der Arbeit acht Stunden am Schreibtisch, deshalb ist Bewegung für mich besonders wichtig.",
+        "s": "I sit at a desk for eight hours at work, so exercise is particularly important for me."
+      },
+      {
+        "t": "Jeden Morgen mache ich zehn Minuten Übungen für die Wirbelsäule.",
+        "s": "Every morning I do ten minutes of exercises for my spine."
+      },
+      {
+        "t": "Meine Ärztin hat sie mir empfohlen, weil ich oft Verspannungen im Nacken hatte.",
+        "s": "My doctor recommended them to me because I often had tension in my neck."
+      },
+      {
+        "t": "In der Mittagspause gehe ich spazieren, das tut meinem Kreislauf gut.",
+        "s": "During my lunch break I go for a walk; that is good for my circulation."
+      },
+      {
+        "t": "Außerdem achte ich darauf, mindestens sieben Stunden zu schlafen.",
+        "s": "I also make sure I sleep at least seven hours."
+      },
+      {
+        "t": "Wenn ich ausgeschlafen bin, habe ich bessere Laune und mehr Energie.",
+        "s": "When I'm well rested, I'm in a better mood and have more energy."
+      }
+    ],
+    "prompts": [
+      {
+        "q": {
+          "t": "Was tun Sie, um fit zu bleiben?",
+          "s": "What do you do to stay fit?"
+        },
+        "a": {
+          "t": "Ich fahre jeden Tag mit dem Fahrrad zur Arbeit und gehe am Wochenende wandern. Außerdem versuche ich, Treppen statt Aufzüge zu benutzen.",
+          "s": "I cycle to work every day and go hiking on the weekend. I also try to use stairs instead of elevators."
+        },
+        "h": "das Fahrrad · wandern"
+      },
+      {
+        "q": {
+          "t": "Schlafen Sie genug? Was hilft Ihnen beim Einschlafen?",
+          "s": "Do you get enough sleep? What helps you fall asleep?"
+        },
+        "a": {
+          "t": "Unter der Woche schlafe ich leider zu wenig. Beim Einschlafen hilft mir ein Buch, und das Handy lege ich in ein anderes Zimmer.",
+          "s": "During the week I unfortunately sleep too little. A book helps me fall asleep, and I put my phone in another room."
+        },
+        "h": "einschlafen · helfen"
+      },
+      {
+        "q": {
+          "t": "Welche Tipps würden Sie jemandem geben, der Rückenschmerzen hat?",
+          "s": "What tips would you give someone who has back pain?"
+        },
+        "a": {
+          "t": "Ich würde ihm empfehlen, sich mehr zu bewegen und auf die Haltung zu achten. Wenn die Schmerzen bleiben, sollte er zum Arzt gehen.",
+          "s": "I would recommend that he move more and watch his posture. If the pain persists, he should see a doctor."
+        },
+        "h": "empfehlen · die Haltung"
+      }
+    ]
+  }
+}

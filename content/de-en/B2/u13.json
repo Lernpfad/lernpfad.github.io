@@ -1,0 +1,667 @@
+{
+  "id": "u13",
+  "level": "B2",
+  "emoji": "🍲",
+  "title": {
+    "t": "Essen und Esskultur",
+    "s": "Food and food culture"
+  },
+  "goals": [
+    "Talk about cooking, ingredients and eating habits",
+    "Describe a dish and how it is prepared",
+    "Use lassen for permission, causing something and leaving something"
+  ],
+  "words": [
+    {
+      "id": "w01",
+      "t": "die Zutat",
+      "s": "ingredient",
+      "emoji": "",
+      "ex": {
+        "t": "Für dieses Gericht braucht man nur fünf Zutaten.",
+        "s": "You need only five ingredients for this dish."
+      }
+    },
+    {
+      "id": "w02",
+      "t": "die Zubereitung",
+      "s": "preparation (of food)",
+      "emoji": "",
+      "ex": {
+        "t": "Die Zubereitung dauert ungefähr vierzig Minuten.",
+        "s": "The preparation takes about forty minutes."
+      }
+    },
+    {
+      "id": "w03",
+      "t": "würzen",
+      "s": "to season",
+      "emoji": "",
+      "ex": {
+        "t": "Würzen Sie die Suppe am Ende mit Salz, Pfeffer und etwas Zitrone.",
+        "s": "At the end, season the soup with salt, pepper and a little lemon."
+      }
+    },
+    {
+      "id": "w04",
+      "t": "braten",
+      "s": "to fry, to roast",
+      "emoji": "🍳",
+      "ex": {
+        "t": "Braten Sie die Zwiebeln in etwas Öl, bis sie goldbraun sind.",
+        "s": "Fry the onions in a little oil until they are golden brown."
+      }
+    },
+    {
+      "id": "w05",
+      "t": "dünsten",
+      "s": "to steam, to cook gently in a little liquid",
+      "emoji": "",
+      "ex": {
+        "t": "Gemüse sollte man nur kurz dünsten, damit die Vitamine erhalten bleiben.",
+        "s": "You should steam vegetables only briefly so that the vitamins are preserved."
+      }
+    },
+    {
+      "id": "w06",
+      "t": "die Beilage",
+      "s": "side dish",
+      "emoji": "🍚",
+      "ex": {
+        "t": "Als Beilage gibt es Reis oder Kartoffeln.",
+        "s": "As a side dish there is rice or potatoes."
+      }
+    },
+    {
+      "id": "w07",
+      "t": "der Geschmack",
+      "s": "taste, flavor",
+      "emoji": "",
+      "ex": {
+        "t": "Frische Kräuter geben dem Essen einen besonderen Geschmack.",
+        "s": "Fresh herbs give the food a special flavor."
+      }
+    },
+    {
+      "id": "w08",
+      "t": "köstlich",
+      "s": "delicious",
+      "emoji": "",
+      "ex": {
+        "t": "Das Essen bei deiner Großmutter war wieder einmal köstlich.",
+        "s": "The food at your grandmother's was delicious once again."
+      }
+    },
+    {
+      "id": "w09",
+      "t": "herzhaft",
+      "s": "savory, hearty",
+      "emoji": "",
+      "ex": {
+        "t": "Zum Frühstück esse ich lieber etwas Herzhaftes als etwas Süßes.",
+        "s": "For breakfast I prefer to eat something savory rather than something sweet."
+      }
+    },
+    {
+      "id": "w10",
+      "t": "roh",
+      "s": "raw",
+      "emoji": "🥕",
+      "ex": {
+        "t": "Karotten kann man gekocht oder roh essen.",
+        "s": "You can eat carrots cooked or raw."
+      }
+    },
+    {
+      "id": "w11",
+      "t": "verderben",
+      "s": "to go bad, to spoil",
+      "emoji": "",
+      "ex": {
+        "t": "Im Sommer verdirbt Milch ohne Kühlschrank sehr schnell.",
+        "s": "In summer, milk goes bad very quickly without a refrigerator."
+      }
+    },
+    {
+      "id": "w12",
+      "t": "haltbar",
+      "s": "long-lasting, keeps (for food)",
+      "emoji": "",
+      "ex": {
+        "t": "Reis und Nudeln sind sehr lange haltbar.",
+        "s": "Rice and pasta keep for a very long time."
+      }
+    },
+    {
+      "id": "w13",
+      "t": "das Mindesthaltbarkeitsdatum",
+      "s": "best-before date",
+      "emoji": "",
+      "ex": {
+        "t": "Viele Lebensmittel sind auch nach dem Mindesthaltbarkeitsdatum noch gut.",
+        "s": "Many foods are still good even after the best-before date."
+      }
+    },
+    {
+      "id": "w14",
+      "t": "die Lebensmittelverschwendung",
+      "s": "food waste",
+      "emoji": "🗑",
+      "ex": {
+        "t": "Mit einem Einkaufszettel kann man Lebensmittelverschwendung vermeiden.",
+        "s": "With a shopping list you can avoid food waste."
+      },
+      "sym": true
+    },
+    {
+      "id": "w15",
+      "t": "der Vorrat",
+      "s": "supply, stock (plural: die Vorräte)",
+      "emoji": "",
+      "ex": {
+        "t": "Wir haben immer einen kleinen Vorrat an Nudeln und Tomaten zu Hause.",
+        "s": "We always have a small supply of pasta and tomatoes at home."
+      }
+    },
+    {
+      "id": "w16",
+      "t": "regional",
+      "s": "regional, local",
+      "emoji": "",
+      "ex": {
+        "t": "Auf dem Wochenmarkt kaufe ich regionales Obst und Gemüse.",
+        "s": "At the weekly market I buy local fruit and vegetables."
+      }
+    }
+  ],
+  "phrases": [
+    {
+      "id": "p01",
+      "t": "Das schmeckt ausgezeichnet.",
+      "s": "That tastes excellent."
+    },
+    {
+      "id": "p02",
+      "t": "Könnte ich das Rezept haben?",
+      "s": "Could I have the recipe?"
+    },
+    {
+      "id": "p03",
+      "t": "Ich bin schon satt, danke.",
+      "s": "I'm already full, thank you."
+    },
+    {
+      "id": "p04",
+      "t": "Greifen Sie zu!",
+      "s": "Help yourself!"
+    },
+    {
+      "id": "p05",
+      "t": "Das Essen ist mir zu scharf.",
+      "s": "The food is too spicy for me."
+    },
+    {
+      "id": "p06",
+      "t": "Lass es dir schmecken!",
+      "s": "Enjoy your meal!"
+    },
+    {
+      "id": "p07",
+      "t": "Ich vertrage keine Milchprodukte.",
+      "s": "I can't tolerate dairy products."
+    },
+    {
+      "id": "p08",
+      "t": "Was können Sie heute empfehlen?",
+      "s": "What can you recommend today?"
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "t": "Das Geheimnis des Rezepts",
+      "s": "The secret of the recipe"
+    },
+    "speakers": {
+      "A": {
+        "name": "Bahar",
+        "voice": "f"
+      },
+      "B": {
+        "name": "Nils",
+        "voice": "m"
+      }
+    },
+    "lines": [
+      {
+        "sp": "A",
+        "t": "Hm, das riecht ja köstlich, Nils! Was kochst du da?",
+        "s": "Mmm, that smells delicious, Nils! What are you cooking?"
+      },
+      {
+        "sp": "B",
+        "t": "Einen persischen Eintopf mit Kräutern und Bohnen. Deine Mutter hat mir das Rezept gegeben.",
+        "s": "A Persian stew with herbs and beans. Your mother gave me the recipe."
+      },
+      {
+        "sp": "A",
+        "t": "Wirklich? Sie lässt sonst niemanden in ihre Küche schauen!",
+        "s": "Really? She usually doesn't let anyone look into her kitchen!"
+      },
+      {
+        "sp": "B",
+        "t": "Ich habe ihr versprochen, alle Zutaten frisch auf dem Markt zu kaufen.",
+        "s": "I promised her to buy all the ingredients fresh at the market."
+      },
+      {
+        "sp": "A",
+        "t": "Und wie lange dauert die Zubereitung?",
+        "s": "And how long does the preparation take?"
+      },
+      {
+        "sp": "B",
+        "t": "Ziemlich lange. Man muss den Eintopf mindestens zwei Stunden kochen lassen.",
+        "s": "Quite long. You have to let the stew cook for at least two hours."
+      },
+      {
+        "sp": "A",
+        "t": "Hast du schon gewürzt? Mir fehlt noch etwas Zitrone.",
+        "s": "Have you seasoned it yet? I think it still needs a little lemon."
+      },
+      {
+        "sp": "B",
+        "t": "Stimmt, der Geschmack ist noch nicht perfekt. Was gibt es bei euch als Beilage?",
+        "s": "True, the flavor isn't perfect yet. What do you serve as a side dish?"
+      },
+      {
+        "sp": "A",
+        "t": "Immer Reis mit einer goldbraunen Kruste. Lass mich das machen!",
+        "s": "Always rice with a golden-brown crust. Let me do that!"
+      },
+      {
+        "sp": "B",
+        "t": "Gern. Und wenn etwas übrig bleibt, frieren wir es ein, dann verdirbt nichts.",
+        "s": "Gladly. And if anything is left over, we'll freeze it so nothing goes bad."
+      }
+    ]
+  },
+  "grammar": [
+    {
+      "id": "g01",
+      "title": {
+        "t": "Lass mich das machen!",
+        "s": "The verb lassen"
+      },
+      "explain": "**lassen** has three main meanings.\n**1. To let, to allow:** Die Eltern **lassen** die Kinder lange aufbleiben. **Lass** mich das machen!\n**2. To have something done** (you don't do it yourself): Ich **lasse** mein Fahrrad reparieren. Wir **lassen** uns eine Pizza bringen.\n**3. To leave something somewhere or as it is:** Ich **lasse** das Auto heute zu Hause. **Lass** das!\nWith another verb, *lassen* works like a modal verb: the second verb is an **infinitive at the end**, without *zu*. In the perfect tense you use **haben + infinitive + lassen**: Ich **habe** den Eintopf zwei Stunden **kochen lassen**. When *lassen* stands alone, the participle is **gelassen**: Ich habe den Schlüssel zu Hause **gelassen**.",
+      "examples": [
+        {
+          "t": "Lass die Suppe noch zehn Minuten kochen.",
+          "s": "Let the soup cook for another ten minutes."
+        },
+        {
+          "t": "Wir lassen uns das Essen heute nach Hause liefern.",
+          "s": "We're having the food delivered to our home today."
+        },
+        {
+          "t": "Ich habe die Einkäufe im Auto gelassen.",
+          "s": "I left the shopping in the car."
+        },
+        {
+          "t": "Sie hat sich die Haare schneiden lassen.",
+          "s": "She had her hair cut."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "choice",
+          "t": "Meine Mutter ___ mich nie allein kochen, als ich klein war.",
+          "options": [
+            "ließ",
+            "lässt",
+            "gelassen"
+          ],
+          "answer": 0,
+          "s": "My mother never let me cook alone when I was little.",
+          "why": "The time is past (als ich klein war), so you need the simple past → ließ."
+        },
+        {
+          "type": "choice",
+          "t": "Wir haben die Küche letzte Woche neu streichen ___.",
+          "options": [
+            "gelassen",
+            "lassen",
+            "lässt"
+          ],
+          "answer": 1,
+          "s": "We had the kitchen repainted last week.",
+          "why": "Perfect tense with a second verb: haben + infinitive + lassen (not gelassen)."
+        },
+        {
+          "type": "choice",
+          "t": "Ich habe meine Tasche im Restaurant ___.",
+          "options": [
+            "lassen",
+            "gelassen",
+            "ließ"
+          ],
+          "answer": 1,
+          "s": "I left my bag at the restaurant.",
+          "why": "lassen stands alone here, so the participle is gelassen."
+        },
+        {
+          "type": "type",
+          "t": "___ du mich bitte einmal probieren?",
+          "answer": [
+            "Lässt"
+          ],
+          "s": "Will you let me taste it, please?",
+          "why": "With du the verb changes its vowel: du lässt."
+        },
+        {
+          "type": "type",
+          "t": "Den Teig muss man eine Stunde ruhen ___.",
+          "answer": [
+            "lassen"
+          ],
+          "s": "You have to let the dough rest for an hour.",
+          "why": "After the modal verb müssen, lassen is an infinitive at the end."
+        },
+        {
+          "type": "order",
+          "t": "Lass mich bitte das Gemüse schneiden.",
+          "s": "Please let me cut the vegetables."
+        },
+        {
+          "type": "type",
+          "task": "Say that you don't do it yourself (use lassen).",
+          "cue": "Ein Lieferdienst bringt uns heute Abend das Essen.",
+          "t": "Wir ___ uns heute Abend das Essen bringen.",
+          "answer": [
+            "lassen"
+          ],
+          "s": "We're having the food brought to us tonight.",
+          "why": "lassen + infinitive = to have something done by someone else; with wir → lassen."
+        },
+        {
+          "type": "choice",
+          "task": "Which reply fits?",
+          "cue": "Soll ich dir beim Kochen helfen?",
+          "t": "___",
+          "options": [
+            "Nein danke, lass mich das ruhig allein machen.",
+            "Nein danke, lass mich das ruhig allein zu machen.",
+            "Nein danke, lässt mich das ruhig allein machen."
+          ],
+          "answer": 0,
+          "s": "No thanks, just let me do it by myself.",
+          "why": "Imperative for du: lass; the second verb is an infinitive without zu."
+        }
+      ],
+      "table": [
+        [
+          "ich",
+          "du",
+          "er / sie / es",
+          "wir",
+          "ihr",
+          "sie / Sie"
+        ],
+        [
+          "lasse",
+          "lässt",
+          "lässt",
+          "lassen",
+          "lasst",
+          "lassen"
+        ]
+      ],
+      "thead": true
+    }
+  ],
+  "reading": {
+    "title": {
+      "t": "Zu gut für die Tonne",
+      "s": "Too good for the trash can"
+    },
+    "text": [
+      {
+        "t": "In Deutschland landen jedes Jahr rund elf Millionen Tonnen Lebensmittel im Müll.",
+        "s": "In Germany, about eleven million tons of food end up in the trash every year."
+      },
+      {
+        "t": "Mehr als die Hälfte davon werfen nicht Supermärkte oder Restaurants weg, sondern private Haushalte.",
+        "s": "More than half of this is thrown away not by supermarkets or restaurants but by private households."
+      },
+      {
+        "t": "Die Gründe sind bekannt: Man kauft zu viel ein, kocht zu große Portionen oder vergisst die Vorräte im Kühlschrank.",
+        "s": "The reasons are well known: people buy too much, cook portions that are too big or forget the supplies in the fridge."
+      },
+      {
+        "t": "Ein großes Missverständnis ist außerdem das Mindesthaltbarkeitsdatum.",
+        "s": "Another big misunderstanding is the best-before date."
+      },
+      {
+        "t": "Viele Menschen glauben, dass ein Joghurt nach diesem Datum sofort verdorben ist.",
+        "s": "Many people believe that a yogurt has gone bad immediately after this date."
+      },
+      {
+        "t": "Das stimmt nicht, denn das Datum sagt nur, bis wann der Hersteller die volle Qualität garantiert.",
+        "s": "That isn't true, because the date only says until when the manufacturer guarantees full quality."
+      },
+      {
+        "t": "Oft sind die Produkte noch Wochen später in Ordnung.",
+        "s": "Often the products are still fine weeks later."
+      },
+      {
+        "t": "Fachleute empfehlen deshalb, sich auf die eigenen Sinne zu verlassen: schauen, riechen, probieren.",
+        "s": "Experts therefore recommend relying on your own senses: look, smell, taste."
+      },
+      {
+        "t": "Anders ist es bei rohem Fleisch und Fisch, denn hier steht ein Verbrauchsdatum auf der Packung.",
+        "s": "It is different with raw meat and fish, because here there is a use-by date on the package."
+      },
+      {
+        "t": "Nach diesem Datum sollte man die Lebensmittel wirklich nicht mehr essen.",
+        "s": "After this date you really shouldn't eat the food anymore."
+      },
+      {
+        "t": "Lina Hartmann aus Leipzig hat ihre Gewohnheiten vor zwei Jahren geändert.",
+        "s": "Lina Hartmann from Leipzig changed her habits two years ago."
+      },
+      {
+        "t": "Sie plant die Mahlzeiten für die ganze Woche und geht nur noch mit einem Einkaufszettel in den Supermarkt.",
+        "s": "She plans the meals for the whole week and only goes to the supermarket with a shopping list."
+      },
+      {
+        "t": "Aus altem Brot macht sie Suppe, und reifes Obst friert sie ein.",
+        "s": "She makes soup from old bread and freezes ripe fruit."
+      },
+      {
+        "t": "Was trotzdem übrig bleibt, stellt sie in ein öffentliches Regal im Stadtviertel, aus dem sich jeder etwas nehmen darf.",
+        "s": "Whatever is still left over, she puts on a public shelf in the neighborhood from which anyone may take something."
+      },
+      {
+        "t": "Seitdem wirft sie fast nichts mehr weg und spart jeden Monat etwa fünfzig Euro.",
+        "s": "Since then she has thrown almost nothing away and saves about fifty euros every month."
+      },
+      {
+        "t": "Am Anfang war die Planung anstrengend, gibt sie zu.",
+        "s": "In the beginning the planning was exhausting, she admits."
+      },
+      {
+        "t": "Heute gehört sie für Lina einfach zum Kochen dazu.",
+        "s": "Today it is simply part of cooking for Lina."
+      },
+      {
+        "t": "Sie findet, dass man Lebensmittel mehr schätzt, wenn man weiß, wie viel Arbeit in ihnen steckt.",
+        "s": "She thinks that you value food more when you know how much work goes into it."
+      }
+    ],
+    "questions": [
+      {
+        "q": {
+          "t": "Wer wirft in Deutschland die meisten Lebensmittel weg?",
+          "s": "Who throws away the most food in Germany?"
+        },
+        "options": [
+          "die Supermärkte",
+          "die Restaurants",
+          "die privaten Haushalte"
+        ],
+        "answer": 2
+      },
+      {
+        "q": {
+          "t": "Was bedeutet das Mindesthaltbarkeitsdatum?",
+          "s": "What does the best-before date mean?"
+        },
+        "options": [
+          "Bis dahin garantiert der Hersteller die volle Qualität.",
+          "Danach ist das Produkt verdorben.",
+          "Danach darf man das Produkt nicht mehr verkaufen."
+        ],
+        "answer": 0
+      },
+      {
+        "q": {
+          "t": "Bei welchen Lebensmitteln sollte man das Datum genau beachten?",
+          "s": "With which foods should you observe the date exactly?"
+        },
+        "options": [
+          "bei Joghurt und Brot",
+          "bei rohem Fleisch und Fisch",
+          "bei Reis und Nudeln"
+        ],
+        "answer": 1
+      },
+      {
+        "q": {
+          "t": "Was macht Lina mit Lebensmitteln, die sie nicht mehr braucht?",
+          "s": "What does Lina do with food she no longer needs?"
+        },
+        "options": [
+          "Sie bringt sie zurück in den Supermarkt.",
+          "Sie wirft sie in den Biomüll.",
+          "Sie stellt sie in ein öffentliches Regal."
+        ],
+        "answer": 2
+      },
+      {
+        "q": {
+          "t": "Wie hat sich Linas Einstellung zur Planung verändert?",
+          "s": "How has Lina's attitude toward planning changed?"
+        },
+        "options": [
+          "Sie findet sie heute ganz normal.",
+          "Sie findet sie immer noch anstrengend.",
+          "Sie hat die Planung wieder aufgegeben."
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  "sentences": [
+    {
+      "t": "Die Zubereitung ist ganz einfach.",
+      "s": "The preparation is very easy."
+    },
+    {
+      "t": "Das Gemüse wird nur kurz gedünstet.",
+      "s": "The vegetables are only steamed briefly."
+    },
+    {
+      "t": "Welche Zutaten brauchen wir noch?",
+      "s": "Which ingredients do we still need?"
+    },
+    {
+      "t": "Der Fisch ist leider verdorben.",
+      "s": "Unfortunately, the fish has gone bad."
+    },
+    {
+      "t": "Nudeln sind lange haltbar.",
+      "s": "Pasta keeps for a long time."
+    },
+    {
+      "t": "Ich kaufe am liebsten regional ein.",
+      "s": "I prefer to buy local products."
+    },
+    {
+      "t": "Lass die Soße nicht zu lange kochen.",
+      "s": "Don't let the sauce cook for too long."
+    },
+    {
+      "t": "Als Beilage nehme ich einen Salat.",
+      "s": "I'll have a salad as a side dish."
+    }
+  ],
+  "speaking": {
+    "title": {
+      "t": "Mein Lieblingsgericht",
+      "s": "My favorite dish"
+    },
+    "lines": [
+      {
+        "t": "Ich möchte euch mein Lieblingsgericht vorstellen.",
+        "s": "I'd like to introduce my favorite dish to you."
+      },
+      {
+        "t": "Es ist ein Eintopf mit Linsen, Karotten und frischen Kräutern.",
+        "s": "It is a stew with lentils, carrots and fresh herbs."
+      },
+      {
+        "t": "Die Zutaten sind günstig, und die Zubereitung ist überhaupt nicht schwer.",
+        "s": "The ingredients are inexpensive, and the preparation is not difficult at all."
+      },
+      {
+        "t": "Zuerst brate ich Zwiebeln in etwas Öl, dann gebe ich das Gemüse dazu.",
+        "s": "First I fry onions in a little oil, then I add the vegetables."
+      },
+      {
+        "t": "Danach lasse ich alles etwa eine halbe Stunde kochen.",
+        "s": "After that I let everything cook for about half an hour."
+      },
+      {
+        "t": "Am Ende würze ich den Eintopf mit Salz, Pfeffer und Zitrone.",
+        "s": "At the end I season the stew with salt, pepper and lemon."
+      },
+      {
+        "t": "Dazu esse ich am liebsten frisches Brot als Beilage.",
+        "s": "I like to eat fresh bread with it as a side dish."
+      }
+    ],
+    "prompts": [
+      {
+        "q": {
+          "t": "Was kochen Sie gern, und wie bereiten Sie es zu?",
+          "s": "What do you like to cook, and how do you prepare it?"
+        },
+        "a": {
+          "t": "Ich koche gern Reis mit Gemüse. Zuerst brate ich das Gemüse kurz an, dann würze ich alles und lasse es zehn Minuten kochen.",
+          "s": "I like to cook rice with vegetables. First I fry the vegetables briefly, then I season everything and let it cook for ten minutes."
+        },
+        "h": "braten · würzen · kochen lassen"
+      },
+      {
+        "q": {
+          "t": "Was tun Sie gegen Lebensmittelverschwendung?",
+          "s": "What do you do against food waste?"
+        },
+        "a": {
+          "t": "Ich schreibe vor dem Einkaufen immer einen Zettel und kaufe nur, was ich brauche. Reste friere ich ein, damit nichts verdirbt.",
+          "s": "I always write a list before shopping and buy only what I need. I freeze leftovers so that nothing goes bad."
+        },
+        "h": "der Einkaufszettel · einfrieren · verderben"
+      },
+      {
+        "q": {
+          "t": "Welche Rolle spielt regionales Essen für Sie?",
+          "s": "What role does local food play for you?"
+        },
+        "a": {
+          "t": "Mir ist regionales Obst und Gemüse wichtig, weil es frisch ist und einen besseren Geschmack hat. Außerdem sind die Transportwege kürzer.",
+          "s": "Local fruit and vegetables are important to me because they are fresh and taste better. Besides, the transport routes are shorter."
+        },
+        "h": "regional · der Geschmack · frisch"
+      }
+    ]
+  }
+}

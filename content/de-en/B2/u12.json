@@ -1,0 +1,687 @@
+{
+  "id": "u12",
+  "level": "B2",
+  "emoji": "🤝",
+  "title": {
+    "t": "Freundschaft und Partnerschaft",
+    "s": "Friendship and relationships"
+  },
+  "goals": [
+    "Talk about friendships, relationships and conflicts",
+    "Describe how a relationship has changed",
+    "Use reflexive verbs and einander correctly"
+  ],
+  "words": [
+    {
+      "id": "w01",
+      "t": "die Freundschaft",
+      "s": "friendship",
+      "emoji": "🤝",
+      "ex": {
+        "t": "Unsere Freundschaft besteht schon seit über zwanzig Jahren.",
+        "s": "Our friendship has already lasted for more than twenty years."
+      },
+      "sym": true
+    },
+    {
+      "id": "w02",
+      "t": "der Bekannte",
+      "s": "acquaintance (ein Bekannter / eine Bekannte)",
+      "emoji": "",
+      "ex": {
+        "t": "Er ist kein enger Freund, nur ein Bekannter aus dem Sportverein.",
+        "s": "He is not a close friend, just an acquaintance from the sports club."
+      }
+    },
+    {
+      "id": "w03",
+      "t": "sich verlieben in + A",
+      "s": "to fall in love with",
+      "emoji": "",
+      "ex": {
+        "t": "Mit siebzehn hat sie sich in einen Jungen aus ihrer Klasse verliebt.",
+        "s": "At seventeen she fell in love with a boy from her class."
+      }
+    },
+    {
+      "id": "w04",
+      "t": "die Trennung",
+      "s": "separation, breakup",
+      "emoji": "",
+      "ex": {
+        "t": "Nach der Trennung ist er in eine kleinere Wohnung gezogen.",
+        "s": "After the breakup he moved into a smaller apartment."
+      }
+    },
+    {
+      "id": "w05",
+      "t": "sich trennen von + D",
+      "s": "to separate from, to break up with",
+      "emoji": "",
+      "ex": {
+        "t": "Meine Cousine hat sich nach acht Jahren von ihrem Freund getrennt.",
+        "s": "My cousin broke up with her boyfriend after eight years."
+      }
+    },
+    {
+      "id": "w06",
+      "t": "der Kompromiss",
+      "s": "compromise; einen Kompromiss schließen = to reach a compromise",
+      "emoji": "",
+      "ex": {
+        "t": "In jeder Beziehung muss man manchmal einen Kompromiss schließen.",
+        "s": "In every relationship you sometimes have to reach a compromise."
+      }
+    },
+    {
+      "id": "w07",
+      "t": "die Eifersucht",
+      "s": "jealousy (in love or friendship)",
+      "emoji": "",
+      "ex": {
+        "t": "Seine ständige Eifersucht hat die Beziehung kaputt gemacht.",
+        "s": "His constant jealousy ruined the relationship."
+      }
+    },
+    {
+      "id": "w08",
+      "t": "treu",
+      "s": "faithful, loyal",
+      "emoji": "",
+      "ex": {
+        "t": "Ein treuer Freund ist auch in schweren Zeiten für dich da.",
+        "s": "A loyal friend is there for you in hard times too."
+      }
+    },
+    {
+      "id": "w09",
+      "t": "aufrichtig",
+      "s": "sincere, honest",
+      "emoji": "",
+      "ex": {
+        "t": "Ich schätze sie, weil sie immer aufrichtig sagt, was sie denkt.",
+        "s": "I value her because she always sincerely says what she thinks."
+      }
+    },
+    {
+      "id": "w10",
+      "t": "sich streiten mit + D",
+      "s": "to argue with, to quarrel with",
+      "emoji": "",
+      "ex": {
+        "t": "Die Geschwister streiten sich ständig miteinander über das Aufräumen.",
+        "s": "The siblings constantly argue with each other about tidying up."
+      }
+    },
+    {
+      "id": "w11",
+      "t": "sich versöhnen mit + D",
+      "s": "to make up with, to reconcile with",
+      "emoji": "",
+      "ex": {
+        "t": "Nach zwei Wochen hat er sich endlich mit seinem Bruder versöhnt.",
+        "s": "After two weeks he finally made up with his brother."
+      }
+    },
+    {
+      "id": "w12",
+      "t": "die Gemeinsamkeit",
+      "s": "something in common, common ground",
+      "emoji": "",
+      "ex": {
+        "t": "Wir haben viele Gemeinsamkeiten: Wir lieben beide Bücher und lange Spaziergänge.",
+        "s": "We have a lot in common: we both love books and long walks."
+      }
+    },
+    {
+      "id": "w13",
+      "t": "sich aussprechen",
+      "s": "to talk things out",
+      "emoji": "",
+      "ex": {
+        "t": "Wir haben uns gestern Abend lange ausgesprochen, und jetzt ist alles wieder gut.",
+        "s": "We talked things out for a long time last night, and now everything is fine again."
+      }
+    },
+    {
+      "id": "w14",
+      "t": "den Kontakt halten",
+      "s": "to keep in touch",
+      "emoji": "",
+      "ex": {
+        "t": "Auch nach dem Umzug nach Wien haben wir den Kontakt gehalten.",
+        "s": "Even after the move to Vienna we kept in touch."
+      }
+    },
+    {
+      "id": "w15",
+      "t": "jemanden im Stich lassen",
+      "s": "to let someone down, to leave someone in the lurch",
+      "emoji": "",
+      "ex": {
+        "t": "Ein echter Freund lässt dich nicht im Stich, wenn du Hilfe brauchst.",
+        "s": "A true friend doesn't let you down when you need help."
+      }
+    },
+    {
+      "id": "w16",
+      "t": "die Fernbeziehung",
+      "s": "long-distance relationship",
+      "emoji": "",
+      "ex": {
+        "t": "Sie führen seit einem Jahr eine Fernbeziehung zwischen Köln und Zürich.",
+        "s": "They have had a long-distance relationship between Cologne and Zurich for a year."
+      }
+    }
+  ],
+  "phrases": [
+    {
+      "id": "p01",
+      "t": "Wir verstehen uns blendend.",
+      "s": "We get along brilliantly."
+    },
+    {
+      "id": "p02",
+      "t": "Wir haben uns aus den Augen verloren.",
+      "s": "We lost touch with each other."
+    },
+    {
+      "id": "p03",
+      "t": "Auf sie kann ich mich immer verlassen.",
+      "s": "I can always rely on her."
+    },
+    {
+      "id": "p04",
+      "t": "Ich möchte das gern mit dir klären.",
+      "s": "I'd like to sort this out with you."
+    },
+    {
+      "id": "p05",
+      "t": "Es tut mir leid, ich habe es nicht so gemeint.",
+      "s": "I'm sorry, I didn't mean it like that."
+    },
+    {
+      "id": "p06",
+      "t": "Wir haben uns auseinandergelebt.",
+      "s": "We have grown apart."
+    },
+    {
+      "id": "p07",
+      "t": "Schwamm drüber!",
+      "s": "Let's forget about it!"
+    },
+    {
+      "id": "p08",
+      "t": "Wir gehen durch dick und dünn.",
+      "s": "We stick together through thick and thin."
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "t": "Funkstille",
+      "s": "Radio silence"
+    },
+    "speakers": {
+      "A": {
+        "name": "Miriam",
+        "voice": "f"
+      },
+      "B": {
+        "name": "Sven",
+        "voice": "m"
+      }
+    },
+    "lines": [
+      {
+        "sp": "A",
+        "t": "Sag mal, Sven, hast du in letzter Zeit etwas von Daniel gehört?",
+        "s": "Tell me, Sven, have you heard anything from Daniel lately?"
+      },
+      {
+        "sp": "B",
+        "t": "Nein, seit drei Monaten herrscht Funkstille. Wir haben uns gestritten.",
+        "s": "No, there has been radio silence for three months. We had an argument."
+      },
+      {
+        "sp": "A",
+        "t": "Ihr zwei? Ihr wart doch immer unzertrennlich!",
+        "s": "You two? But you were always inseparable!"
+      },
+      {
+        "sp": "B",
+        "t": "Ja, aber er hat mich beim Umzug im Stich gelassen. Er ist einfach nicht gekommen.",
+        "s": "Yes, but he let me down when I moved. He simply didn't show up."
+      },
+      {
+        "sp": "A",
+        "t": "Hat er sich wenigstens entschuldigt?",
+        "s": "Did he at least apologize?"
+      },
+      {
+        "sp": "B",
+        "t": "Er hat eine kurze Nachricht geschrieben, aber das hat mir nicht gereicht.",
+        "s": "He wrote a short message, but that wasn't enough for me."
+      },
+      {
+        "sp": "A",
+        "t": "Vielleicht hatte er einen guten Grund. Habt ihr euch denn schon ausgesprochen?",
+        "s": "Maybe he had a good reason. Have you talked things out yet?"
+      },
+      {
+        "sp": "B",
+        "t": "Nein. Ehrlich gesagt vermisse ich ihn, aber ich will nicht den ersten Schritt machen.",
+        "s": "No. To be honest, I miss him, but I don't want to make the first move."
+      },
+      {
+        "sp": "A",
+        "t": "Zwanzig Jahre Freundschaft sind wichtiger als dein Stolz. Ruf ihn an!",
+        "s": "Twenty years of friendship are more important than your pride. Call him!"
+      },
+      {
+        "sp": "B",
+        "t": "Na gut. Ich lade ihn am Samstag zum Essen ein und wir versöhnen uns.",
+        "s": "All right. I'll invite him to dinner on Saturday and we'll make up."
+      }
+    ]
+  },
+  "grammar": [
+    {
+      "id": "g01",
+      "title": {
+        "t": "Wir kennen uns, wir helfen einander",
+        "s": "Reflexive verbs and “each other”"
+      },
+      "explain": "Many verbs about relationships are **reflexive**: **sich verlieben, sich trennen, sich streiten, sich versöhnen, sich aussprechen**. Most take the **accusative** pronoun (ich verliebe **mich**, du trennst **dich**). When the sentence already has an accusative object, the pronoun is **dative**: Ich wünsche **mir** einen ehrlichen Freund. Du machst **dir** zu viele Sorgen.\nIn the plural, **uns / euch / sich** can also mean **each other**: Wir kennen **uns** seit Jahren. Sie lieben **sich**. To make this meaning clear, or after a preposition, use **einander**: Sie helfen **einander**. The preposition and *einander* are written as one word: **miteinander, voneinander, aneinander, füreinander, übereinander**.\nWord order: the reflexive pronoun comes right after the conjugated verb, or right after the subject in a subordinate clause: …, weil er **sich** von ihr getrennt hat.",
+      "examples": [
+        {
+          "t": "Wir haben uns auf einer Hochzeit kennengelernt.",
+          "s": "We met at a wedding."
+        },
+        {
+          "t": "Ich wünsche mir mehr Zeit mit meinen Freunden.",
+          "s": "I wish I had more time with my friends."
+        },
+        {
+          "t": "Die Nachbarn reden kaum miteinander.",
+          "s": "The neighbors hardly talk to each other."
+        },
+        {
+          "t": "Sie denken oft aneinander, obwohl sie weit voneinander entfernt wohnen.",
+          "s": "They often think of each other although they live far away from each other."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "choice",
+          "t": "Hast du ___ schon mit deiner Schwester versöhnt?",
+          "options": [
+            "dir",
+            "dich",
+            "sich"
+          ],
+          "answer": 1,
+          "s": "Have you made up with your sister yet?",
+          "why": "sich versöhnen has no other accusative object, so the pronoun is accusative → dich."
+        },
+        {
+          "type": "choice",
+          "t": "Ich mache ___ Sorgen um unsere Freundschaft.",
+          "options": [
+            "mich",
+            "mir",
+            "sich"
+          ],
+          "answer": 1,
+          "s": "I'm worried about our friendship.",
+          "why": "Sorgen is the accusative object, so the reflexive pronoun is dative → mir."
+        },
+        {
+          "type": "choice",
+          "t": "Gute Freunde können sich ___ verlassen.",
+          "options": [
+            "aufeinander",
+            "miteinander",
+            "voneinander"
+          ],
+          "answer": 0,
+          "s": "Good friends can rely on each other.",
+          "why": "sich verlassen takes auf, so the form is auf + einander → aufeinander."
+        },
+        {
+          "type": "type",
+          "t": "Die beiden haben ___ letztes Jahr getrennt.",
+          "answer": [
+            "sich"
+          ],
+          "s": "The two of them broke up last year.",
+          "why": "Third person plural: the reflexive pronoun is sich."
+        },
+        {
+          "type": "type",
+          "t": "Wir haben viel ___ gelernt.",
+          "answer": [
+            "voneinander"
+          ],
+          "s": "We have learned a lot from each other.",
+          "why": "Preposition + einander is written as one word → voneinander.",
+          "hint": "von"
+        },
+        {
+          "type": "order",
+          "t": "Wir streiten uns fast nie.",
+          "s": "We almost never argue."
+        },
+        {
+          "type": "type",
+          "task": "Say it with a reflexive verb in the perfect tense.",
+          "cue": "Zwischen Tom und Lea gab es gestern einen Streit.",
+          "t": "Tom und Lea haben ___ gestern gestritten.",
+          "answer": [
+            "sich"
+          ],
+          "s": "Tom and Lea had an argument yesterday.",
+          "why": "sich streiten is reflexive; for two people (sie) the pronoun is sich."
+        },
+        {
+          "type": "choice",
+          "task": "Which reply fits?",
+          "cue": "Seid ihr eigentlich noch sauer aufeinander?",
+          "t": "___",
+          "options": [
+            "Nein, wir haben uns längst ausgesprochen.",
+            "Nein, wir haben sich längst ausgesprochen.",
+            "Nein, wir haben euch längst ausgesprochen."
+          ],
+          "answer": 0,
+          "s": "No, we talked things out a long time ago.",
+          "why": "With wir the reflexive pronoun is uns: wir haben uns ausgesprochen."
+        }
+      ],
+      "table": [
+        [
+          "",
+          "accusative",
+          "dative"
+        ],
+        [
+          "ich",
+          "mich",
+          "mir"
+        ],
+        [
+          "du",
+          "dich",
+          "dir"
+        ],
+        [
+          "er / sie / es",
+          "sich",
+          "sich"
+        ],
+        [
+          "wir",
+          "uns",
+          "uns"
+        ],
+        [
+          "ihr",
+          "euch",
+          "euch"
+        ],
+        [
+          "sie / Sie",
+          "sich",
+          "sich"
+        ]
+      ],
+      "thead": true
+    }
+  ],
+  "reading": {
+    "title": {
+      "t": "Freunde fürs Leben?",
+      "s": "Friends for life?"
+    },
+    "text": [
+      {
+        "t": "Fast jeder Mensch wünscht sich Freunde, auf die er sich ein Leben lang verlassen kann.",
+        "s": "Almost everyone wishes for friends they can rely on for a lifetime."
+      },
+      {
+        "t": "Doch Forscher haben herausgefunden, dass wir etwa alle sieben Jahre die Hälfte unserer Freunde verlieren.",
+        "s": "But researchers have found that we lose about half of our friends every seven years."
+      },
+      {
+        "t": "Der Grund ist meistens kein Streit, sondern eine Veränderung im Leben.",
+        "s": "The reason is usually not an argument but a change in life."
+      },
+      {
+        "t": "Man zieht in eine andere Stadt, wechselt die Arbeitsstelle oder gründet eine Familie.",
+        "s": "You move to another city, change jobs or start a family."
+      },
+      {
+        "t": "Für lange Abende mit alten Freunden bleibt dann immer weniger Zeit.",
+        "s": "There is then less and less time for long evenings with old friends."
+      },
+      {
+        "t": "Plötzlich fehlen die Gemeinsamkeiten, und man verliert sich langsam aus den Augen.",
+        "s": "Suddenly you no longer have things in common, and you slowly lose touch."
+      },
+      {
+        "t": "Die Psychologin Hanna Lorenz findet das nicht schlimm.",
+        "s": "The psychologist Hanna Lorenz doesn't think that is a bad thing."
+      },
+      {
+        "t": "Ihrer Meinung nach passen manche Freundschaften einfach zu einer bestimmten Lebensphase.",
+        "s": "In her opinion, some friendships simply belong to a certain phase of life."
+      },
+      {
+        "t": "Die Freundin aus dem Studium oder der Kollege aus der ersten Firma waren damals wichtig, auch wenn man sich heute kaum noch sieht.",
+        "s": "The friend from university or the colleague from the first company were important back then, even if you hardly see each other today."
+      },
+      {
+        "t": "Enge Freundschaften brauchen aber Pflege, sagt sie.",
+        "s": "Close friendships, however, need care, she says."
+      },
+      {
+        "t": "Wer nie anruft und Verabredungen immer wieder absagt, darf sich nicht wundern, wenn der Kontakt abbricht.",
+        "s": "If you never call and keep canceling plans, you shouldn't be surprised when the contact breaks off."
+      },
+      {
+        "t": "Lorenz empfiehlt feste Gewohnheiten, zum Beispiel ein Telefonat jeden Sonntag oder ein gemeinsames Wochenende im Jahr.",
+        "s": "Lorenz recommends fixed habits, for example a phone call every Sunday or one weekend together each year."
+      },
+      {
+        "t": "Auch kleine Zeichen helfen: eine Karte zum Geburtstag, ein Foto aus dem Urlaub oder eine kurze Frage, wie es dem anderen geht.",
+        "s": "Small signs help too: a birthday card, a photo from vacation or a short question about how the other person is doing."
+      },
+      {
+        "t": "In einer Fernbeziehung oder einer Freundschaft über große Entfernung sind solche Zeichen besonders wichtig.",
+        "s": "In a long-distance relationship or a long-distance friendship, such signs are especially important."
+      },
+      {
+        "t": "Wichtig ist auch, nach einem Streit den ersten Schritt zu machen und sich auszusprechen.",
+        "s": "It is also important to make the first move after an argument and to talk things out."
+      },
+      {
+        "t": "Echte Freunde müssen nicht immer einer Meinung sein.",
+        "s": "True friends don't always have to agree."
+      },
+      {
+        "t": "Aber sie bleiben aufrichtig und lassen einander nicht im Stich.",
+        "s": "But they stay sincere and don't let each other down."
+      },
+      {
+        "t": "Am Ende zählt nicht, wie viele Freunde man hat, sondern wie gut man einander kennt.",
+        "s": "In the end, what counts is not how many friends you have but how well you know each other."
+      }
+    ],
+    "questions": [
+      {
+        "q": {
+          "t": "Was haben Forscher über Freundschaften herausgefunden?",
+          "s": "What have researchers found out about friendships?"
+        },
+        "options": [
+          "Dass man etwa alle sieben Jahre die Hälfte der Freunde verliert.",
+          "Dass Freundschaften immer sieben Jahre dauern.",
+          "Dass die meisten Menschen sieben enge Freunde haben."
+        ],
+        "answer": 0
+      },
+      {
+        "q": {
+          "t": "Warum enden die meisten Freundschaften?",
+          "s": "Why do most friendships end?"
+        },
+        "options": [
+          "Wegen eines großen Streits.",
+          "Weil sich das Leben verändert.",
+          "Weil Freunde zu oft anrufen."
+        ],
+        "answer": 1
+      },
+      {
+        "q": {
+          "t": "Was empfiehlt Hanna Lorenz?",
+          "s": "What does Hanna Lorenz recommend?"
+        },
+        "options": [
+          "Möglichst viele neue Freunde zu suchen.",
+          "Streit immer zu vermeiden.",
+          "Feste Gewohnheiten wie ein Telefonat am Sonntag."
+        ],
+        "answer": 2
+      },
+      {
+        "q": {
+          "t": "Was müssen echte Freunde laut Text nicht?",
+          "s": "According to the text, what do true friends not have to do?"
+        },
+        "options": [
+          "einander helfen",
+          "immer die gleiche Meinung haben",
+          "aufrichtig sein"
+        ],
+        "answer": 1
+      },
+      {
+        "q": {
+          "t": "Wie beurteilt die Psychologin das Ende mancher Freundschaften?",
+          "s": "How does the psychologist judge the end of some friendships?"
+        },
+        "options": [
+          "Sie hält es für ganz normal.",
+          "Sie findet es sehr traurig.",
+          "Sie glaubt, dass man etwas falsch gemacht hat."
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  "sentences": [
+    {
+      "t": "Wir kennen uns seit der Grundschule.",
+      "s": "We have known each other since elementary school."
+    },
+    {
+      "t": "Sie haben sich letztes Jahr getrennt.",
+      "s": "They broke up last year."
+    },
+    {
+      "t": "Er hat mich nie im Stich gelassen.",
+      "s": "He has never let me down."
+    },
+    {
+      "t": "Wir sollten uns endlich aussprechen.",
+      "s": "We should finally talk things out."
+    },
+    {
+      "t": "Hast du dich mit ihm versöhnt?",
+      "s": "Have you made up with him?"
+    },
+    {
+      "t": "Wir halten den Kontakt.",
+      "s": "We keep in touch."
+    },
+    {
+      "t": "In einer Beziehung braucht man Kompromisse.",
+      "s": "In a relationship you need compromises."
+    },
+    {
+      "t": "Sie reden nicht mehr miteinander.",
+      "s": "They don't talk to each other anymore."
+    }
+  ],
+  "speaking": {
+    "title": {
+      "t": "Eine alte Freundschaft",
+      "s": "An old friendship"
+    },
+    "lines": [
+      {
+        "t": "Ich möchte von meinem ältesten Freund erzählen.",
+        "s": "I'd like to tell you about my oldest friend."
+      },
+      {
+        "t": "Wir haben uns mit sechs Jahren in der ersten Klasse kennengelernt.",
+        "s": "We met in first grade at the age of six."
+      },
+      {
+        "t": "Nach der Schule ist er zum Studium nach Hamburg gezogen.",
+        "s": "After school he moved to Hamburg to study."
+      },
+      {
+        "t": "Trotzdem haben wir den Kontakt nie verloren, weil wir jeden Sonntag telefonieren.",
+        "s": "Nevertheless we never lost touch because we talk on the phone every Sunday."
+      },
+      {
+        "t": "Natürlich haben wir uns auch gestritten, aber wir haben uns jedes Mal schnell wieder versöhnt.",
+        "s": "Of course we also argued, but each time we quickly made up again."
+      },
+      {
+        "t": "Das Besondere an ihm ist, dass er immer aufrichtig seine Meinung sagt.",
+        "s": "The special thing about him is that he always gives his opinion sincerely."
+      },
+      {
+        "t": "Ich bin sicher, dass diese Freundschaft ein Leben lang hält.",
+        "s": "I'm sure this friendship will last a lifetime."
+      }
+    ],
+    "prompts": [
+      {
+        "q": {
+          "t": "Wie haben Sie Ihren besten Freund oder Ihre beste Freundin kennengelernt?",
+          "s": "How did you meet your best friend?"
+        },
+        "a": {
+          "t": "Wir haben uns vor zehn Jahren bei der Arbeit kennengelernt. Am Anfang waren wir nur Bekannte, aber dann sind wir enge Freunde geworden.",
+          "s": "We met at work ten years ago. At first we were just acquaintances, but then we became close friends."
+        },
+        "h": "sich kennenlernen · der Bekannte"
+      },
+      {
+        "q": {
+          "t": "Was tun Sie, um den Kontakt zu Freunden zu halten?",
+          "s": "What do you do to keep in touch with friends?"
+        },
+        "a": {
+          "t": "Ich schreibe meinen Freunden regelmäßig und rufe sie am Wochenende an. Einmal im Jahr treffen wir uns alle zusammen.",
+          "s": "I write to my friends regularly and call them on the weekend. Once a year we all get together."
+        },
+        "h": "den Kontakt halten · sich treffen"
+      },
+      {
+        "q": {
+          "t": "Was sollte man nach einem Streit mit einem Freund tun?",
+          "s": "What should you do after an argument with a friend?"
+        },
+        "a": {
+          "t": "Meiner Meinung nach sollte man sich möglichst bald aussprechen. Es ist wichtig, den ersten Schritt zu machen und sich zu versöhnen.",
+          "s": "In my opinion, you should talk things out as soon as possible. It is important to make the first move and make up."
+        },
+        "h": "sich aussprechen · sich versöhnen"
+      }
+    ]
+  }
+}

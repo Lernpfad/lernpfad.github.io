@@ -1,0 +1,680 @@
+{
+  "id": "u28",
+  "level": "B2",
+  "emoji": "🛍",
+  "title": {
+    "t": "Werbung und Konsum",
+    "s": "Advertising and consumption"
+  },
+  "goals": [
+    "Talk about advertising and how it influences us",
+    "Describe and compare products and shopping habits",
+    "Use adjective endings after viele, einige, wenige, alle and without an article"
+  ],
+  "words": [
+    {
+      "id": "w01",
+      "t": "der Werbespot",
+      "s": "commercial, ad (on TV, radio or online)",
+      "emoji": "📺",
+      "ex": {
+        "t": "Der Werbespot für die neue Schokolade läuft jeden Abend im Fernsehen.",
+        "s": "The commercial for the new chocolate runs on TV every evening."
+      },
+      "sym": true
+    },
+    {
+      "id": "w02",
+      "t": "die Marke",
+      "s": "brand",
+      "emoji": "🏷",
+      "ex": {
+        "t": "Diese Marke ist für ihre gute Qualität bekannt.",
+        "s": "This brand is known for its good quality."
+      },
+      "sym": true
+    },
+    {
+      "id": "w03",
+      "t": "die Zielgruppe",
+      "s": "target group, target audience",
+      "emoji": "",
+      "ex": {
+        "t": "Die Zielgruppe der Werbung sind junge Eltern.",
+        "s": "The target audience of the advertising is young parents."
+      }
+    },
+    {
+      "id": "w04",
+      "t": "beeinflussen",
+      "s": "to influence",
+      "emoji": "",
+      "ex": {
+        "t": "Werbung beeinflusst uns stärker, als wir glauben.",
+        "s": "Advertising influences us more strongly than we think."
+      }
+    },
+    {
+      "id": "w05",
+      "t": "überzeugen",
+      "s": "to convince, to persuade",
+      "emoji": "",
+      "ex": {
+        "t": "Der Verkäufer hat mich mit guten Argumenten überzeugt.",
+        "s": "The salesperson convinced me with good arguments."
+      }
+    },
+    {
+      "id": "w06",
+      "t": "verlockend",
+      "s": "tempting",
+      "emoji": "",
+      "ex": {
+        "t": "Das Angebot klingt verlockend, aber ich brauche das Gerät eigentlich nicht.",
+        "s": "The offer sounds tempting, but I don't actually need the device."
+      }
+    },
+    {
+      "id": "w07",
+      "t": "der Impulskauf",
+      "s": "impulse purchase (plural: die Impulskäufe)",
+      "emoji": "",
+      "ex": {
+        "t": "Die Süßigkeiten an der Kasse sind typische Impulskäufe.",
+        "s": "The candy at the checkout is a typical impulse buy for many people."
+      }
+    },
+    {
+      "id": "w08",
+      "t": "das Sonderangebot",
+      "s": "special offer",
+      "emoji": "",
+      "ex": {
+        "t": "Nur diese Woche gibt es Kaffee im Sonderangebot.",
+        "s": "Coffee is on special offer this week only."
+      }
+    },
+    {
+      "id": "w09",
+      "t": "der Ausverkauf",
+      "s": "clearance sale",
+      "emoji": "",
+      "ex": {
+        "t": "Im Ausverkauf am Ende des Winters sind Jacken viel billiger.",
+        "s": "In the clearance sale at the end of winter, jackets are much cheaper."
+      }
+    },
+    {
+      "id": "w10",
+      "t": "preiswert",
+      "s": "inexpensive, good value",
+      "emoji": "",
+      "ex": {
+        "t": "Das Restaurant ist preiswert, und das Essen schmeckt trotzdem sehr gut.",
+        "s": "The restaurant is inexpensive, and the food still tastes very good."
+      }
+    },
+    {
+      "id": "w11",
+      "t": "die Rücksendung",
+      "s": "return (of goods)",
+      "emoji": "📦",
+      "ex": {
+        "t": "Die Rücksendung ist bei diesem Geschäft kostenlos.",
+        "s": "Returns are free with this store."
+      },
+      "sym": true
+    },
+    {
+      "id": "w12",
+      "t": "der Trend",
+      "s": "trend",
+      "emoji": "",
+      "ex": {
+        "t": "Kleidung aus zweiter Hand liegt gerade im Trend.",
+        "s": "Secondhand clothing is on trend right now."
+      }
+    },
+    {
+      "id": "w13",
+      "t": "sich etwas gönnen",
+      "s": "to treat oneself to something",
+      "emoji": "",
+      "ex": {
+        "t": "Nach der Prüfung gönne ich mir ein Wochenende am Meer.",
+        "s": "After the exam I'm treating myself to a weekend by the sea."
+      }
+    },
+    {
+      "id": "w14",
+      "t": "das Bedürfnis",
+      "s": "need (plural: die Bedürfnisse)",
+      "emoji": "",
+      "ex": {
+        "t": "Gute Werbung weckt Bedürfnisse, die wir vorher nicht hatten.",
+        "s": "Good advertising awakens needs that we didn't have before."
+      }
+    },
+    {
+      "id": "w15",
+      "t": "der Preisvergleich",
+      "s": "price comparison",
+      "emoji": "",
+      "ex": {
+        "t": "Vor größeren Käufen mache ich immer einen Preisvergleich im Internet.",
+        "s": "Before larger purchases I always do a price comparison on the internet."
+      }
+    },
+    {
+      "id": "w16",
+      "t": "die Kundenbewertung",
+      "s": "customer review (plural: die Kundenbewertungen)",
+      "emoji": "",
+      "ex": {
+        "t": "Ich lese immer die Kundenbewertungen, bevor ich etwas bestelle.",
+        "s": "I always read the customer reviews before I order anything."
+      }
+    }
+  ],
+  "phrases": [
+    {
+      "id": "p01",
+      "t": "Das ist ein echtes Schnäppchen.",
+      "s": "That's a real bargain."
+    },
+    {
+      "id": "p02",
+      "t": "Ich schaue mich nur um.",
+      "s": "I'm just looking around."
+    },
+    {
+      "id": "p03",
+      "t": "Das brauche ich eigentlich gar nicht.",
+      "s": "I don't actually need that at all."
+    },
+    {
+      "id": "p04",
+      "t": "Lohnt sich der Aufpreis?",
+      "s": "Is the extra charge worth it?"
+    },
+    {
+      "id": "p05",
+      "t": "Davon lasse ich mich nicht beeinflussen.",
+      "s": "I don't let that influence me."
+    },
+    {
+      "id": "p06",
+      "t": "Ich überlege es mir noch.",
+      "s": "I'll think it over."
+    },
+    {
+      "id": "p07",
+      "t": "Das ist sein Geld wert.",
+      "s": "It's worth the money."
+    },
+    {
+      "id": "p08",
+      "t": "Darauf falle ich nicht herein.",
+      "s": "I won't fall for that."
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "t": "Nur noch heute!",
+      "s": "Today only!"
+    },
+    "speakers": {
+      "A": {
+        "name": "Lina",
+        "voice": "f"
+      },
+      "B": {
+        "name": "David",
+        "voice": "m"
+      }
+    },
+    "lines": [
+      {
+        "sp": "A",
+        "t": "David, schau mal, diese Kopfhörer kosten nur noch heute sechzig Euro statt hundertzwanzig!",
+        "s": "David, look, these headphones cost only sixty euros instead of a hundred and twenty, today only!"
+      },
+      {
+        "sp": "B",
+        "t": "Brauchst du denn neue Kopfhörer? Deine alten sind doch erst ein Jahr alt.",
+        "s": "Do you need new headphones? Yours are only a year old."
+      },
+      {
+        "sp": "A",
+        "t": "Eigentlich nicht. Aber so ein verlockendes Angebot kommt nicht so schnell wieder.",
+        "s": "Not really. But a tempting offer like this won't come again so soon."
+      },
+      {
+        "sp": "B",
+        "t": "Genau das sollst du denken. Der Zeitdruck ist ein alter Trick der Werbung.",
+        "s": "That's exactly what you're supposed to think. Time pressure is an old advertising trick."
+      },
+      {
+        "sp": "A",
+        "t": "Meinst du? Es gibt aber viele gute Kundenbewertungen.",
+        "s": "Do you think so? But there are many good customer reviews."
+      },
+      {
+        "sp": "B",
+        "t": "Manche Bewertungen sind gekauft. Hast du schon einen Preisvergleich gemacht?",
+        "s": "Some reviews are paid for. Have you done a price comparison yet?"
+      },
+      {
+        "sp": "A",
+        "t": "Moment … Oh. In zwei anderen Geschäften kosten sie immer nur fünfundsechzig Euro.",
+        "s": "Hold on … Oh. In two other stores they always cost only sixty-five euros."
+      },
+      {
+        "sp": "B",
+        "t": "Siehst du? Der alte Preis von hundertzwanzig war nie echt.",
+        "s": "You see? The old price of a hundred and twenty was never real."
+      },
+      {
+        "sp": "A",
+        "t": "Wie ärgerlich! Fast hätte ich schon wieder einen Impulskauf gemacht.",
+        "s": "How annoying! I almost made another impulse purchase."
+      },
+      {
+        "sp": "B",
+        "t": "Schlaf eine Nacht darüber. Wenn du sie morgen noch willst, kannst du sie immer noch bestellen.",
+        "s": "Sleep on it. If you still want them tomorrow, you can still order them."
+      }
+    ]
+  },
+  "grammar": [
+    {
+      "id": "g01",
+      "title": {
+        "t": "Viele gute Angebote, alle guten Angebote",
+        "s": "Adjective endings after quantity words"
+      },
+      "explain": "After **quantity words**, the adjective ending depends on the word.\nAfter **viele, einige, wenige, mehrere, andere** (plural), the adjective has the **same ending as the quantity word**, as if there were no article: **viele gute** Angebote (nom./acc.), mit **vielen guten** Angeboten (dat.), der Preis **vieler guter** Angebote (gen.).\nAfter **alle, beide, keine, manche** and possessives (meine, deine …), the adjective takes **-en** in all cases: **alle guten** Angebote, **keine neuen** Produkte, **manche günstigen** Preise.\n**Without any article**, the adjective itself shows gender and case with the ending of *der/die/das*: **guter** Kaffee (der), **frische** Milch (die), **kaltes** Wasser (das), mit **frischem** Brot (dem).\nAfter numbers there is no article either: **zwei neue** Kopfhörer, mit **drei alten** Freunden.",
+      "examples": [
+        {
+          "t": "Es gibt viele gute Kundenbewertungen.",
+          "s": "There are many good customer reviews."
+        },
+        {
+          "t": "Alle neuen Produkte stehen am Eingang.",
+          "s": "All new products are at the entrance."
+        },
+        {
+          "t": "Wir werben mit einigen bekannten Schauspielern.",
+          "s": "We advertise with several well-known actors."
+        },
+        {
+          "t": "Frisches Obst ist auf dem Markt oft preiswerter.",
+          "s": "Fresh fruit is often less expensive at the market."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "choice",
+          "t": "Im Ausverkauf gibt es viele ___ Jacken.",
+          "options": [
+            "günstigen",
+            "günstige",
+            "günstiger"
+          ],
+          "answer": 1,
+          "s": "In the clearance sale there are many inexpensive jackets.",
+          "why": "After viele the adjective has the same ending as viele: -e in the accusative plural."
+        },
+        {
+          "type": "choice",
+          "t": "Alle ___ Angebote gelten nur bis Samstag.",
+          "options": [
+            "aktuelle",
+            "aktueller",
+            "aktuellen"
+          ],
+          "answer": 2,
+          "s": "All current offers are valid only until Saturday.",
+          "why": "After alle the adjective always ends in -en."
+        },
+        {
+          "type": "choice",
+          "t": "Wir haben mit einigen ___ Kunden gesprochen.",
+          "options": [
+            "zufriedenen",
+            "zufriedene",
+            "zufriedener"
+          ],
+          "answer": 0,
+          "s": "We spoke with several satisfied customers.",
+          "why": "Dative plural after mit: einigen zufriedenen (same ending as einigen)."
+        },
+        {
+          "type": "type",
+          "t": "Auf dem Markt kaufe ich ___ Gemüse.",
+          "answer": [
+            "frisches"
+          ],
+          "s": "At the market I buy fresh vegetables.",
+          "why": "No article and neuter accusative: the adjective takes -es like das → frisches Gemüse.",
+          "hint": "frisch"
+        },
+        {
+          "type": "type",
+          "t": "Sie hat zwei ___ Kleider bestellt.",
+          "answer": [
+            "neue"
+          ],
+          "s": "She ordered two new dresses.",
+          "why": "After a number there is no article: accusative plural -e → zwei neue Kleider.",
+          "hint": "neu"
+        },
+        {
+          "type": "order",
+          "t": "Viele junge Leute kaufen gebrauchte Kleidung.",
+          "s": "Many young people buy used clothing."
+        },
+        {
+          "type": "type",
+          "task": "Replace viele with alle and change the adjective.",
+          "cue": "Viele neue Geräte sind zu teuer.",
+          "t": "Alle ___ Geräte sind zu teuer.",
+          "answer": [
+            "neuen"
+          ],
+          "s": "All new devices are too expensive.",
+          "why": "After alle the adjective ends in -en: alle neuen Geräte."
+        },
+        {
+          "type": "choice",
+          "task": "Which sentence is correct?",
+          "cue": "Eine Verkäuferin beschreibt das Angebot.",
+          "t": "___",
+          "options": [
+            "Wir haben keine billigen Produkte, sondern nur gute.",
+            "Wir haben keine billige Produkte, sondern nur gute.",
+            "Wir haben keine billiger Produkte, sondern nur gute."
+          ],
+          "answer": 0,
+          "s": "We don't have cheap products, only good ones.",
+          "why": "After keine in the plural the adjective ends in -en: keine billigen Produkte."
+        }
+      ],
+      "table": [
+        [
+          "",
+          "viele / einige / wenige",
+          "alle / keine / meine"
+        ],
+        [
+          "nominative",
+          "viele gute Angebote",
+          "alle guten Angebote"
+        ],
+        [
+          "accusative",
+          "viele gute Angebote",
+          "alle guten Angebote"
+        ],
+        [
+          "dative",
+          "vielen guten Angeboten",
+          "allen guten Angeboten"
+        ],
+        [
+          "genitive",
+          "vieler guter Angebote",
+          "aller guten Angebote"
+        ]
+      ],
+      "thead": true
+    }
+  ],
+  "reading": {
+    "title": {
+      "t": "Die Tricks im Supermarkt",
+      "s": "The tricks in the supermarket"
+    },
+    "text": [
+      {
+        "t": "Wer nur schnell Milch und Brot kaufen will, verlässt den Supermarkt oft mit einer vollen Tasche.",
+        "s": "Anyone who just wants to quickly buy milk and bread often leaves the supermarket with a full bag."
+      },
+      {
+        "t": "Das ist kein Zufall, denn in einem Supermarkt ist fast nichts dem Zufall überlassen.",
+        "s": "That is no coincidence, because in a supermarket almost nothing is left to chance."
+      },
+      {
+        "t": "Schon am Eingang liegen meistens frisches Obst und buntes Gemüse.",
+        "s": "Right at the entrance there are usually fresh fruit and colorful vegetables."
+      },
+      {
+        "t": "Die Farben und der Duft sollen gute Laune machen, denn wer gut gelaunt ist, gibt mehr Geld aus.",
+        "s": "The colors and the scent are meant to put you in a good mood, because people in a good mood spend more money."
+      },
+      {
+        "t": "Produkte, die jeder täglich braucht, zum Beispiel Milch, Butter und Eier, stehen dagegen ganz hinten im Laden.",
+        "s": "Products that everyone needs daily, for example milk, butter and eggs, are by contrast at the very back of the store."
+      },
+      {
+        "t": "Auf dem langen Weg dorthin kommt man an vielen anderen Regalen vorbei.",
+        "s": "On the long way there you pass many other shelves."
+      },
+      {
+        "t": "Auch die Höhe der Regale ist genau geplant.",
+        "s": "The height of the shelves is also carefully planned."
+      },
+      {
+        "t": "Die teuersten Marken stehen auf Augenhöhe, während man sich für die preiswerten Produkte bücken muss.",
+        "s": "The most expensive brands are at eye level, while you have to bend down for the inexpensive products."
+      },
+      {
+        "t": "Süßigkeiten für Kinder liegen dagegen weiter unten, genau dort, wo kleine Hände sie erreichen.",
+        "s": "Candy for children, by contrast, is placed lower down, exactly where small hands can reach it."
+      },
+      {
+        "t": "Sogar die Musik spielt eine Rolle.",
+        "s": "Even the music plays a role."
+      },
+      {
+        "t": "Bei langsamer Musik gehen die Kunden langsamer durch die Gänge und kaufen nachweislich mehr.",
+        "s": "With slow music, customers walk more slowly through the aisles and demonstrably buy more."
+      },
+      {
+        "t": "Die Einkaufswagen sind in den letzten Jahrzehnten immer größer geworden.",
+        "s": "Shopping carts have become bigger and bigger in recent decades."
+      },
+      {
+        "t": "In einem großen Wagen sehen wenige Produkte verloren aus, sodass man unbewusst mehr hineinlegt.",
+        "s": "In a big cart, a few products look lost, so you unconsciously put more in."
+      },
+      {
+        "t": "An der Kasse wartet schließlich die letzte Verlockung: Schokolade, Kaugummi und Zeitschriften.",
+        "s": "Finally, the last temptation is waiting at the checkout: chocolate, chewing gum and magazines."
+      },
+      {
+        "t": "Wer müde in der Schlange steht, greift hier besonders leicht zu.",
+        "s": "People standing tired in line reach for things especially easily here."
+      },
+      {
+        "t": "Verbraucherschützer raten deshalb, niemals hungrig einkaufen zu gehen und immer einen Einkaufszettel zu schreiben.",
+        "s": "Consumer advocates therefore advise never going shopping hungry and always writing a shopping list."
+      },
+      {
+        "t": "Ein Blick nach unten ins Regal lohnt sich ebenfalls, denn dort stehen oft Produkte mit gleicher Qualität zum halben Preis.",
+        "s": "A look down at the bottom of the shelf is also worthwhile, because products of the same quality at half the price are often found there."
+      },
+      {
+        "t": "Wer die Tricks kennt, fällt nicht mehr so leicht auf sie herein.",
+        "s": "Those who know the tricks no longer fall for them so easily."
+      }
+    ],
+    "questions": [
+      {
+        "q": {
+          "t": "Warum liegt am Eingang oft Obst und Gemüse?",
+          "s": "Why are fruit and vegetables often at the entrance?"
+        },
+        "options": [
+          "Weil es dort am kühlsten ist.",
+          "Weil es die Kunden in gute Stimmung bringen soll.",
+          "Weil es am schnellsten verdirbt."
+        ],
+        "answer": 1
+      },
+      {
+        "q": {
+          "t": "Wo stehen Milch und Butter meistens?",
+          "s": "Where are milk and butter usually located?"
+        },
+        "options": [
+          "ganz hinten im Laden",
+          "direkt an der Kasse",
+          "gleich am Eingang"
+        ],
+        "answer": 0
+      },
+      {
+        "q": {
+          "t": "Welche Produkte stehen auf Augenhöhe?",
+          "s": "Which products are at eye level?"
+        },
+        "options": [
+          "die preiswerten Produkte",
+          "die Süßigkeiten für Kinder",
+          "die teuersten Marken"
+        ],
+        "answer": 2
+      },
+      {
+        "q": {
+          "t": "Warum sind die Einkaufswagen größer geworden?",
+          "s": "Why have shopping carts become bigger?"
+        },
+        "options": [
+          "Damit man unbewusst mehr hineinlegt.",
+          "Damit Familien bequemer einkaufen können.",
+          "Weil die Verpackungen größer geworden sind."
+        ],
+        "answer": 0
+      },
+      {
+        "q": {
+          "t": "Was ist die Absicht des Textes?",
+          "s": "What is the purpose of the text?"
+        },
+        "options": [
+          "Er will Werbung für einen Supermarkt machen.",
+          "Er will die Leser über Verkaufstricks aufklären.",
+          "Er will zeigen, dass Einkaufen Spaß macht."
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  "sentences": [
+    {
+      "t": "Die Marke ist sehr bekannt.",
+      "s": "The brand is very well known."
+    },
+    {
+      "t": "Das Angebot klingt verlockend.",
+      "s": "The offer sounds tempting."
+    },
+    {
+      "t": "Werbung beeinflusst unsere Entscheidungen.",
+      "s": "Advertising influences our decisions."
+    },
+    {
+      "t": "Ich lese immer die Kundenbewertungen.",
+      "s": "I always read the customer reviews."
+    },
+    {
+      "t": "Die Rücksendung ist kostenlos.",
+      "s": "Returns are free."
+    },
+    {
+      "t": "Heute gönne ich mir etwas.",
+      "s": "Today I'm treating myself to something."
+    },
+    {
+      "t": "Es gibt viele gute Angebote.",
+      "s": "There are many good offers."
+    },
+    {
+      "t": "Das Gerät ist wirklich preiswert.",
+      "s": "The device is really good value."
+    }
+  ],
+  "speaking": {
+    "title": {
+      "t": "Wie ich einkaufe",
+      "s": "How I shop"
+    },
+    "lines": [
+      {
+        "t": "Ich möchte kurz beschreiben, wie ich einkaufe.",
+        "s": "I'd like to describe briefly how I shop."
+      },
+      {
+        "t": "Früher habe ich viele unnötige Dinge gekauft, nur weil sie im Sonderangebot waren.",
+        "s": "I used to buy many unnecessary things just because they were on special offer."
+      },
+      {
+        "t": "Heute schreibe ich vor jedem Einkauf einen Zettel und halte mich daran.",
+        "s": "Today I write a list before every shopping trip and stick to it."
+      },
+      {
+        "t": "Bei teuren Geräten mache ich zuerst einen Preisvergleich und lese einige Kundenbewertungen.",
+        "s": "For expensive devices I first do a price comparison and read some customer reviews."
+      },
+      {
+        "t": "Dann warte ich ein paar Tage, um keinen Impulskauf zu machen.",
+        "s": "Then I wait a few days so as not to make an impulse purchase."
+      },
+      {
+        "t": "Bekannte Marken sind mir nicht wichtig, die Qualität muss stimmen.",
+        "s": "Well-known brands are not important to me; the quality has to be right."
+      },
+      {
+        "t": "Trotzdem gönne ich mir manchmal etwas Schönes, ohne ein schlechtes Gewissen zu haben.",
+        "s": "Still, I sometimes treat myself to something nice without feeling guilty."
+      }
+    ],
+    "prompts": [
+      {
+        "q": {
+          "t": "Lassen Sie sich von Werbung beeinflussen?",
+          "s": "Do you let advertising influence you?"
+        },
+        "a": {
+          "t": "Ich glaube, dass Werbung jeden ein bisschen beeinflusst. Wenn ich einen lustigen Werbespot sehe, erinnere ich mich im Geschäft an die Marke.",
+          "s": "I think advertising influences everyone a little. When I see a funny commercial, I remember the brand in the store."
+        },
+        "h": "beeinflussen · der Werbespot · die Marke"
+      },
+      {
+        "q": {
+          "t": "Kaufen Sie lieber im Geschäft oder im Internet ein?",
+          "s": "Do you prefer to shop in a store or on the internet?"
+        },
+        "a": {
+          "t": "Kleidung kaufe ich lieber im Geschäft, weil ich sie anprobieren möchte. Technische Geräte bestelle ich im Internet, weil der Preisvergleich dort einfacher ist.",
+          "s": "I prefer to buy clothes in a store because I want to try them on. I order technical devices on the internet because comparing prices is easier there."
+        },
+        "h": "anprobieren · der Preisvergleich"
+      },
+      {
+        "q": {
+          "t": "Was war Ihr letzter Impulskauf?",
+          "s": "What was your last impulse purchase?"
+        },
+        "a": {
+          "t": "Letzte Woche habe ich an der Kasse eine teure Schokolade gekauft, obwohl sie nicht auf meinem Zettel stand. Das Angebot war einfach zu verlockend.",
+          "s": "Last week I bought an expensive chocolate at the checkout although it wasn't on my list. The offer was simply too tempting."
+        },
+        "h": "der Impulskauf · verlockend"
+      }
+    ]
+  }
+}

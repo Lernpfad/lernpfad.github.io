@@ -1,0 +1,685 @@
+{
+  "id": "u15",
+  "level": "B2",
+  "emoji": "⚽",
+  "title": {
+    "t": "Sport und Bewegung",
+    "s": "Sports and exercise"
+  },
+  "goals": [
+    "Talk about sports, training and competitions",
+    "Describe a match and its result",
+    "Tell separable and inseparable verb prefixes apart"
+  ],
+  "words": [
+    {
+      "id": "w01",
+      "t": "die Ausdauer",
+      "s": "endurance, stamina",
+      "emoji": "",
+      "ex": {
+        "t": "Für einen Marathon braucht man vor allem Ausdauer.",
+        "s": "For a marathon you need endurance above all."
+      }
+    },
+    {
+      "id": "w02",
+      "t": "die Mannschaft",
+      "s": "team",
+      "emoji": "⚽",
+      "ex": {
+        "t": "Unsere Mannschaft trainiert zweimal pro Woche.",
+        "s": "Our team trains twice a week."
+      },
+      "sym": true
+    },
+    {
+      "id": "w03",
+      "t": "der Wettkampf",
+      "s": "competition, contest",
+      "emoji": "",
+      "ex": {
+        "t": "Vor jedem Wettkampf ist sie sehr nervös.",
+        "s": "Before every competition she is very nervous."
+      }
+    },
+    {
+      "id": "w04",
+      "t": "der Gegner",
+      "s": "opponent",
+      "emoji": "",
+      "ex": {
+        "t": "Der Gegner war heute einfach stärker als wir.",
+        "s": "The opponent was simply stronger than us today."
+      }
+    },
+    {
+      "id": "w05",
+      "t": "der Sieg",
+      "s": "victory, win",
+      "emoji": "",
+      "ex": {
+        "t": "Nach dem Sieg hat die ganze Stadt gefeiert.",
+        "s": "After the victory the whole city celebrated."
+      }
+    },
+    {
+      "id": "w06",
+      "t": "die Niederlage",
+      "s": "defeat, loss",
+      "emoji": "",
+      "ex": {
+        "t": "Aus einer Niederlage kann man viel lernen.",
+        "s": "You can learn a lot from a defeat."
+      }
+    },
+    {
+      "id": "w07",
+      "t": "unentschieden",
+      "s": "tied, a draw; unentschieden spielen = to tie",
+      "emoji": "",
+      "ex": {
+        "t": "Das Spiel endete zwei zu zwei unentschieden.",
+        "s": "The game ended in a two-two tie."
+      }
+    },
+    {
+      "id": "w08",
+      "t": "der Schiedsrichter",
+      "s": "referee",
+      "emoji": "",
+      "ex": {
+        "t": "Der Schiedsrichter hat das Spiel wegen des Gewitters unterbrochen.",
+        "s": "The referee interrupted the game because of the thunderstorm."
+      }
+    },
+    {
+      "id": "w09",
+      "t": "das Turnier",
+      "s": "tournament",
+      "emoji": "",
+      "ex": {
+        "t": "Am Samstag findet in unserer Schule ein Turnier statt.",
+        "s": "On Saturday a tournament is taking place at our school."
+      }
+    },
+    {
+      "id": "w10",
+      "t": "die Leistung",
+      "s": "performance, achievement",
+      "emoji": "",
+      "ex": {
+        "t": "Der Trainer war mit der Leistung der Spieler sehr zufrieden.",
+        "s": "The coach was very satisfied with the players' performance."
+      }
+    },
+    {
+      "id": "w11",
+      "t": "der Muskelkater",
+      "s": "sore muscles",
+      "emoji": "",
+      "ex": {
+        "t": "Nach der ersten Trainingsstunde hatte ich drei Tage lang Muskelkater.",
+        "s": "After the first training session I had sore muscles for three days."
+      }
+    },
+    {
+      "id": "w12",
+      "t": "sich dehnen",
+      "s": "to stretch",
+      "emoji": "",
+      "ex": {
+        "t": "Vor dem Laufen sollte man sich immer gut dehnen.",
+        "s": "Before running you should always stretch well."
+      }
+    },
+    {
+      "id": "w13",
+      "t": "sich überwinden",
+      "s": "to force oneself, to overcome one's reluctance",
+      "emoji": "",
+      "ex": {
+        "t": "Bei Regen muss ich mich wirklich überwinden, joggen zu gehen.",
+        "s": "When it rains I really have to force myself to go jogging."
+      }
+    },
+    {
+      "id": "w14",
+      "t": "die Sportart",
+      "s": "type of sport",
+      "emoji": "",
+      "ex": {
+        "t": "Schwimmen ist eine Sportart, die die Gelenke schont.",
+        "s": "Swimming is a sport that is easy on the joints."
+      }
+    },
+    {
+      "id": "w15",
+      "t": "die Fitness",
+      "s": "fitness",
+      "emoji": "💪",
+      "ex": {
+        "t": "Regelmäßige Bewegung verbessert die Fitness und die Laune.",
+        "s": "Regular exercise improves your fitness and your mood."
+      },
+      "sym": true
+    },
+    {
+      "id": "w16",
+      "t": "anfeuern",
+      "s": "to cheer on",
+      "emoji": "📢",
+      "ex": {
+        "t": "Die Zuschauer haben ihre Mannschaft bis zur letzten Minute angefeuert.",
+        "s": "The spectators cheered on their team until the last minute."
+      },
+      "sym": true
+    }
+  ],
+  "phrases": [
+    {
+      "id": "p01",
+      "t": "Ich bin total außer Atem.",
+      "s": "I'm completely out of breath."
+    },
+    {
+      "id": "p02",
+      "t": "Wie ist das Spiel ausgegangen?",
+      "s": "How did the game end?"
+    },
+    {
+      "id": "p03",
+      "t": "Wir haben drei zu eins gewonnen.",
+      "s": "We won three to one."
+    },
+    {
+      "id": "p04",
+      "t": "Ich muss mich erst aufwärmen.",
+      "s": "I have to warm up first."
+    },
+    {
+      "id": "p05",
+      "t": "Dabei sein ist alles.",
+      "s": "Taking part is what counts."
+    },
+    {
+      "id": "p06",
+      "t": "Gib nicht auf!",
+      "s": "Don't give up!"
+    },
+    {
+      "id": "p07",
+      "t": "Ich bin völlig aus der Übung.",
+      "s": "I'm completely out of practice."
+    },
+    {
+      "id": "p08",
+      "t": "Sport ist für mich ein guter Ausgleich.",
+      "s": "For me, sports are a good way to balance things out."
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "t": "Das erste Training",
+      "s": "The first training session"
+    },
+    "speakers": {
+      "A": {
+        "name": "Yasmin",
+        "voice": "f"
+      },
+      "B": {
+        "name": "Jan",
+        "voice": "m"
+      }
+    },
+    "lines": [
+      {
+        "sp": "A",
+        "t": "Na, Jan, wie war dein erstes Training im Laufverein?",
+        "s": "So, Jan, how was your first training session at the running club?"
+      },
+      {
+        "sp": "B",
+        "t": "Anstrengend! Ich habe überall Muskelkater und kann kaum die Treppe hinuntergehen.",
+        "s": "Exhausting! I have sore muscles everywhere and can hardly walk down the stairs."
+      },
+      {
+        "sp": "A",
+        "t": "Das ist am Anfang normal. Hast du dich vorher gedehnt?",
+        "s": "That's normal at the beginning. Did you stretch beforehand?"
+      },
+      {
+        "sp": "B",
+        "t": "Ehrlich gesagt nicht. Ich bin sofort losgelaufen, weil die anderen schon unterwegs waren.",
+        "s": "To be honest, no. I started running right away because the others were already on their way."
+      },
+      {
+        "sp": "A",
+        "t": "Das solltest du nächstes Mal nicht vergessen. Und wie ist deine Ausdauer?",
+        "s": "You shouldn't forget that next time. And how is your endurance?"
+      },
+      {
+        "sp": "B",
+        "t": "Schlecht. Nach zwei Kilometern war ich völlig außer Atem.",
+        "s": "Bad. After two kilometers I was completely out of breath."
+      },
+      {
+        "sp": "A",
+        "t": "Gib nicht auf! In vier Wochen schaffst du locker fünf Kilometer.",
+        "s": "Don't give up! In four weeks you'll easily manage five kilometers."
+      },
+      {
+        "sp": "B",
+        "t": "Das hoffe ich. Der Trainer will, dass wir im Mai an einem Wettkampf teilnehmen.",
+        "s": "I hope so. The coach wants us to take part in a competition in May."
+      },
+      {
+        "sp": "A",
+        "t": "Super! Dann komme ich mit und feuere dich an.",
+        "s": "Great! Then I'll come along and cheer you on."
+      },
+      {
+        "sp": "B",
+        "t": "Abgemacht. Aber erwarte bitte keinen Sieg von mir.",
+        "s": "Deal. But please don't expect a victory from me."
+      }
+    ]
+  },
+  "grammar": [
+    {
+      "id": "g01",
+      "title": {
+        "t": "anfangen, aber beginnen",
+        "s": "Separable and inseparable prefixes"
+      },
+      "explain": "German verbs with a prefix are either **separable** or **inseparable**.\n**Separable** prefixes are stressed and go to the end of the main clause: **an**feuern → Wir feuern die Mannschaft **an**. In the participle, **ge** stands in the middle: an**ge**feuert. With *zu*: an**zu**feuern. Typical separable prefixes: **ab-, an-, auf-, aus-, ein-, mit-, teil-, vor-, zu-, zurück-, statt-**.\n**Inseparable** prefixes are unstressed and never leave the verb: **ver**lieren → Wir **verlieren** das Spiel. The participle has **no ge-**: verloren, besucht, erreicht. The inseparable prefixes are **be-, emp-, ent-, er-, ge-, miss-, ver-, zer-**.\nA few prefixes (**über-, unter-, um-, durch-, wieder-**) can be both. Many of these verbs are inseparable when the meaning is not literal: **unterbrechen** (to interrupt) → Der Schiedsrichter **unterbricht** das Spiel. Er hat es **unterbrochen**.",
+      "examples": [
+        {
+          "t": "Das Turnier findet am Samstag statt.",
+          "s": "The tournament takes place on Saturday."
+        },
+        {
+          "t": "Unsere Mannschaft hat das Endspiel erreicht.",
+          "s": "Our team has reached the final."
+        },
+        {
+          "t": "Es ist schwer, nach einer Verletzung wieder anzufangen.",
+          "s": "It is hard to start again after an injury."
+        },
+        {
+          "t": "Sie hat sich überwunden und ist ins kalte Wasser gesprungen.",
+          "s": "She forced herself and jumped into the cold water."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "choice",
+          "t": "Das Spiel ___ um fünfzehn Uhr an.",
+          "options": [
+            "fängt",
+            "anfängt",
+            "fangt"
+          ],
+          "answer": 0,
+          "s": "The game starts at three p.m.",
+          "why": "anfangen is separable: only fängt stands in second position, an goes to the end."
+        },
+        {
+          "type": "choice",
+          "t": "Wir haben gestern leider zwei zu drei ___.",
+          "options": [
+            "verloren",
+            "geverloren",
+            "vergeloren"
+          ],
+          "answer": 0,
+          "s": "Unfortunately we lost two to three yesterday.",
+          "why": "ver- is inseparable, so the participle has no ge- → verloren."
+        },
+        {
+          "type": "choice",
+          "t": "Hast du schon einmal an einem Marathon ___?",
+          "options": [
+            "geteilnommen",
+            "teilgenommen",
+            "teilnommen"
+          ],
+          "answer": 1,
+          "s": "Have you ever taken part in a marathon?",
+          "why": "teil- is separable, so ge- stands between the prefix and the verb → teilgenommen."
+        },
+        {
+          "type": "type",
+          "t": "Der Schiedsrichter hat das Spiel für zehn Minuten ___.",
+          "answer": [
+            "unterbrochen"
+          ],
+          "s": "The referee interrupted the game for ten minutes.",
+          "why": "unterbrechen is inseparable here: no ge- in the participle.",
+          "hint": "unterbrechen"
+        },
+        {
+          "type": "type",
+          "t": "Ich habe keine Lust, heute früh ___.",
+          "answer": [
+            "aufzustehen"
+          ],
+          "s": "I don't feel like getting up early today.",
+          "why": "With a separable verb, zu stands between the prefix and the verb → aufzustehen.",
+          "hint": "aufstehen"
+        },
+        {
+          "type": "order",
+          "t": "Die Fans feuern ihre Mannschaft an.",
+          "s": "The fans cheer on their team."
+        },
+        {
+          "type": "type",
+          "task": "Put the sentence into the perfect tense.",
+          "cue": "Die Mannschaft erreicht das Finale.",
+          "t": "Die Mannschaft hat das Finale ___.",
+          "answer": [
+            "erreicht"
+          ],
+          "s": "The team has reached the final.",
+          "why": "er- is inseparable: the participle is erreicht, without ge-."
+        },
+        {
+          "type": "choice",
+          "task": "Which sentence is correct?",
+          "cue": "Jemand erzählt vom Wochenende.",
+          "t": "___",
+          "options": [
+            "Am Sonntag haben wir an einem Turnier teilgenommen.",
+            "Am Sonntag haben wir an einem Turnier geteilnehmt.",
+            "Am Sonntag teilnahmen wir an einem Turnier haben."
+          ],
+          "answer": 0,
+          "s": "On Sunday we took part in a tournament.",
+          "why": "teilnehmen is separable and irregular: teilgenommen."
+        }
+      ],
+      "table": [
+        [
+          "infinitive",
+          "present",
+          "participle",
+          "with zu"
+        ],
+        [
+          "anfeuern",
+          "er feuert an",
+          "angefeuert",
+          "anzufeuern"
+        ],
+        [
+          "teilnehmen",
+          "er nimmt teil",
+          "teilgenommen",
+          "teilzunehmen"
+        ],
+        [
+          "gewinnen",
+          "er gewinnt",
+          "gewonnen",
+          "zu gewinnen"
+        ],
+        [
+          "unterbrechen",
+          "er unterbricht",
+          "unterbrochen",
+          "zu unterbrechen"
+        ]
+      ],
+      "thead": true
+    }
+  ],
+  "reading": {
+    "title": {
+      "t": "Der lange Weg zum Ziel",
+      "s": "The long road to the finish line"
+    },
+    "text": [
+      {
+        "t": "Mit vierzig Jahren wog Thomas Keller fast hundert Kilo und kam schon auf der Treppe außer Atem.",
+        "s": "At forty, Thomas Keller weighed almost a hundred kilos and got out of breath even on the stairs."
+      },
+      {
+        "t": "Sein Arzt sagte ihm deutlich, dass er etwas ändern müsse.",
+        "s": "His doctor told him clearly that he had to change something."
+      },
+      {
+        "t": "Thomas hatte seit der Schulzeit keinen Sport mehr gemacht und wusste nicht, wie er anfangen sollte.",
+        "s": "Thomas hadn't done any sports since his school days and didn't know how to start."
+      },
+      {
+        "t": "Ein Kollege nahm ihn schließlich zu einem Lauftreff für Anfänger mit.",
+        "s": "A colleague finally took him along to a running group for beginners."
+      },
+      {
+        "t": "Beim ersten Mal schaffte er nicht einmal einen Kilometer ohne Pause.",
+        "s": "The first time he couldn't even manage one kilometer without a break."
+      },
+      {
+        "t": "Am nächsten Tag hatte er solchen Muskelkater, dass er am liebsten aufgegeben hätte.",
+        "s": "The next day his muscles were so sore that he would have liked to give up."
+      },
+      {
+        "t": "Doch die Gruppe feuerte ihn an, und er kam in der folgenden Woche wieder.",
+        "s": "But the group cheered him on, and he came back the following week."
+      },
+      {
+        "t": "Die Trainerin gab ihm einen einfachen Rat: langsam laufen, regelmäßig laufen und sich nie mit anderen vergleichen.",
+        "s": "The coach gave him simple advice: run slowly, run regularly and never compare yourself with others."
+      },
+      {
+        "t": "Nach drei Monaten lief Thomas fünf Kilometer am Stück, nach einem Jahr zehn.",
+        "s": "After three months Thomas ran five kilometers without stopping, after a year ten."
+      },
+      {
+        "t": "Er merkte, dass sich nicht nur seine Ausdauer verbesserte.",
+        "s": "He noticed that it was not only his endurance that improved."
+      },
+      {
+        "t": "Er schlief besser, war im Büro konzentrierter und hatte abends bessere Laune.",
+        "s": "He slept better, was more focused at the office and was in a better mood in the evening."
+      },
+      {
+        "t": "Im vergangenen Herbst nahm er zum ersten Mal an einem Halbmarathon teil.",
+        "s": "Last fall he took part in a half marathon for the first time."
+      },
+      {
+        "t": "Seine Frau und seine beiden Töchter standen an der Strecke und riefen seinen Namen.",
+        "s": "His wife and his two daughters stood by the course and called his name."
+      },
+      {
+        "t": "Bei Kilometer achtzehn wollte er aufhören, aber er überwand sich und lief weiter.",
+        "s": "At kilometer eighteen he wanted to stop, but he forced himself and kept running."
+      },
+      {
+        "t": "Er kam als einer der Letzten ins Ziel, doch das war ihm völlig egal.",
+        "s": "He was one of the last to cross the finish line, but he didn't care at all."
+      },
+      {
+        "t": "Für ihn war dieser Tag ein größerer Sieg als jede gute Note in der Schule.",
+        "s": "For him, this day was a bigger victory than any good grade at school."
+      },
+      {
+        "t": "Heute leitet Thomas selbst eine Gruppe für Anfänger.",
+        "s": "Today Thomas himself leads a group for beginners."
+      },
+      {
+        "t": "Den neuen Läufern sagt er immer denselben Satz: Der schwerste Schritt ist der aus der Haustür.",
+        "s": "He always tells the new runners the same sentence: the hardest step is the one out the front door."
+      }
+    ],
+    "questions": [
+      {
+        "q": {
+          "t": "Warum begann Thomas mit dem Laufen?",
+          "s": "Why did Thomas start running?"
+        },
+        "options": [
+          "Weil sein Arzt ihn gewarnt hatte.",
+          "Weil er einen Wettkampf gewinnen wollte.",
+          "Weil seine Töchter ihn darum gebeten hatten."
+        ],
+        "answer": 0
+      },
+      {
+        "q": {
+          "t": "Wie war sein erstes Training?",
+          "s": "What was his first training session like?"
+        },
+        "options": [
+          "Er lief sofort fünf Kilometer.",
+          "Er schaffte keinen Kilometer ohne Pause.",
+          "Er verletzte sich am Knie."
+        ],
+        "answer": 1
+      },
+      {
+        "q": {
+          "t": "Welchen Rat gab ihm die Trainerin?",
+          "s": "What advice did the coach give him?"
+        },
+        "options": [
+          "schnell laufen und oft Wettkämpfe machen",
+          "nur bei gutem Wetter laufen",
+          "langsam und regelmäßig laufen"
+        ],
+        "answer": 2
+      },
+      {
+        "q": {
+          "t": "Was veränderte sich außer seiner Ausdauer?",
+          "s": "What changed besides his endurance?"
+        },
+        "options": [
+          "Er bekam eine neue Stelle.",
+          "Er schlief besser und war besser gelaunt.",
+          "Er hatte mehr Zeit für die Familie."
+        ],
+        "answer": 1
+      },
+      {
+        "q": {
+          "t": "Warum war ihm sein Platz beim Halbmarathon egal?",
+          "s": "Why didn't he care about his place in the half marathon?"
+        },
+        "options": [
+          "Weil er das Ziel überhaupt erreicht hatte.",
+          "Weil das Rennen nicht gezählt wurde.",
+          "Weil er eigentlich nicht mitlaufen wollte."
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  "sentences": [
+    {
+      "t": "Das Spiel endete unentschieden.",
+      "s": "The game ended in a tie."
+    },
+    {
+      "t": "Unsere Mannschaft hat gewonnen.",
+      "s": "Our team won."
+    },
+    {
+      "t": "Ich habe schrecklichen Muskelkater.",
+      "s": "My muscles are terribly sore."
+    },
+    {
+      "t": "Du musst dich vor dem Sport dehnen.",
+      "s": "You have to stretch before doing sports."
+    },
+    {
+      "t": "Der Gegner war sehr stark.",
+      "s": "The opponent was very strong."
+    },
+    {
+      "t": "Welche Sportart machst du am liebsten?",
+      "s": "Which sport do you like doing best?"
+    },
+    {
+      "t": "Die Niederlage war verdient.",
+      "s": "The defeat was deserved."
+    },
+    {
+      "t": "Sie nimmt an einem Turnier teil.",
+      "s": "She is taking part in a tournament."
+    }
+  ],
+  "speaking": {
+    "title": {
+      "t": "Sport in meinem Alltag",
+      "s": "Sports in my everyday life"
+    },
+    "lines": [
+      {
+        "t": "Sport spielt in meinem Alltag eine wichtige Rolle.",
+        "s": "Sports play an important role in my everyday life."
+      },
+      {
+        "t": "Zweimal pro Woche gehe ich nach der Arbeit schwimmen.",
+        "s": "Twice a week I go swimming after work."
+      },
+      {
+        "t": "Am Anfang musste ich mich jedes Mal überwinden, weil ich abends müde war.",
+        "s": "At the beginning I had to force myself every time because I was tired in the evening."
+      },
+      {
+        "t": "Inzwischen freue ich mich darauf, denn das Schwimmen ist ein guter Ausgleich zum Büro.",
+        "s": "By now I look forward to it because swimming is a good way to balance out the office."
+      },
+      {
+        "t": "Meine Ausdauer ist viel besser geworden, und ich schlafe auch ruhiger.",
+        "s": "My endurance has become much better, and I also sleep more peacefully."
+      },
+      {
+        "t": "An Wettkämpfen nehme ich nicht teil, weil mir der Spaß wichtiger ist als die Leistung.",
+        "s": "I don't take part in competitions because fun is more important to me than performance."
+      },
+      {
+        "t": "Ich kann jedem nur empfehlen, eine Sportart zu suchen, die zu ihm passt.",
+        "s": "I can only recommend that everyone look for a sport that suits them."
+      }
+    ],
+    "prompts": [
+      {
+        "q": {
+          "t": "Welche Sportart machen Sie oder würden Sie gern machen?",
+          "s": "Which sport do you do or would you like to do?"
+        },
+        "a": {
+          "t": "Ich gehe regelmäßig joggen, weil man dafür nur ein Paar Schuhe braucht. Gern würde ich auch in einer Mannschaft spielen, zum Beispiel Volleyball.",
+          "s": "I go jogging regularly because all you need for it is a pair of shoes. I would also like to play on a team, for example volleyball."
+        },
+        "h": "joggen · die Mannschaft"
+      },
+      {
+        "q": {
+          "t": "Was halten Sie von Leistungssport bei Kindern?",
+          "s": "What do you think of competitive sports for children?"
+        },
+        "a": {
+          "t": "Ich finde, dass Kinder vor allem Spaß am Sport haben sollten. Zu viele Wettkämpfe und zu viel Druck sind meiner Meinung nach nicht gesund.",
+          "s": "I think that children should above all enjoy sports. In my opinion, too many competitions and too much pressure are not healthy."
+        },
+        "h": "der Wettkampf · der Druck"
+      },
+      {
+        "q": {
+          "t": "Wie motivieren Sie sich, wenn Sie keine Lust auf Sport haben?",
+          "s": "How do you motivate yourself when you don't feel like doing sports?"
+        },
+        "a": {
+          "t": "Ich verabrede mich mit einem Freund, dann kann ich nicht so leicht absagen. Außerdem denke ich daran, wie gut ich mich danach fühle.",
+          "s": "I arrange to meet a friend, then I can't cancel so easily. Besides, I think about how good I feel afterward."
+        },
+        "h": "sich verabreden · sich überwinden"
+      }
+    ]
+  }
+}

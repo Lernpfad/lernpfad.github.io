@@ -1,0 +1,684 @@
+{
+  "id": "u25",
+  "level": "B2",
+  "emoji": "🗂",
+  "title": {
+    "t": "Besprechungen und Konflikte im Büro",
+    "s": "Meetings and conflicts at the office"
+  },
+  "goals": [
+    "Take part in a meeting: suggest, agree and disagree politely",
+    "Talk about a conflict at work and find a solution",
+    "Express consequences with sodass, so … dass, also and folglich"
+  ],
+  "words": [
+    {
+      "id": "w01",
+      "t": "die Tagesordnung",
+      "s": "agenda",
+      "emoji": "📋",
+      "ex": {
+        "t": "Der erste Punkt auf der Tagesordnung ist das neue Projekt.",
+        "s": "The first item on the agenda is the new project."
+      },
+      "sym": true
+    },
+    {
+      "id": "w02",
+      "t": "das Protokoll",
+      "s": "minutes (of a meeting)",
+      "emoji": "📝",
+      "ex": {
+        "t": "Wer schreibt heute das Protokoll?",
+        "s": "Who is taking the minutes today?"
+      },
+      "sym": true
+    },
+    {
+      "id": "w03",
+      "t": "der Vorschlag",
+      "s": "suggestion, proposal (plural: die Vorschläge)",
+      "emoji": "💡",
+      "ex": {
+        "t": "Ihr Vorschlag, die Besprechung zu verkürzen, gefällt mir.",
+        "s": "I like your suggestion to shorten the meeting."
+      },
+      "sym": true
+    },
+    {
+      "id": "w04",
+      "t": "etwas vorschlagen",
+      "s": "to suggest something, to propose something",
+      "emoji": "",
+      "ex": {
+        "t": "Ich schlage vor, dass wir uns nächste Woche noch einmal treffen.",
+        "s": "I suggest that we meet again next week."
+      }
+    },
+    {
+      "id": "w05",
+      "t": "zustimmen + D",
+      "s": "to agree with, to consent to",
+      "emoji": "",
+      "ex": {
+        "t": "In diesem Punkt stimme ich Ihnen völlig zu.",
+        "s": "On this point I agree with you completely."
+      }
+    },
+    {
+      "id": "w06",
+      "t": "widersprechen + D",
+      "s": "to contradict, to disagree with",
+      "emoji": "",
+      "ex": {
+        "t": "Da muss ich Ihnen leider widersprechen.",
+        "s": "I'm afraid I have to disagree with you there."
+      }
+    },
+    {
+      "id": "w07",
+      "t": "Aufgaben verteilen",
+      "s": "to assign tasks, to distribute tasks",
+      "emoji": "",
+      "ex": {
+        "t": "Am Ende der Besprechung verteilen wir die Aufgaben.",
+        "s": "At the end of the meeting we'll assign the tasks."
+      }
+    },
+    {
+      "id": "w08",
+      "t": "die Zuständigkeit",
+      "s": "responsibility, area of responsibility",
+      "emoji": "",
+      "ex": {
+        "t": "Die Zuständigkeiten im Team sind leider nicht klar geregelt.",
+        "s": "Unfortunately, the responsibilities in the team are not clearly defined."
+      }
+    },
+    {
+      "id": "w09",
+      "t": "der Abgabetermin",
+      "s": "deadline, due date",
+      "emoji": "📅",
+      "ex": {
+        "t": "Der Abgabetermin für den Bericht ist nächsten Freitag.",
+        "s": "The deadline for the report is next Friday."
+      },
+      "sym": true
+    },
+    {
+      "id": "w10",
+      "t": "der Vorgesetzte",
+      "s": "superior, boss (ein Vorgesetzter / eine Vorgesetzte)",
+      "emoji": "👔",
+      "ex": {
+        "t": "Ich muss das zuerst mit meinem Vorgesetzten besprechen.",
+        "s": "I have to discuss that with my superior first."
+      },
+      "sym": true
+    },
+    {
+      "id": "w11",
+      "t": "die Rückmeldung",
+      "s": "feedback, response",
+      "emoji": "",
+      "ex": {
+        "t": "Vielen Dank für Ihre schnelle Rückmeldung.",
+        "s": "Thank you very much for your quick feedback."
+      }
+    },
+    {
+      "id": "w12",
+      "t": "die Unstimmigkeit",
+      "s": "disagreement, discrepancy",
+      "emoji": "",
+      "ex": {
+        "t": "Zwischen den beiden Abteilungen gab es einige Unstimmigkeiten.",
+        "s": "There were some disagreements between the two departments."
+      }
+    },
+    {
+      "id": "w13",
+      "t": "etwas klären",
+      "s": "to clarify something, to sort something out",
+      "emoji": "",
+      "ex": {
+        "t": "Wir sollten das Problem klären, bevor es größer wird.",
+        "s": "We should sort out the problem before it gets bigger."
+      }
+    },
+    {
+      "id": "w14",
+      "t": "sich einigen auf + A",
+      "s": "to agree on",
+      "emoji": "",
+      "ex": {
+        "t": "Nach zwei Stunden haben wir uns auf einen Termin geeinigt.",
+        "s": "After two hours we agreed on a date."
+      }
+    },
+    {
+      "id": "w15",
+      "t": "die Arbeitsbelastung",
+      "s": "workload",
+      "emoji": "",
+      "ex": {
+        "t": "Die Arbeitsbelastung ist in den letzten Monaten stark gestiegen.",
+        "s": "The workload has increased sharply in recent months."
+      }
+    },
+    {
+      "id": "w16",
+      "t": "der Zeitdruck",
+      "s": "time pressure",
+      "emoji": "",
+      "ex": {
+        "t": "Unter Zeitdruck macht man leichter Fehler.",
+        "s": "You make mistakes more easily under time pressure."
+      }
+    }
+  ],
+  "phrases": [
+    {
+      "id": "p01",
+      "t": "Darf ich kurz etwas dazu sagen?",
+      "s": "May I briefly say something about that?"
+    },
+    {
+      "id": "p02",
+      "t": "Das sehe ich ein wenig anders.",
+      "s": "I see that a little differently."
+    },
+    {
+      "id": "p03",
+      "t": "Können wir auf den Punkt zurückkommen?",
+      "s": "Can we come back to the point?"
+    },
+    {
+      "id": "p04",
+      "t": "Wer übernimmt diese Aufgabe?",
+      "s": "Who is taking on this task?"
+    },
+    {
+      "id": "p05",
+      "t": "Das schaffe ich bis Freitag nicht.",
+      "s": "I can't manage that by Friday."
+    },
+    {
+      "id": "p06",
+      "t": "Darf ich kurz einhaken?",
+      "s": "May I come in here for a moment?"
+    },
+    {
+      "id": "p07",
+      "t": "Wie können wir das lösen?",
+      "s": "How can we solve this?"
+    },
+    {
+      "id": "p08",
+      "t": "Dann sind wir uns ja einig.",
+      "s": "Then we agree."
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "t": "Wer macht was?",
+      "s": "Who does what?"
+    },
+    "speakers": {
+      "A": {
+        "name": "Jana",
+        "voice": "f"
+      },
+      "B": {
+        "name": "Fabian",
+        "voice": "m"
+      }
+    },
+    "lines": [
+      {
+        "sp": "A",
+        "t": "Fabian, hast du einen Moment? Ich möchte etwas mit dir klären.",
+        "s": "Fabian, do you have a moment? I'd like to sort something out with you."
+      },
+      {
+        "sp": "B",
+        "t": "Natürlich. Worum geht es?",
+        "s": "Of course. What is it about?"
+      },
+      {
+        "sp": "A",
+        "t": "Um den Bericht für den Kunden. Der Abgabetermin ist morgen, und dein Teil fehlt noch.",
+        "s": "It's about the report for the client. The deadline is tomorrow, and your part is still missing."
+      },
+      {
+        "sp": "B",
+        "t": "Mein Teil? Ich dachte, du schreibst den ganzen Bericht.",
+        "s": "My part? I thought you were writing the whole report."
+      },
+      {
+        "sp": "A",
+        "t": "Nein, in der Besprechung haben wir die Aufgaben verteilt. Es steht auch im Protokoll.",
+        "s": "No, we assigned the tasks in the meeting. It's in the minutes too."
+      },
+      {
+        "sp": "B",
+        "t": "Oh nein, das Protokoll habe ich nicht gelesen. Das tut mir wirklich leid.",
+        "s": "Oh no, I didn't read the minutes. I'm really sorry about that."
+      },
+      {
+        "sp": "A",
+        "t": "Ich war ehrlich gesagt ziemlich verärgert. Jetzt stehen wir beide unter Zeitdruck.",
+        "s": "To be honest, I was pretty annoyed. Now we're both under time pressure."
+      },
+      {
+        "sp": "B",
+        "t": "Das verstehe ich. Ich schlage vor, dass ich heute länger bleibe und meinen Teil fertig mache.",
+        "s": "I understand that. I suggest that I stay longer today and finish my part."
+      },
+      {
+        "sp": "A",
+        "t": "Einverstanden. Und in Zukunft schreiben wir die Zuständigkeiten gleich in eine gemeinsame Liste.",
+        "s": "Agreed. And in future we'll write the responsibilities straight into a shared list."
+      },
+      {
+        "sp": "B",
+        "t": "Gute Idee. Dann passiert so ein Missverständnis nicht noch einmal.",
+        "s": "Good idea. Then a misunderstanding like this won't happen again."
+      }
+    ]
+  },
+  "grammar": [
+    {
+      "id": "g01",
+      "title": {
+        "t": "Sodass, so … dass, also, folglich",
+        "s": "Expressing consequences"
+      },
+      "explain": "A **consequence** can be expressed in a subordinate clause or in a main clause.\n**sodass** introduces a subordinate clause (verb at the **end**) and always comes **after** the main clause: Die Besprechung dauerte drei Stunden, **sodass** ich den Zug **verpasste**.\nWith **so + adjective/adverb … dass**, the *so* stands in the first clause and stresses the degree: Die Arbeitsbelastung war **so** hoch, **dass** zwei Kollegen krank **wurden**. With a noun you use **solch- / so ein-**: Es war **so ein** Stress, **dass** …\n**also, deshalb, folglich, infolgedessen** are adverbs in a **main clause**; the verb comes right after them: Der Bericht fehlt, **also müssen** wir den Termin verschieben. *folglich* and *infolgedessen* are formal and typical of written texts.\nDo not confuse **sodass** (consequence) with **damit** (purpose): Ich schreibe es auf, **damit** ich es nicht vergesse.",
+      "examples": [
+        {
+          "t": "Niemand hatte das Protokoll gelesen, sodass die Aufgaben liegen blieben.",
+          "s": "Nobody had read the minutes, so the tasks were left undone."
+        },
+        {
+          "t": "Der Zeitdruck war so groß, dass wir am Wochenende arbeiten mussten.",
+          "s": "The time pressure was so great that we had to work on the weekend."
+        },
+        {
+          "t": "Die Kollegin ist krank, also übernehme ich ihre Präsentation.",
+          "s": "My colleague is ill, so I'm taking over her presentation."
+        },
+        {
+          "t": "Der Kunde hat nicht bezahlt, folglich wurde die Lieferung gestoppt.",
+          "s": "The client did not pay; consequently the delivery was stopped."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "choice",
+          "t": "Er sprach ___ leise, dass ihn in der Besprechung niemand verstand.",
+          "options": [
+            "so",
+            "sodass",
+            "also"
+          ],
+          "answer": 0,
+          "s": "He spoke so quietly that nobody understood him in the meeting.",
+          "why": "Before an adverb the degree is marked with so; the dass-clause follows."
+        },
+        {
+          "type": "choice",
+          "t": "Der Abgabetermin wurde verschoben, ___ wir eine Woche mehr Zeit haben.",
+          "options": [
+            "also",
+            "folglich",
+            "sodass"
+          ],
+          "answer": 2,
+          "s": "The deadline was postponed, so we have one more week.",
+          "why": "The verb haben is at the end, so you need the subordinating connector sodass."
+        },
+        {
+          "type": "choice",
+          "t": "Ich habe morgen Urlaub, ___ kann ich nicht an der Besprechung teilnehmen.",
+          "options": [
+            "sodass",
+            "also",
+            "dass"
+          ],
+          "answer": 1,
+          "s": "I'm on vacation tomorrow, so I can't take part in the meeting.",
+          "why": "The verb kann follows directly: a main clause with also."
+        },
+        {
+          "type": "type",
+          "t": "Die Liste war ___ lang, dass wir sie auf zwei Tage verteilt haben.",
+          "answer": [
+            "so"
+          ],
+          "s": "The list was so long that we spread it over two days.",
+          "why": "so + adjective … dass expresses the degree and its consequence."
+        },
+        {
+          "type": "type",
+          "t": "Zwei Kollegen sind krank, ___ müssen wir die Aufgaben neu verteilen.",
+          "answer": [
+            "also",
+            "deshalb",
+            "folglich",
+            "daher",
+            "deswegen"
+          ],
+          "s": "Two colleagues are ill, so we have to reassign the tasks.",
+          "why": "A consequence in a main clause (verb directly after it) → also / deshalb / folglich."
+        },
+        {
+          "type": "order",
+          "t": "Also verschieben wir die Besprechung.",
+          "s": "So we're postponing the meeting."
+        },
+        {
+          "type": "type",
+          "task": "Join the sentences with sodass.",
+          "cue": "Der Drucker war kaputt. Wir konnten das Protokoll nicht ausdrucken.",
+          "t": "Der Drucker war kaputt, sodass wir das Protokoll nicht ausdrucken ___.",
+          "answer": [
+            "konnten"
+          ],
+          "s": "The printer was broken, so we couldn't print out the minutes.",
+          "why": "After sodass the conjugated verb goes to the end of the clause."
+        },
+        {
+          "type": "choice",
+          "task": "Which sentence is correct?",
+          "cue": "Jana erklärt, warum sie verärgert ist.",
+          "t": "___",
+          "options": [
+            "Der Teil fehlte, sodass wir den Termin nicht einhalten konnten.",
+            "Der Teil fehlte, sodass konnten wir den Termin nicht einhalten.",
+            "Der Teil fehlte, also wir den Termin nicht einhalten konnten."
+          ],
+          "answer": 0,
+          "s": "The part was missing, so we couldn't meet the deadline.",
+          "why": "sodass sends the verb to the end; also would be followed directly by the verb."
+        }
+      ],
+      "table": [
+        [
+          "connector",
+          "clause type",
+          "example"
+        ],
+        [
+          "sodass",
+          "subordinate, verb last",
+          "…, sodass wir neu planen mussten."
+        ],
+        [
+          "so … dass",
+          "subordinate, verb last",
+          "Es war so laut, dass ich nichts verstand."
+        ],
+        [
+          "also / deshalb",
+          "main clause, verb second",
+          "…, also planen wir neu."
+        ],
+        [
+          "folglich / infolgedessen",
+          "main clause, formal",
+          "…, folglich wurde der Termin verschoben."
+        ]
+      ],
+      "thead": true
+    }
+  ],
+  "reading": {
+    "title": {
+      "t": "Wenn zwei sich streiten",
+      "s": "When two people quarrel"
+    },
+    "text": [
+      {
+        "t": "Konflikte am Arbeitsplatz kosten deutsche Firmen jedes Jahr Milliarden.",
+        "s": "Conflicts in the workplace cost German companies billions every year."
+      },
+      {
+        "t": "Nach einer Umfrage verbringen Angestellte im Durchschnitt drei Stunden pro Woche mit Streit, Ärger und Missverständnissen.",
+        "s": "According to a survey, employees spend an average of three hours a week on arguments, anger and misunderstandings."
+      },
+      {
+        "t": "Die häufigsten Ursachen sind unklare Zuständigkeiten, Zeitdruck und fehlende Rückmeldung.",
+        "s": "The most common causes are unclear responsibilities, time pressure and a lack of feedback."
+      },
+      {
+        "t": "Oft beginnt ein Konflikt mit einer Kleinigkeit.",
+        "s": "A conflict often begins with a small thing."
+      },
+      {
+        "t": "Ein Kollege antwortet nicht auf eine Nachricht, eine Kollegin kommt immer zu spät zur Besprechung.",
+        "s": "One colleague doesn't reply to a message; another always comes late to the meeting."
+      },
+      {
+        "t": "Wenn niemand darüber spricht, wächst der Ärger langsam weiter.",
+        "s": "If nobody talks about it, the anger slowly keeps growing."
+      },
+      {
+        "t": "Irgendwann reden die beiden nur noch das Nötigste miteinander, und das ganze Team leidet darunter.",
+        "s": "At some point the two only talk to each other about what is strictly necessary, and the whole team suffers."
+      },
+      {
+        "t": "Die Beraterin Sabine Kraus hilft Firmen seit fünfzehn Jahren, solche Situationen zu lösen.",
+        "s": "The consultant Sabine Kraus has been helping companies resolve such situations for fifteen years."
+      },
+      {
+        "t": "Ihrer Erfahrung nach machen die meisten Menschen denselben Fehler.",
+        "s": "In her experience, most people make the same mistake."
+      },
+      {
+        "t": "Sie sprechen nicht mit dem Kollegen, sondern über ihn, zum Beispiel in der Kaffeeküche.",
+        "s": "They don't talk to the colleague but about him, for example in the office kitchen."
+      },
+      {
+        "t": "Kraus empfiehlt, ein Problem früh und unter vier Augen anzusprechen.",
+        "s": "Kraus recommends raising a problem early and in private."
+      },
+      {
+        "t": "Dabei sollte man beschreiben, was passiert ist, statt den anderen anzugreifen.",
+        "s": "In doing so, you should describe what happened instead of attacking the other person."
+      },
+      {
+        "t": "Der Satz „Du bist unzuverlässig“ führt fast immer zu Streit.",
+        "s": "The sentence \"You are unreliable\" almost always leads to an argument."
+      },
+      {
+        "t": "Besser ist es zu sagen: „Dein Teil des Berichts fehlte gestern, deshalb konnte ich nicht weiterarbeiten.“",
+        "s": "It is better to say, \"Your part of the report was missing yesterday, so I couldn't continue working.\""
+      },
+      {
+        "t": "Genauso wichtig ist es, dem anderen wirklich zuzuhören und nach seiner Sicht zu fragen.",
+        "s": "It is just as important to really listen to the other person and to ask for their point of view."
+      },
+      {
+        "t": "Am Ende sollten sich beide auf eine klare Lösung einigen und sie aufschreiben.",
+        "s": "In the end, both should agree on a clear solution and write it down."
+      },
+      {
+        "t": "Wenn das Gespräch nicht hilft, kann man den Vorgesetzten um Unterstützung bitten.",
+        "s": "If the conversation doesn't help, you can ask your superior for support."
+      },
+      {
+        "t": "Ein Team ganz ohne Konflikte gibt es nicht, sagt Kraus, aber gute Teams streiten fair und vergessen danach schnell.",
+        "s": "There is no such thing as a team without any conflicts, says Kraus, but good teams argue fairly and forget quickly afterward."
+      }
+    ],
+    "questions": [
+      {
+        "q": {
+          "t": "Was sind laut Text häufige Ursachen für Konflikte?",
+          "s": "According to the text, what are common causes of conflicts?"
+        },
+        "options": [
+          "zu hohe Gehälter und lange Ferien",
+          "unklare Zuständigkeiten und Zeitdruck",
+          "zu viele Besprechungen am Vormittag"
+        ],
+        "answer": 1
+      },
+      {
+        "q": {
+          "t": "Wie beginnen viele Konflikte?",
+          "s": "How do many conflicts begin?"
+        },
+        "options": [
+          "mit einer Kleinigkeit",
+          "mit einem großen Fehler",
+          "mit einer Kündigung"
+        ],
+        "answer": 0
+      },
+      {
+        "q": {
+          "t": "Welchen Fehler machen die meisten Menschen laut Sabine Kraus?",
+          "s": "According to Sabine Kraus, what mistake do most people make?"
+        },
+        "options": [
+          "Sie gehen sofort zum Vorgesetzten.",
+          "Sie schreiben alles ins Protokoll.",
+          "Sie reden über den Kollegen statt mit ihm."
+        ],
+        "answer": 2
+      },
+      {
+        "q": {
+          "t": "Warum ist der Satz „Du bist unzuverlässig“ problematisch?",
+          "s": "Why is the sentence \"You are unreliable\" a problem?"
+        },
+        "options": [
+          "Weil er den anderen angreift, statt die Situation zu beschreiben.",
+          "Weil er zu höflich ist.",
+          "Weil er grammatisch falsch ist."
+        ],
+        "answer": 0
+      },
+      {
+        "q": {
+          "t": "Was unterscheidet gute Teams von anderen?",
+          "s": "What distinguishes good teams from others?"
+        },
+        "options": [
+          "Sie haben nie Konflikte.",
+          "Sie streiten fair und vergessen schnell.",
+          "Sie arbeiten ohne Vorgesetzte."
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  "sentences": [
+    {
+      "t": "Wer schreibt das Protokoll?",
+      "s": "Who is taking the minutes?"
+    },
+    {
+      "t": "Ich stimme Ihnen völlig zu.",
+      "s": "I agree with you completely."
+    },
+    {
+      "t": "Da muss ich leider widersprechen.",
+      "s": "I'm afraid I have to disagree there."
+    },
+    {
+      "t": "Der Abgabetermin ist am Freitag.",
+      "s": "The deadline is on Friday."
+    },
+    {
+      "t": "Wir stehen unter großem Zeitdruck.",
+      "s": "We are under a lot of time pressure."
+    },
+    {
+      "t": "Können wir das kurz klären?",
+      "s": "Can we sort that out quickly?"
+    },
+    {
+      "t": "Ich habe einen anderen Vorschlag.",
+      "s": "I have a different suggestion."
+    },
+    {
+      "t": "Wir haben uns auf Montag geeinigt.",
+      "s": "We agreed on Monday."
+    }
+  ],
+  "speaking": {
+    "title": {
+      "t": "Eine Besprechung leiten",
+      "s": "Chairing a meeting"
+    },
+    "lines": [
+      {
+        "t": "Guten Morgen zusammen, schön, dass alle da sind.",
+        "s": "Good morning, everyone; it's good that you're all here."
+      },
+      {
+        "t": "Auf der Tagesordnung stehen heute drei Punkte.",
+        "s": "There are three items on the agenda today."
+      },
+      {
+        "t": "Zuerst sprechen wir über den Stand des Projekts, danach verteilen wir die neuen Aufgaben.",
+        "s": "First we'll talk about the status of the project, then we'll assign the new tasks."
+      },
+      {
+        "t": "Frau Lindner, könnten Sie bitte heute das Protokoll schreiben?",
+        "s": "Ms. Lindner, could you please take the minutes today?"
+      },
+      {
+        "t": "Ich schlage vor, dass jeder kurz berichtet, woran er gerade arbeitet.",
+        "s": "I suggest that everyone briefly reports what they are working on at the moment."
+      },
+      {
+        "t": "Wenn es Unstimmigkeiten gibt, klären wir sie am besten sofort.",
+        "s": "If there are any disagreements, it is best to sort them out right away."
+      },
+      {
+        "t": "Zum Schluss einigen wir uns auf einen Termin für das nächste Treffen.",
+        "s": "Finally, we'll agree on a date for the next meeting."
+      }
+    ],
+    "prompts": [
+      {
+        "q": {
+          "t": "Wie widersprechen Sie höflich in einer Besprechung?",
+          "s": "How do you disagree politely in a meeting?"
+        },
+        "a": {
+          "t": "Ich sage zum Beispiel: Ich verstehe Ihren Punkt, aber ich sehe das etwas anders. Dann erkläre ich ruhig meine Gründe.",
+          "s": "I say, for example: I understand your point, but I see it a little differently. Then I calmly explain my reasons."
+        },
+        "h": "Ich sehe das anders · der Grund"
+      },
+      {
+        "q": {
+          "t": "Was tun Sie, wenn die Arbeitsbelastung zu hoch ist?",
+          "s": "What do you do when the workload is too high?"
+        },
+        "a": {
+          "t": "Ich spreche früh mit meinem Vorgesetzten und erkläre, welche Aufgaben ich nicht schaffe. Gemeinsam überlegen wir, was wichtiger ist.",
+          "s": "I talk to my superior early on and explain which tasks I can't manage. Together we consider what is more important."
+        },
+        "h": "der Vorgesetzte · die Arbeitsbelastung"
+      },
+      {
+        "q": {
+          "t": "Erzählen Sie von einem Missverständnis bei der Arbeit.",
+          "s": "Tell us about a misunderstanding at work."
+        },
+        "a": {
+          "t": "Einmal dachten ein Kollege und ich, dass der andere den Kunden anruft. Folglich rief niemand an, und wir mussten uns beim Kunden entschuldigen.",
+          "s": "Once a colleague and I each thought the other would call the client. Consequently nobody called, and we had to apologize to the client."
+        },
+        "h": "das Missverständnis · folglich"
+      }
+    ]
+  }
+}

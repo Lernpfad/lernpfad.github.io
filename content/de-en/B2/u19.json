@@ -1,0 +1,674 @@
+{
+  "id": "u19",
+  "level": "B2",
+  "emoji": "📱",
+  "title": {
+    "t": "Technik im Alltag",
+    "s": "Technology in everyday life"
+  },
+  "goals": [
+    "Describe technical problems and ask for help",
+    "Explain how to set up and use a device",
+    "Say what something is for with um … zu, damit and zum + infinitive"
+  ],
+  "words": [
+    {
+      "id": "w01",
+      "t": "das Gerät",
+      "s": "device, appliance (plural: die Geräte)",
+      "emoji": "📱",
+      "ex": {
+        "t": "Schalten Sie das Gerät aus, bevor Sie es reinigen.",
+        "s": "Switch the device off before you clean it."
+      }
+    },
+    {
+      "id": "w02",
+      "t": "die Bedienungsanleitung",
+      "s": "instruction manual, user guide",
+      "emoji": "📖",
+      "ex": {
+        "t": "In der Bedienungsanleitung steht, wie man die Uhrzeit einstellt.",
+        "s": "The manual says how to set the time."
+      },
+      "sym": true
+    },
+    {
+      "id": "w03",
+      "t": "der Akku",
+      "s": "rechargeable battery (plural: die Akkus)",
+      "emoji": "",
+      "ex": {
+        "t": "Der Akku meines Handys hält nur noch einen halben Tag.",
+        "s": "My phone's battery only lasts half a day now."
+      }
+    },
+    {
+      "id": "w04",
+      "t": "aufladen",
+      "s": "to charge",
+      "emoji": "",
+      "ex": {
+        "t": "Ich muss mein Handy aufladen, es hat nur noch fünf Prozent.",
+        "s": "I have to charge my phone; it only has five percent left."
+      }
+    },
+    {
+      "id": "w05",
+      "t": "die Störung",
+      "s": "malfunction, fault, disruption",
+      "emoji": "⚠",
+      "ex": {
+        "t": "Wegen einer technischen Störung funktioniert das Internet heute nicht.",
+        "s": "Because of a technical fault the internet isn't working today."
+      },
+      "sym": true
+    },
+    {
+      "id": "w06",
+      "t": "abstürzen",
+      "s": "to crash (computer, program)",
+      "emoji": "",
+      "ex": {
+        "t": "Mein Computer stürzt jedes Mal ab, wenn ich das Programm öffne.",
+        "s": "My computer crashes every time I open the program."
+      }
+    },
+    {
+      "id": "w07",
+      "t": "die Sicherheitskopie",
+      "s": "backup, backup copy",
+      "emoji": "",
+      "ex": {
+        "t": "Machen Sie regelmäßig eine Sicherheitskopie Ihrer Fotos.",
+        "s": "Make a backup of your photos regularly."
+      }
+    },
+    {
+      "id": "w08",
+      "t": "der Router",
+      "s": "router",
+      "emoji": "",
+      "ex": {
+        "t": "Wenn das WLAN nicht geht, starte ich zuerst den Router neu.",
+        "s": "When the Wi-Fi isn't working, I restart the router first."
+      }
+    },
+    {
+      "id": "w09",
+      "t": "die Einstellung",
+      "s": "setting (plural: die Einstellungen)",
+      "emoji": "",
+      "ex": {
+        "t": "In den Einstellungen kann man die Sprache des Geräts ändern.",
+        "s": "In the settings you can change the language of the device."
+      }
+    },
+    {
+      "id": "w10",
+      "t": "aktualisieren",
+      "s": "to update",
+      "emoji": "",
+      "ex": {
+        "t": "Sie sollten das Programm aktualisieren, die neue Version ist sicherer.",
+        "s": "You should update the program; the new version is safer."
+      }
+    },
+    {
+      "id": "w11",
+      "t": "der Speicherplatz",
+      "s": "storage space, memory",
+      "emoji": "",
+      "ex": {
+        "t": "Ich habe keinen Speicherplatz mehr und muss alte Videos löschen.",
+        "s": "I have no storage space left and have to delete old videos."
+      }
+    },
+    {
+      "id": "w12",
+      "t": "das Ladekabel",
+      "s": "charging cable",
+      "emoji": "🔗",
+      "ex": {
+        "t": "Kannst du mir dein Ladekabel leihen? Ich habe meins vergessen.",
+        "s": "Can you lend me your charging cable? I forgot mine."
+      },
+      "sym": true
+    },
+    {
+      "id": "w13",
+      "t": "drahtlos",
+      "s": "wireless",
+      "emoji": "",
+      "ex": {
+        "t": "Der Drucker ist drahtlos mit dem Computer verbunden.",
+        "s": "The printer is connected to the computer wirelessly."
+      }
+    },
+    {
+      "id": "w14",
+      "t": "die Verbindung",
+      "s": "connection",
+      "emoji": "",
+      "ex": {
+        "t": "Im Zug ist die Verbindung oft so schlecht, dass man nicht telefonieren kann.",
+        "s": "On the train the connection is often so bad that you can't make a call."
+      }
+    },
+    {
+      "id": "w15",
+      "t": "etwas einrichten",
+      "s": "to set something up",
+      "emoji": "",
+      "ex": {
+        "t": "Mein Neffe hat mir das neue Tablet eingerichtet.",
+        "s": "My nephew set up the new tablet for me."
+      }
+    },
+    {
+      "id": "w16",
+      "t": "der Kundendienst",
+      "s": "customer service",
+      "emoji": "📞",
+      "ex": {
+        "t": "Der Kundendienst ist montags bis freitags von acht bis achtzehn Uhr erreichbar.",
+        "s": "Customer service can be reached Monday to Friday from eight a.m. to six p.m."
+      },
+      "sym": true
+    }
+  ],
+  "phrases": [
+    {
+      "id": "p01",
+      "t": "Es funktioniert nicht mehr.",
+      "s": "It doesn't work anymore."
+    },
+    {
+      "id": "p02",
+      "t": "Haben Sie es schon aus- und wieder eingeschaltet?",
+      "s": "Have you tried switching it off and on again?"
+    },
+    {
+      "id": "p03",
+      "t": "Was zeigt der Bildschirm an?",
+      "s": "What does the screen show?"
+    },
+    {
+      "id": "p04",
+      "t": "Ich kenne mich damit nicht aus.",
+      "s": "I'm not familiar with that."
+    },
+    {
+      "id": "p05",
+      "t": "Könnten Sie mir das Schritt für Schritt erklären?",
+      "s": "Could you explain that to me step by step?"
+    },
+    {
+      "id": "p06",
+      "t": "Der Akku ist leer.",
+      "s": "The battery is dead."
+    },
+    {
+      "id": "p07",
+      "t": "Ich habe keinen Empfang.",
+      "s": "I have no reception."
+    },
+    {
+      "id": "p08",
+      "t": "Dafür gibt es bestimmt eine einfache Lösung.",
+      "s": "There is surely a simple solution for that."
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "t": "Kein Internet",
+      "s": "No internet"
+    },
+    "speakers": {
+      "A": {
+        "name": "Hannah",
+        "voice": "f"
+      },
+      "B": {
+        "name": "Emil",
+        "voice": "m"
+      }
+    },
+    "lines": [
+      {
+        "sp": "A",
+        "t": "Kundendienst, mein Name ist Hannah Lindner. Was kann ich für Sie tun?",
+        "s": "Customer service, my name is Hannah Lindner. What can I do for you?"
+      },
+      {
+        "sp": "B",
+        "t": "Guten Tag. Seit gestern Abend habe ich zu Hause kein Internet mehr.",
+        "s": "Hello. Since last night I haven't had any internet at home."
+      },
+      {
+        "sp": "A",
+        "t": "Das tut mir leid. Leuchtet an Ihrem Router ein rotes Licht?",
+        "s": "I'm sorry about that. Is there a red light on your router?"
+      },
+      {
+        "sp": "B",
+        "t": "Ja, eine Lampe blinkt rot. Ich kenne mich damit leider nicht aus.",
+        "s": "Yes, one light is flashing red. Unfortunately I'm not familiar with this."
+      },
+      {
+        "sp": "A",
+        "t": "Kein Problem. Haben Sie das Gerät schon aus- und wieder eingeschaltet?",
+        "s": "No problem. Have you tried switching the device off and on again?"
+      },
+      {
+        "sp": "B",
+        "t": "Ja, zweimal. Es hat nichts geholfen.",
+        "s": "Yes, twice. It didn't help."
+      },
+      {
+        "sp": "A",
+        "t": "Dann prüfe ich die Leitung. Einen Moment bitte … Ich sehe hier eine Störung in Ihrem Stadtviertel.",
+        "s": "Then I'll check the line. One moment, please … I can see a fault in your neighborhood here."
+      },
+      {
+        "sp": "B",
+        "t": "Und wie lange dauert es, bis alles wieder funktioniert?",
+        "s": "And how long will it take until everything works again?"
+      },
+      {
+        "sp": "A",
+        "t": "Unsere Techniker arbeiten schon daran. Bis heute Abend sollte die Verbindung wieder stabil sein.",
+        "s": "Our technicians are already working on it. By tonight the connection should be stable again."
+      },
+      {
+        "sp": "B",
+        "t": "Gut. Ich brauche das Internet nämlich, um morgen von zu Hause zu arbeiten.",
+        "s": "Good. I need the internet, you see, in order to work from home tomorrow."
+      }
+    ]
+  },
+  "grammar": [
+    {
+      "id": "g01",
+      "title": {
+        "t": "Um … zu, damit, zum",
+        "s": "Saying what something is for"
+      },
+      "explain": "To give a **purpose** (*in order to*, *so that*), German has three common forms.\n**um … zu + infinitive** is used when **both parts have the same subject**: **Ich** brauche das Internet, **um** von zu Hause **zu arbeiten**. With separable verbs, *zu* goes in the middle: um das Handy auf**zu**laden.\n**damit** + clause (verb at the end) is necessary when the **subjects are different**: Ich schreibe dir die Schritte auf, **damit du** das Gerät allein einrichten **kannst**. With the same subject, *damit* is possible too, but *um … zu* is shorter and more common.\n**zum + infinitive as a noun** names what a thing is for: Ich brauche ein Kabel **zum Aufladen**. Das Programm ist **zum Bearbeiten** von Fotos.\nThe question is **Wozu?** or **Wofür?**: **Wozu** brauchst du das? Do not use *für + zu*: *für zu arbeiten* is wrong.",
+      "examples": [
+        {
+          "t": "Sie macht jede Woche eine Sicherheitskopie, um keine Daten zu verlieren.",
+          "s": "She makes a backup every week in order not to lose any data."
+        },
+        {
+          "t": "Ich habe dir den Link geschickt, damit du das Programm aktualisieren kannst.",
+          "s": "I sent you the link so that you can update the program."
+        },
+        {
+          "t": "Zum Einrichten des Geräts brauchen Sie etwa zehn Minuten.",
+          "s": "You need about ten minutes to set up the device."
+        },
+        {
+          "t": "Wozu ist diese Taste?",
+          "s": "What is this button for?"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "choice",
+          "t": "Ich starte den Router neu, ___ die Verbindung wieder funktioniert.",
+          "options": [
+            "um",
+            "damit",
+            "zum"
+          ],
+          "answer": 1,
+          "s": "I'm restarting the router so that the connection works again.",
+          "why": "The subjects are different (ich / die Verbindung), so you need damit + clause."
+        },
+        {
+          "type": "choice",
+          "t": "Er hat den Kundendienst angerufen, um die Störung ___.",
+          "options": [
+            "melden",
+            "gemeldet",
+            "zu melden"
+          ],
+          "answer": 2,
+          "s": "He called customer service to report the fault.",
+          "why": "um is followed by zu + infinitive at the end."
+        },
+        {
+          "type": "choice",
+          "t": "Ich brauche noch ein Kabel ___ Aufladen.",
+          "options": [
+            "zum",
+            "um",
+            "damit"
+          ],
+          "answer": 0,
+          "s": "I still need a cable for charging.",
+          "why": "Before an infinitive used as a noun (das Aufladen) you use zum."
+        },
+        {
+          "type": "type",
+          "t": "Sie löscht alte Videos, um mehr Speicherplatz ___ haben.",
+          "answer": [
+            "zu"
+          ],
+          "s": "She deletes old videos in order to have more storage space.",
+          "why": "um … zu + infinitive: zu stands directly before the infinitive."
+        },
+        {
+          "type": "type",
+          "t": "Ich erkläre es langsam, ___ alle es verstehen.",
+          "answer": [
+            "damit"
+          ],
+          "s": "I'm explaining it slowly so that everyone understands it.",
+          "why": "Different subjects (ich / alle) → damit."
+        },
+        {
+          "type": "order",
+          "t": "Wozu brauchst du dieses Gerät?",
+          "s": "What do you need this device for?"
+        },
+        {
+          "type": "type",
+          "task": "Join the sentences with um … zu.",
+          "cue": "Ich lade das Handy auf. Ich möchte später telefonieren.",
+          "t": "Ich lade das Handy auf, um später ___.",
+          "answer": [
+            "zu telefonieren"
+          ],
+          "s": "I'm charging the phone in order to make a call later.",
+          "why": "Same subject in both parts → um … zu + infinitive; möchte is dropped."
+        },
+        {
+          "type": "choice",
+          "task": "Which sentence is correct?",
+          "cue": "Emil erklärt, warum er anruft.",
+          "t": "___",
+          "options": [
+            "Ich rufe an, damit Sie mir helfen können.",
+            "Ich rufe an, um Sie mir helfen können.",
+            "Ich rufe an, für Sie mir zu helfen."
+          ],
+          "answer": 0,
+          "s": "I'm calling so that you can help me.",
+          "why": "The subjects are different (ich / Sie), so only damit + clause is possible."
+        }
+      ],
+      "table": [
+        [
+          "form",
+          "when",
+          "example"
+        ],
+        [
+          "um … zu + infinitive",
+          "same subject",
+          "Ich rufe an, um einen Termin zu machen."
+        ],
+        [
+          "damit + clause",
+          "different subjects",
+          "Ich rufe an, damit der Techniker kommt."
+        ],
+        [
+          "zum + infinitive noun",
+          "what a thing is for",
+          "ein Programm zum Lernen"
+        ]
+      ],
+      "thead": true
+    }
+  ],
+  "reading": {
+    "title": {
+      "t": "Ein Tag ohne Handy",
+      "s": "A day without a phone"
+    },
+    "text": [
+      {
+        "t": "Die Journalistin Carla Winkler hat für ihre Zeitung ein Experiment gemacht: eine Woche ohne Smartphone.",
+        "s": "The journalist Carla Winkler did an experiment for her newspaper: a week without a smartphone."
+      },
+      {
+        "t": "Sie wollte herausfinden, wie abhängig sie von dem kleinen Gerät wirklich ist.",
+        "s": "She wanted to find out how dependent she really is on the little device."
+      },
+      {
+        "t": "Schon am ersten Morgen bemerkte sie das erste Problem, denn ihr Handy war auch ihr Wecker.",
+        "s": "On the very first morning she noticed the first problem, because her phone was also her alarm clock."
+      },
+      {
+        "t": "Sie verschlief und kam zwanzig Minuten zu spät in die Redaktion.",
+        "s": "She overslept and arrived at the newsroom twenty minutes late."
+      },
+      {
+        "t": "Auf dem Weg dorthin wusste sie nicht, ob ihre Bahn pünktlich war, und starrte zum ersten Mal seit Jahren einfach aus dem Fenster.",
+        "s": "On the way there she didn't know whether her train was on time, and for the first time in years she simply stared out the window."
+      },
+      {
+        "t": "Mittags wollte sie im Café bezahlen und merkte, dass sie kein Bargeld dabeihatte.",
+        "s": "At noon she wanted to pay at the café and realized that she had no cash on her."
+      },
+      {
+        "t": "Normalerweise bezahlt sie alles mit dem Handy.",
+        "s": "Normally she pays for everything with her phone."
+      },
+      {
+        "t": "Am schwierigsten war es jedoch, Freunde zu treffen.",
+        "s": "The hardest thing, however, was meeting friends."
+      },
+      {
+        "t": "Früher machte man eine feste Zeit aus und hielt sich daran.",
+        "s": "In the past you agreed on a fixed time and stuck to it."
+      },
+      {
+        "t": "Heute schreibt man kurz vorher, dass man sich verspätet oder dass man doch lieber in ein anderes Lokal geht.",
+        "s": "Today you write shortly beforehand that you are running late or that you would rather go to a different place after all."
+      },
+      {
+        "t": "Carla stand eine halbe Stunde allein vor einem Kino, weil ihre Freundin den Treffpunkt per Nachricht geändert hatte.",
+        "s": "Carla stood alone in front of a movie theater for half an hour because her friend had changed the meeting place by message."
+      },
+      {
+        "t": "Nach drei Tagen passierte allerdings etwas Unerwartetes.",
+        "s": "After three days, however, something unexpected happened."
+      },
+      {
+        "t": "Carla wurde ruhiger, schlief besser und las abends zum ersten Mal seit Langem wieder ein ganzes Buch.",
+        "s": "Carla became calmer, slept better and in the evening read a whole book again for the first time in a long while."
+      },
+      {
+        "t": "Sie merkte, dass sie vorher über hundertmal am Tag auf den Bildschirm geschaut hatte, meistens ohne Grund.",
+        "s": "She realized that she had previously looked at the screen more than a hundred times a day, mostly for no reason."
+      },
+      {
+        "t": "Am Ende der Woche schaltete sie das Handy wieder ein und fand vierhundert neue Nachrichten.",
+        "s": "At the end of the week she switched the phone back on and found four hundred new messages."
+      },
+      {
+        "t": "Nur fünf davon waren wirklich wichtig.",
+        "s": "Only five of them were really important."
+      },
+      {
+        "t": "Ganz ohne Smartphone möchte sie trotzdem nicht leben, dafür ist es im Alltag zu praktisch.",
+        "s": "Still, she doesn't want to live entirely without a smartphone; it is too practical in everyday life for that."
+      },
+      {
+        "t": "Aber sie hat die Einstellungen geändert, damit das Gerät abends keine Nachrichten mehr anzeigt.",
+        "s": "But she has changed the settings so that the device no longer shows messages in the evening."
+      }
+    ],
+    "questions": [
+      {
+        "q": {
+          "t": "Was wollte Carla mit dem Experiment herausfinden?",
+          "s": "What did Carla want to find out with the experiment?"
+        },
+        "options": [
+          "Wie abhängig sie von ihrem Handy ist.",
+          "Wie lange der Akku ihres Handys hält.",
+          "Ob ihre Freunde sie vermissen."
+        ],
+        "answer": 0
+      },
+      {
+        "q": {
+          "t": "Warum kam sie am ersten Tag zu spät?",
+          "s": "Why was she late on the first day?"
+        },
+        "options": [
+          "Weil ihre Bahn Verspätung hatte.",
+          "Weil sie ohne Wecker verschlafen hatte.",
+          "Weil sie den Weg nicht fand."
+        ],
+        "answer": 1
+      },
+      {
+        "q": {
+          "t": "Warum wartete sie allein vor dem Kino?",
+          "s": "Why did she wait alone in front of the movie theater?"
+        },
+        "options": [
+          "Weil der Film ausgefallen war.",
+          "Weil ihre Freundin krank geworden war.",
+          "Weil sie die Nachricht über den neuen Treffpunkt nicht bekommen hatte."
+        ],
+        "answer": 2
+      },
+      {
+        "q": {
+          "t": "Was veränderte sich nach drei Tagen?",
+          "s": "What changed after three days?"
+        },
+        "options": [
+          "Sie wurde nervös und schlief schlecht.",
+          "Sie wurde ruhiger und las wieder ein Buch.",
+          "Sie kaufte sich ein neues Handy."
+        ],
+        "answer": 1
+      },
+      {
+        "q": {
+          "t": "Welche Aussage passt zu Carlas Ergebnis?",
+          "s": "Which statement fits Carla's conclusion?"
+        },
+        "options": [
+          "Die meisten Nachrichten sind gar nicht so wichtig.",
+          "Ohne Handy kann man heute nicht mehr arbeiten.",
+          "Man sollte Smartphones ganz abschaffen."
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  "sentences": [
+    {
+      "t": "Mein Computer ist schon wieder abgestürzt.",
+      "s": "My computer has crashed yet again."
+    },
+    {
+      "t": "Der Akku ist fast leer.",
+      "s": "The battery is almost dead."
+    },
+    {
+      "t": "Ich muss das Programm aktualisieren.",
+      "s": "I have to update the program."
+    },
+    {
+      "t": "Hast du ein Ladekabel dabei?",
+      "s": "Do you have a charging cable with you?"
+    },
+    {
+      "t": "Die Verbindung ist sehr schlecht.",
+      "s": "The connection is very bad."
+    },
+    {
+      "t": "Ich habe keinen Speicherplatz mehr.",
+      "s": "I have no storage space left."
+    },
+    {
+      "t": "Der Kundendienst hat mir sofort geholfen.",
+      "s": "Customer service helped me right away."
+    },
+    {
+      "t": "Wozu braucht man diese Einstellung?",
+      "s": "What do you need this setting for?"
+    }
+  ],
+  "speaking": {
+    "title": {
+      "t": "Mein wichtigstes Gerät",
+      "s": "My most important device"
+    },
+    "lines": [
+      {
+        "t": "Das Gerät, das ich im Alltag am häufigsten benutze, ist mein Laptop.",
+        "s": "The device I use most often in everyday life is my laptop."
+      },
+      {
+        "t": "Ich brauche ihn, um zu arbeiten, zu lernen und mit meiner Familie zu telefonieren.",
+        "s": "I need it in order to work, to study and to talk to my family."
+      },
+      {
+        "t": "Jeden Abend lade ich den Akku auf, damit er am nächsten Morgen voll ist.",
+        "s": "Every evening I charge the battery so that it is full the next morning."
+      },
+      {
+        "t": "Einmal pro Woche mache ich eine Sicherheitskopie, um keine Daten zu verlieren.",
+        "s": "Once a week I make a backup in order not to lose any data."
+      },
+      {
+        "t": "Letzten Monat ist der Laptop mitten in einer Besprechung abgestürzt.",
+        "s": "Last month the laptop crashed in the middle of a meeting."
+      },
+      {
+        "t": "Zum Glück konnte mir der Kundendienst am Telefon Schritt für Schritt helfen.",
+        "s": "Luckily customer service was able to help me step by step on the phone."
+      },
+      {
+        "t": "Seitdem aktualisiere ich alle Programme regelmäßig.",
+        "s": "Since then I have updated all programs regularly."
+      }
+    ],
+    "prompts": [
+      {
+        "q": {
+          "t": "Welches technische Gerät ist für Sie am wichtigsten? Wozu benutzen Sie es?",
+          "s": "Which technical device is most important to you? What do you use it for?"
+        },
+        "a": {
+          "t": "Am wichtigsten ist für mich mein Handy. Ich benutze es, um Nachrichten zu schreiben, Fahrkarten zu kaufen und den Weg zu finden.",
+          "s": "My phone is the most important one for me. I use it to write messages, buy tickets and find my way."
+        },
+        "h": "um … zu · das Gerät"
+      },
+      {
+        "q": {
+          "t": "Was tun Sie, wenn ein Gerät nicht funktioniert?",
+          "s": "What do you do when a device doesn't work?"
+        },
+        "a": {
+          "t": "Zuerst schalte ich das Gerät aus und wieder ein. Wenn das nicht hilft, lese ich die Bedienungsanleitung oder rufe den Kundendienst an.",
+          "s": "First I switch the device off and on again. If that doesn't help, I read the manual or call customer service."
+        },
+        "h": "die Bedienungsanleitung · der Kundendienst"
+      },
+      {
+        "q": {
+          "t": "Könnten Sie eine Woche ohne Handy leben?",
+          "s": "Could you live without a phone for a week?"
+        },
+        "a": {
+          "t": "Das wäre schwierig, weil ich mein Handy auch für die Arbeit brauche. Aber ein Wochenende ohne Handy würde mir bestimmt guttun.",
+          "s": "That would be difficult because I also need my phone for work. But a weekend without a phone would surely do me good."
+        },
+        "h": "schwierig · guttun"
+      }
+    ]
+  }
+}
