@@ -1,0 +1,209 @@
+@ C1 u23 🗣 Sprache im Wandel | Language in flux
+G Talk about how and why a language changes | Give your opinion on English words in German | Use English loanwords correctly: gender, plural and verb forms
+#W
+der Sprachwandel | language change |  | Sprachwandel verläuft so langsam, dass man ihn im Alltag kaum bemerkt. | Language change proceeds so slowly that one hardly notices it in everyday life.
+das Lehnwort | loanword (plural: die Lehnwörter) |  | Das Wort Fenster ist ein Lehnwort aus dem Lateinischen. | The word Fenster is a loanword from Latin.
+der Anglizismus | anglicism (plural: die Anglizismen) |  | In der Werbung wimmelt es von Anglizismen. | Advertising is teeming with anglicisms.
+die Redewendung | idiom, figure of speech |  | Viele Redewendungen lassen sich nicht in andere Sprachen übertragen. | Many idioms cannot be carried over into other languages.
+das Sprichwort | proverb (plural: die Sprichwörter) |  | Ein altes Sprichwort sagt: Reden ist Silber, Schweigen ist Gold. | An old proverb says: Speech is silver, silence is golden.
+die Jugendsprache | youth slang |  | Die Jugendsprache ändert sich so schnell, dass Eltern kaum mitkommen. | Youth slang changes so fast that parents can hardly keep up.
+die Rechtschreibung | spelling, orthography |  | Die Reform der Rechtschreibung wurde jahrelang heftig diskutiert. | The spelling reform was hotly debated for years.
+die gendergerechte Sprache | gender-inclusive language |  | Über gendergerechte Sprache wird in Deutschland leidenschaftlich gestritten. | There is passionate argument in Germany about gender-inclusive language.
+der Wortschatz | vocabulary | 🗣~ | Wer viel liest, erweitert seinen Wortschatz ganz nebenbei. | Those who read a lot expand their vocabulary quite incidentally.
+die Bedeutungsverschiebung | shift in meaning |  | Das Wort toll bedeutete früher verrückt, ein klassischer Fall von Bedeutungsverschiebung. | The word toll used to mean crazy, a classic case of a shift in meaning.
+veraltet | outdated, obsolete |  | Die Anrede Fräulein gilt heute als veraltet. | The form of address Fräulein is regarded as outdated today.
+geläufig | common, familiar |  | Dieser Begriff ist nur Fachleuten geläufig. | This term is familiar only to specialists.
+etw. wörtlich nehmen | to take something literally |  | Kinder nehmen Redensarten oft wörtlich. | Children often take figures of speech literally.
+im übertragenen Sinn | in a figurative sense |  | Im übertragenen Sinn bedeutet eine Brücke bauen, jemandem entgegenzukommen. | In a figurative sense, building a bridge means meeting someone halfway.
+der Sprachgebrauch | (language) usage |  | Im allgemeinen Sprachgebrauch werden die beiden Begriffe nicht unterschieden. | In general usage no distinction is made between the two terms.
+sich einbürgern | to become established, to come into common use |  | Der Ausdruck Homeoffice hat sich in kurzer Zeit eingebürgert. | The expression Homeoffice has become established in a short time.
+#P
+Das sagt man heute nicht mehr. | People don't say that anymore.
+Wie sagt man das auf gut Deutsch? | How do you put that in plain German?
+Das ist nur so eine Redensart. | That's just a figure of speech.
+Das darfst du nicht so wörtlich nehmen. | You mustn't take that so literally.
+Mir fehlen die Worte. | Words fail me.
+Das klingt ziemlich altmodisch. | That sounds rather old-fashioned.
+Wo kommt das Wort eigentlich her? | Where does the word actually come from?
+Dafür gibt es kein deutsches Wort. | There's no German word for that.
+#D Meeting oder Besprechung? | Meeting or Besprechung? | A Edith f | B Jannik m
+A: Jannik, was hast du da eben am Telefon gesagt? Ich habe kein Wort verstanden. | Jannik, what did you just say on the phone? I didn't understand a word.
+B: Ich habe nur gesagt, dass ich das Meeting gecancelt habe, weil die Deadline verschoben wurde. | I only said that I've canceled the meeting because the deadline was moved.
+A: Kann man das nicht auf Deutsch sagen? Du hast die Besprechung abgesagt, weil der Termin verschoben wurde. | Can't that be said in German? You called off the meeting because the date was postponed.
+B: Könnte man. Aber in der Firma reden alle so, das hat sich einfach eingebürgert. | It could be. But everyone at the company talks like that; it has simply become the norm.
+A: Ich finde es schade. Die deutsche Sprache hat doch einen so reichen Wortschatz. | I think it's a pity. After all, the German language has such a rich vocabulary.
+B: Mama, du sagst selbst Friseur, Portemonnaie und Balkon. Das ist auch nicht gerade urdeutsch. | Mom, you yourself say Friseur, Portemonnaie and Balkon. Those aren't exactly ancient German either.
+A: Das ist etwas anderes. Diese Wörter gibt es schon seit Jahrhunderten. | That's different. Those words have existed for centuries.
+B: Eben. Damals hat sich bestimmt auch jemand darüber aufgeregt. | Exactly. Somebody surely got upset about them back then, too.
+A: Mag sein. Trotzdem musst du mir versprechen, dass du mit deiner Großmutter nicht so redest. | Maybe. All the same, you must promise me that you won't talk like that to your grandmother.
+B: Versprochen. Mit Oma chille ich höchstens ein bisschen auf dem Sofa. | I promise. With Grandma, the most I do is chill on the sofa a little.
+#G Das Meeting, die Hobbys, gegoogelt | English words in German grammar
+E: English words that enter German are fitted into **German grammar**.\n**Gender.** Every noun needs an article. It often follows the **German equivalent** (die E-Mail ← die Post, der Job ← der Beruf) or the **ending**: nouns in **-er** are masculine (der Computer, der Manager), nouns in **-ing** and nouns made from verbs are neuter (das Meeting, das Training, das Feedback, das Update), nouns in **-ion** and **-ness** are feminine (die Präsentation, die Fitness). A few vary: der or das Blog.\n**Plural.** Most take **-s**: die Teams, die Jobs, die Meetings. Nouns in **-er** have **no ending**: die Computer, die Manager. Nouns in **-y** simply add **-s**: die Hobb**ys**, die Part**ys** (never -ies).\n**Verbs** are regular: ich google, du googelst; the participle has **ge-** and **-t**: **gegoogelt, gechattet, gepostet, gemanagt, gesurft**.\n**Adjectives** take normal endings: ein fair**er** Preis, das cool**e** Design.\nAll nouns are **capitalized**; compounds are written as one word or with a hyphen: das Onlinebanking, der Homeoffice-Tag.
+TH: area ¦ rule ¦ examples
+T: gender ¦ German equivalent or ending ¦ der Computer, die E-Mail, das Meeting
+T: plural ¦ usually -s; none after -er ¦ die Teams, die Jobs, die Computer
+T: nouns in -y ¦ plural -ys ¦ die Hobbys, die Partys
+T: verbs ¦ regular, participle ge…t ¦ gegoogelt, gechattet, gepostet
+T: adjectives ¦ normal endings ¦ ein fairer Preis, das coole Design
+X: Ich habe den ganzen Abend im Internet gesurft. | I surfed the internet all evening.
+X: Die Firma sucht zwei erfahrene Manager. | The firm is looking for two experienced managers.
+X: Das Team trifft sich jeden Montag zu einem kurzen Meeting. | The team meets every Monday for a short meeting.
+X: Unsere Kinder haben ganz unterschiedliche Hobbys. | Our children have quite different hobbies.
+c: Hast du die Adresse schon ___? | gegoogelt // gegoogled // googelt | 1 | Have you googled the address yet? | English verbs become regular German verbs: ge- + stem + -t.
+c: Ich habe heute drei ___ hintereinander. | Meeting // Meetings // Meetingen | 2 | I have three meetings in a row today. | Most English nouns form the plural with -s.
+c: Im Urlaub habe ich zwei neue ___ entdeckt: Tauchen und Segeln. | Hobbies // Hobbyen // Hobbys | 3 | On vacation I discovered two new hobbies: diving and sailing. | In German, nouns in -y simply add -s: die Hobbys.
+t: Gestern haben wir bis Mitternacht mit Freunden in Kanada ___. {chatten} | gechattet | Yesterday we chatted with friends in Canada until midnight. | Regular participle: ge- + chatt + -et.
+t: Die beiden neuen ___ haben sich heute vorgestellt. {der Manager} | Manager | The two new managers introduced themselves today. | Nouns in -er have no plural ending.
+o: Das war ein faires Angebot. | That was a fair offer.
+r: Put the sentence into the perfect. | Sie postet jeden Tag ein Foto. | Sie hat jeden Tag ein Foto ___. | gepostet | She posted a photo every day. | posten is regular: ge- + post + -et.
+f: Which sentence is correct? | Jemand erzählt von der Arbeit. | Unser Team hat das Projekt gut gemanagt. // Unsere Team hat das Projekt gut gemanaged. // Unser Team hat das Projekt gut managt. | 1 | Our team managed the project well. | das Team is neuter (unser Team), and the participle is gemanagt with ge- and -t.
+#R Stirbt das Deutsche aus? | Is German dying out?
+Die Klage über den Verfall der deutschen Sprache ist beinahe so alt wie die Sprache selbst. | The complaint about the decline of the German language is almost as old as the language itself.
+Heute sind es englische Ausdrücke wie Meeting, Feedback oder Deadline, an denen sich viele stören. | Today it is English expressions such as meeting, feedback or deadline that many people object to.
+Vor dreihundert Jahren war es das Französische, das an den Höfen als vornehm galt und den Wortschatz prägte. | Three hundred years ago it was French that was considered refined at the courts and shaped the vocabulary.
+Schon damals versuchten Sprachfreunde, fremde Wörter durch deutsche zu ersetzen. | Even then lovers of the language tried to replace foreign words with German ones.
+Dem Dichter Philipp von Zesen verdanken wir Wörter wie Anschrift, Leidenschaft und Augenblick, die neben Adresse, Passion und Moment bis heute geläufig sind. | To the poet Philipp von Zesen we owe words such as Anschrift, Leidenschaft and Augenblick, which are still common today alongside Adresse, Passion and Moment.
+Andere seiner Vorschläge, etwa Tageleuchter für Fenster, setzten sich dagegen nie durch. | Others of his suggestions, such as Tageleuchter for window, by contrast never caught on.
+Dabei ist auch das Wort Fenster kein ursprünglich deutsches, sondern stammt wie Mauer, Wein und Straße aus dem Lateinischen. | Yet the word Fenster is not originally German either but, like Mauer, Wein and Straße, comes from Latin.
+Nach einigen Jahrhunderten empfindet niemand mehr solche Lehnwörter als fremd. | After a few centuries nobody perceives such loanwords as foreign anymore.
+Sprachwissenschaftler sehen die heutigen Anglizismen deshalb gelassen. | Linguists therefore take a relaxed view of today's anglicisms.
+Ihr Anteil am gesamten Wortschatz beträgt nur wenige Prozent, auch wenn sie in Werbung und Wirtschaft besonders auffallen. | Their share of the total vocabulary amounts to only a few percent, even if they are particularly conspicuous in advertising and business.
+Zudem werden englische Wörter rasch den deutschen Regeln angepasst: Man sagt, man habe etwas gegoogelt, und spricht von den Hobbys der Kinder. | Moreover, English words are quickly adapted to German rules: people say they have googled something and talk about the children's hobbies.
+Manche vermeintlich englischen Wörter sind sogar deutsche Erfindungen. | Some supposedly English words are even German inventions.
+Ein Handy heißt in Großbritannien anders, und unter einem Oldtimer versteht man dort keinen alten Wagen, sondern einen alten Menschen. | A Handy has a different name in Britain, and there an Oldtimer is understood to be not an old car but an old person.
+Umgekehrt hat das Deutsche dem Englischen Wörter wie Kindergarten, Zeitgeist und Wanderlust geschenkt. | Conversely, German has given English words such as kindergarten, zeitgeist and wanderlust.
+Tiefer als der Wortschatz verändert sich auf lange Sicht die Grammatik. | In the long run grammar changes more profoundly than vocabulary.
+Nach wegen hört man im Alltag meist den Dativ, und nach weil steht in der gesprochenen Sprache oft die Wortstellung des Hauptsatzes. | After wegen one mostly hears the dative in everyday life, and after weil spoken language often has main-clause word order.
+Ob man das bedauert oder nicht: Eine Sprache, die sich nicht mehr wandelt, wird von niemandem mehr gesprochen. | Whether one regrets it or not: a language that no longer changes is no longer spoken by anyone.
+Wandel ist also kein Zeichen von Verfall, sondern von Leben. | Change is therefore a sign not of decline but of life.
+? Welche Sprache beeinflusste das Deutsche vor dreihundert Jahren besonders? | Which language particularly influenced German three hundred years ago? | das Englische // das Französische // das Italienische | 2
+? Was gelang Philipp von Zesen? | What did Philipp von Zesen achieve? | Einige seiner Ersatzwörter werden bis heute verwendet. // Er schaffte alle Fremdwörter ab. // Er führte englische Wörter ein. | 1
+? Warum bleiben Sprachwissenschaftler gelassen? | Why do linguists remain relaxed? | Weil Anglizismen bald wieder verschwinden. // Weil niemand Anglizismen benutzt. // Weil Anglizismen nur einen kleinen Teil des Wortschatzes ausmachen. | 3
+? Was ist an dem Wort Handy besonders? | What is special about the word Handy? | Es klingt englisch, wird im Englischen aber nicht so verwendet. // Es stammt aus dem Lateinischen. // Es wurde von Zesen erfunden. | 1
+? Was folgt aus dem Schluss des Textes? | What follows from the end of the text? | Sprachwandel sollte verhindert werden. // Nur tote Sprachen verändern sich nicht mehr. // Die Grammatik bleibt immer gleich. | 2
+#S
+Sprache verändert sich ständig. | Language is constantly changing.
+Dieses Wort ist längst veraltet. | This word has long been obsolete.
+Der Ausdruck ist sehr geläufig. | The expression is very common.
+Ich habe das Wort gegoogelt. | I googled the word.
+Viele Wörter stammen aus dem Lateinischen. | Many words come from Latin.
+Das meine ich im übertragenen Sinn. | I mean that in a figurative sense.
+Die Jugendsprache verstehe ich kaum. | I hardly understand youth slang.
+Das Wort hat sich längst eingebürgert. | The word has long since become established.
+#K Meine Sprachen | My languages
+Ich spreche drei Sprachen und mische sie im Alltag häufiger, als mir lieb ist. | I speak three languages and mix them in everyday life more often than I would like.
+Mit meinen Geschwistern beginne ich einen Satz in der einen Sprache und beende ihn in der anderen. | With my siblings I start a sentence in one language and finish it in the other.
+Manche Leute halten das für schlechten Stil, ich sehe darin eher einen Reichtum. | Some people consider that bad style; I see it rather as a richness.
+An Anglizismen im Deutschen störe ich mich kaum, solange alle verstehen, was gemeint ist. | Anglicisms in German hardly bother me as long as everyone understands what is meant.
+Problematisch wird es erst, wenn Fremdwörter dazu dienen, andere auszuschließen. | It becomes a problem only when foreign words serve to exclude others.
+Besonders gern mag ich deutsche Redewendungen, die man nicht wörtlich nehmen darf. | I am especially fond of German idioms that must not be taken literally.
+Dass jemand nur Bahnhof versteht, fand ich anfangs rätselhaft und heute einfach wunderbar. | That someone "understands only train station" I found puzzling at first and simply wonderful today.
+? Welche Wörter aus anderen Sprachen gibt es in Ihrer Muttersprache? | What words from other languages are there in your native language? | In meiner Muttersprache gibt es viele Lehnwörter aus dem Französischen und Arabischen. Die meisten sind so geläufig, dass man ihre Herkunft gar nicht mehr bemerkt. | In my native language there are many loanwords from French and Arabic. Most are so common that one no longer notices their origin at all. | das Lehnwort · geläufig
+? Stören Sie englische Wörter im Deutschen? | Do English words in German bother you? | Im Alltag stören sie mich nicht, zumal viele kürzer sind als die deutschen Entsprechungen. In offiziellen Texten finde ich sie allerdings oft überflüssig. | In everyday life they don't bother me, especially since many are shorter than the German equivalents. In official texts, however, I often find them superfluous. | der Anglizismus · überflüssig
+? Welche deutsche Redewendung gefällt Ihnen besonders? | Which German idiom do you particularly like? | Mir gefällt die Redewendung, jemandem die Daumen zu drücken. Im übertragenen Sinn bedeutet sie, dass man jemandem Glück wünscht. | I like the idiom of pressing one's thumbs for someone. In a figurative sense it means wishing someone luck. | die Redewendung · im übertragenen Sinn
+
+@ C1 u24 🌐 Europa und Weltpolitik | Europe and world politics
+G Explain how the European Union takes decisions | Discuss enlargement, sovereignty and the right of veto | Use nouns with their fixed prepositions
+#W
+die Europäische Union | European Union (EU) | 🌐~ | Die Europäische Union zählt siebenundzwanzig Mitgliedstaaten. | The European Union has twenty-seven member states.
+der Binnenmarkt | single market, internal market |  | Im Binnenmarkt gibt es zwischen den Mitgliedern keine Zölle. | In the single market there are no customs duties between the members.
+die Souveränität | sovereignty |  | Manche Regierungen fürchten um ihre nationale Souveränität. | Some governments fear for their national sovereignty.
+die Erweiterung | enlargement, expansion |  | Die Erweiterung um zehn Staaten im Jahr 2004 war die größte der Geschichte. | The enlargement by ten states in 2004 was the biggest in history.
+das Abkommen | agreement, accord (plural: die Abkommen) |  | Das Abkommen regelt den Handel zwischen beiden Ländern. | The agreement governs trade between the two countries.
+die Sanktion | sanction |  | Die Sanktionen treffen vor allem den Bankensektor. | The sanctions hit the banking sector above all.
+die Diplomatie | diplomacy |  | Der Konflikt lässt sich nur mit den Mitteln der Diplomatie lösen. | The conflict can be resolved only by diplomatic means.
+das Bündnis | alliance (plural: die Bündnisse) | 🤝~ | Das Land ist Mitglied eines militärischen Bündnisses. | The country is a member of a military alliance.
+die Außenpolitik | foreign policy |  | In der Außenpolitik tritt die Union selten geschlossen auf. | In foreign policy the Union rarely presents a united front.
+die Freizügigkeit | freedom of movement |  | Die Freizügigkeit erlaubt es, in jedem Mitgliedsland zu arbeiten. | Freedom of movement makes it possible to work in any member country.
+der Gipfel | summit (meeting of heads of government); peak |  | Auf dem Gipfel in Brüssel wurde bis tief in die Nacht verhandelt. | At the summit in Brussels negotiations went on deep into the night.
+die Einstimmigkeit | unanimity |  | Für diesen Beschluss ist Einstimmigkeit erforderlich. | Unanimity is required for this decision.
+etw. ratifizieren | to ratify something |  | Der Vertrag muss noch von allen Parlamenten ratifiziert werden. | The treaty still has to be ratified by all the parliaments.
+das Vetorecht | right of veto |  | Mit seinem Vetorecht kann ein einziges Land den Beschluss verhindern. | With its right of veto a single country can prevent the decision.
+der Mitgliedstaat | member state (plural: die Mitgliedstaaten) |  | Jeder Mitgliedstaat entsendet einen Kommissar nach Brüssel. | Each member state sends one commissioner to Brussels.
+multilateral | multilateral |  | Globale Probleme erfordern multilaterale Lösungen. | Global problems require multilateral solutions.
+#P
+Europa spricht nicht mit einer Stimme. | Europe does not speak with one voice.
+Darüber ist das letzte Wort noch nicht gesprochen. | The last word has not yet been spoken on that.
+Die Fronten sind verhärtet. | The fronts have hardened.
+Das ist eine innere Angelegenheit. | That is an internal matter.
+Man hat sich auf den kleinsten gemeinsamen Nenner geeinigt. | They agreed on the lowest common denominator.
+Die Gespräche sind gescheitert. | The talks have failed.
+Hier ist Fingerspitzengefühl gefragt. | This calls for tact.
+Gemeinsam sind wir stärker. | Together we are stronger.
+#D Vor der Europawahl | Before the European election | A Valentina f | B Gregor m
+A: Gregor, gehst du am Sonntag zur Europawahl? | Gregor, are you going to vote in the European election on Sunday?
+B: Ehrlich gesagt bin ich unschlüssig. Mein Interesse an Brüssel hält sich in Grenzen. | To be honest, I'm undecided. My interest in Brussels is limited.
+A: Das wundert mich. Du hast doch ein Jahr in Krakau studiert, ohne Visum und ohne Studiengebühren. | That surprises me. You studied in Kraków for a year, after all, without a visa and without tuition fees.
+B: Stimmt, und dafür bin ich dankbar. Aber ich habe Zweifel daran, dass meine Stimme irgendeinen Einfluss auf die große Politik hat. | True, and I'm grateful for that. But I have doubts that my vote has any influence on the big political picture.
+A: Das Parlament entscheidet immerhin über Klimaziele, Verbraucherschutz und den Haushalt mit. | The Parliament does, after all, share in decisions on climate targets, consumer protection and the budget.
+B: Mag sein. Am Ende blockiert dann doch wieder ein einzelnes Land alles mit seinem Veto. | Maybe. In the end a single country blocks everything with its veto again anyway.
+A: Eben deshalb gibt es die Forderung nach Mehrheitsentscheidungen. Und die unterstützt nicht jede Partei. | That's exactly why there is the demand for majority decisions. And not every party supports it.
+B: Du meinst, es gibt tatsächlich Unterschiede zwischen den Programmen? | You mean there really are differences between the platforms?
+A: Erhebliche sogar. Ich schicke dir einen Vergleich, die Lektüre dauert zehn Minuten. | Considerable ones, in fact. I'll send you a comparison; reading it takes ten minutes.
+B: Na gut. Wenn ich schon das Recht auf Mitbestimmung habe, sollte ich es wohl auch nutzen. | All right. If I have the right to a say, I suppose I should use it.
+#G Der Einfluss auf, die Kritik an, die Forderung nach | Nouns with fixed prepositions
+E: Many nouns are followed by a **fixed preposition**, which has to be learned together with the noun. Often it is the same as that of the related verb or adjective: abhängen **von** → die Abhängigkeit **von**; antworten **auf** → die Antwort **auf**; zweifeln **an** → der Zweifel **an**.\nSometimes, however, the noun takes a preposition where the verb has **none** or a **different** one: etw. kritisieren → die Kritik **an** + dative; etw. fordern → die Forderung **nach**; etw. brauchen → der Bedarf **an** + dative; sich interessieren **für** → das Interesse **an** + dative.\nWhen a clause follows, the preposition appears as **da(r)-**: der Zweifel **daran**, dass …; die Angst **davor**, zu …\nIn formal texts such nouns often form long chains: die **Kritik an** der **Abhängigkeit von** Importen.
+TH: nouns ¦ preposition ¦ example
+T: das Interesse, der Zweifel, die Kritik, der Bedarf ¦ an + dative ¦ die Kritik an der Reform
+T: der Einfluss, das Recht, der Anspruch, die Antwort ¦ auf + accusative ¦ der Einfluss auf die Politik
+T: die Forderung, der Wunsch, die Suche ¦ nach + dative ¦ die Suche nach einer Lösung
+T: die Voraussetzung, der Grund, die Verantwortung ¦ für + accusative ¦ der Grund für den Streit
+T: die Abhängigkeit ¦ von + dative ¦ die Abhängigkeit von Importen
+T: die Angst, der Schutz ¦ vor + dative ¦ die Angst vor einem Krieg
+T: die Beziehung, der Beitrag ¦ zu + dative ¦ ein Beitrag zum Frieden
+X: Der Bedarf an gemeinsamen Regeln ist groß. | The need for common rules is great.
+X: Das Abkommen ist ein wichtiger Beitrag zum Frieden. | The agreement is an important contribution to peace.
+X: Die Angst vor einem Handelskrieg wächst. | Fear of a trade war is growing.
+X: Für Optimismus gibt es derzeit wenig Grund. | There is little reason for optimism at present.
+c: Die Sanktionen haben kaum Einfluss ___ die Wirtschaft des Landes. | an // auf // über | 2 | The sanctions have hardly any influence on the country's economy. | der Einfluss takes auf + accusative.
+c: Es bestehen erhebliche Zweifel ___ der Wirksamkeit des Abkommens. | an // über // von | 1 | There are considerable doubts about the effectiveness of the agreement. | der Zweifel takes an + dative.
+c: In vielen Mitgliedstaaten wächst der Wunsch ___ mehr Mitsprache. | auf // für // nach | 3 | In many member states the desire for more of a say is growing. | der Wunsch takes nach + dative.
+t: Die Kritik ___ der Einstimmigkeit wird immer lauter. | an | Criticism of unanimity is getting louder and louder. | etw. kritisieren, but: die Kritik an + dative.
+t: Jeder Bürger der Union hat das Recht ___ Freizügigkeit. | auf | Every citizen of the Union has the right to freedom of movement. | das Recht takes auf + accusative.
+o: Darauf haben wir keinen Einfluss. | We have no influence on that.
+r: Use the noun instead of the verb. | Die Bürger interessieren sich immer mehr für Europa. | Das Interesse der Bürger ___ Europa wächst. | an | Citizens' interest in Europe is growing. | sich interessieren für, but: das Interesse an + dative.
+f: Which sentence is correct? | Eine Diplomatin spricht über die Verhandlungen. | Die Suche nach einem Kompromiss dauert an. // Die Suche auf einen Kompromiss dauert an. // Die Suche für einen Kompromiss dauert an. | 1 | The search for a compromise continues. | die Suche takes nach + dative, like the verb suchen nach.
+#R Einstimmig oder gar nicht? | Unanimously or not at all?
+Was in den fünfziger Jahren mit sechs Staaten und einem gemeinsamen Markt für Kohle und Stahl begann, ist heute ein Verbund von 27 Ländern mit rund 450 Millionen Einwohnern. | What began in the 1950s with six states and a common market for coal and steel is today a union of 27 countries with around 450 million inhabitants.
+Die Europäische Union hat ihren Mitgliedern eine in der Geschichte des Kontinents beispiellose Zeit des Friedens gebracht und wurde dafür 2012 mit dem Friedensnobelpreis ausgezeichnet. | The European Union has brought its members a period of peace unparalleled in the continent's history and was awarded the Nobel Peace Prize for it in 2012.
+Im Alltag zeigt sie sich vor allem im Binnenmarkt: Waren, Dienstleistungen, Kapital und Menschen können sich über Grenzen hinweg frei bewegen. | In everyday life it shows itself above all in the single market: goods, services, capital and people can move freely across borders.
+Wer in Lissabon studiert hat, darf in Helsinki arbeiten, ohne eine Genehmigung beantragen zu müssen. | Someone who studied in Lisbon may work in Helsinki without having to apply for a permit.
+So selbstverständlich diese Freiheiten geworden sind, so mühsam ist oft der Weg zu gemeinsamen Entscheidungen. | As natural as these freedoms have become, the road to joint decisions is often just as laborious.
+In den meisten Bereichen genügt im Rat der Mitgliedstaaten eine sogenannte qualifizierte Mehrheit. | In most areas a so-called qualified majority suffices in the Council of the member states.
+In besonders heiklen Fragen, etwa der Außenpolitik und den Steuern, gilt dagegen das Prinzip der Einstimmigkeit. | On particularly sensitive issues, such as foreign policy and taxes, the principle of unanimity applies instead.
+Jedes Land, ob groß oder klein, verfügt hier über ein Vetorecht. | Here every country, whether large or small, has a right of veto.
+Befürworter sehen darin einen Schutz der nationalen Souveränität: Kein Staat soll in zentralen Fragen überstimmt werden können. | Supporters see this as a protection of national sovereignty: no state should be able to be outvoted on central questions.
+Kritiker verweisen auf die Kehrseite. | Critics point to the downside.
+Immer wieder hat eine einzelne Regierung Beschlüsse über Sanktionen oder Hilfspakete wochenlang blockiert, um in ganz anderen Fragen Zugeständnisse zu erreichen. | Time and again a single government has blocked decisions on sanctions or aid packages for weeks in order to obtain concessions on quite different issues.
+Die Forderung nach Mehrheitsentscheidungen auch in der Außenpolitik wird deshalb lauter. | The demand for majority decisions in foreign policy too is therefore growing louder.
+Dringlich wird die Debatte durch die geplante Erweiterung. | The planned enlargement makes the debate urgent.
+Mehrere Staaten des westlichen Balkans sowie die Ukraine streben die Mitgliedschaft an. | Several states of the western Balkans as well as Ukraine are seeking membership.
+Mit mehr als dreißig Mitgliedern, so die Sorge, wäre eine Union, in der jeder alles verhindern kann, kaum noch handlungsfähig. | With more than thirty members, the worry goes, a Union in which everyone can prevent everything would hardly be capable of acting anymore.
+Die Abschaffung des Vetos erfordert allerdings selbst Einstimmigkeit, und gerade kleinere Länder zweifeln daran, dass ihre Interessen ohne dieses Recht noch Gewicht hätten. | Abolishing the veto, however, itself requires unanimity, and smaller countries in particular doubt that their interests would still carry weight without this right.
+Europa steht damit vor einer alten Frage in neuer Schärfe. | Europe thus faces an old question in a new and sharper form.
+Es muss entscheiden, wie viel Einfluss die einzelnen Staaten abgeben wollen, damit die Gemeinschaft als Ganzes Einfluss auf die Weltpolitik behält. | It must decide how much influence the individual states are willing to give up so that the community as a whole retains influence on world politics.
+? Womit begann die europäische Einigung? | What did European unification begin with? | mit einem gemeinsamen Markt von sechs Staaten // mit einer gemeinsamen Armee // mit einer gemeinsamen Währung | 1
+? Was ermöglicht der Binnenmarkt? | What does the single market make possible? | Zölle zwischen den Mitgliedern // die freie Bewegung von Waren und Menschen // eine gemeinsame Regierung | 2
+? In welchen Bereichen gilt die Einstimmigkeit? | In which areas does unanimity apply? | in allen Bereichen // nur in der Landwirtschaft // unter anderem in der Außenpolitik und bei Steuern | 3
+? Was kritisieren Gegner des Vetorechts? | What do opponents of the right of veto criticize? | Einzelne Regierungen können Beschlüsse blockieren, um Druck auszuüben. // Kleine Länder haben keine Stimme. // Entscheidungen fallen zu schnell. | 1
+? Warum ist es schwer, das Veto abzuschaffen? | Why is it difficult to abolish the veto? | Weil die Bürger darüber abstimmen müssten. // Weil dafür alle Mitglieder zustimmen müssten. // Weil es in keinem Vertrag erwähnt wird. | 2
+#S
+Die Union hat siebenundzwanzig Mitgliedstaaten. | The Union has twenty-seven member states.
+Das Abkommen wurde gestern unterzeichnet. | The agreement was signed yesterday.
+Jedes Land hat ein Vetorecht. | Every country has a right of veto.
+Der Gipfel endete ohne Ergebnis. | The summit ended without a result.
+Die Sanktionen zeigen kaum Wirkung. | The sanctions are having hardly any effect.
+Daran besteht kein Zweifel. | There is no doubt about that.
+Diplomatie braucht viel Geduld. | Diplomacy takes a lot of patience.
+Wir haben das Recht auf Freizügigkeit. | We have the right to freedom of movement.
+#K Was Europa für mich bedeutet | What Europe means to me
+Für mich bedeutet Europa in erster Linie Freiheit im Alltag. | For me Europe means first and foremost freedom in everyday life.
+Ich kann in einem anderen Land leben und arbeiten, ohne um Erlaubnis bitten zu müssen. | I can live and work in another country without having to ask for permission.
+Gleichzeitig verstehe ich die Kritik an langsamen und undurchsichtigen Entscheidungen. | At the same time I understand the criticism of slow and opaque decisions.
+Meiner Ansicht nach sollte in der Außenpolitik künftig die Mehrheit entscheiden. | In my view the majority should decide in foreign policy in the future.
+Der Bedarf an gemeinsamen Antworten ist zu groß, als dass ein einzelnes Land alles aufhalten dürfte. | The need for joint answers is too great for a single country to be allowed to hold everything up.
+Die kleineren Staaten brauchen allerdings die Garantie, nicht ständig überstimmt zu werden. | The smaller states do, however, need the guarantee of not being constantly outvoted.
+Trotz aller Schwächen kenne ich kein besseres Beispiel für friedliche Zusammenarbeit zwischen Nachbarn. | Despite all its weaknesses I know of no better example of peaceful cooperation between neighbors.
+? Welche Vorteile und Nachteile hat die Europäische Union Ihrer Meinung nach? | What advantages and disadvantages does the European Union have, in your opinion? | Der größte Vorteil ist für mich die Freizügigkeit, also das Recht, überall in der Union zu leben und zu arbeiten. Als Nachteil empfinde ich, dass Entscheidungen oft sehr lange dauern. | For me the greatest advantage is freedom of movement, that is, the right to live and work anywhere in the Union. I see it as a disadvantage that decisions often take a very long time. | die Freizügigkeit · das Recht auf
+? Sollte die Union weitere Länder aufnehmen? | Should the Union admit further countries? | Grundsätzlich bin ich dafür, weil eine Mitgliedschaft Stabilität und Wohlstand fördert. Voraussetzung dafür ist allerdings, dass die Union vorher ihre eigenen Regeln reformiert. | In principle I am in favor, because membership promotes stability and prosperity. A prerequisite for this, however, is that the Union first reforms its own rules. | die Erweiterung · die Voraussetzung für
+? Wie arbeitet Ihr Heimatland mit seinen Nachbarn zusammen? | How does your home country cooperate with its neighbors? | Die Beziehungen zu den Nachbarländern sind wirtschaftlich eng, politisch aber nicht immer einfach. Ich wünsche mir mehr Austausch, vor allem für Studierende. | Relations with the neighboring countries are close economically but not always easy politically. I would like to see more exchange, especially for students. | die Beziehung zu · das Abkommen

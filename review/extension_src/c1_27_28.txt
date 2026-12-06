@@ -1,0 +1,205 @@
+@ C1 u27 🔒 Digitale Gesellschaft und Privatsphäre | Digital society and privacy
+G Explain what happens to personal data online | Discuss how much privacy people are willing to give up | Use infinitive clauses in the passive and in the perfect
+#W
+die Privatsphäre | privacy | 🔒~ | Jeder Mensch hat ein Recht auf Privatsphäre. | Every person has a right to privacy.
+die Datensparsamkeit | data minimization (collecting as little data as possible) |  | Nach dem Grundsatz der Datensparsamkeit darf nur gespeichert werden, was wirklich nötig ist. | According to the principle of data minimization only what is really necessary may be stored.
+die Einwilligung | consent |  | Ohne ausdrückliche Einwilligung dürfen keine Fotos veröffentlicht werden. | No photos may be published without express consent.
+personenbezogene Daten | personal data (plural) |  | Name, Adresse und Geburtsdatum sind personenbezogene Daten. | Name, address and date of birth are personal data.
+die Verschlüsselung | encryption | 🔑~ | Dank der Verschlüsselung kann nur der Empfänger die Nachricht lesen. | Thanks to encryption only the recipient can read the message.
+die Datenschutz-Grundverordnung | General Data Protection Regulation (GDPR) |  | Die Datenschutz-Grundverordnung gilt seit 2018 in der gesamten Europäischen Union. | The General Data Protection Regulation has applied throughout the European Union since 2018.
+das Datenleck | data leak, data breach |  | Durch ein Datenleck gelangten Millionen Passwörter ins Netz. | Millions of passwords ended up online through a data leak.
+die Gesichtserkennung | facial recognition |  | Das Handy lässt sich per Gesichtserkennung entsperren. | The phone can be unlocked by facial recognition.
+das Nutzerprofil | user profile |  | Aus dem Verhalten im Netz erstellen Firmen genaue Nutzerprofile. | Companies create precise user profiles from online behavior.
+die Plattform | platform |  | Auf der Plattform teilen täglich Millionen Menschen Fotos und Videos. | Millions of people share photos and videos on the platform every day.
+die Marktmacht | market power |  | Wegen ihrer Marktmacht können wenige Konzerne die Regeln bestimmen. | Because of their market power a few corporations can set the rules.
+etw. preisgeben | to reveal, to disclose something (er gibt preis, gab preis, hat preisgegeben) |  | In sozialen Netzwerken geben viele mehr von sich preis, als ihnen bewusst ist. | On social networks many people reveal more about themselves than they realize.
+nachvollziehbar | comprehensible, traceable |  | Es muss nachvollziehbar sein, wer wann auf die Daten zugegriffen hat. | It must be traceable who accessed the data and when.
+die digitale Spur | digital trace, digital footprint |  | Jede Suche im Netz hinterlässt eine digitale Spur. | Every online search leaves a digital trace.
+etw. auswerten | to analyze, to evaluate something |  | Die Daten werden mit künstlicher Intelligenz ausgewertet. | The data is analyzed using artificial intelligence.
+die Anonymität | anonymity |  | Im Schutz der Anonymität fallen im Netz viele Hemmungen. | Under the cover of anonymity many inhibitions fall away online.
+#P
+Ich habe nichts zu verbergen. | I have nothing to hide.
+Das Internet vergisst nichts. | The internet never forgets.
+Meine Daten gehören mir. | My data belongs to me.
+Das geht niemanden etwas an. | That is nobody's business.
+Ich habe allem zugestimmt, ohne es zu lesen. | I agreed to everything without reading it.
+Das ist mir nicht geheuer. | I don't feel comfortable with that.
+Wer liest schon das Kleingedruckte? | Who reads the fine print anyway?
+Man wird auf Schritt und Tritt verfolgt. | You are tracked at every turn.
+#D Die Rabatt-App | The discount app | A Tabea f | B Cornelius m
+A: Cornelius, hast du die neue App vom Supermarkt schon installiert? Man bekommt auf alles zehn Prozent Rabatt. | Cornelius, have you installed the supermarket's new app yet? You get a ten percent discount on everything.
+B: Nein, und ich habe es auch nicht vor. Ich habe keine Lust, bei jedem Einkauf beobachtet zu werden. | No, and I don't intend to. I don't feel like being watched every time I shop.
+A: Jetzt übertreibst du. Wen interessiert es schon, welchen Joghurt ich kaufe? | Now you're exaggerating. Who cares what yogurt I buy?
+B: Mehr Leute, als du denkst. Aus solchen Daten lässt sich ablesen, ob jemand krank ist, ein Kind erwartet oder Geldsorgen hat. | More people than you think. From such data it is possible to tell whether someone is ill, is expecting a child or has money worries.
+A: Das klingt unheimlich. Aber ich habe doch zugestimmt, also ist alles in Ordnung, oder? | That sounds creepy. But I did give my consent, so everything is fine, isn't it?
+B: Hast du die Bedingungen denn gelesen, bevor du auf Akzeptieren geklickt hast? | Did you read the terms before you clicked Accept?
+A: Natürlich nicht. Das waren vierzig Seiten in winziger Schrift. | Of course not. It was forty pages in tiny print.
+B: Eben. Du hast eingewilligt, ohne zu wissen, an wen deine Daten weitergegeben werden. | Exactly. You consented without knowing who your data is passed on to.
+A: Du hast ja recht. Ich ärgere mich schon, nicht genauer hingeschaut zu haben. | You're right. I'm already annoyed at not having looked more closely.
+B: Schau wenigstens in die Einstellungen. Den Zugriff auf den Standort und die persönliche Werbung kann man meistens abschalten. | At least look in the settings. Access to your location and personalized advertising can usually be switched off.
+#G Ohne gefragt zu werden · gelesen zu haben | Infinitive clauses in the passive and the perfect
+E: An infinitive with **zu** can also be **passive** or refer to something that happened **earlier**.\n**Passive** (something is done to the subject): participle + **zu werden** → Niemand hat Lust, **beobachtet zu werden**.\n**Perfect** (the action lies before that of the main clause): participle + **zu haben / zu sein** → Er behauptet, die Mail nie **erhalten zu haben**. · Sie ist froh, früh **gegangen zu sein**.\n**Perfect passive:** participle + **worden zu sein** → Sie ärgert sich, nicht **informiert worden zu sein**.\nThese forms follow the same expressions as simple infinitive clauses and also **ohne**, **statt** and **um**: Er wurde gefilmt, **ohne gefragt zu werden**. · Sie klickte auf Akzeptieren, **ohne** den Text **gelesen zu haben**.\nAs always, the infinitive clause is possible only when its subject is the **same** as in the main clause; otherwise a **dass**-clause is needed.
+TH: time ¦ active ¦ passive
+T: same time ¦ zu fragen ¦ gefragt zu werden
+T: earlier ¦ gefragt zu haben · gegangen zu sein ¦ gefragt worden zu sein
+X: Viele Menschen haben Angst, im Internet betrogen zu werden. | Many people are afraid of being cheated on the internet.
+X: Der Konzern gibt zu, die Daten jahrelang gespeichert zu haben. | The corporation admits to having stored the data for years.
+X: Er war überrascht, nicht eingeladen worden zu sein. | He was surprised not to have been invited.
+X: Sie verließ die Plattform, ohne ihr Profil gelöscht zu haben. | She left the platform without having deleted her profile.
+c: Viele Nutzer werden gefilmt, ohne vorher ___. | zu gefragt werden // gefragt zu werden // gefragt werden zu | 2 | Many users are filmed without being asked beforehand. | Passive infinitive: participle + zu werden.
+c: Der Konzern bestreitet, die Daten an Dritte ___. | verkauft zu haben // zu verkauft haben // verkaufen zu haben | 1 | The corporation denies having sold the data to third parties. | The selling lies in the past → participle + zu haben.
+c: Die Kundin beschwert sich, über das Datenleck nicht ___. | informiert zu haben // informiert geworden zu sein // informiert worden zu sein | 3 | The customer complains about not having been informed of the data leak. | Earlier and passive → participle + worden zu sein.
+t: Niemand hat es gern, auf Schritt und Tritt beobachtet zu ___. | werden | Nobody likes being watched at every turn. | Passive at the same time → beobachtet zu werden.
+t: Er gibt zu, sein Passwort nie geändert zu ___. | haben | He admits to never having changed his password. | An earlier action with ändern → geändert zu haben.
+o: Ich hoffe, nicht gestört zu werden. | I hope not to be disturbed.
+r: Turn the dass-clause into an infinitive clause. | Sie ist froh, dass sie rechtzeitig gewarnt wurde. | Sie ist froh, rechtzeitig gewarnt worden zu ___. | sein | She is glad to have been warned in time. | wurde gewarnt (passive, past) → gewarnt worden zu sein.
+f: Which sentence means the same? | Er behauptet, dass er die Nachricht nicht gelesen hat. | Er behauptet, die Nachricht nicht gelesen zu haben. // Er behauptet, die Nachricht nicht zu lesen. // Er behauptet, die Nachricht nicht gelesen zu werden. | 1 | He claims not to have read the message. | hat gelesen (earlier, active) → gelesen zu haben.
+#R Der Preis der Bequemlichkeit | The price of convenience
+Wer morgens zum Handy greift, hat oft schon vor dem Frühstück Dutzende digitale Spuren hinterlassen. | Anyone who reaches for their phone in the morning has often left dozens of digital traces before breakfast.
+Die Wetter-App kennt den Aufenthaltsort, die Suchmaschine die Sorgen der vergangenen Nacht und das Fitnessarmband die Qualität des Schlafs. | The weather app knows your whereabouts, the search engine the worries of the night before and the fitness band the quality of your sleep.
+Die meisten dieser Dienste kosten nichts, jedenfalls kein Geld. | Most of these services cost nothing, at least no money.
+Bezahlt wird mit Daten, die zu detaillierten Nutzerprofilen zusammengefügt und für gezielte Werbung verwendet werden. | Payment is made with data, which is put together into detailed user profiles and used for targeted advertising.
+Ein viel zitierter Satz bringt das Geschäftsmodell auf den Punkt: Wenn etwas nichts kostet, ist man nicht der Kunde, sondern die Ware. | A much-quoted sentence sums up the business model: if something costs nothing, you are not the customer but the product.
+In Umfragen gibt eine große Mehrheit an, der Schutz der Privatsphäre sei ihr sehr wichtig. | In surveys a large majority states that the protection of privacy is very important to them.
+Im Alltag jedoch klicken dieselben Menschen Hinweise weg, ohne sie gelesen zu haben, und erteilen ihre Einwilligung, ohne zu wissen, wozu. | In everyday life, however, the same people click notices away without having read them and give their consent without knowing what for.
+Forscher sprechen von einem Paradox der Privatsphäre. | Researchers speak of a privacy paradox.
+Erklären lässt es sich unter anderem damit, dass der Nutzen sofort spürbar ist, der mögliche Schaden dagegen abstrakt bleibt und erst viel später eintritt. | It can be explained among other things by the fact that the benefit is felt immediately, whereas the possible harm remains abstract and occurs only much later.
+Die Europäische Union hat 2018 mit der Datenschutz-Grundverordnung versucht, das Kräfteverhältnis zu verschieben. | In 2018 the European Union tried to shift the balance of power with the General Data Protection Regulation.
+Seitdem dürfen personenbezogene Daten nur noch verarbeitet werden, wenn die Betroffenen zugestimmt haben oder ein Gesetz es erlaubt. | Since then personal data may be processed only if those concerned have consented or a law permits it.
+Jeder hat das Recht, Auskunft über gespeicherte Daten zu erhalten und ihre Löschung zu verlangen. | Everyone has the right to obtain information about stored data and to demand its deletion.
+Unternehmen, die dagegen verstoßen, müssen mit Bußgeldern von bis zu vier Prozent ihres weltweiten Jahresumsatzes rechnen. | Companies that violate this must expect fines of up to four percent of their worldwide annual revenue.
+Kritiker halten das Ergebnis dennoch für ernüchternd. | Critics nevertheless consider the result sobering.
+Aus dem Recht auf Information sei vor allem eine Flut von Fenstern geworden, die man genervt wegklickt. | The right to information, they say, has turned above all into a flood of pop-up windows that people click away in irritation.
+Zudem fehle es den Behörden an Personal, um die großen Plattformen wirksam zu kontrollieren. | Moreover, the authorities lack the staff to monitor the big platforms effectively.
+Befürworter entgegnen, die Verordnung habe weltweit Maßstäbe gesetzt und sei von zahlreichen Staaten zum Vorbild genommen worden. | Supporters reply that the regulation has set standards worldwide and has been taken as a model by numerous states.
+Einig sind sich beide Seiten darin, dass Gesetze allein nicht genügen, solange Bequemlichkeit schwerer wiegt als Vorsicht. | Both sides agree that laws alone are not enough as long as convenience outweighs caution.
+? Womit bezahlen Nutzer kostenlose Dienste? | What do users pay for free services with? | mit ihren Daten // mit einer Jahresgebühr // mit ihrer Arbeitszeit | 1
+? Was versteht man unter dem Paradox der Privatsphäre? | What is meant by the privacy paradox? | Menschen wollen gar keine Privatsphäre. // Menschen halten Datenschutz für wichtig, handeln aber nicht danach. // Menschen lesen alle Hinweise genau. | 2
+? Wie wird dieses Verhalten erklärt? | How is this behavior explained? | Die Menschen vertrauen den Unternehmen. // Datenschutz ist zu teuer. // Der Nutzen kommt sofort, der Schaden erscheint fern. | 3
+? Welches Recht gibt die Verordnung den Bürgern? | What right does the regulation give citizens? | das Recht auf kostenlose Geräte // das Recht auf Auskunft und Löschung // das Recht auf Werbung | 2
+? Worin stimmen Kritiker und Befürworter überein? | What do critics and supporters agree on? | Gesetze allein lösen das Problem nicht. // Die Verordnung sollte abgeschafft werden. // Die Behörden haben genug Personal. | 1
+#S
+Meine Privatsphäre ist mir wichtig. | My privacy is important to me.
+Die App sammelt ständig Daten. | The app constantly collects data.
+Ich habe meine Einwilligung widerrufen. | I have withdrawn my consent.
+Die Nachrichten sind verschlüsselt. | The messages are encrypted.
+Niemand möchte überwacht werden. | Nobody wants to be monitored.
+Das Datenleck betraf Millionen Kunden. | The data leak affected millions of customers.
+Er bestreitet, davon gewusst zu haben. | He denies having known about it.
+Jeder hinterlässt digitale Spuren. | Everyone leaves digital traces.
+#K Meine Daten und ich | My data and me
+Ich nutze täglich mehrere Dienste, die mich nichts kosten. | Every day I use several services that cost me nothing.
+Mir ist bewusst, dass ich dafür mit meinen Daten bezahle. | I am aware that I pay for them with my data.
+Trotzdem ertappe ich mich dabei, Bedingungen zu akzeptieren, ohne sie gelesen zu haben. | All the same, I catch myself accepting terms without having read them.
+Inzwischen prüfe ich wenigstens, auf welche Daten eine App zugreifen darf. | These days I at least check which data an app is allowed to access.
+Den Standort gebe ich nur frei, wenn es unbedingt nötig ist. | I share my location only when it is absolutely necessary.
+Es stört mich, ständig beobachtet zu werden, auch wenn ich nichts zu verbergen habe. | It bothers me to be watched constantly, even though I have nothing to hide.
+Privatsphäre bedeutet für mich, selbst zu entscheiden, wer was über mich weiß. | To me privacy means deciding for myself who knows what about me.
+? Wie schützen Sie Ihre Daten im Internet? | How do you protect your data on the internet? | Ich verwende für jeden Dienst ein eigenes Passwort und schalte die Standortfreigabe meistens aus. Außerdem achte ich darauf, möglichst wenig Persönliches preiszugeben. | I use a separate password for each service and mostly switch off location sharing. I also make sure to reveal as little personal information as possible. | etw. preisgeben · das Passwort
+? Würden Sie für einen Dienst bezahlen, wenn er dafür keine Daten sammelt? | Would you pay for a service if in return it collected no data? | Für einen Dienst, den ich täglich nutze, wäre ich durchaus bereit, ein paar Euro im Monat zu zahlen. Voraussetzung wäre, dass nachvollziehbar ist, was mit meinen Daten geschieht. | For a service that I use daily I would certainly be prepared to pay a few euros a month. The condition would be that it is clear what happens to my data. | nachvollziehbar · personenbezogene Daten
+? Was halten Sie von Kameras mit Gesichtserkennung auf öffentlichen Plätzen? | What do you think of cameras with facial recognition in public places? | Ich sehe das kritisch, weil jeder erfasst wird, ohne gefragt zu werden. An besonders gefährdeten Orten halte ich sie unter strengen Regeln jedoch für vertretbar. | I view that critically, because everyone is recorded without being asked. At particularly vulnerable locations, however, I consider them justifiable under strict rules. | die Gesichtserkennung · ohne gefragt zu werden
+
+@ C1 u28 😊 Humor, Ironie und Satire | Humor, irony and satire
+G Talk about what makes you laugh and where humor has its limits | Recognize irony and react to a joke | Understand the small words halt, eben, wohl, schon, bloß, ruhig and etwa
+#W
+der Humor | humor, sense of humor | 😊~ | Mit Humor lassen sich auch schwierige Situationen ertragen. | With humor even difficult situations can be endured.
+die Ironie | irony |  | Ironie wird in E-Mails leicht missverstanden. | Irony is easily misunderstood in emails.
+die Satire | satire |  | Die Sendung verbindet Nachrichten mit bissiger Satire. | The show combines news with biting satire.
+die Pointe | punchline |  | Er hat die Pointe verraten, bevor der Witz zu Ende war. | He gave away the punchline before the joke was over.
+das Wortspiel | pun, play on words |  | Der Name des Friseursalons ist ein Wortspiel. | The name of the hair salon is a pun.
+die Zweideutigkeit | ambiguity, double meaning |  | Der Witz lebt von der Zweideutigkeit eines einzigen Wortes. | The joke depends on the double meaning of a single word.
+der Spott | mockery, ridicule |  | Nach der Niederlage musste der Trainer viel Spott ertragen. | After the defeat the coach had to endure a great deal of mockery.
+sich lustig machen über + A | to make fun of |  | Die Kinder machten sich über seinen Akzent lustig. | The children made fun of his accent.
+jdn. auf den Arm nehmen | to pull someone's leg |  | Glaub ihm kein Wort, er nimmt dich nur auf den Arm. | Don't believe a word he says; he's only pulling your leg.
+die Übertreibung | exaggeration |  | Satire arbeitet mit bewusster Übertreibung. | Satire works with deliberate exaggeration.
+die Untertreibung | understatement |  | Zu sagen, es habe ein wenig geregnet, wäre eine Untertreibung. | To say that it rained a little would be an understatement.
+schlagfertig | quick-witted |  | Auf die freche Frage reagierte sie schlagfertig. | She responded quick-wittedly to the cheeky question.
+die Schadenfreude | schadenfreude, pleasure at someone else's misfortune |  | Als der Angeber stolperte, konnte sie ihre Schadenfreude kaum verbergen. | When the show-off stumbled she could hardly hide her schadenfreude.
+das Kabarett | (political) cabaret, satirical revue | 🎭~ | Im Kabarett wird die Politik der Woche aufs Korn genommen. | In the cabaret the week's politics are taken aim at.
+etw. überspitzen | to overstate, to exaggerate something |  | Der Autor überspitzt die Lage, um sie deutlicher zu machen. | The author overstates the situation in order to make it clearer.
+die Karikatur | caricature, cartoon |  | Auf der Titelseite war eine Karikatur des Ministers zu sehen. | On the front page there was a caricature of the minister.
+#P
+Das war doch nur ein Scherz. | It was only a joke.
+Ich lache mich kaputt. | I'm dying of laughter.
+Sehr witzig! | Very funny!
+Das ist nicht zum Lachen. | That is no laughing matter.
+Verstehst du keinen Spaß? | Can't you take a joke?
+Der hat gesessen. | That one hit home.
+Nimm es mit Humor. | Take it with a sense of humor.
+Mir ist das Lachen vergangen. | I no longer feel like laughing.
+#D Nur ein Scherz | Only a joke | A Josefine f | B Leopold m
+A: Leopold, warum schaust du so finster? Hat dich etwa jemand geärgert? | Leopold, why are you looking so grim? Don't tell me someone has annoyed you?
+B: Der neue Kollege hat in der Besprechung gesagt, meine Präsentation sei ein wirksames Mittel gegen Schlaflosigkeit. | The new colleague said in the meeting that my presentation was an effective remedy for insomnia.
+A: Und alle haben gelacht, nehme ich an. | And everyone laughed, I suppose.
+B: Alle außer mir. Ich fand das ziemlich unverschämt. | Everyone except me. I found it pretty outrageous.
+A: Er hat dich bloß auf den Arm genommen. Bei ihm zu Hause in Hamburg ist das wohl eine Art, Sympathie zu zeigen. | He was just pulling your leg. Where he comes from in Hamburg that's probably a way of showing he likes you.
+B: Eine merkwürdige Art. Woher soll ich denn wissen, ob er es ernst meint? | A strange way. How am I supposed to know whether he means it seriously?
+A: Achte auf sein Gesicht. Wenn er dabei völlig ernst bleibt, ist es fast immer Ironie. | Watch his face. If he stays completely serious while saying it, it's almost always irony.
+B: Das ist ja noch verwirrender. Und was hätte ich antworten sollen? | That's even more confusing. And what should I have answered?
+A: Sei beim nächsten Mal ruhig schlagfertig. Sag einfach, dass du seine Vorträge dafür als Wecker benutzt. | Feel free to be quick-witted next time. Just say that in return you use his talks as an alarm clock.
+B: Nicht schlecht. Aber so etwas fällt mir halt immer erst drei Stunden später ein. | Not bad. But that sort of thing just always occurs to me three hours later.
+#G Das ist halt so · Lach ruhig! | Small words that color a sentence
+E: Modal particles are short, **unstressed** words in the middle of the sentence. They do not change the facts but show the **speaker's attitude**. They cannot stand in first position and are hardly ever translated literally.\n**halt / eben:** something cannot be changed and has to be accepted: Das ist **halt** so. · Dann warten wir **eben**.\n**wohl:** an **assumption**: Er hat den Witz **wohl** nicht verstanden. (= probably)\n**schon:** **partial agreement** before an objection: Das ist **schon** lustig, aber … – or **reassurance**: Das wird **schon** klappen.\n**bloß** (= nur): a **warning** in commands: Sag das **bloß** nicht weiter! – or helplessness in questions: Wo ist **bloß** mein Schlüssel?\n**ruhig:** **encouragement** or permission: Lach **ruhig**! · Sie können **ruhig** fragen.\n**etwa:** in yes/no questions it shows **surprise**; the speaker hopes the answer is no: Hast du das **etwa** ernst gemeint?
+TH: particle ¦ what it signals ¦ example
+T: halt, eben ¦ it cannot be changed ¦ Das ist halt so.
+T: wohl ¦ assumption ¦ Er ist wohl beleidigt.
+T: schon ¦ partial agreement; reassurance ¦ Das stimmt schon, aber …
+T: bloß ¦ warning; helpless question ¦ Sag das bloß nicht!
+T: ruhig ¦ encouragement, permission ¦ Lach ruhig!
+T: etwa ¦ surprised question ¦ Bist du etwa beleidigt?
+X: Er versteht keine Ironie, so ist er eben. | He doesn't understand irony; that's just the way he is.
+X: Sie hat es wohl als Kompliment gemeint. | She probably meant it as a compliment.
+X: Kommen Sie ruhig herein, wir beißen nicht. | Do come in, we don't bite.
+X: Was hat er sich bloß dabei gedacht? | What on earth was he thinking?
+c: Hast du das ___ ernst gemeint? Ich dachte, es war ein Scherz. | etwa // ruhig // halt | 1 | Did you actually mean that seriously? I thought it was a joke. | A surprised yes/no question hoping for no → etwa.
+c: Du kannst ___ lachen, ich bin nicht beleidigt. | bloß // ruhig // etwa | 2 | Go ahead and laugh, I'm not offended. | Encouragement or permission → ruhig.
+c: Erzähl ihm den Witz ___ nicht, er versteht keinen Spaß! | wohl // eben // bloß | 3 | Whatever you do, don't tell him the joke; he can't take a joke! | A warning in a command → bloß.
+t: Er lacht nicht. Er hat die Pointe ___ nicht verstanden. {Vermutung} | wohl | He isn't laughing. He probably didn't get the punchline. | An assumption → wohl.
+t: Manche Leute haben keinen Humor. Das ist ___ so, da kann man nichts machen. | halt // eben | Some people have no sense of humor. That's just how it is; nothing can be done about it. | Something has to be accepted → halt or eben.
+o: Das wird schon klappen. | It'll work out all right.
+r: Add the particle that encourages the listener. | Fragen Sie nach, wenn Sie den Witz nicht verstehen. | Fragen Sie ___ nach, wenn Sie den Witz nicht verstehen. | ruhig | Feel free to ask if you don't understand the joke. | ruhig turns the command into a friendly encouragement.
+f: Which sentence fits? | You agree in part, but you have an objection. | Der Film ist schon witzig, aber stellenweise geschmacklos. // Der Film ist etwa witzig, aber stellenweise geschmacklos. // Der Film ist ruhig witzig, aber stellenweise geschmacklos. | 1 | The film is funny, I grant you, but tasteless in places. | schon … aber expresses agreement with a reservation.
+#R Haben die Deutschen Humor? | Do the Germans have a sense of humor?
+Fragt man im Ausland nach typisch deutschen Eigenschaften, fallen Wörter wie Fleiß, Ordnung und Pünktlichkeit, Humor dagegen fast nie. | If you ask abroad about typically German qualities, words like diligence, order and punctuality come up, but humor almost never.
+Das Klischee vom ernsten Deutschen hält sich hartnäckig, obwohl ein Blick in die Kulturgeschichte ein anderes Bild ergibt. | The cliché of the serious German persists stubbornly, although a look at cultural history yields a different picture.
+Schon im Karneval des Mittelalters durfte das Volk für einige Tage über Fürsten und Geistliche spotten, ohne bestraft zu werden. | As early as the carnival of the Middle Ages the people were allowed to mock princes and clergy for a few days without being punished.
+Bis heute nehmen die Redner in Köln und Mainz Politiker aller Parteien aufs Korn. | To this day the speakers in Cologne and Mainz take aim at politicians of all parties.
+Um 1900 entstanden in Berlin und München die ersten Kabaretts, kleine Bühnen, auf denen Gesellschaft und Regierung mit Liedern und Szenen verspottet wurden. | Around 1900 the first cabarets came into being in Berlin and Munich, small stages on which society and government were mocked in songs and sketches.
+Aus dieser Tradition stammt auch die berühmteste deutsche Antwort auf die Frage, was Satire dürfe. | From this tradition also comes the most famous German answer to the question of what satire may do.
+Der Schriftsteller Kurt Tucholsky gab sie im Jahr 1919 mit einem einzigen Wort: alles. | The writer Kurt Tucholsky gave it in 1919 in a single word: everything.
+Gemeint war, dass Satire übertreiben und verletzen dürfe, weil sie sich gegen Mächtige richte und Missstände sichtbar mache. | What was meant was that satire may exaggerate and hurt because it is directed against the powerful and makes abuses visible.
+Ob dieser Satz ohne Einschränkung gilt, wird bis heute diskutiert, vor allem dann, wenn Spott nicht die Starken trifft, sondern Minderheiten. | Whether this sentence holds without qualification is debated to this day, above all when mockery hits not the strong but minorities.
+Eine ganz andere Art von Komik prägte in der zweiten Hälfte des zwanzigsten Jahrhunderts der Zeichner und Autor Loriot. | A quite different kind of comedy was shaped in the second half of the twentieth century by the cartoonist and author Loriot.
+Seine Figuren sind höfliche, gut gekleidete Bürger, die an den kleinen Dingen des Alltags scheitern. | His characters are polite, well-dressed citizens who fail at the small things of everyday life.
+Ein Ehepaar streitet am Frühstückstisch mit größter Ernsthaftigkeit darüber, wie lange ein Ei gekocht werden muss. | A married couple argue at the breakfast table with the utmost seriousness about how long an egg has to be boiled.
+Gelacht wird hier nicht über andere, sondern über die eigene Unfähigkeit, miteinander zu reden. | Here the laughter is not at others but at one's own inability to talk to one another.
+Dass deutscher Humor im Ausland wenig bekannt ist, hat auch sprachliche Gründe. | That German humor is little known abroad also has linguistic reasons.
+Er lebt häufig von Wortspielen und Zweideutigkeiten, die sich kaum übersetzen lassen. | It often depends on puns and double meanings that can hardly be translated.
+Hinzu kommt eine Vorliebe für Ironie, die mit unbewegter Miene vorgetragen und deshalb leicht für Ernst gehalten wird. | Added to this is a fondness for irony that is delivered with a straight face and is therefore easily taken seriously.
+Wer länger im Land lebt, stellt jedenfalls fest, dass hier nicht weniger gelacht wird als anderswo. | Anyone who lives in the country for some time finds, in any case, that people laugh no less here than elsewhere.
+Man lacht nur manchmal über andere Dinge und gelegentlich etwas später. | It is just that people sometimes laugh at different things, and occasionally a little later.
+? Welches Klischee wird am Anfang genannt? | Which cliché is mentioned at the beginning? | Deutsche seien unpünktlich. // Deutsche hätten keinen Humor. // Deutsche lachten zu viel. | 2
+? Was geschieht im Karneval bis heute? | What happens at carnival to this day? | Politiker werden verspottet. // Satire ist verboten. // Es wird nur gesungen. | 1
+? Was meinte Tucholsky mit seiner Antwort? | What did Tucholsky mean by his answer? | Satire müsse immer höflich bleiben. // Satire solle Minderheiten treffen. // Satire dürfe übertreiben, um Missstände zu zeigen. | 3
+? Worüber lacht man bei Loriot? | What do people laugh at in Loriot's work? | über Politiker // über das eigene Scheitern im Alltag // über fremde Länder | 2
+? Warum ist deutscher Humor im Ausland wenig bekannt? | Why is German humor little known abroad? | Weil er sich schwer übersetzen lässt und oft trocken vorgetragen wird. // Weil es kaum deutsche Komiker gibt. // Weil er lange verboten war. | 1
+#S
+Sie hat einen trockenen Humor. | She has a dry sense of humor.
+Er nimmt mich ständig auf den Arm. | He is always pulling my leg.
+Die Pointe habe ich nicht verstanden. | I didn't get the punchline.
+Das war wohl ironisch gemeint. | That was probably meant ironically.
+Lach ruhig, es ist erlaubt. | Go ahead and laugh, it's allowed.
+Mach dich nicht über mich lustig. | Don't make fun of me.
+Die Karikatur ist ziemlich gewagt. | The caricature is rather daring.
+Sag das bloß nicht dem Chef. | Whatever you do, don't tell the boss that.
+#K Worüber ich lache | What makes me laugh
+Ich lache am liebsten über Situationen, in denen ich mich selbst wiedererkenne. | I like best to laugh at situations in which I recognize myself.
+Witze auf Kosten von Schwächeren finde ich dagegen selten komisch. | Jokes at the expense of weaker people, by contrast, I rarely find funny.
+An die deutsche Ironie musste ich mich erst gewöhnen. | I had to get used to German irony first.
+Anfangs habe ich vieles wörtlich genommen und war dann halt beleidigt. | At first I took a lot of things literally and then, well, I was offended.
+Inzwischen merke ich meistens, wenn mich jemand auf den Arm nimmt. | By now I usually notice when someone is pulling my leg.
+Schlagfertig bin ich auf Deutsch allerdings noch nicht, die gute Antwort fällt mir immer zu spät ein. | I'm not yet quick-witted in German, though; the good answer always occurs to me too late.
+Das wird schon noch, sagt meine Kollegin, und vermutlich hat sie recht. | It will come, says my colleague, and she is probably right.
+? Worüber können Sie lachen? | What can you laugh about? | Am meisten lache ich über Wortspiele und über Missverständnisse im Alltag. Auch über mich selbst kann ich lachen, vor allem über meine Fehler im Deutschen. | I laugh most at puns and at misunderstandings in everyday life. I can also laugh at myself, especially at my mistakes in German. | das Wortspiel · das Missverständnis
+? Gibt es Grenzen für Humor und Satire? | Are there limits to humor and satire? | Meiner Meinung nach darf Satire scharf sein, solange sie sich gegen Mächtige richtet. Wenn sie Menschen trifft, die sich nicht wehren können, ist für mich eine Grenze erreicht. | In my opinion satire may be sharp as long as it is directed against the powerful. When it hits people who cannot defend themselves, a limit has been reached for me. | die Satire · der Spott
+? Ist der Humor in Ihrem Heimatland anders als in Deutschland? | Is humor in your home country different from that in Germany? | In meinem Heimatland wird lauter und direkter gelacht, und man erzählt gern lange Witze. In Deutschland ist der Humor wohl trockener, und die Ironie erkennt man oft erst auf den zweiten Blick. | In my home country people laugh more loudly and directly, and they like telling long jokes. In Germany humor is probably drier, and the irony is often recognized only at second glance. | die Ironie · wohl

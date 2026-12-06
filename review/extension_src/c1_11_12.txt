@@ -1,0 +1,208 @@
+@ C1 u11 🎓 Bildung und Chancengleichheit | Education and equal opportunity
+G Discuss how social background influences education | Argue for and against measures such as tuition fees and scholarships | Turn subordinate clauses into compact noun phrases
+#W
+die Chancengleichheit | equal opportunity |  | Von echter Chancengleichheit ist das Bildungssystem noch weit entfernt. | The education system is still a long way from real equal opportunity.
+die Bildungsgerechtigkeit | educational equity, fairness in education |  | Mehr Ganztagsschulen sollen für mehr Bildungsgerechtigkeit sorgen. | More all-day schools are meant to ensure greater educational equity.
+die soziale Herkunft | social background |  | Der Schulerfolg hängt in Deutschland stark von der sozialen Herkunft ab. | In Germany, success at school depends heavily on social background.
+der Bildungsaufstieg | upward mobility through education |  | Ihr Bildungsaufstieg vom Arbeiterkind zur Professorin ist bemerkenswert. | Her rise through education from working-class child to professor is remarkable.
+das Stipendium | scholarship, grant (plural: die Stipendien) |  | Ohne das Stipendium hätte er sich das Studium nicht leisten können. | Without the scholarship he couldn't have afforded to study.
+die Studiengebühren | tuition fees (plural) |  | An staatlichen Hochschulen werden in Deutschland kaum Studiengebühren erhoben. | Hardly any tuition fees are charged at state universities in Germany.
+der Numerus clausus | restricted admission based on grades (NC) |  | Für Medizin gilt an allen Universitäten ein strenger Numerus clausus. | A strict numerus clausus applies to medicine at all universities.
+die Durchlässigkeit | permeability; here: ease of moving between types of school |  | Kritiker bemängeln die geringe Durchlässigkeit zwischen den Schulformen. | Critics complain about how hard it is to move between the types of school.
+benachteiligt | disadvantaged |  | Kinder aus ärmeren Familien sind beim Zugang zum Gymnasium benachteiligt. | Children from poorer families are disadvantaged when it comes to access to the Gymnasium.
+die Förderung | support, funding, promotion |  | Die frühe Förderung der Sprache ist besonders wirksam. | Early language support is particularly effective.
+der Bildungsabschluss | educational qualification (plural: die Bildungsabschlüsse) |  | Ein höherer Bildungsabschluss verbessert die Chancen auf dem Arbeitsmarkt deutlich. | A higher educational qualification significantly improves one's chances on the job market.
+die Abbrecherquote | dropout rate |  | In einigen technischen Fächern liegt die Abbrecherquote bei über vierzig Prozent. | In some technical subjects the dropout rate is over forty percent.
+die Begabung | talent, aptitude, gift |  | Ihre musikalische Begabung wurde schon im Kindergarten erkannt. | Her musical talent was recognized as early as kindergarten.
+die Inklusion | inclusion |  | Inklusion bedeutet, dass Kinder mit und ohne Behinderung gemeinsam lernen. | Inclusion means that children with and without disabilities learn together.
+etw. voraussetzen | to require something, to presuppose something |  | Das Studium setzt gute Englischkenntnisse voraus. | The degree program requires a good knowledge of English.
+das duale Studium | dual study program (university plus work in a company) |  | Im dualen Studium wechseln sich Theorie an der Hochschule und Praxis im Betrieb ab. | In a dual study program, theory at the university alternates with practice in the company.
+#P
+Bildung darf keine Frage des Geldbeutels sein. | Education must not be a question of money.
+Davon sind wir noch weit entfernt. | We are still a long way from that.
+Die Zahlen sprechen eine deutliche Sprache. | The figures speak for themselves.
+Hier besteht dringender Handlungsbedarf. | There is an urgent need for action here.
+Das greift meiner Ansicht nach zu kurz. | In my view, that doesn't go far enough.
+Man darf dabei nicht außer Acht lassen, dass … | In this context one must not ignore the fact that …
+Daran führt kein Weg vorbei. | There is no way around it.
+Die Weichen werden früh gestellt. | The course is set early.
+#D Als Erste in der Familie | The first in the family | A Leyla f | B Matthias m
+A: Herr Professor Albrecht, haben Sie kurz Zeit? Ich bräuchte Ihren Rat. | Professor Albrecht, do you have a moment? I could use your advice.
+B: Natürlich, Frau Demir. Geht es um Ihre Abschlussarbeit? | Of course, Ms. Demir. Is it about your final thesis?
+A: Nein, um die Zeit danach. Ich überlege zu promovieren, aber in meiner Familie hat vor mir niemand studiert. | No, about the time afterward. I'm thinking of doing a doctorate, but nobody in my family went to university before me.
+B: Und nun zweifeln Sie, ob Sie dafür geeignet sind? Ihre Leistungen sprechen eine deutliche Sprache. | And now you doubt whether you are suited to it? Your achievements speak for themselves.
+A: Es ist eher die Finanzierung. Meine Eltern können mich nicht unterstützen, und eine volle Stelle gibt es am Institut nicht. | It's more the funding. My parents can't support me, and there is no full-time position at the institute.
+B: Haben Sie schon an ein Stipendium gedacht? Einige Stiftungen fördern gezielt Studierende wie Sie. | Have you thought about a scholarship? Some foundations specifically support students like you.
+A: Ehrlich gesagt dachte ich, so etwas sei nur für Leute mit den richtigen Kontakten. | To be honest, I thought that kind of thing was only for people with the right connections.
+B: Das ist ein verbreiteter Irrtum. Entscheidend sind Begabung und Engagement, nicht die soziale Herkunft. | That is a widespread misconception. What counts is talent and commitment, not social background.
+A: Würden Sie mir denn ein Gutachten schreiben, falls ich mich bewerbe? | Would you write me a reference if I apply?
+B: Mit dem größten Vergnügen. Schicken Sie mir bis nächste Woche Ihren Lebenslauf und eine kurze Skizze Ihres Themas. | With the greatest pleasure. Send me your résumé and a short outline of your topic by next week.
+#G Wegen fehlender Förderung, trotz guter Noten | From clauses to noun phrases
+E: Formal and academic German often replaces a **subordinate clause** with a **preposition + noun**. The verb or adjective becomes a noun, and the subject often appears in the genitive.\n**Reason:** weil / da → **wegen, aufgrund** + genitive: *Weil die Förderung fehlt* → **wegen fehlender Förderung**.\n**Contrast:** obwohl → **trotz** + genitive: *Obwohl sie gute Noten hatte* → **trotz guter Noten**.\n**Time:** nachdem → **nach** + dative · bevor → **vor** + dative · während → **während** + genitive · seit(dem) → **seit** + dative · bis → **bis zu** + dative: *Nachdem er das Studium abgeschlossen hatte* → **nach Abschluss des Studiums**.\n**Condition:** wenn / falls → **bei** + dative, **im Falle** + genitive: *Wenn man Interesse hat* → **bei Interesse**.\n**Purpose:** um … zu / damit → **zu, zwecks, für**: *um die Sprache zu fördern* → **zur Förderung der Sprache**.\nThe noun phrase sounds dense and impersonal; in conversation the clause is more natural.
+TH: meaning ¦ clause ¦ noun phrase
+T: reason ¦ weil, da ¦ wegen, aufgrund + genitive
+T: contrast ¦ obwohl ¦ trotz + genitive
+T: time ¦ nachdem / bevor / während ¦ nach / vor + dative, während + genitive
+T: condition ¦ wenn, falls ¦ bei + dative, im Falle + genitive
+T: purpose ¦ um … zu, damit ¦ zu + dative, zwecks + genitive
+X: Aufgrund der hohen Abbrecherquote wurde der Studiengang reformiert. | Because of the high dropout rate, the degree program was reformed.
+X: Trotz ihrer Begabung bekam sie keinen Studienplatz. | Despite her talent she did not get a place at university.
+X: Bei Bedarf erhalten die Kinder zusätzliche Förderung. | If necessary, the children receive additional support.
+X: Nach Abschluss des Studiums begann er eine Promotion. | After completing his degree, he began a doctorate.
+c: ___ fehlender Sprachkenntnisse haben viele Kinder Probleme in der Schule. | Trotz // Wegen // Bei | 2 | Because of a lack of language skills, many children have problems at school. | A reason is expressed with wegen + genitive.
+c: ___ guter Noten wurde ihre Bewerbung abgelehnt. | Trotz // Aufgrund // Zwecks | 1 | Despite good grades, her application was rejected. | A contrast (= obwohl) is expressed with trotz + genitive.
+c: ___ Interesse können Sie sich bis Ende Mai bewerben. | Nach // Wegen // Bei | 3 | If you are interested, you can apply until the end of May. | A condition (= wenn, falls) becomes bei + dative.
+t: ___ des Studiums arbeitete sie als Kellnerin, um Geld zu verdienen. | Während | During her studies she worked as a waitress to earn money. | während as a preposition takes the genitive and replaces a während-clause.
+t: Nach ___ der Schule machte er zunächst eine Ausbildung. {abschließen} | Abschluss | After finishing school he first did vocational training. | abschließen → der Abschluss; nach + dative replaces a nachdem-clause.
+o: Trotz aller Probleme gab sie nicht auf. | Despite all the problems she did not give up.
+r: Replace the clause with a noun phrase. | Weil die Studiengebühren hoch sind, brechen viele das Studium ab. | Wegen der hohen ___ brechen viele das Studium ab. | Studiengebühren | Because of the high tuition fees, many drop out of university. | weil → wegen + genitive; the subject of the clause becomes the noun of the phrase.
+f: Which sentence means the same? | Obwohl der Vater dagegen war, begann sie zu studieren. | Trotz des Widerstands ihres Vaters begann sie zu studieren. // Wegen des Widerstands ihres Vaters begann sie zu studieren. // Bei Widerstand ihres Vaters begann sie zu studieren. | 1 | Despite her father's opposition, she began to study. | obwohl corresponds to trotz + genitive; wegen would give a reason, bei a condition.
+#R Der Bildungstrichter | The education funnel
+Deutschland versteht sich als Land, in dem Leistung zählt und nicht die Herkunft. | Germany sees itself as a country in which achievement counts and not background.
+Die Statistik zeichnet allerdings ein anderes Bild, das Forscher als Bildungstrichter bezeichnen. | The statistics, however, paint a different picture, which researchers call the education funnel.
+Von hundert Kindern aus Akademikerfamilien beginnen etwa achtzig ein Studium. | Out of a hundred children from families of university graduates, about eighty begin a degree.
+Bei Kindern, deren Eltern nicht studiert haben, sind es nur rund fünfundzwanzig. | Among children whose parents did not go to university, the figure is only around twenty-five.
+Auf jeder weiteren Stufe wird der Trichter enger: Einen Doktortitel erwirbt am Ende nur eines von hundert Arbeiterkindern, aber zehn von hundert Akademikerkindern. | At each further stage the funnel becomes narrower: in the end only one in a hundred working-class children earns a doctorate, but ten in a hundred children of graduates do.
+An mangelnder Begabung liegt das nachweislich nicht. | This is demonstrably not due to a lack of talent.
+Studien belegen, dass Kinder aus einfachen Verhältnissen selbst bei gleichen Noten seltener eine Empfehlung für das Gymnasium erhalten. | Studies show that children from modest backgrounds receive a recommendation for the Gymnasium less often even when their grades are the same.
+Hinzu kommen Hürden, die weniger sichtbar sind. | In addition, there are hurdles that are less visible.
+Wer als Erster in der Familie studiert, kennt niemanden, der erklären könnte, wie man eine Hausarbeit schreibt oder ein Stipendium beantragt. | Those who are the first in their family to study know nobody who could explain how to write a term paper or apply for a scholarship.
+Viele unterschätzen zudem ihre Chancen und entscheiden sich aus Angst vor Schulden für eine Ausbildung. | Moreover, many underestimate their chances and, for fear of debt, opt for vocational training.
+Dabei ist ein Studium in Deutschland vergleichsweise günstig, und die staatliche Unterstützung muss nur zur Hälfte zurückgezahlt werden. | Yet studying in Germany is comparatively inexpensive, and only half of the state support has to be repaid.
+Um die Lage zu verbessern, setzen Fachleute an mehreren Stellen an. | To improve the situation, experts are tackling it at several points.
+Als besonders wirksam gilt eine frühe Sprachförderung im Kindergarten, weil sich Rückstände später kaum noch aufholen lassen. | Early language support in kindergarten is considered particularly effective because deficits can hardly be made up later.
+Ganztagsschulen können ausgleichen, was Eltern nachmittags nicht leisten können. | All-day schools can compensate for what parents cannot provide in the afternoon.
+An den Hochschulen helfen Mentoren, die selbst aus nichtakademischen Familien stammen, Neulingen beim Einstieg. | At universities, mentors who themselves come from non-academic families help newcomers get started.
+Einige Stiftungen vergeben inzwischen Stipendien, die sich ausdrücklich an Studierende der ersten Generation richten. | Some foundations now award scholarships aimed explicitly at first-generation students.
+Kritiker wenden ein, solche Programme bekämpften nur die Symptome. | Critics object that such programs merely combat the symptoms.
+Solange Kinder bereits mit zehn Jahren auf verschiedene Schulformen verteilt würden, bleibe das System ungerecht. | As long as children are divided among different types of school at the age of ten, they say, the system remains unjust.
+Einig sind sich beide Seiten nur darin, dass ein Land ohne Rohstoffe es sich nicht leisten kann, Talente zu verschwenden. | The two sides agree only that a country without raw materials cannot afford to waste talent.
+? Was beschreibt das Bild vom Bildungstrichter? | What does the image of the education funnel describe? | Dass immer mehr junge Menschen studieren. // Dass der Anteil der Arbeiterkinder von Stufe zu Stufe sinkt. // Dass die Hochschulen zu wenig Geld haben. | 2
+? Woran liegt die Ungleichheit laut Text nicht? | According to the text, what is the inequality not due to? | an fehlender Begabung // an fehlenden Informationen // an den Empfehlungen der Lehrer | 1
+? Welche Hürde ist weniger sichtbar? | Which hurdle is less visible? | die Höhe der Studiengebühren // der Numerus clausus // fehlende Vorbilder und Ansprechpartner in der Familie | 3
+? Warum halten Fachleute frühe Sprachförderung für so wichtig? | Why do experts consider early language support so important? | Weil sie am billigsten ist. // Weil Rückstände später schwer aufzuholen sind. // Weil Eltern sie verlangen. | 2
+? Was werfen Kritiker den Förderprogrammen vor? | What do critics accuse the support programs of? | Sie änderten nichts an der eigentlichen Ursache. // Sie seien zu erfolgreich. // Sie bevorzugten Akademikerkinder. | 1
+#S
+Bildung darf nicht vom Einkommen abhängen. | Education must not depend on income.
+Sie hat ein Stipendium bekommen. | She has received a scholarship.
+Das Studium setzt gute Noten voraus. | The degree program requires good grades.
+Die Abbrecherquote ist zu hoch. | The dropout rate is too high.
+Trotz aller Hürden hat er promoviert. | Despite all the hurdles he earned a doctorate.
+Viele Kinder sind benachteiligt. | Many children are disadvantaged.
+Begabung allein reicht oft nicht aus. | Talent alone is often not enough.
+Wir brauchen mehr frühe Förderung. | We need more early support.
+#K Bildung und Herkunft | Education and background
+Meiner Ansicht nach hängt der Bildungserfolg in vielen Ländern zu stark von der sozialen Herkunft ab. | In my view, educational success in many countries depends too heavily on social background.
+Kinder aus wohlhabenden Familien erhalten Nachhilfe, Auslandsaufenthalte und nützliche Kontakte. | Children from affluent families receive tutoring, stays abroad and useful contacts.
+Andere müssen neben der Schule arbeiten und haben niemanden, der ihnen bei den Hausaufgaben hilft. | Others have to work alongside school and have nobody to help them with their homework.
+Trotz gleicher Begabung haben sie deshalb deutlich schlechtere Chancen. | Despite equal talent, they therefore have significantly worse chances.
+Für besonders wichtig halte ich eine gezielte Förderung schon im Kindergarten. | I consider targeted support as early as kindergarten particularly important.
+Darüber hinaus sollten Stipendien bekannter gemacht und einfacher beantragt werden können. | In addition, scholarships should be made better known and easier to apply for.
+Chancengleichheit entsteht nicht von selbst, sie setzt politischen Willen voraus. | Equal opportunity does not arise by itself; it requires political will.
+? Hängt Bildungserfolg Ihrer Erfahrung nach von der Herkunft ab? | In your experience, does educational success depend on background? | Meiner Erfahrung nach spielt die Herkunft eine erhebliche Rolle. Wer zu Hause Unterstützung und Vorbilder hat, findet sich im Bildungssystem deutlich leichter zurecht. | In my experience, background plays a considerable role. Those who have support and role models at home find their way through the education system much more easily. | die soziale Herkunft · eine Rolle spielen
+? Sollte ein Studium Ihrer Meinung nach kostenlos sein? | In your opinion, should university education be free? | Ich bin der Ansicht, dass Studiengebühren begabte junge Menschen aus ärmeren Familien abschrecken. Bildung ist eine Investition, von der die gesamte Gesellschaft profitiert. | I take the view that tuition fees deter talented young people from poorer families. Education is an investment from which the whole of society benefits. | die Studiengebühren · profitieren von
+? Was könnte man tun, um benachteiligte Kinder besser zu fördern? | What could be done to better support disadvantaged children? | Man könnte mehr Ganztagsschulen einrichten und die Sprachförderung im Kindergarten ausbauen. Außerdem halte ich Mentorenprogramme für sinnvoll, weil persönliche Vorbilder sehr motivieren. | More all-day schools could be set up and language support in kindergarten expanded. I also consider mentoring programs worthwhile because personal role models are very motivating. | benachteiligt · die Förderung
+
+@ C1 u12 🧳 Migration und Identität | Migration and identity
+G Talk about belonging, roots and living between cultures | Describe experiences of exclusion and of enrichment | Understand what the prefixes be-, ent-, er-, ver- and zer- add to a verb
+#W
+die Zugehörigkeit | belonging, affiliation |  | Das Gefühl der Zugehörigkeit entsteht nicht durch einen Pass allein. | A sense of belonging does not come from a passport alone.
+die Identität | identity |  | Sprache ist ein wesentlicher Teil der eigenen Identität. | Language is an essential part of one's own identity.
+die Wurzeln | roots (plural; also figurative) | 🌱~ | Obwohl sie in Köln geboren ist, fühlt sie sich ihren iranischen Wurzeln verbunden. | Although she was born in Cologne, she feels connected to her Iranian roots.
+die Entwurzelung | uprooting |  | Viele Geflüchtete beschreiben die erste Zeit als schmerzhafte Entwurzelung. | Many refugees describe the first period as a painful uprooting.
+der Migrationshintergrund | migration background |  | Rund ein Viertel der Bevölkerung hat einen Migrationshintergrund. | Around a quarter of the population has a migration background.
+die Diaspora | diaspora |  | Die iranische Diaspora ist in Hamburg und Köln besonders groß. | The Iranian diaspora is particularly large in Hamburg and Cologne.
+die doppelte Staatsbürgerschaft | dual citizenship | 🪪~ | Seit der Reform ist die doppelte Staatsbürgerschaft grundsätzlich erlaubt. | Since the reform, dual citizenship has been permitted in principle.
+die Ausgrenzung | exclusion, marginalization |  | Ausgrenzung beginnt oft mit scheinbar harmlosen Bemerkungen. | Exclusion often begins with seemingly harmless remarks.
+die Diskriminierung | discrimination |  | Diskriminierung bei der Wohnungssuche ist verboten, aber schwer nachzuweisen. | Discrimination when looking for an apartment is prohibited but hard to prove.
+die Teilhabe | participation (in society) |  | Ohne Sprachkenntnisse ist gesellschaftliche Teilhabe kaum möglich. | Without language skills, participation in society is hardly possible.
+sich zugehörig fühlen | to feel that one belongs |  | Erst im Sportverein fühlte er sich wirklich zugehörig. | Only in the sports club did he really feel that he belonged.
+zwischen den Stühlen sitzen | to be caught between two stools, to belong to neither side |  | Als Kind zweier Kulturen hatte sie oft das Gefühl, zwischen den Stühlen zu sitzen. | As a child of two cultures, she often felt caught between two stools.
+die Aufnahmegesellschaft | host society |  | Integration verlangt auch von der Aufnahmegesellschaft Offenheit. | Integration also demands openness from the host society.
+die Anpassung | adaptation, adjustment |  | Anpassung bedeutet nicht, die eigene Kultur aufzugeben. | Adaptation does not mean giving up one's own culture.
+die Bereicherung | enrichment |  | Viele empfinden die kulturelle Vielfalt ihrer Stadt als Bereicherung. | Many regard the cultural diversity of their city as an enrichment.
+etw. bewahren | to preserve something, to maintain something |  | Die Großeltern möchten, dass die Enkel ihre Muttersprache bewahren. | The grandparents want their grandchildren to preserve their native language.
+#P
+Wo kommst du denn eigentlich her? | So where are you actually from?
+Ich fühle mich in beiden Welten zu Hause. | I feel at home in both worlds.
+Heimat ist für mich kein Ort, sondern ein Gefühl. | For me, home is not a place but a feeling.
+Das hat mich tief verletzt. | That hurt me deeply.
+Ich möchte nicht in eine Schublade gesteckt werden. | I don't want to be pigeonholed.
+Man gehört nie ganz dazu. | You never quite belong.
+Man kann an zwei Orten zu Hause sein. | You can be at home in two places.
+Ich bin hier längst angekommen. | I arrived here long ago; this has long been my home.
+#D Die Frage nach der Herkunft | The question of origin | A Roya f | B Henrik m
+A: Henrik, darf ich dich etwas Persönliches fragen? Es beschäftigt mich seit der Feier gestern. | Henrik, may I ask you something personal? It has been on my mind since the party yesterday.
+B: Sicher. Ist etwas vorgefallen? | Sure. Did something happen?
+A: Ein Gast hat mich dreimal gefragt, wo ich wirklich herkomme. Dabei bin ich in Bochum geboren. | A guest asked me three times where I really come from. Yet I was born in Bochum.
+B: Vermutlich war das bloß Neugier. Ich hätte mir bei so einer Frage nichts gedacht. | That was probably just curiosity. I wouldn't have thought anything of a question like that.
+A: Einmal ist es Neugier. Beim dritten Mal heißt es: Du gehörst nicht ganz dazu. | Once is curiosity. The third time it means: you don't quite belong.
+B: So habe ich das noch nie betrachtet. Mich fragt natürlich niemand, obwohl meine Großeltern aus Dänemark stammen. | I've never looked at it that way. Nobody asks me, of course, although my grandparents come from Denmark.
+A: Eben. Ich rede gern über die Heimat meiner Eltern, aber nicht als Antwort auf einen Verdacht. | Exactly. I like talking about my parents' homeland, but not as an answer to a suspicion.
+B: Wie hätte er denn fragen sollen, ohne dich zu verletzen? | How should he have asked without hurting you?
+A: Er hätte abwarten können, bis ich selbst davon erzähle. Oder fragen, woher mein Name stammt. | He could have waited until I talk about it myself. Or asked where my name comes from.
+B: Das leuchtet mir ein. Danke, dass du es mir erklärt hast, statt dich nur zu ärgern. | That makes sense to me. Thank you for explaining it to me instead of just getting annoyed.
+#G Bewahren, entwurzeln, erkämpfen, verlernen, zerreißen | What inseparable prefixes mean
+E: The inseparable prefixes change the meaning of a verb in fairly regular ways. Recognizing them helps you guess unknown words.\n**be-** makes a verb transitive or directs the action at an object: antworten auf → eine Frage **be**antworten; **be**wahren, **be**reichern, **be**nachteiligen.\n**ent-** means *away, out of, removing*: **ent**wurzeln (to uproot), **ent**fremden (to alienate), **ent**decken, **ent**lassen, **ent**stehen (to come into being).\n**er-** often means *to achieve or obtain by an action*, or the beginning of a state: **er**kämpfen (to win by fighting), **er**arbeiten, **er**lernen, **er**kennen, **er**reichen.\n**ver-** has several meanings: a **change** (**ver**ändern, **ver**bessern), **doing something wrong** (sich **ver**laufen, sich **ver**sprechen), or *away* / *losing* (**ver**lernen, **ver**lassen, **ver**treiben).\n**zer-** means *apart, into pieces*: **zer**reißen, **zer**stören, **zer**brechen.\nAll these verbs form the participle **without ge-**: bewahrt, entwurzelt, erkämpft, verlernt, zerrissen.
+TH: prefix ¦ typical meaning ¦ examples
+T: be- ¦ directs the action at an object ¦ beantworten, bewahren, bereichern
+T: ent- ¦ away, removing ¦ entwurzeln, entfremden, entstehen
+T: er- ¦ achieving, obtaining ¦ erkämpfen, erlernen, erreichen
+T: ver- ¦ change, mistake, loss ¦ verändern, sich verlaufen, verlernen
+T: zer- ¦ apart, into pieces ¦ zerreißen, zerstören, zerbrechen
+X: Viele Kinder verlernen die Sprache ihrer Großeltern. | Many children forget the language of their grandparents.
+X: Die Familie fühlte sich zwischen zwei Ländern zerrissen. | The family felt torn between two countries.
+X: Frauen mussten sich das Wahlrecht erst erkämpfen. | Women first had to fight to win the right to vote.
+X: Nach zwanzig Jahren im Ausland hatte er sich von seiner Heimat entfremdet. | After twenty years abroad he had become alienated from his homeland.
+c: Wer lange im Ausland lebt, kann seine Muttersprache teilweise ___. | erlernen // verlernen // belernen | 2 | People who live abroad for a long time can partly forget their native language. | ver- can express a loss: verlernen = to forget how to do something.
+c: Der Krieg hat ganze Städte ___. | zerstört // entstört // erstört | 1 | The war destroyed entire cities. | zer- means apart, into pieces → zerstören.
+c: Die zweite Generation hat sich viele Rechte erst ___ müssen. | bekämpfen // verkämpfen // erkämpfen | 3 | The second generation first had to fight to win many rights. | er- means to obtain something through an action → erkämpfen.
+t: Durch den Umzug wurden die Kinder aus ihrer Umgebung ___. {Wurzel} | entwurzelt | Through the move the children were uprooted from their surroundings. | ent- means away, removing: entwurzeln; the participle has no ge-.
+t: Kulturelle Vielfalt kann eine Gesellschaft ___. {reich} | bereichern | Cultural diversity can enrich a society. | be- + reich + -ern makes a transitive verb: etwas bereichern.
+o: Ich habe mich in der Altstadt verlaufen. | I got lost in the old town.
+r: Use a verb with be- and an accusative object. | Sie hat nicht auf meine Frage geantwortet. | Sie hat meine Frage nicht ___. | beantwortet | She did not answer my question. | antworten auf + accusative becomes transitive with be-: eine Frage beantworten, participle without ge-.
+f: Which sentence fits the situation? | Er wollte „Guten Abend“ sagen, sagte aber „Guten Morgen“. | Er hat sich versprochen. // Er hat sich besprochen. // Er hat sich entsprochen. | 1 | He made a slip of the tongue. | ver- can mean doing something wrong: sich versprechen = to make a slip of the tongue.
+#R Weder noch oder sowohl als auch? | Neither nor, or both?
+Die Schriftstellerin Nilufar Azadi kam mit sieben Jahren aus Teheran nach Hannover. | The writer Nilufar Azadi came from Tehran to Hanover at the age of seven.
+In einem viel beachteten Essay beschreibt sie, wie sich ihr Verhältnis zu beiden Ländern im Laufe der Jahre gewandelt hat. | In a widely noted essay she describes how her relationship with both countries has changed over the years.
+Als Kind wollte sie vor allem eines: nicht auffallen. | As a child she wanted one thing above all: not to stand out.
+Sie schämte sich für den Akzent ihrer Eltern und bat ihre Mutter, ihr statt Reis mit Kräutern belegte Brote in die Schule mitzugeben. | She was ashamed of her parents' accent and asked her mother to give her sandwiches to take to school instead of rice with herbs.
+Zu Hause sprach sie Persisch, auf dem Schulhof ein Deutsch, das akzentfreier war als das mancher Mitschüler. | At home she spoke Persian; in the schoolyard she spoke a German that was more accent-free than that of some of her classmates.
+Dennoch blieb sie für viele die Ausländerin, und bei Besuchen in Teheran nannten die Cousinen sie die Deutsche. | Nevertheless, to many she remained the foreigner, and on visits to Tehran her cousins called her the German.
+Lange empfand sie diesen Zustand als Mangel, als ein Leben zwischen den Stühlen. | For a long time she felt this state to be a deficiency, a life between two stools.
+Überall schien ihr ein Stück zu fehlen, um ganz dazuzugehören. | Everywhere a piece seemed to be missing for her to belong completely.
+Der Wendepunkt kam, als sie während des Studiums begann, persische Lyrik ins Deutsche zu übersetzen. | The turning point came when, during her studies, she began translating Persian poetry into German.
+Plötzlich war gerade das gefragt, was sie bisher versteckt hatte. | Suddenly the very thing she had previously hidden was in demand.
+Sie konnte etwas, was nur wenige konnten: zwei Sprachen von innen heraus verstehen. | She could do something only a few could: understand two languages from the inside.
+Aus dem Weder-noch wurde allmählich ein Sowohl-als-auch. | The neither-nor gradually became a both-and.
+Heute hält Azadi die Vorstellung, ein Mensch müsse sich für eine einzige Zugehörigkeit entscheiden, für überholt. | Today Azadi considers the idea that a person must decide on a single affiliation to be outdated.
+Identität sei kein Kuchen, bei dem ein größeres Stück für das eine Land ein kleineres für das andere bedeute. | Identity, she says, is not a cake in which a bigger slice for one country means a smaller one for the other.
+Ebenso entschieden wendet sie sich allerdings gegen die Verklärung des Lebens in zwei Kulturen. | She is just as firmly opposed, however, to romanticizing life in two cultures.
+Wer von Bereicherung spreche, dürfe die Erfahrungen von Ausgrenzung nicht verschweigen, die viele Zugewanderte bis heute machten. | Those who speak of enrichment, she says, must not conceal the experiences of exclusion that many immigrants still have today.
+Zugehörigkeit könne man sich nicht allein erarbeiten, sie müsse einem auch gewährt werden. | Belonging cannot be earned by one's own efforts alone, she argues; it also has to be granted.
+Ihr Essay endet mit dem Satz, Heimat sei für sie dort, wo niemand mehr frage, woher sie eigentlich komme. | Her essay ends with the sentence that home, for her, is where nobody asks anymore where she actually comes from.
+? Was wünschte sich Nilufar Azadi als Kind? | What did Nilufar Azadi wish for as a child? | möglichst wenig aufzufallen // möglichst bald nach Teheran zurückzukehren // Schriftstellerin zu werden | 1
+? Wie wurde sie in den beiden Ländern gesehen? | How was she seen in the two countries? | In beiden Ländern galt sie als Einheimische. // In Deutschland galt sie als Ausländerin, im Iran als Deutsche. // Im Iran wurde sie wegen ihres Akzents bewundert. | 2
+? Was veränderte ihre Sicht auf die eigene Situation? | What changed her view of her own situation? | ein längerer Aufenthalt in Teheran // der Erfolg ihres ersten Romans // das Übersetzen persischer Gedichte | 3
+? Was meint sie mit dem Vergleich mit dem Kuchen? | What does she mean by the comparison with the cake? | Zugehörigkeit zu einem Land verringert nicht die zu einem anderen. // Man muss seine Identität gerecht aufteilen. // Jeder Mensch hat nur eine Heimat. | 1
+? Welche Haltung nimmt Azadi insgesamt ein? | What stance does Azadi take overall? | Sie sieht das Leben in zwei Kulturen ausschließlich positiv. // Sie würdigt die Chancen, benennt aber auch die Ausgrenzung. // Sie rät Zugewanderten, ihre Herkunftskultur aufzugeben. | 2
+#S
+Ich fühle mich hier zugehörig. | I feel that I belong here.
+Sie hat die doppelte Staatsbürgerschaft. | She has dual citizenship.
+Heimat ist für mich ein Gefühl. | For me, home is a feeling.
+Er möchte seine Wurzeln nicht vergessen. | He doesn't want to forget his roots.
+Vielfalt ist eine Bereicherung. | Diversity is an enrichment.
+Niemand sollte Ausgrenzung erleben müssen. | Nobody should have to experience exclusion.
+Die Kinder bewahren ihre Muttersprache. | The children are preserving their native language.
+Ich saß lange zwischen den Stühlen. | For a long time I was caught between two stools.
+#K Was Heimat für mich bedeutet | What home means to me
+Die Frage, was Heimat für mich bedeutet, lässt sich nicht in einem Satz beantworten. | The question of what home means to me cannot be answered in one sentence.
+Ich bin in einem Land aufgewachsen und lebe seit vielen Jahren in einem anderen. | I grew up in one country and have been living in another for many years.
+Anfangs hatte ich das Gefühl, zwischen den Stühlen zu sitzen und nirgends ganz dazuzugehören. | At first I had the feeling of being caught between two stools and not quite belonging anywhere.
+Mit der Zeit habe ich erkannt, dass das eine das andere nicht ausschließt. | Over time I have realized that the one does not exclude the other.
+Meine Wurzeln bewahre ich durch die Sprache, das Essen und die Feste meiner Kindheit. | I preserve my roots through the language, the food and the festivals of my childhood.
+Gleichzeitig fühle ich mich dort zugehörig, wo meine Freunde und meine Arbeit sind. | At the same time, I feel that I belong where my friends and my work are.
+Heimat ist für mich deshalb weniger ein Ort als ein Geflecht von Beziehungen. | For me, home is therefore less a place than a web of relationships.
+? Was bedeutet Heimat für Sie persönlich? | What does home mean to you personally? | Heimat verbinde ich weniger mit einem Land als mit bestimmten Menschen und Erinnerungen. Zu Hause fühle ich mich dort, wo ich mich nicht erklären muss. | I associate home less with a country than with certain people and memories. I feel at home where I don't have to explain myself. | die Heimat · sich zugehörig fühlen
+? Kann man in zwei Kulturen gleichzeitig zu Hause sein? | Can one be at home in two cultures at the same time? | Davon bin ich überzeugt, auch wenn es nicht immer einfach ist. Man bewahrt seine Wurzeln und eignet sich zugleich Neues an, ohne dass das eine das andere verdrängt. | I am convinced of it, even if it is not always easy. You preserve your roots and at the same time acquire new things without the one displacing the other. | die Wurzeln bewahren · sich aneignen
+? Was erleichtert Zugewanderten das Ankommen in einer neuen Gesellschaft? | What makes it easier for immigrants to settle into a new society? | Entscheidend sind meines Erachtens die Sprache und persönliche Kontakte, etwa im Verein oder am Arbeitsplatz. Ebenso wichtig ist die Offenheit der Aufnahmegesellschaft. | In my opinion, the decisive factors are language and personal contacts, for instance in a club or at work. The openness of the host society is just as important. | die Aufnahmegesellschaft · die Teilhabe

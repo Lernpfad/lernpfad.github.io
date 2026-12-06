@@ -1,0 +1,208 @@
+@ C1 u15 📰 Medien und Öffentlichkeit | Media and the public sphere
+G Discuss the role of journalism, press freedom and disinformation | Assess how reliable a source is | Name your source with laut, zufolge, nach and so
+#W
+die Öffentlichkeit | the public, the public sphere |  | Der Bericht wurde erst nach Monaten der Öffentlichkeit zugänglich gemacht. | The report was made available to the public only after months.
+die Pressefreiheit | freedom of the press |  | Die Pressefreiheit ist im Grundgesetz garantiert. | Freedom of the press is guaranteed in the Basic Law.
+der öffentlich-rechtliche Rundfunk | public service broadcasting | 📺~ | Der öffentlich-rechtliche Rundfunk finanziert sich über einen Beitrag aller Haushalte. | Public service broadcasting is financed by a fee paid by all households.
+die Desinformation | disinformation |  | Gezielte Desinformation soll das Vertrauen in demokratische Institutionen untergraben. | Targeted disinformation is intended to undermine trust in democratic institutions.
+die Filterblase | filter bubble |  | In einer Filterblase begegnet man fast nur noch Meinungen, die man ohnehin teilt. | In a filter bubble you encounter almost only opinions that you share anyway.
+die Zuspitzung | exaggeration, sharpening, escalation |  | Die Zuspitzung in der Überschrift wird dem differenzierten Artikel nicht gerecht. | The pointed wording of the headline does not do justice to the nuanced article.
+die Empörung | outrage, indignation |  | Die Äußerung des Ministers löste eine Welle der Empörung aus. | The minister's remark triggered a wave of outrage.
+die Glaubwürdigkeit | credibility |  | Jeder Fehler, der nicht korrigiert wird, kostet eine Redaktion Glaubwürdigkeit. | Every error that is not corrected costs an editorial team credibility.
+die Recherche | research, investigation (journalistic) | 🔍~ | Die Recherche zu dem Skandal dauerte fast zwei Jahre. | The investigation into the scandal took almost two years.
+unabhängig | independent |  | Unabhängiger Journalismus kostet Geld, das immer weniger Leser zahlen wollen. | Independent journalism costs money that fewer and fewer readers are willing to pay.
+die Reichweite | reach (audience size); range |  | Mit emotionalen Beiträgen erzielt man in sozialen Netzwerken die größte Reichweite. | Emotional posts achieve the greatest reach on social networks.
+die Zensur | censorship |  | In vielen Ländern unterliegen die Medien einer strengen Zensur. | In many countries the media are subject to strict censorship.
+etw. einordnen | to put something into context, to classify something |  | Guter Journalismus berichtet nicht nur, er ordnet die Ereignisse auch ein. | Good journalism does not merely report; it also puts events into context.
+die Medienkompetenz | media literacy |  | Medienkompetenz sollte schon in der Grundschule vermittelt werden. | Media literacy should be taught as early as elementary school.
+reißerisch | sensationalist, lurid |  | Die reißerische Schlagzeile hatte mit dem Inhalt des Artikels wenig zu tun. | The sensationalist headline had little to do with the content of the article.
+etw. verbreiten | to spread something, to disseminate something |  | Falschmeldungen verbreiten sich schneller als ihre Richtigstellung. | False reports spread faster than their correction.
+#P
+Ist diese Quelle seriös? | Is this source reliable?
+Das ist aus dem Zusammenhang gerissen. | That has been taken out of context.
+Die Quelle halte ich für wenig vertrauenswürdig. | I consider the source not very trustworthy.
+Das wurde inzwischen widerlegt. | That has since been disproved.
+Hier werden Meinung und Bericht vermischt. | Opinion and reporting are being mixed here.
+Man sollte beide Seiten hören. | One should hear both sides.
+Das ging durch alle Medien. | That was all over the media.
+Dafür gibt es keinerlei Belege. | There is no evidence whatsoever for that.
+#D Schneller als die Wahrheit | Faster than the truth | A Miriam f | B Jonathan m
+A: Jonathan, du hast gestern einen Beitrag über das angebliche Bargeldverbot geteilt. Hast du die Quelle geprüft? | Jonathan, yesterday you shared a post about the alleged ban on cash. Did you check the source?
+B: Ehrlich gesagt nicht. Laut dem Beitrag soll die Regierung das schon beschlossen haben. | To be honest, no. According to the post, the government is said to have already decided on it.
+A: Davon stimmt nichts. Dem Finanzministerium zufolge ist lediglich eine Obergrenze für sehr hohe Barzahlungen im Gespräch. | None of that is true. According to the finance ministry, only an upper limit for very large cash payments is under discussion.
+B: Tatsächlich? Der Beitrag wirkte seriös, mit Logo und allem. | Really? The post looked reputable, with a logo and everything.
+A: Genau darauf setzen solche Seiten. Hast du gesehen, wie viele Leute sich darunter empört haben? | That is exactly what such sites count on. Did you see how many people expressed outrage below it?
+B: Ja, Tausende. Deshalb dachte ich, es müsse etwas dran sein. | Yes, thousands. That's why I thought there must be something to it.
+A: Reichweite ist kein Beleg für Glaubwürdigkeit. Empörung verbreitet sich einfach schneller als Fakten. | Reach is no proof of credibility. Outrage simply spreads faster than facts.
+B: Das ist mir jetzt peinlich. Soll ich den Beitrag löschen? | That's embarrassing for me now. Should I delete the post?
+A: Besser wäre eine kurze Richtigstellung mit einem Link zur Originalquelle. | A short correction with a link to the original source would be better.
+B: Du hast recht. Künftig lese ich mehr als die Überschrift, bevor ich etwas teile. | You're right. In future I'll read more than the headline before I share anything.
+#G Laut einer Studie, der Polizei zufolge | Naming the source
+E: News language constantly signals **where a statement comes from**. Besides reported speech with the Konjunktiv, German uses short prepositional phrases.\n**laut** + dative (or genitive in formal style) stands **before** the noun, often without an article: **laut Polizei**, **laut einer Studie**, **laut dem Bericht**.\n**zufolge** + dative stands **after** the noun: **der Polizei zufolge**, **einem Bericht zufolge**.\n**nach** + dative: **nach Angaben** des Ministeriums, **nach Auffassung** der Kritiker, **nach** Ansicht vieler Experten. *nach* can also follow its noun in fixed phrases: **meiner Meinung nach**.\n**gemäß** + dative is used for rules and laws: **gemäß** Paragraf fünf.\n**so** + name is inserted after a quotation: Die Lage sei ernst, **so** der Minister.\nAfter these phrases the verb is usually in the **indicative**, because the source is already named: **Laut** Polizei **wurden** drei Personen verletzt. The adverb **angeblich** marks an unconfirmed claim and signals the speaker's doubt.
+TH: expression ¦ position and case ¦ example
+T: laut ¦ before the noun, dative ¦ laut einer Umfrage
+T: zufolge ¦ after the noun, dative ¦ einer Umfrage zufolge
+T: nach Angaben / Ansicht ¦ before a genitive ¦ nach Angaben der Polizei
+T: so ¦ after a quotation ¦ …, so die Sprecherin.
+X: Laut einer aktuellen Umfrage vertraut nur jeder Zweite den Medien. | According to a recent survey, only one in two people trusts the media.
+X: Dem Bericht zufolge wurden Tausende gefälschte Konten gelöscht. | According to the report, thousands of fake accounts were deleted.
+X: Nach Angaben der Redaktion wurde der Fehler sofort korrigiert. | According to the editorial team, the error was corrected immediately.
+X: Die Pressefreiheit sei in Gefahr, so die Organisation. | Press freedom is in danger, according to the organization.
+c: Der Polizei ___ gab es bei der Demonstration keine Verletzten. | laut // zufolge // nach | 2 | According to the police, there were no injuries at the demonstration. | The expression follows the noun, so it must be zufolge.
+c: ___ einer neuen Studie lesen Jugendliche kaum noch Zeitung. | Laut // Zufolge // So | 1 | According to a new study, young people hardly read newspapers anymore. | Before the noun you use laut + dative.
+c: Nach ___ des Senders wurde die Sendung von zwei Millionen Menschen gesehen. | Angabe zu // Angaben // angeblich | 2 | According to the broadcaster, the program was watched by two million people. | The fixed phrase is nach Angaben + genitive.
+t: Der Beitrag sei frei erfunden, ___ die Sprecherin des Ministeriums. | so | The post was completely made up, according to the ministry's spokeswoman. | After a quotation the source is added with so + name.
+t: Der Mann soll ___ mehrere Zeitungen bestochen haben, Beweise gibt es bisher nicht. | angeblich | The man is alleged to have bribed several newspapers; there is no proof so far. | An unconfirmed claim is marked with angeblich.
+o: Laut Polizei wurde niemand verletzt. | According to the police, nobody was injured.
+r: Name the same source with zufolge. | Laut dem Wetterdienst wird es morgen stürmisch. | Dem Wetterdienst ___ wird es morgen stürmisch. | zufolge | According to the weather service, it will be stormy tomorrow. | laut stands before the noun, zufolge after it; both take the dative.
+f: Which sentence is correct? | Eine Journalistin nennt ihre Quelle. | Einem internen Bericht zufolge wusste die Firma von dem Problem. // Zufolge einem internen Bericht wusste die Firma von dem Problem. // Einen internen Bericht zufolge wusste die Firma von dem Problem. | 1 | According to an internal report, the company knew about the problem. | zufolge follows its noun and takes the dative: einem Bericht zufolge.
+#R Die Ökonomie der Empörung | The economy of outrage
+Noch nie war es so einfach, sich zu informieren, und noch nie war es so schwer, Wichtiges von Unwichtigem und Wahres von Falschem zu unterscheiden. | Never has it been so easy to get information, and never has it been so hard to distinguish the important from the unimportant and the true from the false.
+Früher entschieden Redaktionen, welche Nachrichten die Öffentlichkeit erreichten. | In the past, editorial teams decided which news reached the public.
+Heute übernehmen diese Auswahl zunehmend Algorithmen, deren einziges Kriterium die Aufmerksamkeit ist. | Today this selection is increasingly made by algorithms whose sole criterion is attention.
+Was häufig angeklickt, kommentiert und geteilt wird, bekommen noch mehr Menschen zu sehen. | Whatever is frequently clicked on, commented on and shared is shown to even more people.
+Einer Untersuchung einer amerikanischen Universität zufolge verbreiten sich falsche Meldungen in sozialen Netzwerken sechsmal so schnell wie zutreffende. | According to a study by an American university, false reports spread six times as fast on social networks as accurate ones.
+Der Grund liegt weniger in böser Absicht als in der menschlichen Natur. | The reason lies less in malicious intent than in human nature.
+Überraschende und empörende Inhalte lösen stärkere Gefühle aus, und was uns aufregt, teilen wir bereitwilliger. | Surprising and outrageous content triggers stronger feelings, and we share more readily what upsets us.
+Für seriöse Medien entsteht daraus ein Dilemma. | This creates a dilemma for reputable media.
+Sorgfältige Recherche kostet Zeit und Geld, während eine reißerische Überschrift in Sekunden geschrieben ist. | Careful research costs time and money, whereas a sensationalist headline is written in seconds.
+Wer um Klicks konkurriert, gerät in Versuchung, selbst zuzuspitzen und zu vereinfachen. | Those who compete for clicks are tempted to exaggerate and simplify themselves.
+Der öffentlich-rechtliche Rundfunk ist von diesem Druck zwar weniger abhängig, muss sich aber den Vorwurf gefallen lassen, zu einseitig zu berichten. | Public service broadcasting is admittedly less dependent on this pressure but has to put up with the accusation of reporting too one-sidedly.
+Hinzu kommt, dass viele Menschen Nachrichten nur noch in ihrer Filterblase wahrnehmen. | In addition, many people now take in news only within their filter bubble.
+Wer überwiegend Beiträge sieht, die die eigene Meinung bestätigen, hält Andersdenkende leicht für uninformiert oder böswillig. | People who mostly see posts that confirm their own opinion easily regard those who think differently as uninformed or malicious.
+Gegen diese Entwicklung gibt es kein einfaches Mittel. | There is no simple remedy against this development.
+Technische Lösungen wie automatische Filter erkennen Ironie und Zitate bislang nur unzuverlässig. | Technical solutions such as automatic filters have so far recognized irony and quotations only unreliably.
+Gesetze, die Plattformen zum Löschen verpflichten, geraten schnell in Konflikt mit der Meinungsfreiheit. | Laws that oblige platforms to delete content quickly come into conflict with freedom of expression.
+Viele Fachleute setzen deshalb auf Medienkompetenz. | Many experts therefore rely on media literacy.
+In Finnland lernen bereits Grundschüler, Quellen zu prüfen und Werbung von Berichten zu unterscheiden. | In Finland, even elementary school pupils learn to check sources and to distinguish advertising from reporting.
+Das Land gilt in Vergleichsstudien seit Jahren als besonders widerstandsfähig gegen Desinformation. | In comparative studies the country has for years been considered particularly resistant to disinformation.
+Am Ende, so der Medienforscher Klaus Reinhardt, sei jeder Einzelne gefragt, vor dem Teilen einen Moment innezuhalten. | In the end, according to the media researcher Klaus Reinhardt, it is up to each individual to pause for a moment before sharing.
+? Wer wählt heute zunehmend aus, welche Nachrichten wir sehen? | Who increasingly selects which news we see today? | Redaktionen // Algorithmen // staatliche Behörden | 2
+? Warum verbreiten sich falsche Meldungen schneller? | Why do false reports spread faster? | Weil sie stärkere Gefühle auslösen. // Weil sie von Redaktionen bevorzugt werden. // Weil sie kürzer sind. | 1
+? Worin besteht das Dilemma seriöser Medien? | What is the dilemma of reputable media? | Sie dürfen keine Meinungen veröffentlichen. // Sie haben keinen Zugang zu sozialen Netzwerken. // Gründliche Arbeit ist teuer, während Zuspitzung Klicks bringt. | 3
+? Warum sind Löschgesetze umstritten? | Why are deletion laws controversial? | Weil sie zu teuer sind. // Weil sie die Meinungsfreiheit berühren. // Weil Plattformen sie ignorieren. | 2
+? Was lässt sich aus dem finnischen Beispiel schließen? | What can be concluded from the Finnish example? | Frühe Medienbildung macht eine Gesellschaft widerstandsfähiger. // Soziale Netzwerke sollten verboten werden. // Grundschüler sollten keine Nachrichten lesen. | 1
+#S
+Die Quelle ist nicht vertrauenswürdig. | The source is not trustworthy.
+Laut Polizei gab es keine Verletzten. | According to the police, there were no injuries.
+Empörung verbreitet sich schnell. | Outrage spreads quickly.
+Die Pressefreiheit ist ein Grundrecht. | Freedom of the press is a fundamental right.
+Das wurde längst widerlegt. | That was disproved long ago.
+Guter Journalismus ordnet ein. | Good journalism puts things into context.
+Die Schlagzeile ist reißerisch. | The headline is sensationalist.
+Wir brauchen unabhängige Medien. | We need independent media.
+#K Wie ich mich informiere | How I keep myself informed
+Ich möchte kurz schildern, wie ich mich über das Tagesgeschehen informiere. | I'd like to describe briefly how I keep up with current events.
+Morgens höre ich die Nachrichten im öffentlich-rechtlichen Rundfunk, weil ich sie für zuverlässig halte. | In the morning I listen to the news on public radio because I consider it reliable.
+Bei wichtigen Themen lese ich zusätzlich zwei Zeitungen mit unterschiedlicher politischer Ausrichtung. | On important topics I additionally read two newspapers with different political leanings.
+So merke ich schnell, wo berichtet und wo bereits bewertet wird. | That way I quickly notice where there is reporting and where there is already evaluation.
+Sozialen Netzwerken begegne ich mit Vorsicht, denn dort verbreitet sich Empörung schneller als Fakten. | I approach social networks with caution because outrage spreads faster than facts there.
+Bevor ich etwas teile, prüfe ich grundsätzlich die ursprüngliche Quelle. | Before I share anything, I check the original source as a matter of principle.
+Das kostet Zeit, schützt mich aber davor, selbst Falschmeldungen zu verbreiten. | That takes time, but it protects me from spreading false reports myself.
+? Welchen Medien vertrauen Sie und warum? | Which media do you trust, and why? | Am meisten vertraue ich Medien, die ihre Quellen offenlegen und Fehler öffentlich korrigieren. Reißerische Schlagzeilen machen mich dagegen misstrauisch. | I trust most those media that disclose their sources and correct errors publicly. Sensationalist headlines, by contrast, make me suspicious. | die Quelle · die Glaubwürdigkeit
+? Wie erkennt man eine Falschmeldung? | How can you recognize a false report? | Verdächtig ist eine Meldung, wenn keine Quelle genannt wird und sie starke Empörung auslösen soll. Dann prüfe ich, ob seriöse Redaktionen ebenfalls darüber berichten. | A report is suspicious if no source is named and it is meant to trigger strong outrage. Then I check whether reputable editorial teams are reporting on it too. | die Empörung · etw. prüfen
+? Sollten soziale Netzwerke stärker kontrolliert werden? | Should social networks be controlled more strictly? | Einerseits halte ich Regeln gegen gezielte Desinformation für notwendig. Andererseits darf daraus keine Zensur werden, die die Meinungsfreiheit einschränkt. | On the one hand, I consider rules against targeted disinformation necessary. On the other hand, this must not turn into censorship that restricts freedom of expression. | die Desinformation · die Zensur
+
+@ C1 u16 🧭 Freiheit und Verantwortung | Freedom and responsibility
+G Discuss moral dilemmas and where personal freedom ends | Justify a position and respond to objections | Form conditional clauses without wenn: verb first, sofern, vorausgesetzt, es sei denn
+#W
+die Verantwortung | responsibility; Verantwortung übernehmen für + A = to take responsibility for |  | Wer Freiheit will, muss auch Verantwortung übernehmen. | Those who want freedom must also take responsibility.
+das Gewissen | conscience |  | Er konnte die Entscheidung nicht mit seinem Gewissen vereinbaren. | He could not reconcile the decision with his conscience.
+der Grundsatz | principle (plural: die Grundsätze) |  | Sie blieb ihren Grundsätzen auch unter Druck treu. | She remained true to her principles even under pressure.
+das Dilemma | dilemma |  | Die Ärztin stand vor einem Dilemma, für das es keine richtige Lösung gab. | The doctor faced a dilemma for which there was no right solution.
+die Tugend | virtue |  | Geduld gilt in vielen Kulturen als Tugend. | Patience is regarded as a virtue in many cultures.
+die Selbstbestimmung | self-determination |  | Das Recht auf Selbstbestimmung endet dort, wo andere gefährdet werden. | The right to self-determination ends where others are endangered.
+das Gemeinwohl | the common good |  | Politiker sollten dem Gemeinwohl dienen und nicht einzelnen Interessen. | Politicians should serve the common good and not individual interests.
+der Eigennutz | self-interest |  | Hilfsbereitschaft aus reinem Eigennutz verdient kaum Bewunderung. | Helpfulness out of pure self-interest hardly deserves admiration.
+etw. rechtfertigen | to justify something |  | Der Zweck rechtfertigt nicht jedes Mittel. | The end does not justify every means.
+etw. verantworten | to answer for something, to take responsibility for something |  | Diese Entscheidung kann ich vor meinen Mitarbeitern nicht verantworten. | I cannot answer for this decision to my staff.
+die Willensfreiheit | free will |  | Ob der Mensch Willensfreiheit besitzt, ist unter Hirnforschern umstritten. | Whether humans possess free will is disputed among brain researchers.
+die Gleichgültigkeit | indifference |  | Schlimmer als offene Ablehnung ist oft die Gleichgültigkeit. | Indifference is often worse than open rejection.
+die Zivilcourage | moral courage, civil courage |  | Es erfordert Zivilcourage, einzugreifen, wenn jemand beleidigt wird. | It takes moral courage to step in when someone is being insulted.
+etw. hinterfragen | to question something critically |  | Man sollte auch die eigenen Überzeugungen regelmäßig hinterfragen. | You should regularly question your own convictions too.
+die Vernunft | reason (the faculty of rational thought) |  | Die Aufklärung setzte auf die Vernunft statt auf den Glauben an Autoritäten. | The Enlightenment relied on reason rather than on belief in authorities.
+die Einsicht | insight, realization, understanding |  | Die Einsicht, einen Fehler gemacht zu haben, kam leider zu spät. | The realization that he had made a mistake unfortunately came too late.
+#P
+Das kann ich mit meinem Gewissen nicht vereinbaren. | I cannot reconcile that with my conscience.
+Wo hört Freiheit auf? | Where does freedom end?
+Das muss jeder für sich selbst entscheiden. | Everyone has to decide that for themselves.
+Der Zweck heiligt nicht die Mittel. | The end does not justify the means.
+Schweigen ist auch eine Entscheidung. | Remaining silent is also a decision.
+Dafür stehe ich gerade. | I'll take the blame for that; I answer for it.
+Das ist eine Frage des Prinzips. | That is a matter of principle.
+Es kommt auf die Umstände an. | It depends on the circumstances.
+#D Wegsehen oder eingreifen? | Look away or step in? | A Dorothea f | B Malte m
+A: Malte, du wirkst so nachdenklich. Ist heute in der Bahn etwas vorgefallen? | Malte, you seem so thoughtful. Did something happen on the train today?
+B: Ja. Zwei Männer haben eine junge Frau belästigt, und der ganze Wagen hat geschwiegen. Ich auch. | Yes. Two men harassed a young woman, and the whole car stayed silent. Me too.
+A: Und nun machst du dir Vorwürfe. | And now you're blaming yourself.
+B: Allerdings. Hätte ich etwas gesagt, wären vielleicht andere aufgestanden. | Indeed. Had I said something, others might perhaps have stood up.
+A: Vielleicht. Es hätte aber auch gefährlich werden können. Niemand ist verpflichtet, den Helden zu spielen. | Perhaps. But it could also have become dangerous. Nobody is obliged to play the hero.
+B: Mag sein. Doch Gleichgültigkeit lässt sich damit nicht rechtfertigen. | Maybe. Yet indifference cannot be justified by that.
+A: Zwischen Heldentum und Gleichgültigkeit gibt es einiges: den Fahrer verständigen, die Frau ansprechen, andere um Hilfe bitten. | Between heroism and indifference there is quite a lot: informing the driver, speaking to the woman, asking others for help.
+B: Daran habe ich in dem Moment gar nicht gedacht. Ich war wie gelähmt. | I didn't think of that at all in that moment. I was as if paralyzed.
+A: Das geht den meisten so. Je mehr Menschen anwesend sind, desto weniger fühlt sich der Einzelne zuständig. | That happens to most people. The more people are present, the less responsible the individual feels.
+B: Sollte ich noch einmal in eine solche Lage geraten, werde ich wenigstens den Notruf wählen. | Should I get into such a situation again, I will at least call the emergency number.
+#G Hätte ich etwas gesagt, … | Conditions without wenn
+E: A condition does not have to begin with **wenn**. Formal and written German offers several alternatives.\n**Verb first:** drop *wenn* and put the conjugated verb at the beginning. The main clause often starts with **so** or **dann**: **Hätte** ich etwas gesagt, (so) wären andere aufgestanden. · **Sollte** es Probleme geben, rufen Sie mich an. (*sollte* = if by any chance) · **Kommt** er nicht, fangen wir ohne ihn an.\n**falls** (in case), **sofern** (provided that) and **solange** (as long as) introduce a subordinate clause with the verb at the end: **Sofern** niemand gefährdet **wird**, darf jeder frei entscheiden.\n**vorausgesetzt, (dass)** and **angenommen, (dass)**: with *dass* the verb goes to the end; without *dass* a normal main clause follows: **Vorausgesetzt,** alle stimmen zu, beginnen wir morgen.\n**es sei denn, (dass)** = unless: Ich greife ein, **es sei denn,** es ist zu gefährlich.\n**andernfalls / sonst** = otherwise, in a main clause: Wir müssen handeln, **andernfalls** machen wir uns mitschuldig.
+TH: form ¦ meaning ¦ example
+T: verb first ¦ if ¦ Wäre ich dort gewesen, hätte ich geholfen.
+T: sollte + infinitive ¦ if by any chance ¦ Sollte er anrufen, sag mir Bescheid.
+T: sofern / falls ¦ provided that / in case ¦ Sofern Sie einverstanden sind, …
+T: es sei denn ¦ unless ¦ …, es sei denn, es regnet.
+T: andernfalls / sonst ¦ otherwise ¦ …, andernfalls verlieren wir Zeit.
+X: Hätte sie geschwiegen, wäre der Betrug nie entdeckt worden. | Had she remained silent, the fraud would never have been discovered.
+X: Sollten Sie Zeuge einer Straftat werden, wählen Sie den Notruf. | Should you witness a crime, call the emergency number.
+X: Jeder darf seine Meinung äußern, sofern er niemanden beleidigt. | Everyone may express their opinion, provided they insult nobody.
+X: Ich helfe dir, es sei denn, du verlangst etwas Unrechtes. | I'll help you unless you ask for something wrong.
+c: ___ ich davon gewusst, hätte ich sofort etwas unternommen. | Wäre // Hätte // Würde | 2 | Had I known about it, I would have done something immediately. | wissen forms the perfect with haben; unreal past condition with the verb first → Hätte ich … gewusst.
+c: ___ Sie Fragen haben, wenden Sie sich bitte an die Leitung. | Sollten // Sollen // Hätten | 1 | Should you have any questions, please contact the management. | A possible condition with the verb first uses sollte(n) + infinitive.
+c: Wir veröffentlichen den Bericht, ___ die Betroffenen widersprechen. | sonst // es sei denn, // andernfalls | 2 | We will publish the report unless those affected object. | Unless = es sei denn, followed by a clause with normal word order.
+t: Du kannst frei entscheiden, ___ du die Folgen selbst trägst. | sofern // solange // falls // vorausgesetzt, dass | You can decide freely provided you bear the consequences yourself. | Provided that, with the verb at the end → sofern (also solange, falls).
+t: Wir müssen jetzt handeln, ___ ist es zu spät. | sonst // andernfalls | We have to act now; otherwise it will be too late. | Otherwise in a main clause, with the verb right after it → sonst / andernfalls.
+o: Sollte er anrufen, sag mir Bescheid. | Should he call, let me know.
+r: Say it without wenn. | Wenn ich mutiger gewesen wäre, hätte ich eingegriffen. | ___ ich mutiger gewesen, hätte ich eingegriffen. | Wäre | Had I been braver, I would have stepped in. | Drop wenn and move the conjugated verb to the beginning: Wäre ich … gewesen.
+f: Which sentence means the same? | Wenn du Hilfe brauchst, melde dich. | Solltest du Hilfe brauchen, melde dich. // Sollst du Hilfe brauchen, melde dich. // Solltest du Hilfe zu brauchen, melde dich. | 1 | Should you need help, get in touch. | A possible condition without wenn: Konjunktiv II solltest + infinitive without zu.
+#R Die Straßenbahn und das Gewissen | The streetcar and the conscience
+Eine Straßenbahn rast führerlos auf fünf Arbeiter zu, die auf den Gleisen stehen. | A runaway streetcar is racing toward five workers who are standing on the tracks.
+Sie können eine Weiche umstellen und den Wagen auf ein Nebengleis lenken, auf dem sich allerdings ein einzelner Arbeiter befindet. | You can throw a switch and divert the car onto a siding, on which, however, there is a single worker.
+Würden Sie es tun? | Would you do it?
+Dieses Gedankenexperiment, das die britische Philosophin Philippa Foot 1967 entwarf, beschäftigt Ethiker bis heute. | This thought experiment, devised by the British philosopher Philippa Foot in 1967, still occupies ethicists today.
+In Befragungen erklären rund neunzig Prozent der Teilnehmer, sie würden die Weiche umstellen. | In surveys around ninety percent of participants say they would throw the switch.
+Ein Leben zu opfern, um fünf zu retten, erscheint den meisten vernünftig. | Sacrificing one life in order to save five seems reasonable to most people.
+Ganz anders fällt das Ergebnis aus, sobald man die Situation leicht verändert. | The result is quite different as soon as the situation is changed slightly.
+Nun steht man auf einer Brücke über den Gleisen, neben einem sehr schweren Mann. | Now you are standing on a bridge over the tracks, next to a very heavy man.
+Stieße man ihn hinunter, käme der Wagen zum Stehen, und die fünf Arbeiter wären gerettet. | If you pushed him off, the car would come to a halt, and the five workers would be saved.
+Rein rechnerisch hat sich nichts geändert, dennoch lehnt die große Mehrheit diese Handlung entschieden ab. | In purely arithmetical terms nothing has changed, yet the great majority firmly rejects this act.
+Warum wir so unterschiedlich urteilen, erklären zwei klassische Denkschulen. | Why we judge so differently is explained by two classical schools of thought.
+Wer allein auf die Folgen schaut, muss in beiden Fällen den einen opfern, weil das Ergebnis zählt. | Those who look solely at the consequences must sacrifice the one in both cases, because the outcome counts.
+Wer dagegen von festen Grundsätzen ausgeht, hält es für unzulässig, einen Menschen als bloßes Mittel zu benutzen, selbst wenn dadurch andere gerettet würden. | Those who, by contrast, start from fixed principles consider it impermissible to use a person as a mere means, even if others would be saved thereby.
+Offenbar folgen die meisten von uns keiner der beiden Lehren konsequent. | Evidently most of us follow neither of the two doctrines consistently.
+Lange galt das Problem als reine Spielerei für Seminare. | For a long time the problem was regarded as a mere intellectual game for seminars.
+Inzwischen hat es eine überraschend praktische Bedeutung gewonnen, denn selbstfahrende Autos müssen für solche Fälle programmiert werden. | It has since acquired surprisingly practical significance, because self-driving cars have to be programmed for such cases.
+Eine deutsche Ethikkommission hat dazu einen klaren Grundsatz formuliert: Menschenleben dürfen nicht gegeneinander aufgerechnet werden, und Merkmale wie das Alter dürfen keine Rolle spielen. | A German ethics commission has formulated a clear principle on this: human lives must not be weighed against one another, and characteristics such as age must play no role.
+Ob sich diese Vorgabe technisch umsetzen lässt, ist allerdings eine offene Frage. | Whether this requirement can be implemented technically is, however, an open question.
+? Wie entscheiden sich die meisten Menschen im ersten Fall? | How do most people decide in the first case? | Sie würden nichts tun. // Sie würden die Weiche umstellen. // Sie würden die Arbeiter warnen. | 2
+? Was ändert sich im zweiten Fall? | What changes in the second case? | Man müsste einen Menschen eigenhändig hinunterstoßen. // Es sind mehr Arbeiter in Gefahr. // Die Straßenbahn fährt langsamer. | 1
+? Was sagt die Denkschule, die auf feste Grundsätze setzt? | What does the school of thought that relies on fixed principles say? | Nur das Ergebnis einer Handlung zählt. // Man soll immer möglichst viele retten. // Ein Mensch darf nicht als bloßes Mittel benutzt werden. | 3
+? Warum ist das Problem heute praktisch wichtig? | Why is the problem practically important today? | wegen der Programmierung selbstfahrender Autos // wegen neuer Straßenbahnen // wegen häufiger Unfälle auf Brücken | 1
+? Was folgt aus den unterschiedlichen Antworten in beiden Fällen? | What follows from the different answers in the two cases? | Menschen entscheiden rein rechnerisch. // Unser moralisches Urteil folgt keiner einzigen Regel. // Die meisten Menschen kennen die Philosophie gut. | 2
+#S
+Jeder trägt Verantwortung für sein Handeln. | Everyone bears responsibility for their actions.
+Mein Gewissen lässt das nicht zu. | My conscience does not allow that.
+Das kann niemand rechtfertigen. | Nobody can justify that.
+Das ist ein echtes Dilemma. | That is a real dilemma.
+Sollte er anrufen, bin ich nicht da. | Should he call, I'm not here.
+Zivilcourage erfordert Mut. | Moral courage takes courage.
+Gleichgültigkeit ist keine Lösung. | Indifference is no solution.
+Man muss vieles hinterfragen. | You have to question many things.
+#K Wo endet meine Freiheit? | Where does my freedom end?
+Ich möchte zu der Frage Stellung nehmen, wo die persönliche Freiheit endet. | I'd like to comment on the question of where personal freedom ends.
+Grundsätzlich sollte jeder Mensch selbst bestimmen dürfen, wie er lebt. | In principle, every person should be allowed to determine for themselves how they live.
+Dieses Recht auf Selbstbestimmung hat jedoch eine Grenze. | This right to self-determination has a limit, however.
+Sie verläuft dort, wo mein Handeln anderen schadet oder das Gemeinwohl gefährdet. | It runs where my actions harm others or endanger the common good.
+Wer etwa viel zu schnell durch ein Wohngebiet fährt, kann sich nicht auf seine Freiheit berufen. | Someone who drives far too fast through a residential area, for instance, cannot invoke their freedom.
+Schwieriger sind Fälle, in denen jemand nur sich selbst gefährdet. | More difficult are cases in which someone endangers only themselves.
+Hier würde ich dem Einzelnen die Entscheidung überlassen, sofern er die Folgen kennt und selbst trägt. | Here I would leave the decision to the individual, provided they know the consequences and bear them themselves.
+? Würden Sie in einer gefährlichen Situation eingreifen, um einem Fremden zu helfen? | Would you step in to help a stranger in a dangerous situation? | Das hängt von den Umständen ab. Sollte ich mich selbst in Gefahr bringen, würde ich zumindest die Polizei rufen und andere um Hilfe bitten. | That depends on the circumstances. Should I be putting myself in danger, I would at least call the police and ask others for help. | eingreifen · die Zivilcourage
+? Darf man lügen, um jemanden zu schützen? | Is it permissible to lie in order to protect someone? | In Ausnahmefällen halte ich das für vertretbar, etwa wenn dadurch ein Mensch vor Gewalt geschützt wird. Im Alltag sollte Ehrlichkeit jedoch der Grundsatz bleiben. | In exceptional cases I consider it justifiable, for instance if a person is thereby protected from violence. In everyday life, however, honesty should remain the principle. | vertretbar · der Grundsatz
+? Trägt der Einzelne Verantwortung für die Gesellschaft? | Does the individual bear responsibility for society? | Davon bin ich überzeugt. Wer von einer Gemeinschaft profitiert, sollte auch etwas zum Gemeinwohl beitragen, sei es durch Steuern, Engagement oder Zivilcourage. | I am convinced of that. Those who benefit from a community should also contribute something to the common good, be it through taxes, commitment or moral courage. | das Gemeinwohl · beitragen zu

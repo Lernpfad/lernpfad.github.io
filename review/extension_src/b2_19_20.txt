@@ -1,0 +1,205 @@
+@ B2 u19 📱 Technik im Alltag | Technology in everyday life
+G Describe technical problems and ask for help | Explain how to set up and use a device | Say what something is for with um … zu, damit and zum + infinitive
+#W
+das Gerät | device, appliance (plural: die Geräte) | 📱 | Schalten Sie das Gerät aus, bevor Sie es reinigen. | Switch the device off before you clean it.
+die Bedienungsanleitung | instruction manual, user guide | 📖~ | In der Bedienungsanleitung steht, wie man die Uhrzeit einstellt. | The manual says how to set the time.
+der Akku | rechargeable battery (plural: die Akkus) |  | Der Akku meines Handys hält nur noch einen halben Tag. | My phone's battery only lasts half a day now.
+aufladen | to charge |  | Ich muss mein Handy aufladen, es hat nur noch fünf Prozent. | I have to charge my phone; it only has five percent left.
+die Störung | malfunction, fault, disruption | ⚠~ | Wegen einer technischen Störung funktioniert das Internet heute nicht. | Because of a technical fault the internet isn't working today.
+abstürzen | to crash (computer, program) |  | Mein Computer stürzt jedes Mal ab, wenn ich das Programm öffne. | My computer crashes every time I open the program.
+die Sicherheitskopie | backup, backup copy |  | Machen Sie regelmäßig eine Sicherheitskopie Ihrer Fotos. | Make a backup of your photos regularly.
+der Router | router |  | Wenn das WLAN nicht geht, starte ich zuerst den Router neu. | When the Wi-Fi isn't working, I restart the router first.
+die Einstellung | setting (plural: die Einstellungen) |  | In den Einstellungen kann man die Sprache des Geräts ändern. | In the settings you can change the language of the device.
+aktualisieren | to update |  | Sie sollten das Programm aktualisieren, die neue Version ist sicherer. | You should update the program; the new version is safer.
+der Speicherplatz | storage space, memory |  | Ich habe keinen Speicherplatz mehr und muss alte Videos löschen. | I have no storage space left and have to delete old videos.
+das Ladekabel | charging cable | 🔗~ | Kannst du mir dein Ladekabel leihen? Ich habe meins vergessen. | Can you lend me your charging cable? I forgot mine.
+drahtlos | wireless |  | Der Drucker ist drahtlos mit dem Computer verbunden. | The printer is connected to the computer wirelessly.
+die Verbindung | connection |  | Im Zug ist die Verbindung oft so schlecht, dass man nicht telefonieren kann. | On the train the connection is often so bad that you can't make a call.
+etwas einrichten | to set something up |  | Mein Neffe hat mir das neue Tablet eingerichtet. | My nephew set up the new tablet for me.
+der Kundendienst | customer service | 📞~ | Der Kundendienst ist montags bis freitags von acht bis achtzehn Uhr erreichbar. | Customer service can be reached Monday to Friday from eight a.m. to six p.m.
+#P
+Es funktioniert nicht mehr. | It doesn't work anymore.
+Haben Sie es schon aus- und wieder eingeschaltet? | Have you tried switching it off and on again?
+Was zeigt der Bildschirm an? | What does the screen show?
+Ich kenne mich damit nicht aus. | I'm not familiar with that.
+Könnten Sie mir das Schritt für Schritt erklären? | Could you explain that to me step by step?
+Der Akku ist leer. | The battery is dead.
+Ich habe keinen Empfang. | I have no reception.
+Dafür gibt es bestimmt eine einfache Lösung. | There is surely a simple solution for that.
+#D Kein Internet | No internet | A Hannah f | B Emil m
+A: Kundendienst, mein Name ist Hannah Lindner. Was kann ich für Sie tun? | Customer service, my name is Hannah Lindner. What can I do for you?
+B: Guten Tag. Seit gestern Abend habe ich zu Hause kein Internet mehr. | Hello. Since last night I haven't had any internet at home.
+A: Das tut mir leid. Leuchtet an Ihrem Router ein rotes Licht? | I'm sorry about that. Is there a red light on your router?
+B: Ja, eine Lampe blinkt rot. Ich kenne mich damit leider nicht aus. | Yes, one light is flashing red. Unfortunately I'm not familiar with this.
+A: Kein Problem. Haben Sie das Gerät schon aus- und wieder eingeschaltet? | No problem. Have you tried switching the device off and on again?
+B: Ja, zweimal. Es hat nichts geholfen. | Yes, twice. It didn't help.
+A: Dann prüfe ich die Leitung. Einen Moment bitte … Ich sehe hier eine Störung in Ihrem Stadtviertel. | Then I'll check the line. One moment, please … I can see a fault in your neighborhood here.
+B: Und wie lange dauert es, bis alles wieder funktioniert? | And how long will it take until everything works again?
+A: Unsere Techniker arbeiten schon daran. Bis heute Abend sollte die Verbindung wieder stabil sein. | Our technicians are already working on it. By tonight the connection should be stable again.
+B: Gut. Ich brauche das Internet nämlich, um morgen von zu Hause zu arbeiten. | Good. I need the internet, you see, in order to work from home tomorrow.
+#G Um … zu, damit, zum | Saying what something is for
+E: To give a **purpose** (*in order to*, *so that*), German has three common forms.\n**um … zu + infinitive** is used when **both parts have the same subject**: **Ich** brauche das Internet, **um** von zu Hause **zu arbeiten**. With separable verbs, *zu* goes in the middle: um das Handy auf**zu**laden.\n**damit** + clause (verb at the end) is necessary when the **subjects are different**: Ich schreibe dir die Schritte auf, **damit du** das Gerät allein einrichten **kannst**. With the same subject, *damit* is possible too, but *um … zu* is shorter and more common.\n**zum + infinitive as a noun** names what a thing is for: Ich brauche ein Kabel **zum Aufladen**. Das Programm ist **zum Bearbeiten** von Fotos.\nThe question is **Wozu?** or **Wofür?**: **Wozu** brauchst du das? Do not use *für + zu*: *für zu arbeiten* is wrong.
+TH: form ¦ when ¦ example
+T: um … zu + infinitive ¦ same subject ¦ Ich rufe an, um einen Termin zu machen.
+T: damit + clause ¦ different subjects ¦ Ich rufe an, damit der Techniker kommt.
+T: zum + infinitive noun ¦ what a thing is for ¦ ein Programm zum Lernen
+X: Sie macht jede Woche eine Sicherheitskopie, um keine Daten zu verlieren. | She makes a backup every week in order not to lose any data.
+X: Ich habe dir den Link geschickt, damit du das Programm aktualisieren kannst. | I sent you the link so that you can update the program.
+X: Zum Einrichten des Geräts brauchen Sie etwa zehn Minuten. | You need about ten minutes to set up the device.
+X: Wozu ist diese Taste? | What is this button for?
+c: Ich starte den Router neu, ___ die Verbindung wieder funktioniert. | um // damit // zum | 2 | I'm restarting the router so that the connection works again. | The subjects are different (ich / die Verbindung), so you need damit + clause.
+c: Er hat den Kundendienst angerufen, um die Störung ___. | melden // gemeldet // zu melden | 3 | He called customer service to report the fault. | um is followed by zu + infinitive at the end.
+c: Ich brauche noch ein Kabel ___ Aufladen. | zum // um // damit | 1 | I still need a cable for charging. | Before an infinitive used as a noun (das Aufladen) you use zum.
+t: Sie löscht alte Videos, um mehr Speicherplatz ___ haben. | zu | She deletes old videos in order to have more storage space. | um … zu + infinitive: zu stands directly before the infinitive.
+t: Ich erkläre es langsam, ___ alle es verstehen. | damit | I'm explaining it slowly so that everyone understands it. | Different subjects (ich / alle) → damit.
+o: Wozu brauchst du dieses Gerät? | What do you need this device for?
+r: Join the sentences with um … zu. | Ich lade das Handy auf. Ich möchte später telefonieren. | Ich lade das Handy auf, um später ___. | zu telefonieren | I'm charging the phone in order to make a call later. | Same subject in both parts → um … zu + infinitive; möchte is dropped.
+f: Which sentence is correct? | Emil erklärt, warum er anruft. | Ich rufe an, damit Sie mir helfen können. // Ich rufe an, um Sie mir helfen können. // Ich rufe an, für Sie mir zu helfen. | 1 | I'm calling so that you can help me. | The subjects are different (ich / Sie), so only damit + clause is possible.
+#R Ein Tag ohne Handy | A day without a phone
+Die Journalistin Carla Winkler hat für ihre Zeitung ein Experiment gemacht: eine Woche ohne Smartphone. | The journalist Carla Winkler did an experiment for her newspaper: a week without a smartphone.
+Sie wollte herausfinden, wie abhängig sie von dem kleinen Gerät wirklich ist. | She wanted to find out how dependent she really is on the little device.
+Schon am ersten Morgen bemerkte sie das erste Problem, denn ihr Handy war auch ihr Wecker. | On the very first morning she noticed the first problem, because her phone was also her alarm clock.
+Sie verschlief und kam zwanzig Minuten zu spät in die Redaktion. | She overslept and arrived at the newsroom twenty minutes late.
+Auf dem Weg dorthin wusste sie nicht, ob ihre Bahn pünktlich war, und starrte zum ersten Mal seit Jahren einfach aus dem Fenster. | On the way there she didn't know whether her train was on time, and for the first time in years she simply stared out the window.
+Mittags wollte sie im Café bezahlen und merkte, dass sie kein Bargeld dabeihatte. | At noon she wanted to pay at the café and realized that she had no cash on her.
+Normalerweise bezahlt sie alles mit dem Handy. | Normally she pays for everything with her phone.
+Am schwierigsten war es jedoch, Freunde zu treffen. | The hardest thing, however, was meeting friends.
+Früher machte man eine feste Zeit aus und hielt sich daran. | In the past you agreed on a fixed time and stuck to it.
+Heute schreibt man kurz vorher, dass man sich verspätet oder dass man doch lieber in ein anderes Lokal geht. | Today you write shortly beforehand that you are running late or that you would rather go to a different place after all.
+Carla stand eine halbe Stunde allein vor einem Kino, weil ihre Freundin den Treffpunkt per Nachricht geändert hatte. | Carla stood alone in front of a movie theater for half an hour because her friend had changed the meeting place by message.
+Nach drei Tagen passierte allerdings etwas Unerwartetes. | After three days, however, something unexpected happened.
+Carla wurde ruhiger, schlief besser und las abends zum ersten Mal seit Langem wieder ein ganzes Buch. | Carla became calmer, slept better and in the evening read a whole book again for the first time in a long while.
+Sie merkte, dass sie vorher über hundertmal am Tag auf den Bildschirm geschaut hatte, meistens ohne Grund. | She realized that she had previously looked at the screen more than a hundred times a day, mostly for no reason.
+Am Ende der Woche schaltete sie das Handy wieder ein und fand vierhundert neue Nachrichten. | At the end of the week she switched the phone back on and found four hundred new messages.
+Nur fünf davon waren wirklich wichtig. | Only five of them were really important.
+Ganz ohne Smartphone möchte sie trotzdem nicht leben, dafür ist es im Alltag zu praktisch. | Still, she doesn't want to live entirely without a smartphone; it is too practical in everyday life for that.
+Aber sie hat die Einstellungen geändert, damit das Gerät abends keine Nachrichten mehr anzeigt. | But she has changed the settings so that the device no longer shows messages in the evening.
+? Was wollte Carla mit dem Experiment herausfinden? | What did Carla want to find out with the experiment? | Wie abhängig sie von ihrem Handy ist. // Wie lange der Akku ihres Handys hält. // Ob ihre Freunde sie vermissen. | 1
+? Warum kam sie am ersten Tag zu spät? | Why was she late on the first day? | Weil ihre Bahn Verspätung hatte. // Weil sie ohne Wecker verschlafen hatte. // Weil sie den Weg nicht fand. | 2
+? Warum wartete sie allein vor dem Kino? | Why did she wait alone in front of the movie theater? | Weil der Film ausgefallen war. // Weil ihre Freundin krank geworden war. // Weil sie die Nachricht über den neuen Treffpunkt nicht bekommen hatte. | 3
+? Was veränderte sich nach drei Tagen? | What changed after three days? | Sie wurde nervös und schlief schlecht. // Sie wurde ruhiger und las wieder ein Buch. // Sie kaufte sich ein neues Handy. | 2
+? Welche Aussage passt zu Carlas Ergebnis? | Which statement fits Carla's conclusion? | Die meisten Nachrichten sind gar nicht so wichtig. // Ohne Handy kann man heute nicht mehr arbeiten. // Man sollte Smartphones ganz abschaffen. | 1
+#S
+Mein Computer ist schon wieder abgestürzt. | My computer has crashed yet again.
+Der Akku ist fast leer. | The battery is almost dead.
+Ich muss das Programm aktualisieren. | I have to update the program.
+Hast du ein Ladekabel dabei? | Do you have a charging cable with you?
+Die Verbindung ist sehr schlecht. | The connection is very bad.
+Ich habe keinen Speicherplatz mehr. | I have no storage space left.
+Der Kundendienst hat mir sofort geholfen. | Customer service helped me right away.
+Wozu braucht man diese Einstellung? | What do you need this setting for?
+#K Mein wichtigstes Gerät | My most important device
+Das Gerät, das ich im Alltag am häufigsten benutze, ist mein Laptop. | The device I use most often in everyday life is my laptop.
+Ich brauche ihn, um zu arbeiten, zu lernen und mit meiner Familie zu telefonieren. | I need it in order to work, to study and to talk to my family.
+Jeden Abend lade ich den Akku auf, damit er am nächsten Morgen voll ist. | Every evening I charge the battery so that it is full the next morning.
+Einmal pro Woche mache ich eine Sicherheitskopie, um keine Daten zu verlieren. | Once a week I make a backup in order not to lose any data.
+Letzten Monat ist der Laptop mitten in einer Besprechung abgestürzt. | Last month the laptop crashed in the middle of a meeting.
+Zum Glück konnte mir der Kundendienst am Telefon Schritt für Schritt helfen. | Luckily customer service was able to help me step by step on the phone.
+Seitdem aktualisiere ich alle Programme regelmäßig. | Since then I have updated all programs regularly.
+? Welches technische Gerät ist für Sie am wichtigsten? Wozu benutzen Sie es? | Which technical device is most important to you? What do you use it for? | Am wichtigsten ist für mich mein Handy. Ich benutze es, um Nachrichten zu schreiben, Fahrkarten zu kaufen und den Weg zu finden. | My phone is the most important one for me. I use it to write messages, buy tickets and find my way. | um … zu · das Gerät
+? Was tun Sie, wenn ein Gerät nicht funktioniert? | What do you do when a device doesn't work? | Zuerst schalte ich das Gerät aus und wieder ein. Wenn das nicht hilft, lese ich die Bedienungsanleitung oder rufe den Kundendienst an. | First I switch the device off and on again. If that doesn't help, I read the manual or call customer service. | die Bedienungsanleitung · der Kundendienst
+? Könnten Sie eine Woche ohne Handy leben? | Could you live without a phone for a week? | Das wäre schwierig, weil ich mein Handy auch für die Arbeit brauche. Aber ein Wochenende ohne Handy würde mir bestimmt guttun. | That would be difficult because I also need my phone for work. But a weekend without a phone would surely do me good. | schwierig · guttun
+
+@ B2 u20 🌳 Natur und Tiere | Nature and animals
+G Talk about nature, animals and their protection | Explain why species are threatened | Build adjectives with -los, -reich, -arm, -frei, -voll and un-
+#W
+die Art | species; kind, type (plural: die Arten) |  | In diesem Wald leben über zweihundert Arten von Vögeln. | More than two hundred species of birds live in this forest.
+aussterben | to die out, to become extinct |  | Wenn wir nichts tun, sterben viele Tiere in den nächsten Jahren aus. | If we do nothing, many animals will die out in the coming years.
+bedroht | threatened, endangered |  | Der Eisbär gehört zu den bedrohten Tierarten. | The polar bear is one of the endangered animal species.
+der Lebensraum | habitat (plural: die Lebensräume) | 🌳~ | Durch neue Straßen verlieren viele Tiere ihren Lebensraum. | Many animals lose their habitat because of new roads.
+die Artenvielfalt | biodiversity, variety of species |  | Wiesen mit vielen Blumen sind wichtig für die Artenvielfalt. | Meadows with many flowers are important for biodiversity.
+die Biene | bee |  | Ohne Bienen gäbe es viel weniger Obst und Gemüse. | Without bees there would be much less fruit and vegetables.
+bestäuben | to pollinate |  | Bienen bestäuben die Blüten der Apfelbäume. | Bees pollinate the blossoms of the apple trees.
+der Naturschutz | nature conservation |  | Sie arbeitet ehrenamtlich bei einem Verein für Naturschutz. | She volunteers for a nature conservation association.
+das Naturschutzgebiet | nature reserve |  | Im Naturschutzgebiet darf man die Wege nicht verlassen. | In the nature reserve you are not allowed to leave the paths.
+die Landwirtschaft | agriculture, farming | 🐄~ | Die Landwirtschaft braucht viel Wasser und viel Fläche. | Agriculture needs a lot of water and a lot of land.
+die Ernte | harvest |  | Wegen des trockenen Sommers war die Ernte dieses Jahr schlecht. | Because of the dry summer the harvest was bad this year.
+das Feld | field (plural: die Felder) |  | Auf den Feldern hinter dem Dorf wächst Weizen. | Wheat grows in the fields behind the village.
+düngen | to fertilize |  | Wer zu viel düngt, schadet dem Grundwasser. | Those who fertilize too much harm the groundwater.
+heimisch | native, local (plants and animals) |  | In unserem Garten pflanzen wir nur heimische Blumen und Sträucher. | In our garden we plant only native flowers and shrubs.
+die Wildnis | wilderness |  | In Europa gibt es nur noch wenig echte Wildnis. | There is only a little real wilderness left in Europe.
+der Tierschutz | animal welfare, animal protection | 🐶~ | Der Tierschutz ist in Deutschland im Grundgesetz verankert. | Animal protection is enshrined in the constitution in Germany.
+#P
+Das steht unter Naturschutz. | That is protected by law.
+Bitte keine Tiere füttern! | Please do not feed the animals!
+Wir müssen sorgsam mit der Natur umgehen. | We must treat nature with care.
+Das ist gut für die Umwelt. | That is good for the environment.
+Die Zahl der Insekten geht zurück. | The number of insects is declining.
+Jeder kann etwas dafür tun. | Everyone can do something about it.
+Hunde sind an der Leine zu führen. | Dogs must be kept on a leash.
+Ich bin gern draußen in der Natur. | I like being outside in nature.
+#D Der wilde Garten | The wild garden | A Frieda f | B Oskar m
+A: Oskar, dein Garten sieht ja ganz anders aus! Mähst du den Rasen nicht mehr? | Oskar, your garden looks completely different! Don't you mow the lawn anymore?
+B: Nur noch zweimal im Jahr. Ich habe eine Wiese mit heimischen Blumen angelegt. | Only twice a year now. I've planted a meadow with native flowers.
+A: Warum das denn? Ist das nicht viel Arbeit? | Why is that? Isn't that a lot of work?
+B: Im Gegenteil, es ist fast mühelos. Und es hilft den Bienen, die immer weniger Nahrung finden. | On the contrary, it is almost effortless. And it helps the bees, which are finding less and less food.
+A: Stimmt, ich habe gelesen, dass viele Insektenarten bedroht sind. | True, I've read that many insect species are endangered.
+B: Genau. Ohne Insekten wird kaum eine Pflanze bestäubt, und dann fällt auch die Ernte schlechter aus. | Exactly. Without insects hardly any plant is pollinated, and then the harvest turns out worse too.
+A: Und was sagen deine Nachbarn zu dem wilden Garten? | And what do your neighbors say about the wild garden?
+B: Am Anfang fanden sie ihn unordentlich. Jetzt wollen zwei von ihnen auch eine Blumenwiese. | At first they found it untidy. Now two of them want a flower meadow too.
+A: Das ist ja erfreulich. Düngst du die Wiese eigentlich? | That's good news. Do you actually fertilize the meadow?
+B: Nein, auf keinen Fall. Wildblumen wachsen am besten auf einem nährstoffarmen Boden. | No, definitely not. Wildflowers grow best in soil that is low in nutrients.
+#G Mühelos, artenreich, giftfrei | Building adjectives
+E: German builds many adjectives from nouns with a few endings. Knowing them helps you understand new words without a dictionary.\n**-los** = without: **mühelos** (without effort), **arbeitslos**, **hilflos**, **wolkenlos**.\n**-frei** = free of (usually positive): **giftfrei**, **autofrei**, **zuckerfrei**, **kostenfrei**.\n**-arm** = with little: **nährstoffarm**, **fettarm**, **regenarm**.\n**-reich** = with a lot: **artenreich**, **waldreich**, **erfolgreich**, **vitaminreich**.\n**-voll** = full of: **wertvoll**, **liebevoll**, **sinnvoll**, **rücksichtsvoll**.\nThe prefix **un-** makes the opposite: **unordentlich**, **unbekannt**, **ungefährlich**, **unmöglich**. Between the noun and the ending there is often a linking **-s-** or **-n-**: arbeit**s**los, arte**n**reich, rücksicht**s**voll.
+TH: ending ¦ meaning ¦ examples
+T: -los ¦ without ¦ mühelos, hilflos, wolkenlos
+T: -frei ¦ free of ¦ giftfrei, autofrei, zuckerfrei
+T: -arm ¦ with little ¦ nährstoffarm, fettarm
+T: -reich ¦ with a lot ¦ artenreich, waldreich, erfolgreich
+T: -voll ¦ full of ¦ wertvoll, sinnvoll, liebevoll
+X: Das Naturschutzgebiet ist besonders artenreich. | The nature reserve is particularly rich in species.
+X: An einem wolkenlosen Tag sieht man von hier die Alpen. | On a cloudless day you can see the Alps from here.
+X: Alte Bäume sind wertvoll für viele Tiere. | Old trees are valuable for many animals.
+X: Die meisten heimischen Schlangen sind ungefährlich. | Most native snakes are harmless.
+c: Eine Region mit viel Wald ist ___. | waldlos // waldreich // waldarm | 2 | A region with a lot of forest is rich in forests. | -reich means with a lot of → waldreich.
+c: Ein Garten ohne Gift ist ___. | giftfrei // giftvoll // giftreich | 1 | A garden without poison is poison-free. | -frei means free of something → giftfrei.
+c: Es ist ___, den Müll im Wald liegen zu lassen. | rücksichtsvoll // rücksichtsreich // rücksichtslos | 3 | It is inconsiderate to leave trash lying in the forest. | -los means without: rücksichtslos = without consideration.
+t: Der Himmel war blau und ___. {ohne Wolken} | wolkenlos | The sky was blue and cloudless. | Without = -los, with a linking -n-: wolkenlos.
+t: Dieses Tier ist nicht gefährlich, es ist ___. | ungefährlich | This animal is not dangerous; it is harmless. | The prefix un- makes the opposite → ungefährlich.
+o: Alte Wälder sind besonders wertvoll. | Old forests are particularly valuable.
+r: Say it with one adjective ending in -reich. | In diesem Gebiet gibt es viele Arten. | Dieses Gebiet ist sehr ___. | artenreich | This area is very rich in species. | With a lot of = -reich, with a linking -n-: artenreich.
+f: Which sentence says the same? | Auf der Insel fahren keine Autos. | Die Insel ist autofrei. // Die Insel ist autoreich. // Die Insel ist autovoll. | 1 | The island is car-free. | No cars = free of cars → autofrei.
+#R Die Rückkehr der Wölfe | The return of the wolves
+Über hundertfünfzig Jahre lang gab es in Deutschland keine Wölfe. | For more than a hundred and fifty years there were no wolves in Germany.
+Die Menschen hatten sie gejagt, bis die Art hier ausgestorben war. | People had hunted them until the species had died out here.
+Im Jahr 2000 wurden in Sachsen zum ersten Mal wieder junge Wölfe in der Wildnis geboren. | In the year 2000, young wolves were born in the wild again for the first time, in Saxony.
+Ihre Eltern waren aus Polen eingewandert. | Their parents had migrated from Poland.
+Seitdem ist die Zahl der Tiere stark gestiegen, und heute leben wieder über tausend Wölfe im Land. | Since then the number of animals has risen sharply, and today more than a thousand wolves live in the country again.
+Für den Naturschutz ist das ein großer Erfolg. | For nature conservation this is a great success.
+Der Wolf steht unter strengem Schutz und darf nicht gejagt werden. | The wolf is under strict protection and may not be hunted.
+Biologen betonen, dass er eine wichtige Rolle im Wald spielt. | Biologists emphasize that it plays an important role in the forest.
+Er frisst vor allem kranke und schwache Rehe und sorgt so dafür, dass junge Bäume besser wachsen können. | It eats mainly sick and weak deer and thus ensures that young trees can grow better.
+Doch nicht alle freuen sich über seine Rückkehr. | But not everyone is happy about its return.
+Schäfer und Bauern haben in den letzten Jahren Tausende Schafe und Ziegen verloren. | Shepherds and farmers have lost thousands of sheep and goats in recent years.
+Zwar bezahlt der Staat für jedes getötete Tier und für hohe Zäune, aber der Aufwand bleibt groß. | The state does pay for every animal killed and for high fences, but the effort remains considerable.
+Manche Schäfer schlafen im Sommer neben ihren Herden oder kaufen spezielle Hunde zum Schutz. | Some shepherds sleep next to their flocks in summer or buy special dogs for protection.
+In einigen Dörfern haben auch Eltern Angst, ihre Kinder allein in den Wald zu lassen. | In some villages parents are also afraid to let their children go into the forest alone.
+Fachleute halten diese Angst für unbegründet, denn Wölfe sind scheu und meiden Menschen. | Experts consider this fear unfounded because wolves are shy and avoid people.
+Seit der Rückkehr der Tiere ist in Deutschland kein einziger Mensch von einem Wolf angegriffen worden. | Since the animals returned, not a single person in Germany has been attacked by a wolf.
+Trotzdem fordern einige Politiker, dass man Wölfe in bestimmten Regionen wieder jagen darf. | Nevertheless, some politicians are calling for wolves to be hunted again in certain regions.
+Die Diskussion zeigt, wie schwierig es ist, die Interessen von Mensch und Natur zusammenzubringen. | The debate shows how difficult it is to reconcile the interests of people and nature.
+? Warum gab es lange keine Wölfe in Deutschland? | Why were there no wolves in Germany for a long time? | Weil das Klima zu warm war. // Weil die Menschen sie gejagt hatten. // Weil es zu wenig Wald gab. | 2
+? Woher kamen die ersten Wölfe zurück? | Where did the first wolves come back from? | aus Polen // aus den Alpen // aus einem Zoo | 1
+? Warum ist der Wolf laut Biologen nützlich für den Wald? | According to biologists, why is the wolf useful for the forest? | Weil er Bäume vor Insekten schützt. // Weil er andere Wölfe fernhält. // Weil er kranke Rehe frisst und junge Bäume besser wachsen. | 3
+? Welches Problem haben Schäfer und Bauern? | What problem do shepherds and farmers have? | Sie bekommen kein Geld vom Staat. // Sie verlieren Schafe und Ziegen. // Sie dürfen keine Hunde halten. | 2
+? Wie beurteilen Fachleute die Gefahr für Menschen? | How do experts judge the danger to people? | Sie halten sie für sehr gering. // Sie warnen vor Spaziergängen im Wald. // Sie fordern, die Wölfe zu jagen. | 1
+#S
+Viele Tierarten sind bedroht. | Many animal species are endangered.
+Bienen bestäuben die Blüten. | Bees pollinate the blossoms.
+Die Ernte war dieses Jahr gut. | The harvest was good this year.
+Der Wolf stand kurz vor dem Aussterben. | The wolf was on the brink of extinction.
+Wir pflanzen nur heimische Blumen. | We plant only native flowers.
+Der Wald ist ein wichtiger Lebensraum. | The forest is an important habitat.
+Im Naturschutzgebiet gelten strenge Regeln. | Strict rules apply in the nature reserve.
+Der Himmel ist heute wolkenlos. | The sky is cloudless today.
+#K Warum mir Naturschutz wichtig ist | Why nature conservation matters to me
+Ich möchte erklären, warum mir der Naturschutz wichtig ist. | I'd like to explain why nature conservation is important to me.
+Als Kind habe ich jeden Sommer auf dem Bauernhof meiner Großeltern verbracht. | As a child I spent every summer on my grandparents' farm.
+Damals gab es dort viel mehr Bienen und Schmetterlinge als heute. | Back then there were many more bees and butterflies there than today.
+Viele Arten sind bedroht, weil sie ihren Lebensraum verlieren. | Many species are endangered because they are losing their habitat.
+Ich finde, jeder kann etwas tun, auch ohne großen Garten. | I think everyone can do something, even without a big garden.
+Auf meinem Balkon wachsen zum Beispiel heimische Blumen für die Insekten. | On my balcony, for example, native flowers grow for the insects.
+Außerdem kaufe ich möglichst Obst und Gemüse aus der Region. | Besides, I buy fruit and vegetables from the region whenever possible.
+? Was kann jeder Einzelne für den Naturschutz tun? | What can each individual do for nature conservation? | Man kann heimische Pflanzen für Bienen pflanzen und auf Gift im Garten verzichten. Außerdem hilft es, weniger Müll zu produzieren. | You can plant native plants for bees and do without poison in the garden. It also helps to produce less trash. | heimisch · die Biene · verzichten auf
+? Wie denken Sie über die Rückkehr der Wölfe? | What do you think about the return of the wolves? | Ich finde es gut, dass eine bedrohte Art zurückkommt. Allerdings verstehe ich auch die Sorgen der Schäfer, die ihre Tiere schützen müssen. | I think it is good that an endangered species is coming back. However, I also understand the worries of the shepherds, who have to protect their animals. | bedroht · die Art · allerdings
+? Sind Sie gern in der Natur? Wo erholen Sie sich am besten? | Do you like being in nature? Where do you relax best? | Ja, sehr gern. Am besten erhole ich mich bei einer Wanderung im Wald, weil es dort ruhig ist und die Luft frisch riecht. | Yes, very much. I relax best on a hike in the forest because it is quiet there and the air smells fresh. | sich erholen · der Wald

@@ -1,0 +1,206 @@
+@ C1 u17 🕯 Geschichte und Erinnerungskultur | History and the culture of remembrance
+G Talk about how Germany remembers the crimes of the Nazi period | Discuss why and how a society should remember | Shorten sentences with participial phrases
+#W
+die Erinnerungskultur | culture of remembrance |  | Die deutsche Erinnerungskultur gilt international als vorbildlich, ist aber nicht unumstritten. | The German culture of remembrance is regarded internationally as exemplary but is not uncontested.
+die Aufarbeitung | coming to terms with, critical reappraisal (of the past) |  | Die Aufarbeitung der Diktatur begann erst Jahrzehnte nach ihrem Ende. | The reappraisal of the dictatorship began only decades after its end.
+die Gedenkstätte | memorial site |  | Jedes Jahr besuchen Hunderttausende Schüler eine Gedenkstätte. | Every year hundreds of thousands of schoolchildren visit a memorial site.
+das Mahnmal | memorial (as a warning to future generations) | 🕯~ | Das Mahnmal im Zentrum Berlins besteht aus fast dreitausend Betonblöcken. | The memorial in the center of Berlin consists of almost three thousand concrete blocks.
+der Nationalsozialismus | National Socialism, Nazism |  | Die Zeit des Nationalsozialismus dauerte von 1933 bis 1945. | The period of National Socialism lasted from 1933 to 1945.
+die Verfolgung | persecution |  | Millionen Menschen fielen der Verfolgung zum Opfer. | Millions of people fell victim to the persecution.
+der Widerstand | resistance |  | Nur wenige wagten es, offenen Widerstand zu leisten. | Only a few dared to offer open resistance.
+die Schuld | guilt; debt |  | Die Frage nach der Schuld des Einzelnen wurde lange verdrängt. | The question of the individual's guilt was repressed for a long time.
+das Verbrechen | crime (plural: die Verbrechen) |  | Die Verbrechen jener Jahre dürfen nicht in Vergessenheit geraten. | The crimes of those years must not be forgotten.
+der Stolperstein | "stumbling stone" (small brass plaque in the sidewalk commemorating a victim) |  | Vor unserem Haus erinnert ein Stolperstein an eine ermordete Familie. | In front of our building a stumbling stone commemorates a murdered family.
+die Überlieferung | tradition, what has been handed down |  | Unser Wissen über diese Zeit beruht auf schriftlicher und mündlicher Überlieferung. | Our knowledge of this period is based on written and oral tradition.
+etw. verdrängen | to repress something, to push something out of one's mind |  | In der Nachkriegszeit wollten viele die Vergangenheit verdrängen. | In the postwar period many wanted to repress the past.
+etw. verharmlosen | to play something down, to trivialize something |  | Wer diese Verbrechen verharmlost, macht sich in Deutschland strafbar. | Anyone who trivializes these crimes is liable to prosecution in Germany.
+die Lehre (aus + D) | lesson (from) |  | Aus der Geschichte lassen sich Lehren für die Gegenwart ziehen. | Lessons for the present can be drawn from history.
+der Überlebende | survivor (ein Überlebender / eine Überlebende) |  | Die letzten Überlebenden sind heute über neunzig Jahre alt. | The last survivors are over ninety years old today.
+die Geschichtsschreibung | historiography, the writing of history |  | Die Geschichtsschreibung hat die Rolle der Frauen lange vernachlässigt. | Historiography long neglected the role of women.
+#P
+Das darf sich niemals wiederholen. | That must never be repeated.
+Wir tragen keine Schuld, aber Verantwortung. | We bear no guilt, but we do bear responsibility.
+Darüber wurde zu Hause nie gesprochen. | That was never spoken about at home.
+Wehret den Anfängen! | Resist the beginnings!
+Die Vergangenheit lässt sich nicht ungeschehen machen. | The past cannot be undone.
+Man muss die Erinnerung wachhalten. | The memory must be kept alive.
+Das hat mich tief erschüttert. | That shook me deeply.
+Geschichte wiederholt sich nicht, aber sie reimt sich. | History does not repeat itself, but it rhymes.
+#D Der Stein vor dem Haus | The stone in front of the house | A Marie f | B Friedrich m
+A: Opa, vor unserem Haus wurde heute ein kleiner Messingstein in den Gehweg eingelassen. Weißt du, was es damit auf sich hat? | Grandpa, a small brass stone was set into the sidewalk in front of our building today. Do you know what it is about?
+B: Das ist ein Stolperstein. Er erinnert an einen Menschen, der hier gewohnt hat und von den Nationalsozialisten ermordet wurde. | That is a stumbling stone. It commemorates a person who lived here and was murdered by the Nazis.
+A: Auf dem Stein steht der Name Rosa Blumenthal, geboren 1898. Hast du sie gekannt? | The stone bears the name Rosa Blumenthal, born 1898. Did you know her?
+B: Nein, ich bin erst nach dem Krieg geboren. Aber meine Mutter hat sie gekannt, sie waren Nachbarinnen. | No, I was born only after the war. But my mother knew her; they were neighbors.
+A: Und was hat deine Mutter erzählt? | And what did your mother tell you?
+B: Lange gar nichts. Darüber wurde bei uns zu Hause geschwiegen. | For a long time nothing at all. In our home there was silence about it.
+A: Warum denn? Hat sie sich geschämt? | But why? Was she ashamed?
+B: Vermutlich. Erst kurz vor ihrem Tod sagte sie, sie habe am Fenster gestanden, als Frau Blumenthal abgeholt wurde, und nichts getan. | Presumably. Only shortly before her death did she say that she had been standing at the window when Mrs. Blumenthal was taken away, and had done nothing.
+A: Das ist schwer auszuhalten. Bist du deshalb heute Morgen bei der Verlegung dabei gewesen? | That is hard to bear. Is that why you were there this morning when it was laid?
+B: Ja. Schuld trage ich keine, aber ich finde, wir schulden ihr wenigstens, dass ihr Name nicht vergessen wird. | Yes. I bear no guilt, but I think we owe her at least that her name is not forgotten.
+#G In Berlin angekommen, … | Participial phrases
+E: Written German can **shorten a subordinate clause** to a phrase built around a **participle**. The phrase has no subject of its own: it refers to the **subject of the main clause** and is usually set off by a comma; after short fixed expressions such as *genau genommen* the comma is often left out.\n**Past participle** (completed or passive action): *Nachdem sie in Berlin angekommen war,* suchte sie das Archiv auf. → **In Berlin angekommen,** suchte sie das Archiv auf. · *Weil er von den Berichten erschüttert war,* schrieb er ein Buch. → **Von den Berichten erschüttert,** schrieb er ein Buch.\n**Present participle** (action at the same time, active): *Während sie leise weinte,* las sie die Namen vor. → **Leise weinend,** las sie die Namen vor.\nThe participle stands at the **end of its phrase**. The phrase can express time, reason, manner or condition; the exact meaning follows from the context: **Genau betrachtet,** ist die Frage komplizierter. (= wenn man sie genau betrachtet)\nSome participial phrases have become fixed expressions: **streng genommen, offen gesagt, verglichen mit, abgesehen von, davon ausgehend, kurz gesagt**.
+TH: clause ¦ participial phrase
+T: Nachdem er zurückgekehrt war, … ¦ Zurückgekehrt, …
+T: Weil sie von der Rede beeindruckt war, … ¦ Von der Rede beeindruckt, …
+T: Während er auf Antwort wartete, … ¦ Auf Antwort wartend, …
+T: Wenn man es genau nimmt, … ¦ Genau genommen, …
+X: Im Jahr 1933 geboren, erlebte sie den Krieg als Kind. | Born in 1933, she experienced the war as a child.
+X: Von den Fotos tief bewegt, verließen die Schüler schweigend den Raum. | Deeply moved by the photos, the students left the room in silence.
+X: Streng genommen, begann die Aufarbeitung erst in den sechziger Jahren. | Strictly speaking, the reappraisal began only in the 1960s.
+X: Verglichen mit anderen Ländern, geht Deutschland sehr offen mit seiner Geschichte um. | Compared with other countries, Germany deals very openly with its history.
+c: Von der Führung durch die Gedenkstätte tief ___, schrieb sie einen langen Brief. | bewegend // bewegt // bewegen | 2 | Deeply moved by the tour of the memorial site, she wrote a long letter. | She was moved (passive, completed) → past participle bewegt.
+c: Auf den Bus ___, lasen die Schüler die Tafel am Eingang. | gewartet // warten // wartend | 3 | While waiting for the bus, the students read the plaque at the entrance. | An active action at the same time → present participle wartend.
+c: ___ genommen, ist das keine Entschuldigung, sondern eine Ausrede. | Streng // Strenge // Strengend | 1 | Strictly speaking, that is not an apology but an excuse. | The fixed participial phrase is streng genommen.
+t: In der Heimatstadt ihrer Großmutter ___, suchte sie zuerst das alte Wohnhaus. {ankommen} | angekommen | Having arrived in her grandmother's hometown, she first looked for the old house. | A completed action before the main clause → past participle angekommen.
+t: Offen ___, wusste ich bis heute nichts von der Geschichte dieses Hauses. | gesagt | Frankly, I knew nothing about the history of this building until today. | The fixed phrase is offen gesagt (= to be frank).
+o: Genau genommen stimmt das nicht. | Strictly speaking, that is not true.
+r: Shorten the clause to a participial phrase. | Nachdem er aus dem Exil zurückgekehrt war, gründete er eine Zeitung. | Aus dem Exil ___, gründete er eine Zeitung. | zurückgekehrt | Having returned from exile, he founded a newspaper. | Drop nachdem, the subject and the auxiliary; the past participle stays at the end of the phrase.
+f: Which sentence means the same? | Weil sie von den Berichten der Überlebenden erschüttert war, begann sie zu forschen. | Von den Berichten der Überlebenden erschüttert, begann sie zu forschen. // Von den Berichten der Überlebenden erschütternd, begann sie zu forschen. // Die Berichte der Überlebenden erschüttert, begann sie zu forschen. | 1 | Shaken by the survivors' accounts, she began to do research. | She was shaken (passive state) → past participle erschüttert at the end of the phrase.
+#R Erinnern ohne Zeitzeugen | Remembering without witnesses
+Wer durch eine deutsche Stadt geht, begegnet der Vergangenheit auf Schritt und Tritt. | Anyone who walks through a German city encounters the past at every turn.
+Gedenktafeln an Hauswänden, Mahnmale auf zentralen Plätzen und mehr als hunderttausend Stolpersteine in den Gehwegen erinnern an die Opfer des Nationalsozialismus. | Commemorative plaques on the walls of buildings, memorials in central squares and more than a hundred thousand stumbling stones in the sidewalks commemorate the victims of National Socialism.
+Dass diese Erinnerung heute so selbstverständlich wirkt, täuscht über ihre schwierige Entstehung hinweg. | The fact that this remembrance seems so natural today obscures its difficult origins.
+In den ersten Jahrzehnten nach 1945 herrschte in den meisten Familien Schweigen. | In the first decades after 1945 there was silence in most families.
+Man sprach vom eigenen Leid, von Bombennächten und Vertreibung, kaum jedoch von den Verbrechen, die im deutschen Namen begangen worden waren. | People spoke of their own suffering, of nights of bombing and expulsion, but hardly of the crimes that had been committed in Germany's name.
+Erst die Generation der Kinder stellte in den sechziger Jahren unbequeme Fragen an Eltern und Lehrer. | Only the children's generation asked their parents and teachers uncomfortable questions in the 1960s.
+Große Gerichtsprozesse, eine amerikanische Fernsehserie und schließlich die Arbeit zahlloser lokaler Initiativen brachen das Schweigen nach und nach auf. | Major trials, an American television series and finally the work of countless local initiatives gradually broke the silence.
+Heute gehört der Besuch einer Gedenkstätte in fast allen Bundesländern zum Lehrplan. | Today a visit to a memorial site is part of the curriculum in almost all federal states.
+Dennoch steht die Erinnerungskultur vor einem tiefgreifenden Wandel. | Nevertheless, the culture of remembrance is facing profound change.
+Die letzten Überlebenden, die in Schulen von ihren Erfahrungen berichten konnten, sterben. | The last survivors who were able to tell of their experiences in schools are dying.
+Kein Schulbuch ersetzt die Wirkung eines Menschen, der sagt: Das habe ich erlebt. | No textbook can replace the effect of a person who says: I experienced that.
+Museen experimentieren deshalb mit aufgezeichneten Interviews, die auf Fragen des Publikums zu antworten scheinen. | Museums are therefore experimenting with recorded interviews that seem to respond to the audience's questions.
+Hinzu kommt, dass ein wachsender Teil der Jugendlichen aus Familien stammt, deren Vorfahren zur fraglichen Zeit gar nicht in Deutschland lebten. | In addition, a growing proportion of young people come from families whose ancestors were not living in Germany at all at the time in question.
+Für sie ist diese Geschichte nicht die der eigenen Großeltern. | For them this history is not that of their own grandparents.
+Pädagogen sehen darin weniger ein Hindernis als eine Chance. | Educators see this less as an obstacle than as an opportunity.
+Statt nach Schuld zu fragen, könne man gemeinsam untersuchen, wie aus Nachbarn Verfolgte und aus Mitläufern Täter wurden. | Instead of asking about guilt, they say, one can investigate together how neighbors became the persecuted and how followers became perpetrators.
+Solche Fragen betreffen jede Gesellschaft, unabhängig von der Herkunft ihrer Mitglieder. | Such questions concern every society, regardless of the origins of its members.
+Erinnerung, so verstanden, ist kein Ritual, sondern eine Schule der Urteilskraft. | Remembrance, understood in this way, is not a ritual but a school of judgment.
+? Was fällt in deutschen Städten auf? | What is noticeable in German cities? | dass viele Orte an die Opfer des Nationalsozialismus erinnern // dass es kaum Denkmäler gibt // dass alte Gebäude abgerissen wurden | 1
+? Wie gingen die meisten Familien nach 1945 mit der Vergangenheit um? | How did most families deal with the past after 1945? | Sie sprachen offen über die Verbrechen. // Sie schwiegen über die Verbrechen. // Sie besuchten gemeinsam Gedenkstätten. | 2
+? Wer brach das Schweigen zuerst? | Who first broke the silence? | die Politiker der Nachkriegszeit // die Überlebenden selbst // die Generation der Kinder in den sechziger Jahren | 3
+? Vor welchem Problem steht die Erinnerungskultur heute? | What problem does the culture of remembrance face today? | Die Gedenkstätten haben zu viele Besucher. // Die letzten Zeitzeugen sterben. // Die Schulen dürfen das Thema nicht mehr behandeln. | 2
+? Wie sehen Pädagogen die Vielfalt der Herkunft in den Klassen? | How do educators view the diversity of origins in classrooms? | als Chance, allgemeine Fragen zu stellen // als Grund, das Thema zu streichen // als Gefahr für den Unterricht | 1
+#S
+So etwas darf nie wieder geschehen. | Something like that must never happen again.
+Die Verbrechen wurden lange verdrängt. | The crimes were repressed for a long time.
+Vor dem Haus liegt ein Stolperstein. | There is a stumbling stone in front of the building.
+Wir haben eine Gedenkstätte besucht. | We visited a memorial site.
+Genau genommen ist das falsch. | Strictly speaking, that is wrong.
+Die letzten Überlebenden sind sehr alt. | The last survivors are very old.
+Man darf nichts verharmlosen. | Nothing must be played down.
+Aus der Geschichte kann man Lehren ziehen. | Lessons can be drawn from history.
+#K Warum erinnern? | Why remember?
+Gelegentlich wird gefordert, man solle die Vergangenheit endlich ruhen lassen. | Occasionally there are calls to finally let the past rest.
+Ich halte diese Forderung für falsch und möchte das kurz begründen. | I consider this demand wrong and would like to explain briefly why.
+Die heutigen Generationen tragen keine Schuld an den Verbrechen von damals. | Today's generations bear no guilt for the crimes of that time.
+Sie tragen jedoch Verantwortung dafür, dass sich Ähnliches nicht wiederholt. | They do, however, bear responsibility for ensuring that nothing similar happens again.
+Wer weiß, wie Ausgrenzung beginnt, erkennt die Warnzeichen früher. | Those who know how exclusion begins recognize the warning signs sooner.
+Genau betrachtet, geht es also weniger um die Vergangenheit als um die Gegenwart. | Looked at closely, it is therefore less about the past than about the present.
+Erinnerung ist für mich deshalb keine Last, sondern ein Schutz. | For me, remembrance is therefore not a burden but a protection.
+? Wie wird in Ihrem Heimatland an schwierige Kapitel der Geschichte erinnert? | How are difficult chapters of history remembered in your home country? | In meinem Heimatland gibt es Gedenktage und Museen, über manche Ereignisse wird jedoch kaum gesprochen. Offen gesagt, wünsche ich mir dort eine ehrlichere Aufarbeitung. | In my home country there are days of remembrance and museums, but some events are hardly spoken about. Frankly, I would like to see a more honest reappraisal there. | die Aufarbeitung · offen gesagt
+? Haben Sie eine Gedenkstätte besucht? Was hat Sie beeindruckt? | Have you visited a memorial site? What impressed you? | Ja, ich habe eine Gedenkstätte in der Nähe von Berlin besucht. Am meisten haben mich die persönlichen Gegenstände der Opfer erschüttert, mehr als alle Zahlen. | Yes, I visited a memorial site near Berlin. What shook me most were the victims' personal belongings, more than all the figures. | die Gedenkstätte · erschüttert
+? Wie kann man junge Menschen für Geschichte interessieren? | How can young people be made interested in history? | Meines Erachtens wirken Einzelschicksale stärker als abstrakte Daten. Wer die Geschichte eines Menschen aus der eigenen Straße kennt, vergisst sie nicht so leicht. | In my opinion, individual fates have a stronger effect than abstract data. Those who know the story of a person from their own street do not forget it so easily. | das Einzelschicksal · der Stolperstein
+
+@ C1 u18 🏙 Stadtentwicklung und Wohnungsnot | Urban development and the housing shortage
+G Discuss causes of the housing shortage and possible remedies | Weigh up the interests of tenants, owners and the city | Use adjectives with fixed prepositions
+#W
+die Wohnungsnot | housing shortage |  | In den Großstädten hat sich die Wohnungsnot in den letzten Jahren verschärft. | In the big cities the housing shortage has worsened in recent years.
+der Wohnraum | living space, housing |  | Es fehlt vor allem an günstigem Wohnraum für Familien. | There is a shortage above all of affordable housing for families.
+bezahlbar | affordable |  | Bezahlbare Wohnungen findet man in der Innenstadt kaum noch. | Affordable apartments can hardly be found in the city center anymore.
+die Gentrifizierung | gentrification |  | Die Gentrifizierung hat das ehemalige Arbeiterviertel völlig verändert. | Gentrification has completely changed the former working-class neighborhood.
+die Verdrängung | displacement |  | Die Verdrängung alteingesessener Mieter stößt auf heftigen Protest. | The displacement of long-established tenants is meeting with fierce protest.
+der soziale Wohnungsbau | social housing construction, public housing |  | Der soziale Wohnungsbau wurde jahrzehntelang vernachlässigt. | Social housing construction was neglected for decades.
+die Mietpreisbremse | rent control (cap on rent increases for new leases) |  | Trotz der Mietpreisbremse steigen die Mieten bei Neuvermietungen weiter. | Despite the rent cap, rents for new leases continue to rise.
+der Leerstand | vacancy (empty properties) |  | Während in den Städten Wohnungen fehlen, wächst auf dem Land der Leerstand. | While apartments are lacking in the cities, vacancy is growing in the countryside.
+die Nachverdichtung | infill development, densification |  | Durch Nachverdichtung entstehen neue Wohnungen auf bereits bebauten Grundstücken. | Through infill development, new apartments are created on plots that are already built on.
+die Spekulation | speculation |  | Die Spekulation mit Bauland treibt die Preise zusätzlich in die Höhe. | Speculation in building land drives prices up even further.
+die Sanierung | renovation, refurbishment |  | Nach der Sanierung wurde die Miete um ein Drittel erhöht. | After the renovation the rent was raised by a third.
+die Zersiedelung | urban sprawl |  | Neue Einfamilienhäuser am Stadtrand fördern die Zersiedelung der Landschaft. | New single-family homes on the outskirts promote urban sprawl.
+der Investor | investor (plural: die Investoren) | 📈~ | Ein ausländischer Investor hat den gesamten Häuserblock gekauft. | A foreign investor has bought the entire block of buildings.
+die Eigentumswohnung | owner-occupied apartment, condominium |  | Viele Mietwohnungen wurden in Eigentumswohnungen umgewandelt. | Many rental apartments were converted into condominiums.
+etw. ausweisen | to designate something (e.g. land for building) |  | Die Stadt will am Stadtrand neues Bauland ausweisen. | The city wants to designate new building land on the outskirts.
+die Bürgerinitiative | citizens' initiative, citizens' action group |  | Eine Bürgerinitiative sammelte Unterschriften gegen den Abriss. | A citizens' initiative collected signatures against the demolition.
+#P
+Die Mieten sind kaum noch zu bezahlen. | The rents are hardly affordable anymore.
+Wohnen ist ein Grundbedürfnis. | Housing is a basic need.
+Hier wird am Bedarf vorbei gebaut. | What is being built here does not meet the need.
+Das Viertel ist kaum wiederzuerkennen. | The neighborhood is hardly recognizable.
+Dagegen regt sich Widerstand. | There is growing resistance to that.
+Der Markt allein wird es nicht richten. | The market alone will not fix it.
+Wer es sich leisten kann, zieht weg. | Those who can afford it move away.
+Eigentum verpflichtet. | Property entails obligations.
+#D Die Modernisierung | The modernization | A Theresa f | B Georg m
+A: Herr Lehmann, ich komme wegen des Schreibens, das alle Mieter letzte Woche erhalten haben. | Mr. Lehmann, I've come about the letter that all tenants received last week.
+B: Guten Tag, Frau Yilmaz. Sie meinen die Ankündigung der Modernisierung. | Good afternoon, Ms. Yilmaz. You mean the announcement of the modernization.
+A: Genau. Danach soll meine Miete um zweihundert Euro steigen. Dazu bin ich nicht in der Lage. | Exactly. According to it, my rent is to go up by two hundred euros. I am not in a position to pay that.
+B: Das bedaure ich. Das Haus ist allerdings dringend auf neue Fenster und eine neue Heizung angewiesen. | I regret that. However, the building urgently needs new windows and a new heating system.
+A: Dagegen habe ich nichts. Aber ich wohne seit zweiundzwanzig Jahren hier und bin an dieses Viertel gewöhnt. | I have nothing against that. But I have lived here for twenty-two years and am used to this neighborhood.
+B: Das ist mir bewusst. Ich bin als Eigentümer jedoch für den Zustand des Gebäudes verantwortlich. | I am aware of that. As the owner, however, I am responsible for the condition of the building.
+A: Sind Sie denn zu einem Kompromiss bereit? Die Nachbarn sind ebenso besorgt wie ich. | Are you prepared to compromise, then? The neighbors are just as worried as I am.
+B: Worauf wollen Sie hinaus? | What are you getting at?
+A: Auf eine Erhöhung in mehreren Schritten und auf eine Obergrenze für Mieter mit geringem Einkommen. | A raise in several stages and a cap for tenants with low incomes.
+B: Darüber lässt sich reden. Ich bin durchaus an langjährigen, zuverlässigen Mietern interessiert. | That is something we can talk about. I am certainly interested in long-standing, reliable tenants.
+#G Angewiesen auf, bereit zu, verantwortlich für | Adjectives with fixed prepositions
+E: Like verbs, many **adjectives require a fixed preposition** with a fixed case. They are usually used with **sein** or **werden**; the prepositional phrase often stands **before** the adjective: Ich bin **an** diesem Viertel sehr **interessiert**.\n**+ accusative:** angewiesen **auf**, gewöhnt **an**, stolz **auf**, verantwortlich **für**, zuständig **für**, dankbar **für**, besorgt **um**, empört **über**, verärgert **über**.\n**+ dative:** abhängig **von**, überzeugt **von**, enttäuscht **von**, begeistert **von**, interessiert **an**, beteiligt **an**, schuld **an**, bereit **zu**, fähig **zu**, zufrieden **mit**, einverstanden **mit**, vergleichbar **mit**.\nWhen a clause follows, use **da(r)- + preposition**: Ich bin **dazu** bereit, mehr zu zahlen. Er ist **davon** überzeugt, **dass** die Mieten weiter steigen. In questions about things use **wo(r)-**: **Worauf** sind Sie angewiesen? About people: **Auf wen** …?
+TH: adjective ¦ preposition + case ¦ meaning
+T: angewiesen ¦ auf + accusative ¦ dependent on
+T: verantwortlich ¦ für + accusative ¦ responsible for
+T: interessiert ¦ an + dative ¦ interested in
+T: überzeugt ¦ von + dative ¦ convinced of
+T: bereit ¦ zu + dative ¦ prepared to
+X: Viele Familien sind auf eine günstige Wohnung angewiesen. | Many families depend on an inexpensive apartment.
+X: Die Stadt ist für den Bau von Sozialwohnungen zuständig. | The city is responsible for the construction of social housing.
+X: Die Anwohner sind über die Pläne des Investors empört. | The residents are outraged at the investor's plans.
+X: Sie ist davon überzeugt, dass nur der Staat das Problem lösen kann. | She is convinced that only the state can solve the problem.
+c: Die Bewohner sind stolz ___ ihr Viertel und seine lange Geschichte. | über // auf // an | 2 | The residents are proud of their neighborhood and its long history. | stolz takes auf + accusative.
+c: Der Eigentümer ist ___ den Zustand des Hauses verantwortlich. | für // an // von | 1 | The owner is responsible for the condition of the building. | verantwortlich takes für + accusative.
+c: Die Stadt war nicht ___ bereit, das Grundstück zu verkaufen. | davon // darauf // dazu | 3 | The city was not prepared to sell the plot. | bereit takes zu; before an infinitive clause this becomes dazu.
+t: Ältere Menschen sind oft ___ die Hilfe ihrer Nachbarn angewiesen. | auf | Older people often depend on the help of their neighbors. | angewiesen takes auf + accusative.
+t: Ich bin ___ überzeugt, dass mehr gebaut werden muss. | davon | I am convinced that more has to be built. | überzeugt von → before a dass-clause: davon.
+o: Wir sind an einer Lösung interessiert. | We are interested in a solution.
+r: Complete the question with the right wo(r)-word. | Die Bürgerinitiative ist über den geplanten Abriss empört. | ___ ist die Bürgerinitiative empört? | Worüber | What is the citizens' initiative outraged about? | empört über → question about a thing: wo + r + über = worüber.
+f: Which sentence is correct? | Eine Mieterin spricht über ihr Viertel. | Ich bin an die Nachbarschaft gewöhnt und möchte nicht wegziehen. // Ich bin auf die Nachbarschaft gewöhnt und möchte nicht wegziehen. // Ich bin mit die Nachbarschaft gewöhnt und möchte nicht wegziehen. | 1 | I'm used to the neighborhood and don't want to move away. | gewöhnt takes an + accusative.
+#R Wem gehört die Stadt? | Who does the city belong to?
+In kaum einem Lebensbereich hat sich die Lage in deutschen Großstädten so zugespitzt wie beim Wohnen. | In hardly any area of life has the situation in German cities come to such a head as in housing.
+In München, Frankfurt oder Berlin geben viele Haushalte inzwischen mehr als vierzig Prozent ihres Einkommens für die Miete aus. | In Munich, Frankfurt or Berlin many households now spend more than forty percent of their income on rent.
+Krankenschwestern, Busfahrer und Erzieherinnen, auf die jede Stadt angewiesen ist, können sich das Leben in ihr kaum noch leisten. | Nurses, bus drivers and childcare workers, on whom every city depends, can hardly afford to live in it anymore.
+Die Ursachen sind vielfältig. | The causes are manifold.
+Seit Jahren ziehen mehr Menschen in die Ballungsräume, als dort Wohnungen entstehen. | For years more people have been moving to the conurbations than apartments are being built there.
+Gleichzeitig hat sich der Staat aus dem sozialen Wohnungsbau weitgehend zurückgezogen. | At the same time the state has largely withdrawn from social housing construction.
+Gab es Ende der achtziger Jahre noch rund drei Millionen Sozialwohnungen, so ist es heute nur noch gut eine Million. | Whereas there were still around three million social housing units at the end of the 1980s, today there are only just over one million.
+Hinzu kommt, dass Immobilien in Zeiten niedriger Zinsen zu einer begehrten Geldanlage wurden. | In addition, real estate became a sought-after investment in times of low interest rates.
+Internationale Investoren kauften ganze Häuserblöcke, sanierten sie aufwendig und vermieteten sie anschließend deutlich teurer. | International investors bought entire blocks of buildings, refurbished them at great expense and then rented them out at considerably higher prices.
+Für die bisherigen Bewohner bedeutete das häufig die Verdrängung an den Stadtrand. | For the previous residents this often meant displacement to the outskirts.
+Über die richtigen Gegenmittel wird erbittert gestritten. | There is bitter dispute over the right remedies.
+Die einen fordern strengere Regeln, etwa eine wirksamere Mietpreisbremse oder sogar die Enteignung großer Wohnungskonzerne. | Some call for stricter rules, such as a more effective rent cap or even the expropriation of large housing corporations.
+Die anderen halten dagegen, dass Regulierung keinen einzigen Quadratmeter neuen Wohnraum schaffe. | Others counter that regulation does not create a single square meter of new housing.
+Nötig sei vielmehr, schneller und günstiger zu bauen, wofür Vorschriften abgebaut und mehr Bauland ausgewiesen werden müssten. | What is needed instead, they say, is to build faster and more cheaply, for which regulations would have to be reduced and more building land designated.
+Als Vorbild wird häufig Wien genannt. | Vienna is often cited as a model.
+Dort wohnt mehr als die Hälfte der Bevölkerung in geförderten oder städtischen Wohnungen, die dauerhaft günstig bleiben. | There more than half of the population lives in subsidized or municipal apartments that remain inexpensive permanently.
+Die Stadt hat ihre Grundstücke nie in großem Stil verkauft und baut seit hundert Jahren selbst. | The city has never sold its land on a large scale and has been building itself for a hundred years.
+Ein solches Modell lässt sich nicht über Nacht kopieren, zeigt aber, dass bezahlbares Wohnen in einer attraktiven Großstadt eine Frage politischer Entscheidungen ist. | Such a model cannot be copied overnight, but it shows that affordable housing in an attractive city is a matter of political decisions.
+? Wer kann sich das Leben in vielen Großstädten kaum noch leisten? | Who can hardly afford to live in many big cities anymore? | Menschen in Berufen, die eine Stadt dringend braucht // internationale Investoren // Rentner mit Wohneigentum | 1
+? Wie hat sich die Zahl der Sozialwohnungen entwickelt? | How has the number of social housing units developed? | Sie hat sich verdreifacht. // Sie ist auf etwa ein Drittel gesunken. // Sie ist gleich geblieben. | 2
+? Warum wurden Immobilien für Investoren interessant? | Why did real estate become interesting to investors? | wegen strengerer Mietgesetze // wegen sinkender Baukosten // wegen niedriger Zinsen | 3
+? Was wenden Kritiker gegen strengere Regeln ein? | What do critics object to stricter rules? | Sie schaffen keine neuen Wohnungen. // Sie sind zu teuer für die Mieter. // Sie gelten nur in Wien. | 1
+? Was soll das Beispiel Wien zeigen? | What is the example of Vienna meant to show? | dass günstiges Wohnen von politischen Entscheidungen abhängt // dass Städte ihre Grundstücke verkaufen sollten // dass Mieten überall gleich sein müssen | 1
+#S
+Die Mieten steigen immer weiter. | Rents keep going up.
+Es fehlt an bezahlbarem Wohnraum. | There is a shortage of affordable housing.
+Wir sind auf günstige Wohnungen angewiesen. | We depend on inexpensive apartments.
+Das Viertel hat sich stark verändert. | The neighborhood has changed a great deal.
+Wer ist dafür verantwortlich? | Who is responsible for that?
+Nach der Sanierung stieg die Miete. | After the renovation the rent went up.
+Viele Mieter fürchten die Verdrängung. | Many tenants fear displacement.
+Die Stadt will neues Bauland ausweisen. | The city wants to designate new building land.
+#K Was tun gegen die Wohnungsnot? | What can be done about the housing shortage?
+Die Wohnungsnot in den Großstädten gehört meiner Ansicht nach zu den drängendsten sozialen Fragen. | In my view, the housing shortage in the big cities is among the most pressing social issues.
+Wer eine Stadt am Laufen hält, sollte es sich leisten können, in ihr zu wohnen. | Those who keep a city running should be able to afford to live in it.
+Ich bin davon überzeugt, dass der Markt allein dieses Problem nicht löst. | I am convinced that the market alone will not solve this problem.
+Notwendig ist zum einen, dass Städte und Gemeinden wieder selbst bauen. | What is needed, for one thing, is for cities and municipalities to build themselves again.
+Zum anderen müssten die Genehmigungen deutlich schneller erteilt werden. | For another, permits would have to be granted considerably faster.
+Eine strengere Mietpreisbremse halte ich für sinnvoll, sie schafft jedoch keinen neuen Wohnraum. | I consider a stricter rent cap sensible, but it does not create new housing.
+Entscheidend ist letztlich, ob die Politik zu langfristigen Investitionen bereit ist. | What is ultimately decisive is whether politicians are prepared to make long-term investments.
+? Wie ist die Wohnsituation in Ihrer Stadt? | What is the housing situation like in your city? | In meiner Stadt sind die Mieten in den letzten Jahren stark gestiegen. Besonders junge Familien sind auf Hilfe angewiesen, wenn sie eine größere Wohnung suchen. | In my city rents have risen sharply in recent years. Young families in particular depend on help when they are looking for a bigger apartment. | angewiesen auf · die Miete
+? Sollte der Staat die Höhe der Mieten begrenzen? | Should the state limit the level of rents? | Ich halte eine Begrenzung für vertretbar, sofern gleichzeitig mehr gebaut wird. Andernfalls ziehen sich die Eigentümer zurück, und der Wohnraum wird noch knapper. | I consider a limit justifiable provided that more is built at the same time. Otherwise the owners will withdraw, and housing will become even scarcer. | die Mietpreisbremse · der Wohnraum
+? Würden Sie lieber mieten oder kaufen? Warum? | Would you rather rent or buy? Why? | Grundsätzlich wäre ich an einer Eigentumswohnung interessiert, weil sie Sicherheit im Alter bietet. Solange ich beruflich flexibel bleiben muss, ist Mieten jedoch praktischer. | In principle I would be interested in owning an apartment because it offers security in old age. As long as I have to remain flexible professionally, however, renting is more practical. | interessiert an · die Eigentumswohnung

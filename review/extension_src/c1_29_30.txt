@@ -1,0 +1,208 @@
+@ C1 u29 🔢 Zahlen, Daten, Grafiken | Figures, data and charts
+G Describe a chart and the development it shows | Judge how reliable a statistic is | Talk precisely about amounts and changes: um, auf, bei, fractions, jeder Dritte
+#W
+die Statistik | statistics; statistic | 🔢~ | Laut Statistik leben Frauen im Schnitt fünf Jahre länger als Männer. | According to statistics women live on average five years longer than men.
+der Durchschnitt | average |  | Im Durchschnitt schlafen Erwachsene sieben Stunden pro Nacht. | On average adults sleep seven hours a night.
+der Anteil (an + D) | share, proportion (of) |  | Der Anteil erneuerbarer Energien am Strom wächst stetig. | The share of renewable energy in electricity is growing steadily.
+die Zunahme | increase |  | Die Polizei meldet eine deutliche Zunahme der Fahrraddiebstähle. | The police report a marked increase in bicycle thefts.
+der Rückgang | decline, decrease |  | Der Rückgang der Geburten hat sich zuletzt verlangsamt. | The decline in births has slowed recently.
+die Schwankung | fluctuation |  | Die Preise für Gemüse unterliegen starken Schwankungen. | Vegetable prices are subject to strong fluctuations.
+der Höchststand | peak, all-time high |  | Die Zahl der Beschäftigten hat einen neuen Höchststand erreicht. | The number of people in work has reached a new all-time high.
+der Tiefstand | low, lowest level |  | Der Wasserspiegel des Sees ist auf einen historischen Tiefstand gefallen. | The water level of the lake has fallen to a historic low.
+sich verdoppeln | to double |  | Die Zahl der Nutzer hat sich innerhalb eines Jahres verdoppelt. | The number of users has doubled within a year.
+stagnieren | to stagnate |  | Die Löhne stagnieren, während die Preise steigen. | Wages are stagnating while prices are rising.
+die Korrelation | correlation |  | Eine Korrelation zwischen zwei Größen beweist noch keine Ursache. | A correlation between two variables does not yet prove a cause.
+der Ausreißer | outlier |  | Der hohe Wert im März ist ein Ausreißer und kein Trend. | The high figure in March is an outlier and not a trend.
+die Hochrechnung | projection, extrapolation |  | Nach der ersten Hochrechnung liegt die Partei bei dreißig Prozent. | According to the first projection the party is at thirty percent.
+repräsentativ | representative |  | Für eine repräsentative Umfrage braucht man etwa tausend Befragte. | For a representative survey you need about a thousand respondents.
+etw. veranschaulichen | to illustrate something |  | Ein Diagramm veranschaulicht die Entwicklung besser als eine Tabelle. | A chart illustrates the development better than a table.
+die Größenordnung | order of magnitude, scale |  | Wir sprechen von Kosten in der Größenordnung von zwei Millionen Euro. | We are talking about costs on the order of two million euros.
+#P
+Das belegen die Zahlen eindeutig. | The figures prove that clearly.
+Das ist statistisch gesehen unwahrscheinlich. | Statistically speaking, that is unlikely.
+Die Tendenz ist steigend. | The trend is upward.
+Unterm Strich bleibt wenig übrig. | The bottom line is that little is left.
+Daraus lässt sich kein Trend ablesen. | No trend can be read from that.
+Grob geschätzt sind es zweihundert. | At a rough estimate it's two hundred.
+Das liegt weit über dem Durchschnitt. | That is far above average.
+Die Zahlen sind mit Vorsicht zu genießen. | The figures should be treated with caution.
+#D Die Kundenumfrage | The customer survey | A Henrike f | B Bastian m
+A: Bastian, kannst du kurz auf meine Folien schauen? Morgen stelle ich die Ergebnisse der Kundenumfrage vor. | Bastian, can you take a quick look at my slides? Tomorrow I'm presenting the results of the customer survey.
+B: Gern. Auf der ersten Grafik sieht es so aus, als hätte sich die Zufriedenheit verdoppelt. | Sure. In the first chart it looks as if satisfaction had doubled.
+A: Ganz so stark ist der Anstieg nicht. Der Anteil der zufriedenen Kunden ist von 70 auf 77 Prozent gestiegen. | The rise isn't quite that strong. The proportion of satisfied customers has gone up from 70 to 77 percent.
+B: Also um sieben Prozentpunkte. Dann solltest du die Achse bei null beginnen lassen, sonst wirkt es übertrieben. | So by seven percentage points. Then you should start the axis at zero; otherwise it looks exaggerated.
+A: Du hast recht, das ändere ich. Und wie formuliere ich die zweite Folie? | You're right, I'll change that. And how do I word the second slide?
+B: Was zeigt sie denn? | What does it show?
+A: Dass 34 Prozent der Befragten den Kundendienst schlecht erreichen. | That 34 percent of respondents have trouble reaching customer service.
+B: Dann sag es anschaulich: Jeder dritte Kunde wartet zu lange am Telefon. | Then put it vividly: one customer in three waits too long on the phone.
+A: Das ist gut. Soll ich erwähnen, dass nur zweihundert Leute geantwortet haben? | That's good. Should I mention that only two hundred people responded?
+B: Unbedingt. Bei einer so kleinen Zahl sind die Ergebnisse höchstens ein Hinweis, aber noch kein Beweis. | Definitely. With such a small number the results are at most an indication, not yet proof.
+#G Um fünf Prozent auf dreißig · jeder Dritte | Talking precisely about figures
+E: **Changes.** With *steigen, sinken, wachsen, fallen, zunehmen, zurückgehen* the preposition decides the meaning: **um** gives the **size of the change**, **auf** the **new level**, **von … auf** both levels: Der Anteil ist **von** 20 **auf** 25 Prozent gestiegen, also **um** fünf Prozentpunkte. A level that does not change is given with **bei**: Die Quote **liegt bei** 25 Prozent.\nNote the difference between **Prozent** and **Prozentpunkte**: from 20 to 25 percent is a rise of five percentage points, but of a quarter, that is 25 percent.\n**Fractions** are neuter nouns: **ein Drittel, ein Viertel, drei Viertel, die Hälfte**. After *ein Drittel* the verb is usually singular, after *zwei Drittel* plural: Ein Drittel **lehnt** das ab. · Zwei Drittel **stimmen** zu.\n**jeder Dritte / jede Vierte / jeder Zehnte** means one in three, four, ten; before a noun the number word is written small: **jeder dritte Kunde**.\n**Multiples:** sich verdoppeln, sich verdreifachen, sich halbieren; **doppelt so viele wie**.\n**Approximate figures:** **rund / etwa** (about), **knapp** (just under), **gut** (just over), **fast** (almost).
+TH: expression ¦ meaning ¦ example
+T: um + amount ¦ size of the change ¦ um fünf Prozent steigen
+T: auf + level ¦ new level ¦ auf 30 Prozent sinken
+T: bei + level ¦ present level ¦ bei 30 Prozent liegen
+T: ein Drittel, drei Viertel ¦ fractions ¦ zwei Drittel der Befragten
+T: jeder Dritte ¦ one in three ¦ Jeder Dritte fährt Rad.
+T: knapp, gut, rund ¦ just under, just over, about ¦ knapp die Hälfte
+X: Die Mieten sind in fünf Jahren um ein Fünftel gestiegen. | Rents have risen by a fifth in five years.
+X: Die Zahl der Unfälle ist auf den niedrigsten Wert seit Jahren gesunken. | The number of accidents has fallen to the lowest figure in years.
+X: Gut zwei Drittel der Befragten sind mit ihrem Leben zufrieden. | Just over two thirds of respondents are satisfied with their lives.
+X: Jede vierte Wohnung in der Stadt wird von nur einer Person bewohnt. | One in four apartments in the city is occupied by only one person.
+c: Der Anteil ist von 20 auf 25 Prozent gestiegen, also ___ fünf Prozentpunkte. | auf // um // bei | 2 | The share has risen from 20 to 25 percent, that is, by five percentage points. | The size of the change is given with um.
+c: Die Arbeitslosigkeit ist ___ den niedrigsten Stand seit zwanzig Jahren gesunken. | auf // um // bei | 1 | Unemployment has fallen to its lowest level in twenty years. | The new level is given with auf + accusative.
+c: ___ Deutsche treibt regelmäßig Sport, das sind etwa 33 Prozent. | Jeder Drittel // Jedes Dritte // Jeder dritte | 3 | One German in three exercises regularly; that is about 33 percent. | One in three = jeder dritte + noun; the number word is written small before a noun.
+t: Vor zehn Jahren waren es 100 Fälle, heute sind es 200. Die Zahl hat sich ___. | verdoppelt | Ten years ago there were 100 cases, today there are 200. The number has doubled. | Twice as many → sich verdoppeln.
+t: 75 Prozent der Befragten, also drei ___, sind mit ihrer Arbeit zufrieden. | Viertel | 75 percent of respondents, that is three quarters, are satisfied with their work. | 75 percent = drei Viertel.
+o: Der Anteil liegt bei zwanzig Prozent. | The share is twenty percent.
+r: Say it with a fraction. | 50 Prozent der Haushalte besitzen ein Auto. | Die ___ der Haushalte besitzt ein Auto. | Hälfte | Half of the households own a car. | 50 percent = die Hälfte; the verb is then singular.
+f: Which sentence describes the change correctly? | Vor zehn Jahren: 40 Prozent. Heute: 30 Prozent. | Der Anteil ist um zehn Prozentpunkte auf 30 Prozent gesunken. // Der Anteil ist auf zehn Prozentpunkte um 30 Prozent gesunken. // Der Anteil ist um 30 Prozent auf zehn Prozentpunkte gestiegen. | 1 | The share has fallen by ten percentage points to 30 percent. | um = the change (ten points), auf = the new level (30 percent).
+#R Lügen Zahlen? | Do figures lie?
+Traue keiner Statistik, die du nicht selbst gefälscht hast, lautet ein oft zitierter Spruch. | Never trust statistics you haven't faked yourself, as an often-quoted saying goes.
+Er ist witzig, aber ungerecht, denn die meisten Statistiken sind völlig korrekt. | It is witty but unfair, because most statistics are entirely correct.
+Irreführend ist häufig erst die Art, wie Zahlen dargestellt und gedeutet werden. | What is misleading is often only the way in which figures are presented and interpreted.
+Ein klassisches Beispiel ist der Durchschnitt. | A classic example is the average.
+Sitzen neun Angestellte mit einem Monatsgehalt von dreitausend Euro in einem Raum und kommt ihr Chef mit dreiunddreißigtausend Euro hinzu, so verdienen alle zehn im Durchschnitt sechstausend Euro. | If nine employees with a monthly salary of three thousand euros are sitting in a room and their boss, with thirty-three thousand euros, joins them, all ten earn six thousand euros on average.
+Die Zahl stimmt, beschreibt aber die Lage keines einzigen Anwesenden. | The figure is correct but does not describe the situation of a single person present.
+Ein alter Bauernspruch fasst das Problem zusammen: Der Teich war im Durchschnitt nur einen Meter tief, und trotzdem ist die Kuh ertrunken. | An old farmers' saying sums up the problem: the pond was only one meter deep on average, and yet the cow drowned.
+Ebenso tückisch sind Angaben in Prozent. | Figures given in percent are just as treacherous.
+Meldet eine Zeitung, ein Medikament verdopple das Risiko einer seltenen Krankheit, klingt das alarmierend. | If a newspaper reports that a drug doubles the risk of a rare disease, that sounds alarming.
+Steigt die Zahl der Betroffenen jedoch nur von einem auf zwei unter zehntausend Menschen, ist die Gefahr für den Einzelnen weiterhin winzig. | If, however, the number of those affected rises only from one to two in ten thousand people, the danger for the individual remains tiny.
+Auch Grafiken können täuschen, ohne zu lügen. | Charts, too, can deceive without lying.
+Beginnt die senkrechte Achse nicht bei null, sondern etwa bei neunzig, wirkt ein Anstieg um zwei Prozent wie eine Explosion. | If the vertical axis starts not at zero but at, say, ninety, a rise of two percent looks like an explosion.
+Am häufigsten wird wohl der Zusammenhang mit der Ursache verwechselt. | What is probably confused most often is correlation with cause.
+In Gegenden mit vielen Störchen werden tatsächlich mehr Kinder geboren, allerdings nicht, weil der Storch sie bringt. | In areas with many storks more children really are born, though not because the stork brings them.
+Beides hängt mit einem dritten Umstand zusammen: Auf dem Land gibt es mehr Störche und zugleich größere Familien. | Both are connected with a third circumstance: in the countryside there are more storks and at the same time larger families.
+Schließlich lohnt die Frage, wer befragt wurde. | Finally, it is worth asking who was surveyed.
+Eine Umfrage unter tausend zufällig ausgewählten Personen kann repräsentativ sein, eine Abstimmung unter den Lesern einer Internetseite ist es nie. | A survey of a thousand randomly selected people can be representative; a poll among the readers of a website never is.
+Wer diese wenigen Fallen kennt, muss Zahlen nicht misstrauen, sondern kann sie mit Gewinn lesen. | Those who know these few pitfalls need not distrust figures but can read them with profit.
+? Was sagt der Text über die meisten Statistiken? | What does the text say about most statistics? | Sie sind gefälscht. // Sie sind korrekt, werden aber oft falsch gedeutet. // Sie sind überflüssig. | 2
+? Was zeigt das Beispiel mit dem Chef? | What does the example with the boss show? | Ein Durchschnitt kann stimmen und trotzdem niemanden beschreiben. // Chefs verdienen zu wenig. // Durchschnitte sind immer falsch berechnet. | 1
+? Warum kann die Meldung über das Medikament irreführend sein? | Why can the report about the drug be misleading? | Weil das Risiko in Wahrheit gesunken ist. // Weil Zeitungen grundsätzlich lügen. // Weil auch ein verdoppeltes Risiko sehr klein sein kann. | 3
+? Was erklärt den Zusammenhang zwischen Störchen und Geburten? | What explains the connection between storks and births? | Die Störche bringen die Kinder. // ein dritter Umstand, nämlich das Leben auf dem Land // reiner Zufall | 2
+? Wann ist eine Umfrage dem Text zufolge nicht repräsentativ? | When, according to the text, is a survey not representative? | wenn nur die Leser einer Internetseite abstimmen // wenn tausend Personen befragt werden // wenn die Befragten zufällig ausgewählt werden | 1
+#S
+Die Preise sind um drei Prozent gestiegen. | Prices have risen by three percent.
+Jeder Zweite besitzt ein Fahrrad. | Every second person owns a bicycle.
+Die Zahl hat sich verdoppelt. | The number has doubled.
+Die Löhne stagnieren seit Jahren. | Wages have been stagnating for years.
+Das ist nur eine Hochrechnung. | That is only a projection.
+Zwei Drittel sind dafür. | Two thirds are in favor.
+Die Grafik veranschaulicht den Rückgang. | The chart illustrates the decline.
+Die Umfrage ist nicht repräsentativ. | The survey is not representative.
+#K Eine Grafik beschreiben | Describing a chart
+Die Grafik zeigt, wie sich die Nutzung des Fahrrads in unserer Stadt entwickelt hat. | The chart shows how bicycle use in our city has developed.
+Vor zehn Jahren fuhr nur jeder Fünfte regelmäßig mit dem Rad zur Arbeit. | Ten years ago only one person in five cycled to work regularly.
+Seitdem ist der Anteil von zwanzig auf fünfunddreißig Prozent gestiegen. | Since then the share has risen from twenty to thirty-five percent.
+Das entspricht einer Zunahme um fünfzehn Prozentpunkte. | That corresponds to an increase of fifteen percentage points.
+Besonders stark war der Anstieg nach dem Ausbau der Radwege. | The rise was particularly strong after the bike paths were expanded.
+Im selben Zeitraum ist der Anteil der Autofahrer um ein Viertel zurückgegangen. | In the same period the share of car drivers has fallen by a quarter.
+Daraus lässt sich schließen, dass sichere Wege das Verhalten tatsächlich verändern. | From this it can be concluded that safe paths really do change behavior.
+? Beschreiben Sie eine Entwicklung in Ihrem Heimatland mit Zahlen. | Describe a development in your home country using figures. | In meinem Heimatland hat sich die Zahl der Studierenden in zwanzig Jahren etwa verdoppelt. Inzwischen besucht fast jeder dritte junge Mensch eine Hochschule. | In my home country the number of students has roughly doubled in twenty years. By now almost one young person in three attends a university. | sich verdoppeln · jeder Dritte
+? Vertrauen Sie Statistiken? Warum oder warum nicht? | Do you trust statistics? Why or why not? | Grundsätzlich ja, sofern klar ist, wer sie erhoben hat und wie viele Personen befragt wurden. Skeptisch werde ich, wenn nur Prozentzahlen ohne die absoluten Zahlen genannt werden. | In principle yes, provided it is clear who collected them and how many people were surveyed. I become skeptical when only percentages are given without the absolute numbers. | repräsentativ · der Anteil
+? Wie verteilen Sie Ihre Zeit an einem normalen Tag? | How do you divide your time on a normal day? | Etwa ein Drittel des Tages schlafe ich, und knapp die Hälfte der übrigen Zeit verbringe ich bei der Arbeit. Für Familie und Hobbys bleibt im Durchschnitt nur ein Viertel. | I sleep for about a third of the day, and I spend just under half of the remaining time at work. On average only a quarter is left for family and hobbies. | ein Drittel · im Durchschnitt
+
+@ C1 u30 ⏳ Zukunftsvisionen | Visions of the future
+G Talk about forecasts, hopes and fears for the future | Describe your own plans for the coming years | Use time expressions for the future, Futur I and Futur II
+#W
+die Utopie | utopia |  | Eine Welt ohne Armut erscheint vielen als Utopie. | A world without poverty seems a utopia to many.
+die Dystopie | dystopia |  | Der Roman entwirft die Dystopie eines totalen Überwachungsstaates. | The novel sketches the dystopia of a total surveillance state.
+das Szenario | scenario (plural: die Szenarien) |  | Die Forscher haben drei Szenarien für das Jahr 2050 berechnet. | The researchers have calculated three scenarios for the year 2050.
+die Prognose | forecast, prognosis |  | Die Prognose für das Wirtschaftswachstum wurde nach unten korrigiert. | The forecast for economic growth was revised downward.
+die Vision | vision |  | Ihre Vision ist eine Stadt, in der niemand ein Auto braucht. | Her vision is a city in which nobody needs a car.
+absehbar | foreseeable |  | In absehbarer Zeit wird sich daran nichts ändern. | Nothing will change about that in the foreseeable future.
+etw. vorhersagen | to predict something |  | Erdbeben lassen sich bis heute nicht zuverlässig vorhersagen. | To this day earthquakes cannot be reliably predicted.
+der Umbruch | upheaval, radical change (plural: die Umbrüche) |  | Die Arbeitswelt befindet sich in einem tiefen Umbruch. | The world of work is undergoing a profound upheaval.
+die Weichen stellen | to set the course |  | Mit dieser Entscheidung werden die Weichen für die nächsten Jahrzehnte gestellt. | With this decision the course is being set for the coming decades.
+die Langlebigkeit | longevity |  | Die Forschung zur Langlebigkeit macht rasche Fortschritte. | Research on longevity is making rapid progress.
+die Raumfahrt | space travel |  | Die Raumfahrt wird zunehmend von privaten Unternehmen betrieben. | Space travel is increasingly being run by private companies.
+das Grundeinkommen | basic income |  | Ein bedingungsloses Grundeinkommen wird in mehreren Ländern erprobt. | An unconditional basic income is being tested in several countries.
+der Wendepunkt | turning point |  | Die Erfindung des Buchdrucks war ein Wendepunkt der Geschichte. | The invention of printing was a turning point in history.
+unumkehrbar | irreversible |  | Manche Folgen des Klimawandels sind bereits unumkehrbar. | Some consequences of climate change are already irreversible.
+etw. gestalten | to shape, to design something |  | Die junge Generation will ihre Zukunft selbst gestalten. | The young generation wants to shape its own future.
+die Ungewissheit | uncertainty | ⏳~ | Mit der Ungewissheit zu leben fällt vielen Menschen schwer. | Many people find it hard to live with uncertainty.
+#P
+Die Zeit wird es zeigen. | Time will tell.
+Wer weiß, was noch kommt. | Who knows what is still to come.
+Das steht in den Sternen. | That is written in the stars.
+Früher oder später wird es so kommen. | Sooner or later it will come to that.
+Das ist Zukunftsmusik. | That is still a long way off.
+Wir stehen an einem Wendepunkt. | We are at a turning point.
+Darauf würde ich nicht wetten. | I wouldn't bet on it.
+Es bleibt spannend. | It remains exciting.
+#D In zwanzig Jahren | In twenty years | A Luise f | B Raphael m
+A: Raphael, stell dir vor, wir sitzen in zwanzig Jahren wieder auf diesem Balkon. Was wird sich bis dahin verändert haben? | Raphael, imagine we're sitting on this balcony again in twenty years. What will have changed by then?
+B: Vermutlich wird uns ein Roboter den Tee bringen, und wir werden uns über die Jugend beschweren. | Presumably a robot will bring us our tea, and we'll be complaining about young people.
+A: Im Ernst. Glaubst du, dass es uns dann besser gehen wird als heute? | Seriously. Do you think we'll be better off then than today?
+B: Technisch bestimmt. Viele Krankheiten werden heilbar sein, und kaum jemand wird noch selbst Auto fahren. | Technically, certainly. Many diseases will be curable, and hardly anyone will still drive a car themselves.
+A: Und das Klima? Davor habe ich ehrlich gesagt Angst. | And the climate? To be honest, that scares me.
+B: Mich auch. Aber innerhalb weniger Jahre hat sich bei den erneuerbaren Energien mehr getan, als man je für möglich hielt. | Me too. But within a few years more has happened in renewable energy than anyone ever thought possible.
+A: Du bist ein unverbesserlicher Optimist. | You're an incorrigible optimist.
+B: Eher ein Realist mit Hoffnung. Schwarzsehen hat noch kein einziges Problem gelöst. | More a realist with hope. Pessimism has never solved a single problem.
+A: Da ist etwas dran. Was nimmst du dir denn selbst für die nächsten Jahre vor? | There's something in that. What are you planning for yourself for the next few years?
+B: Bis zu meinem fünfzigsten Geburtstag werde ich endlich Klavier spielen gelernt haben. Ab morgen übe ich. | By my fiftieth birthday I will finally have learned to play the piano. Starting tomorrow, I'll practice.
+#G In zehn Jahren · bis 2050 · wird sich verändert haben | Talking about the future
+E: **Tenses.** With a time expression German normally uses the **present** for the future: Morgen **fahre** ich nach Bonn. **Futur I** (werden + infinitive) is used for **predictions, promises and firm intentions**, especially without a time expression: Die Städte **werden** weiter **wachsen**. With *wohl* or *sicher* it also expresses an **assumption about the present**: Sie **wird** wohl noch **arbeiten**.\n**Futur II** (werden + participle + haben / sein) describes something that will be **completed by a point in the future**: Bis 2050 **wird** sich vieles **verändert haben**.\n**Time expressions.** **in + dative** counts from now: **in** zehn Jahren. **ab + dative** names the starting point: **ab** nächstem Jahr, **ab** 2030. **bis** (+ accusative) or **bis zu + dative** names the end point or deadline: **bis** 2040, **bis zum** Jahresende. **innerhalb + genitive** and the more formal **binnen** mean within a period: **innerhalb** der nächsten fünf Jahre, **binnen** weniger Jahre.\nDo not confuse **in** zwei Jahren (two years from now) with **nach** zwei Jahren (after two years, counted from another point in time).
+TH: expression ¦ meaning ¦ example
+T: in + dative ¦ counted from now ¦ in zehn Jahren
+T: ab + dative ¦ starting point ¦ ab nächstem Jahr
+T: bis, bis zu + dative ¦ end point, deadline ¦ bis 2040, bis zum Jahresende
+T: innerhalb, binnen + genitive ¦ within a period ¦ innerhalb weniger Jahre
+T: Futur II ¦ completed by then ¦ Bis dahin wird sich vieles verändert haben.
+X: Ab dem nächsten Jahr gilt ein neues Gesetz. | A new law applies from next year.
+X: Innerhalb der nächsten zehn Jahre wird sich die Arbeitswelt stark wandeln. | Within the next ten years the world of work will change greatly.
+X: Bis zum Ende des Jahrzehnts wird man eine Lösung gefunden haben. | By the end of the decade a solution will have been found.
+X: Er meldet sich nicht, er wird wohl im Flugzeug sitzen. | He isn't answering; he is probably sitting on the plane.
+c: ___ zwanzig Jahren werden die meisten Autos elektrisch fahren. | In // Nach // Seit | 1 | In twenty years most cars will be electric. | Counted from now → in + dative.
+c: Die Stadt will ihr Klimaziel spätestens ___ 2040 erreichen. | seit // bis // ab | 2 | The city wants to reach its climate target by 2040 at the latest. | A deadline → bis.
+c: ___ nächstem Jahr gilt die neue Regelung für alle. | Bis // In // Ab | 3 | From next year the new rule applies to everyone. | The starting point → ab + dative.
+t: Bis 2050 wird die Weltbevölkerung auf fast zehn Milliarden gewachsen ___. | sein | By 2050 the world population will have grown to almost ten billion. | Futur II of wachsen, which forms its perfect with sein: gewachsen sein.
+t: Fachleute erwarten, dass sich die Technik ___ weniger Jahre durchsetzt. | binnen // innerhalb | Experts expect the technology to catch on within a few years. | Within a period → binnen or innerhalb + genitive.
+o: Das wird sich bald ändern. | That will change soon.
+r: Say that the action will be completed by then. | Bis Freitag schreibe ich den Bericht zu Ende. | Bis Freitag werde ich den Bericht zu Ende geschrieben ___. | haben | By Friday I will have finished writing the report. | Futur II: werden + participle + haben.
+f: Which sentence is an assumption about the present? | Im Büro brennt noch Licht. | Sie wird wohl noch arbeiten. // Sie arbeitet morgen noch. // Sie hat gestern noch gearbeitet. | 1 | She is probably still working. | werden + infinitive with wohl expresses an assumption about now.
+#R Warum Vorhersagen so oft danebenliegen | Why predictions are so often wrong
+Die Zukunft war früher auch besser, soll der Münchner Komiker Karl Valentin gesagt haben. | The future used to be better too, the Munich comedian Karl Valentin is said to have remarked.
+Tatsächlich lohnt ein Blick auf die Vorhersagen vergangener Jahrzehnte, bevor man den heutigen glaubt. | It is indeed worth taking a look at the predictions of past decades before believing today's.
+Im Jahr 1930 sagte der britische Ökonom John Maynard Keynes voraus, seine Enkel würden nur noch fünfzehn Stunden pro Woche arbeiten. | In 1930 the British economist John Maynard Keynes predicted that his grandchildren would work only fifteen hours a week.
+In den fünfziger Jahren galt es als ausgemacht, dass wir bis zur Jahrtausendwende in fliegenden Autos unterwegs sein und Urlaub auf dem Mond machen würden. | In the 1950s it was taken for granted that by the turn of the millennium we would be traveling in flying cars and vacationing on the moon.
+Später wurde das papierlose Büro angekündigt, während der Verbrauch von Papier zunächst weiter stieg. | Later the paperless office was announced, while paper consumption at first went on rising.
+Kaum jemand ahnte dagegen, dass nahezu jeder Mensch ein Gerät in der Tasche tragen würde, das Telefon, Kamera, Landkarte und Bibliothek zugleich ist. | Hardly anyone suspected, by contrast, that almost everyone would carry a device in their pocket that is telephone, camera, map and library all at once.
+Warum liegen Prognosen so häufig daneben? | Why are forecasts so often wide of the mark?
+Ein Grund besteht darin, dass wir bestehende Entwicklungen einfach in die Zukunft verlängern. | One reason is that we simply extend existing developments into the future.
+Wer um 1900 die Verkehrsprobleme der Großstädte berechnete, sorgte sich vor allem um die wachsenden Mengen an Pferdemist. | Anyone calculating the traffic problems of big cities around 1900 worried above all about the growing quantities of horse manure.
+Zudem überschätzen wir meist, was sich binnen weniger Jahre ändert, und unterschätzen, was innerhalb von Jahrzehnten möglich wird. | Moreover, we usually overestimate what changes within a few years and underestimate what becomes possible within decades.
+Am schwersten vorherzusagen ist jedoch nicht die Technik, sondern das Verhalten der Menschen. | What is hardest to predict, however, is not technology but people's behavior.
+Die Arbeitszeit ist seit Keynes weit weniger gesunken als erwartet, weil mit dem Wohlstand auch die Wünsche gewachsen sind. | Working hours have fallen far less since Keynes than expected, because wants have grown along with prosperity.
+Seriöse Zukunftsforscher sprechen deshalb nicht mehr von Vorhersagen, sondern von Szenarien. | Serious futurologists therefore no longer speak of predictions but of scenarios.
+Sie beschreiben mehrere mögliche Entwicklungen und fragen, unter welchen Bedingungen die eine oder die andere eintritt. | They describe several possible developments and ask under what conditions one or the other will occur.
+Bis zur Mitte des Jahrhunderts wird sich das Klima spürbar verändert haben, so viel gilt als sicher. | By the middle of the century the climate will have changed noticeably; that much is regarded as certain.
+Wie stark, hängt allerdings von Entscheidungen ab, die in den kommenden Jahren getroffen werden. | How strongly, however, depends on decisions that will be made in the coming years.
+Darin liegt die eigentliche Botschaft der Zukunftsforschung. | Therein lies the real message of futures research.
+Die Zukunft ist nichts, was man lediglich abwarten müsste; sie wird heute gestaltet, ob wir es wollen oder nicht. | The future is not something one merely has to wait for; it is being shaped today, whether we like it or not.
+? Was sagte Keynes voraus? | What did Keynes predict? | eine viel kürzere Arbeitswoche // fliegende Autos // das Ende des Papiers | 1
+? Welche Entwicklung hat fast niemand vorhergesehen? | Which development did almost nobody foresee? | den Urlaub auf dem Mond // ein Gerät für alles in jeder Tasche // das papierlose Büro | 2
+? Warum sind Prognosen oft falsch? | Why are forecasts often wrong? | Weil Forscher absichtlich täuschen. // Weil es zu wenige Daten gibt. // Weil man Bestehendes verlängert und das Verhalten der Menschen falsch einschätzt. | 3
+? Warum ist die Arbeitszeit weniger gesunken als erwartet? | Why have working hours fallen less than expected? | Weil mit dem Wohlstand auch die Wünsche gewachsen sind. // Weil sich die Technik nicht entwickelt hat. // Weil es gesetzlich verboten war. | 1
+? Was ist die Botschaft am Ende des Textes? | What is the message at the end of the text? | Die Zukunft steht bereits fest. // Die Zukunft hängt von heutigen Entscheidungen ab. // Über die Zukunft lässt sich nichts sagen. | 2
+#S
+Niemand kann die Zukunft vorhersagen. | Nobody can predict the future.
+In zehn Jahren sieht alles anders aus. | In ten years everything will look different.
+Das ist bisher nur eine Vision. | So far that is only a vision.
+Die Entwicklung ist unumkehrbar. | The development is irreversible.
+Wir müssen jetzt die Weichen stellen. | We have to set the course now.
+Bis dahin wird viel passiert sein. | A lot will have happened by then.
+Die Prognose war leider falsch. | Unfortunately the forecast was wrong.
+Ab morgen ändere ich mein Leben. | Starting tomorrow, I'm changing my life.
+#K Mein Leben in zehn Jahren | My life in ten years
+In zehn Jahren werde ich hoffentlich fließend und ohne Angst Deutsch sprechen. | In ten years I will hopefully speak German fluently and without fear.
+Bis dahin werde ich viele Bücher gelesen und unzählige Gespräche geführt haben. | By then I will have read many books and had countless conversations.
+Beruflich möchte ich mehr Verantwortung übernehmen und ein eigenes Team leiten. | Professionally I would like to take on more responsibility and lead a team of my own.
+Wo ich dann wohnen werde, steht noch in den Sternen. | Where I will be living then is still written in the stars.
+Sicher ist nur, dass sich meine Arbeit durch neue Technik stark verändern wird. | The only certainty is that my work will change greatly through new technology.
+Das beunruhigt mich weniger, als es mich neugierig macht. | That worries me less than it makes me curious.
+Die Zukunft möchte ich nicht abwarten, sondern mitgestalten. | I don't want to wait for the future but to help shape it.
+? Wie stellen Sie sich Ihr Leben in zehn Jahren vor? | How do you imagine your life in ten years? | In zehn Jahren möchte ich beruflich angekommen sein und mehr Zeit für meine Familie haben. Bis dahin werde ich hoffentlich auch meine Deutschprüfung längst bestanden haben. | In ten years I would like to have arrived professionally and to have more time for my family. By then I will hopefully also have long since passed my German exam. | bis dahin · in zehn Jahren
+? Welche Erfindung wünschen Sie sich für die Zukunft? | What invention would you like to see in the future? | Ich wünsche mir ein Gerät, das Gespräche sofort übersetzt, ohne dass man es bemerkt. Sprachen würde ich trotzdem weiter lernen, weil man dadurch andere Kulturen besser versteht. | I would like a device that translates conversations instantly without anyone noticing. I would go on learning languages all the same, because that way you understand other cultures better. | die Vision · etw. vorhersagen
+? Sind Sie eher optimistisch oder pessimistisch, was die Zukunft angeht? | Are you more optimistic or pessimistic about the future? | Ich bin vorsichtig optimistisch. Die Probleme sind groß, aber innerhalb weniger Jahrzehnte hat die Menschheit schon oft Lösungen gefunden, die vorher niemand für möglich hielt. | I am cautiously optimistic. The problems are big, but within a few decades humanity has often found solutions that nobody previously thought possible. | innerhalb · die Ungewissheit

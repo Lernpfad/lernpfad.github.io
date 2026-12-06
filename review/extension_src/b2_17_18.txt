@@ -1,0 +1,205 @@
+@ B2 u17 💶 Geld und Versicherungen | Money and insurance
+G Talk about insurance, taxes and saving for old age | Report a damage to an insurance company | Negate correctly with nicht, kein, weder … noch and nie
+#W
+die Versicherung | insurance, insurance company |  | Hast du schon mit deiner Versicherung telefoniert? | Have you already called your insurance company?
+die Haftpflichtversicherung | liability insurance |  | Eine Haftpflichtversicherung zahlt, wenn man etwas von anderen Leuten kaputt macht. | Liability insurance pays if you damage something that belongs to other people.
+der Versicherungsbeitrag | insurance premium, contribution |  | Der Versicherungsbeitrag wird jeden Monat vom Konto abgebucht. | The insurance premium is debited from the account every month.
+der Schaden | damage, loss (plural: die Schäden) |  | Der Schaden am Auto beträgt etwa zweitausend Euro. | The damage to the car amounts to about two thousand euros.
+einen Schaden melden | to report a damage, to file a claim |  | Sie müssen den Schaden innerhalb einer Woche melden. | You have to report the damage within a week.
+die Steuer | tax (plural: die Steuern) |  | Vom Gehalt werden jeden Monat Steuern abgezogen. | Taxes are deducted from the salary every month.
+brutto | gross (before taxes and deductions) |  | Sie verdient viertausend Euro brutto im Monat. | She earns four thousand euros gross a month.
+netto | net (after taxes and deductions) |  | Nach allen Abzügen bleiben ihm netto etwa zweitausendfünfhundert Euro. | After all deductions he is left with about two thousand five hundred euros net.
+die Rente | pension, retirement pay | 👴~ | Mein Vater geht nächstes Jahr in Rente. | My father is retiring next year.
+die Altersvorsorge | retirement provision, saving for old age |  | Mit dreißig sollte man anfangen, an die Altersvorsorge zu denken. | At thirty you should start thinking about saving for old age.
+das Vermögen | wealth, fortune, assets | 💰~ | Er hat sein ganzes Vermögen in die Firma gesteckt. | He put his entire fortune into the company.
+Geld anlegen | to invest money |  | Viele Menschen legen ihr Geld lieber sicher als riskant an. | Many people prefer to invest their money safely rather than riskily.
+die Aktie | share, stock | 📈~ | Sie kauft jeden Monat Aktien für hundert Euro. | She buys shares for a hundred euros every month.
+das Risiko | risk (plural: die Risiken) | ⚠~ | Wer hohe Gewinne will, muss auch ein höheres Risiko eingehen. | If you want high profits, you also have to take a higher risk.
+der Dauerauftrag | standing order |  | Die Miete bezahle ich per Dauerauftrag am Ersten des Monats. | I pay the rent by standing order on the first of the month.
+die Mahnung | reminder, overdue notice |  | Weil er die Rechnung vergessen hatte, bekam er eine Mahnung. | Because he had forgotten the bill, he received a reminder.
+#P
+Wie hoch ist der Beitrag im Monat? | How much is the premium per month?
+Was genau ist versichert? | What exactly is insured?
+Ich möchte einen Schaden melden. | I'd like to report a damage.
+Das kann ich mir im Moment nicht leisten. | I can't afford that at the moment.
+Ich lege jeden Monat etwas zur Seite. | I put a little aside every month.
+Das lohnt sich nicht. | That isn't worth it.
+Übernimmt die Versicherung die Kosten? | Does the insurance cover the costs?
+Ich komme mit meinem Geld gut aus. | I get by well on my money.
+#D Der kaputte Laptop | The broken laptop | A Pegah f | B Oliver m
+A: Guten Tag, Rostami hier. Ich möchte einen Schaden melden. | Hello, this is Ms. Rostami. I'd like to report a damage.
+B: Guten Tag, Frau Rostami. Was ist denn passiert? | Hello, Ms. Rostami. What happened?
+A: Ich war gestern bei einer Freundin und habe versehentlich ihren Laptop vom Tisch gestoßen. | I was at a friend's place yesterday and accidentally knocked her laptop off the table.
+B: Funktioniert das Gerät noch? | Does the device still work?
+A: Nein, der Bildschirm ist gebrochen, und es lässt sich nicht mehr einschalten. | No, the screen is broken, and it can't be switched on anymore.
+B: Verstehe. Haben Sie eine Haftpflichtversicherung bei uns? | I see. Do you have liability insurance with us?
+A: Ja, seit drei Jahren. Übernimmt die Versicherung die Kosten für die Reparatur? | Yes, for three years. Does the insurance cover the costs of the repair?
+B: In der Regel ja. Ich brauche aber die Rechnung des Laptops und ein Foto des Schadens. | As a rule, yes. But I need the receipt for the laptop and a photo of the damage.
+A: Die Rechnung hat meine Freundin leider nicht mehr. Ist das ein Problem? | Unfortunately, my friend doesn't have the receipt anymore. Is that a problem?
+B: Nicht unbedingt. Dann genügt ein Kostenvoranschlag der Werkstatt. Ich schicke Ihnen das Formular zu. | Not necessarily. In that case a cost estimate from the repair shop is enough. I'll send you the form.
+#G Nicht, kein, weder … noch | Negation
+E: **kein** negates a noun with **ein** or with **no article**: Ich habe **eine** Versicherung. → Ich habe **keine** Versicherung. Er hat Geld. → Er hat **kein** Geld.\n**nicht** negates everything else. When the **whole sentence** is negated, *nicht* stands near the end, but **before** the second verb part, adjectives and expressions with a preposition: Ich bezahle die Rechnung **nicht**. Ich kann die Rechnung **nicht** bezahlen. Das ist **nicht** teuer. Ich fahre **nicht** nach Berlin.\nTo negate **one part** only, put *nicht* directly before it, often with **sondern**: Ich habe **nicht** heute, **sondern** gestern überwiesen.\nOther negations: **nie / niemals** (never), **niemand** (nobody), **nichts** (nothing), **nirgends** (nowhere), **noch nicht** (not yet), **nicht mehr / kein … mehr** (no longer), **weder … noch** (neither … nor). German uses only **one** negation in a sentence: Ich habe **nie etwas** gesagt.
+TH: positive ¦ negative
+T: etwas ¦ nichts
+T: jemand ¦ niemand
+T: immer / oft ¦ nie
+T: schon ¦ noch nicht
+T: noch ¦ nicht mehr / kein … mehr
+T: sowohl … als auch ¦ weder … noch
+X: Wir haben keine Schulden. | We have no debts.
+X: Die Versicherung zahlt den Schaden nicht. | The insurance isn't paying for the damage.
+X: Er hat weder ein Auto noch ein Fahrrad. | He has neither a car nor a bicycle.
+X: Ich habe die Mahnung noch nicht gelesen. | I haven't read the reminder yet.
+c: Leider habe ich im Moment ___ Zeit für ein Gespräch. | nicht // keine // nichts | 2 | Unfortunately I have no time for a conversation at the moment. | Zeit is a noun without an article, so you negate it with kein → keine Zeit.
+c: Die Rechnung ist ___ hoch, wie ich dachte. | kein so // so nicht // nicht so | 3 | The bill is not as high as I thought. | An adjective is negated with nicht, which stands directly before so hoch.
+c: Er hat weder Aktien ___ ein Sparkonto. | noch // oder // und | 1 | He has neither shares nor a savings account. | After weder the second part starts with noch: weder … noch = neither … nor.
+t: Ich habe von der Versicherung noch ___ gehört. | nichts | I haven't heard anything from the insurance company yet. | The negative of etwas is nichts: noch nichts = nothing yet.
+t: Seit dem Umzug haben wir ___ Auto mehr. | kein | Since the move we no longer have a car. | No longer + noun = kein … mehr; Auto is neuter → kein Auto mehr.
+o: Ich kann die Rechnung nicht bezahlen. | I can't pay the bill.
+r: Make the sentence negative. | Die Versicherung hat den Schaden bezahlt. | Die Versicherung hat den Schaden ___ bezahlt. | nicht | The insurance company didn't pay for the damage. | The whole sentence is negated: nicht stands before the participle at the end.
+f: Which reply fits? | Hast du schon eine Haftpflichtversicherung? | Nein, ich habe noch keine. // Nein, ich habe noch nicht. // Nein, ich habe nicht eine. | 1 | No, I don't have one yet. | eine Versicherung is negated with keine; not yet + noun = noch keine.
+#R Brauche ich das wirklich? | Do I really need that?
+Die Deutschen gelten als Weltmeister im Versichern. | The Germans are considered world champions at insuring themselves.
+Im Durchschnitt hat jeder Haushalt sechs verschiedene Versicherungen und gibt dafür mehr als zweitausend Euro im Jahr aus. | On average, every household has six different insurance policies and spends more than two thousand euros a year on them.
+Trotzdem sind viele Menschen falsch versichert, sagen Verbraucherschützer. | Nevertheless, many people have the wrong insurance, consumer advocates say.
+Sie bezahlen für Dinge, die sie nicht brauchen, und haben keinen Schutz für die wirklich großen Risiken. | They pay for things they don't need and have no protection against the really big risks.
+Die wichtigste Versicherung ist nach Meinung der Fachleute die private Haftpflichtversicherung. | In the experts' opinion, the most important insurance is personal liability insurance.
+Sie zahlt, wenn man einem anderen Menschen einen Schaden zufügt. | It pays when you cause damage to another person.
+Das kann ein zerbrochenes Handy sein, aber auch ein Unfall, bei dem jemand schwer verletzt wird. | That can be a broken cell phone, but also an accident in which someone is seriously injured.
+In einem solchen Fall können die Kosten in die Millionen gehen. | In such a case the costs can run into the millions.
+Ohne Versicherung müsste man ein Leben lang dafür bezahlen. | Without insurance you would have to pay for it for a lifetime.
+Dabei kostet eine gute Haftpflichtversicherung oft weniger als sechzig Euro im Jahr. | Yet good liability insurance often costs less than sixty euros a year.
+Ähnlich wichtig ist für Berufstätige eine Versicherung für den Fall, dass sie wegen einer Krankheit nicht mehr arbeiten können. | Similarly important for working people is insurance in case they can no longer work because of an illness.
+Viel weniger sinnvoll sind dagegen Versicherungen für das Handy, die Brille oder das Reisegepäck. | By contrast, insurance for your cell phone, your glasses or your luggage makes much less sense.
+Ein kaputtes Handy ist ärgerlich, aber es bedroht nicht die Existenz. | A broken cell phone is annoying, but it doesn't threaten your livelihood.
+Die Verbraucherschützer geben deshalb eine einfache Regel: Man sollte nur das versichern, was man nicht selbst bezahlen könnte. | The consumer advocates therefore give a simple rule: you should insure only what you couldn't pay for yourself.
+Wer einen Vertrag abschließt, sollte außerdem immer das Kleingedruckte lesen. | Anyone who signs a contract should also always read the fine print.
+Dort steht, in welchen Fällen die Versicherung nicht zahlt. | It says there in which cases the insurance company does not pay.
+Auch ein Vergleich lohnt sich, denn für den gleichen Schutz verlangen manche Firmen doppelt so viel wie andere. | A comparison is also worthwhile, because for the same protection some companies charge twice as much as others.
+Einmal im Jahr sollte man deshalb alle Verträge prüfen und kündigen, was überflüssig ist. | Once a year you should therefore check all your contracts and cancel whatever is unnecessary.
+? Was kritisieren die Verbraucherschützer? | What do the consumer advocates criticize? | Dass die Deutschen zu wenige Versicherungen haben. // Dass viele Menschen falsch versichert sind. // Dass Versicherungen grundsätzlich zu teuer sind. | 2
+? Warum ist die Haftpflichtversicherung so wichtig? | Why is liability insurance so important? | Weil sie gesetzlich vorgeschrieben ist. // Weil sie das eigene Handy ersetzt. // Weil Schäden an anderen sehr teuer werden können. | 3
+? Welche Versicherung hält der Text für wenig sinnvoll? | Which insurance does the text consider not very useful? | die Versicherung für das Reisegepäck // die Haftpflichtversicherung // die Versicherung für den Fall, dass man nicht mehr arbeiten kann | 1
+? Welche Regel geben die Verbraucherschützer? | What rule do the consumer advocates give? | Man sollte möglichst alles versichern. // Man sollte nur versichern, was man selbst nicht bezahlen könnte. // Man sollte immer die teuerste Versicherung wählen. | 2
+? Warum sollte man das Kleingedruckte lesen? | Why should you read the fine print? | Um zu wissen, wann die Versicherung nicht zahlt. // Um den Namen des Vertreters zu erfahren. // Um die Adresse der Firma zu finden. | 1
+#S
+Ich habe keine Haftpflichtversicherung. | I don't have liability insurance.
+Der Schaden ist nicht sehr groß. | The damage is not very big.
+Wie viel verdienst du netto? | How much do you earn net?
+Die Miete bezahle ich per Dauerauftrag. | I pay the rent by standing order.
+Er hat schon zwei Mahnungen bekommen. | He has already received two reminders.
+Ich möchte mein Geld sicher anlegen. | I'd like to invest my money safely.
+Das Risiko ist mir zu hoch. | The risk is too high for me.
+Mein Großvater ist seit zehn Jahren in Rente. | My grandfather has been retired for ten years.
+#K Wie ich mit Geld umgehe | How I handle money
+Ich möchte kurz erzählen, wie ich mit meinem Geld umgehe. | I'd like to tell you briefly how I handle my money.
+Am Anfang des Monats bezahle ich zuerst die festen Kosten, also Miete, Strom und Versicherungen. | At the beginning of the month I first pay the fixed costs, that is rent, electricity and insurance.
+Das meiste läuft automatisch per Dauerauftrag, damit ich keine Mahnung bekomme. | Most of it runs automatically by standing order so that I don't get a reminder.
+Danach lege ich etwa zehn Prozent meines Gehalts zur Seite. | After that I put aside about ten percent of my salary.
+Einen Teil davon lege ich in Aktien an, obwohl das natürlich ein Risiko ist. | I invest part of it in shares, although that is of course a risk.
+Für teure Wünsche spare ich lieber, als einen Kredit aufzunehmen. | For expensive wishes I prefer to save rather than take out a loan.
+So komme ich mit meinem Geld gut aus und habe weniger Sorgen. | That way I get by well on my money and have fewer worries.
+? Welche Versicherungen finden Sie wichtig und warum? | Which insurance policies do you consider important, and why? | Am wichtigsten finde ich die Haftpflichtversicherung, weil ein Schaden sehr teuer werden kann. Eine Versicherung für das Handy brauche ich dagegen nicht. | I consider liability insurance the most important because a damage can become very expensive. By contrast, I don't need insurance for my cell phone. | die Haftpflichtversicherung · der Schaden
+? Sparen Sie regelmäßig? Wie machen Sie das? | Do you save regularly? How do you do it? | Ja, ich lege jeden Monat einen festen Betrag zur Seite. Das Geld wird automatisch auf ein anderes Konto überwiesen, damit ich es nicht ausgebe. | Yes, I put aside a fixed amount every month. The money is transferred automatically to another account so that I don't spend it. | zur Seite legen · der Dauerauftrag
+? Sollte man schon in jungen Jahren an die Rente denken? | Should you already think about your pension when you are young? | Meiner Meinung nach ja, denn die staatliche Rente wird später wahrscheinlich nicht reichen. Je früher man mit der Altersvorsorge anfängt, desto weniger muss man monatlich sparen. | In my opinion yes, because the state pension will probably not be enough later. The earlier you start saving for old age, the less you have to save each month. | die Rente · die Altersvorsorge
+
+@ B2 u18 ⚖ Recht im Alltag | Law in everyday life
+G Talk about rights, duties and contracts | Describe a legal problem and ask for advice | Give reasons and contrasts with weil, da, denn, deshalb, obwohl and trotzdem
+#W
+das Gesetz | law, act (plural: die Gesetze) | 📜~ | Vor dem Gesetz sind alle Menschen gleich. | All people are equal before the law.
+das Recht | right; law (as a system); das Recht haben, etwas zu tun = to have the right to do something | ⚖~ | Jeder Kunde hat das Recht, die Ware innerhalb von zwei Wochen zurückzuschicken. | Every customer has the right to send the goods back within two weeks.
+die Pflicht | duty, obligation |  | Eltern haben die Pflicht, ihre Kinder in die Schule zu schicken. | Parents have the duty to send their children to school.
+der Vertrag | contract (plural: die Verträge) | 📄~ | Lesen Sie den Vertrag genau, bevor Sie ihn unterschreiben. | Read the contract carefully before you sign it.
+der Anwalt | lawyer (female: die Anwältin) |  | Wir haben einen Anwalt gefragt, was wir tun können. | We asked a lawyer what we can do.
+vor Gericht gehen | to go to court |  | Wenn der Vermieter die Kaution nicht zurückzahlt, gehe ich vor Gericht. | If the landlord doesn't pay back the deposit, I'll go to court.
+der Zeuge | witness (female: die Zeugin) | 👁~ | Zum Glück gab es einen Zeugen, der den Unfall gesehen hatte. | Luckily there was a witness who had seen the accident.
+die Strafe | punishment, penalty, fine |  | Für Fahren ohne Fahrschein muss man sechzig Euro Strafe zahlen. | For riding without a ticket you have to pay a sixty-euro fine.
+das Bußgeld | fine (for a traffic or administrative offense) |  | Wer bei Rot über die Ampel fährt, bekommt ein hohes Bußgeld. | Anyone who runs a red light gets a heavy fine.
+Anzeige erstatten | to report an offense to the police, to file charges |  | Nach dem Einbruch hat sie bei der Polizei Anzeige erstattet. | After the burglary she filed a report with the police.
+der Diebstahl | theft |  | Der Diebstahl des Fahrrads wurde von einer Kamera gefilmt. | The theft of the bicycle was filmed by a camera.
+der Betrug | fraud |  | Der Anruf von der angeblichen Bank war ein Betrug. | The call from the supposed bank was a fraud.
+haften für + A | to be liable for |  | Eltern haften nicht immer für die Schäden, die ihre Kinder verursachen. | Parents are not always liable for the damage their children cause.
+die Widerrufsfrist | cancellation period, cooling-off period |  | Bei Käufen im Internet beträgt die Widerrufsfrist vierzehn Tage. | For purchases on the internet the cancellation period is fourteen days.
+das Kleingedruckte | fine print |  | Im Kleingedruckten stand, dass sich der Vertrag automatisch verlängert. | The fine print said that the contract is extended automatically.
+sich an die Regeln halten | to follow the rules, to stick to the rules |  | Im Straßenverkehr müssen sich alle an die Regeln halten. | In road traffic everyone has to follow the rules.
+#P
+Das ist gesetzlich verboten. | That is prohibited by law.
+Dazu bin ich nicht verpflichtet. | I'm not obliged to do that.
+Ich möchte den Vertrag kündigen. | I'd like to cancel the contract.
+Ich habe das Recht auf eine Erklärung. | I have the right to an explanation.
+Das lasse ich mir nicht gefallen. | I won't put up with that.
+Ich nehme mir einen Anwalt. | I'm getting a lawyer.
+Können Sie das beweisen? | Can you prove that?
+Da kann man leider nichts machen. | Unfortunately, nothing can be done about that.
+#D Der Vertrag im Fitnessstudio | The gym contract | A Golnaz f | B Erik m
+A: Erik, du kennst dich doch mit Verträgen aus. Darf ich dich etwas fragen? | Erik, you know about contracts, don't you? May I ask you something?
+B: Natürlich. Worum geht es denn? | Of course. What is it about?
+A: Ich wollte mein Fitnessstudio kündigen, weil ich nach Bonn ziehe. Aber die sagen, das geht nicht. | I wanted to cancel my gym membership because I'm moving to Bonn. But they say that isn't possible.
+B: Wie lange läuft dein Vertrag denn noch? | How much longer does your contract run?
+A: Noch acht Monate. Obwohl ich gar nicht mehr hingehen kann, soll ich weiter zahlen. | Another eight months. Although I can't go there anymore at all, I'm supposed to keep paying.
+B: Das ist ärgerlich, aber leider normal. Ein Umzug ist kein Grund für eine sofortige Kündigung. | That's annoying, but unfortunately normal. A move is no reason for immediate cancellation.
+A: Im Ernst? Davon stand nichts im Vertrag. | Seriously? There was nothing about that in the contract.
+B: Doch, bestimmt im Kleingedruckten. Hast du es denn gelesen? | Yes there was, surely in the fine print. Did you read it?
+A: Ehrlich gesagt nicht. Soll ich mir jetzt einen Anwalt nehmen? | To be honest, no. Should I get a lawyer now?
+B: Das lohnt sich nicht. Frag lieber, ob jemand anderes deinen Vertrag übernehmen kann. | That isn't worth it. Better ask whether someone else can take over your contract.
+#G Weil, da, denn, deshalb – obwohl, trotzdem | Giving reasons and contrasts
+E: **Reasons.** **weil** and **da** start a subordinate clause, so the verb goes to the **end**: Ich kündige, **weil** ich **umziehe**. *da* is more formal and often stands at the beginning: **Da** der Vertrag noch **läuft**, muss sie zahlen. **denn** joins two main clauses and does **not** change the word order: Ich kündige, **denn** ich **ziehe** um. **deshalb / deswegen / daher** stand in the clause with the **result**; the verb comes right after them: Ich ziehe um, **deshalb kündige** ich. **nämlich** gives a reason afterwards and stands after the verb: Ich kündige. Ich ziehe **nämlich** um.\n**Contrasts.** **obwohl** starts a subordinate clause (verb at the end): **Obwohl** ich nicht mehr **hingehe**, muss ich zahlen. **trotzdem / dennoch** stand in the main clause, verb right after: Ich gehe nicht mehr hin, **trotzdem muss** ich zahlen.\nWith a noun: **wegen** + genitive (because of), **trotz** + genitive (in spite of): **wegen** des Umzugs, **trotz** des Vertrags.
+TH: ¦ subordinate clause (verb last) ¦ main clause (verb second)
+T: reason ¦ weil, da ¦ denn, deshalb, deswegen, daher, nämlich
+T: contrast ¦ obwohl ¦ trotzdem, dennoch
+X: Da es keine Zeugen gab, konnte die Polizei nichts tun. | Since there were no witnesses, the police couldn't do anything.
+X: Er hat den Vertrag unterschrieben, obwohl er das Kleingedruckte nicht gelesen hatte. | He signed the contract although he hadn't read the fine print.
+X: Sie fuhr zu schnell, deshalb bekam sie ein Bußgeld. | She was driving too fast, so she got a fine.
+X: Der Anwalt war teuer, trotzdem hat es sich gelohnt. | The lawyer was expensive, but it was still worth it.
+c: Ich musste eine Strafe zahlen, ___ ich keinen Fahrschein hatte. | denn // weil // deshalb | 2 | I had to pay a fine because I didn't have a ticket. | The verb hatte is at the end, so it is a subordinate clause → weil.
+c: Er hatte recht, ___ hat er vor Gericht verloren. | obwohl // weil // trotzdem | 3 | He was right; nevertheless he lost in court. | The verb comes right after the connector (main clause) and there is a contrast → trotzdem.
+c: Wir haben Anzeige erstattet, ___ unser Auto wurde gestohlen. | denn // weil // da | 1 | We filed a report because our car was stolen. | The word order stays normal (verb second), so the connector is denn.
+t: ___ sie den Vertrag gekündigt hatte, bekam sie weiter Rechnungen. | Obwohl | Although she had canceled the contract, she kept getting bills. | A contrast in a subordinate clause (verb at the end) → obwohl.
+t: Die Widerrufsfrist war vorbei, ___ konnte er die Ware nicht zurückschicken. | deshalb // deswegen // daher | The cancellation period was over, so he couldn't send the goods back. | The second clause gives the result and the verb follows directly → deshalb / deswegen / daher.
+o: Trotzdem muss ich weiter zahlen. | Nevertheless I have to keep paying.
+r: Join the sentences with weil. | Ich kann nicht kündigen. Der Vertrag läuft noch ein Jahr. | Ich kann nicht kündigen, weil der Vertrag noch ein Jahr ___. | läuft | I can't cancel because the contract runs for another year. | After weil the conjugated verb goes to the end of the clause.
+f: Which sentence is correct? | Jemand erklärt, warum er zum Anwalt geht. | Ich gehe zum Anwalt, weil ich Hilfe brauche. // Ich gehe zum Anwalt, weil ich brauche Hilfe. // Ich gehe zum Anwalt, denn ich Hilfe brauche. | 1 | I'm going to the lawyer because I need help. | weil sends the verb to the end; denn would keep the verb in second position.
+#R Bestellt, bezahlt, bereut | Ordered, paid, regretted
+Es war kurz vor Mitternacht, als Dennis Krämer im Internet ein Angebot entdeckte, das zu gut klang, um wahr zu sein. | It was shortly before midnight when Dennis Krämer discovered an offer on the internet that sounded too good to be true.
+Ein neues Markenhandy sollte nur dreihundert statt achthundert Euro kosten. | A new brand-name cell phone was supposed to cost only three hundred instead of eight hundred euros.
+Die Internetseite sah professionell aus, und angeblich waren nur noch fünf Geräte auf Lager. | The website looked professional, and supposedly there were only five devices left in stock.
+Dennis dachte nicht lange nach und überwies das Geld sofort. | Dennis didn't think long and transferred the money right away.
+Eine Woche später hatte er immer noch kein Paket bekommen. | A week later he still hadn't received a package.
+Auf seine Nachrichten antwortete niemand, und die Telefonnummer auf der Seite existierte nicht. | Nobody answered his messages, and the phone number on the website didn't exist.
+Kurz darauf war die ganze Internetseite verschwunden. | Shortly afterward the whole website had disappeared.
+Dennis ging zur Polizei und erstattete Anzeige wegen Betrugs. | Dennis went to the police and filed a report for fraud.
+Der Beamte erklärte ihm, dass solche Fälle sehr häufig sind und die Täter meistens im Ausland sitzen. | The officer explained to him that such cases are very common and that the perpetrators are usually abroad.
+Die Chancen, das Geld zurückzubekommen, seien deshalb leider gering. | The chances of getting the money back were therefore unfortunately small, he said.
+Bei der Verbraucherzentrale erfuhr Dennis, woran man unseriöse Angebote erkennt. | At the consumer advice center Dennis learned how to recognize dubious offers.
+Verdächtig ist es, wenn ein Preis viel niedriger ist als überall sonst und wenn man nur per Überweisung bezahlen kann. | It is suspicious when a price is much lower than everywhere else and when you can pay only by bank transfer.
+Auf einer seriösen Seite findet man außerdem immer eine vollständige Adresse und Informationen zur Widerrufsfrist. | On a reputable site you will also always find a complete address and information about the cancellation period.
+Bei Käufen im Internet hat man nämlich das Recht, die Ware innerhalb von vierzehn Tagen ohne Grund zurückzuschicken. | For purchases on the internet you have the right to send the goods back within fourteen days without giving a reason.
+Wer mit Kreditkarte oder über einen bekannten Zahlungsdienst bezahlt, kann sein Geld bei Betrug oft zurückholen. | Anyone who pays by credit card or through a well-known payment service can often get their money back in the event of fraud.
+Dennis hatte das alles nicht gewusst. | Dennis hadn't known any of this.
+Die dreihundert Euro waren weg, aber er hat seine Lektion gelernt. | The three hundred euros were gone, but he has learned his lesson.
+Heute liest er zuerst die Bewertungen und das Kleingedruckte, und bei besonders günstigen Angeboten wird er misstrauisch. | Today he reads the reviews and the fine print first, and he becomes suspicious of particularly cheap offers.
+? Warum bestellte Dennis das Handy so schnell? | Why did Dennis order the cell phone so quickly? | Weil sein altes Handy kaputt war. // Weil der Preis sehr niedrig war und es angeblich nur wenige Geräte gab. // Weil ein Freund ihm die Seite empfohlen hatte. | 2
+? Was passierte nach der Überweisung? | What happened after the transfer? | Er bekam ein kaputtes Gerät. // Er bekam sein Geld sofort zurück. // Er bekam nichts, und die Seite verschwand. | 3
+? Was sagte die Polizei? | What did the police say? | Dass er sein Geld wahrscheinlich nicht zurückbekommt. // Dass die Täter schon gefasst sind. // Dass er selbst eine Strafe zahlen muss. | 1
+? Woran erkennt man laut Text eine seriöse Internetseite? | According to the text, how do you recognize a reputable website? | An besonders niedrigen Preisen. // An einer vollständigen Adresse und Informationen zum Widerruf. // Daran, dass man nur per Überweisung zahlen kann. | 2
+? Was macht Dennis heute anders? | What does Dennis do differently today? | Er prüft Angebote genauer, bevor er bestellt. // Er kauft nichts mehr im Internet. // Er bezahlt nur noch bar. | 1
+#S
+Das ist gegen das Gesetz. | That is against the law.
+Ich habe den Vertrag schon unterschrieben. | I have already signed the contract.
+Wir brauchen einen guten Anwalt. | We need a good lawyer.
+Gab es Zeugen für den Unfall? | Were there witnesses to the accident?
+Sie hat Anzeige bei der Polizei erstattet. | She filed a report with the police.
+Lies immer das Kleingedruckte! | Always read the fine print!
+Er musste ein Bußgeld zahlen. | He had to pay a fine.
+Die Widerrufsfrist beträgt vierzehn Tage. | The cancellation period is fourteen days.
+#K Ärger mit einem Vertrag | Trouble with a contract
+Ich möchte von einem Problem erzählen, das ich letztes Jahr hatte. | I'd like to tell you about a problem I had last year.
+Ich hatte im Internet einen Handyvertrag abgeschlossen, weil das Angebot sehr günstig war. | I had signed a cell phone contract on the internet because the offer was very cheap.
+Leider hatte ich das Kleingedruckte nicht gelesen. | Unfortunately I hadn't read the fine print.
+Nach einem halben Jahr wurde der Vertrag deshalb plötzlich doppelt so teuer. | After half a year the contract therefore suddenly became twice as expensive.
+Ich wollte sofort kündigen, obwohl der Vertrag noch achtzehn Monate lief. | I wanted to cancel right away although the contract ran for another eighteen months.
+Die Firma lehnte ab, trotzdem habe ich nicht aufgegeben und die Verbraucherzentrale gefragt. | The company refused; nevertheless I didn't give up and asked the consumer advice center.
+Am Ende durfte ich kündigen, aber seitdem lese ich jeden Vertrag ganz genau. | In the end I was allowed to cancel, but since then I have read every contract very carefully.
+? Hatten Sie schon einmal Ärger mit einem Vertrag oder einer Rechnung? | Have you ever had trouble with a contract or a bill? | Ja, einmal bekam ich eine Rechnung für etwas, das ich nie bestellt hatte. Ich habe sofort schriftlich widersprochen, deshalb musste ich nichts bezahlen. | Yes, once I received a bill for something I had never ordered. I objected in writing right away, so I didn't have to pay anything. | die Rechnung · widersprechen · deshalb
+? Was sollte man beachten, bevor man einen Vertrag unterschreibt? | What should you keep in mind before signing a contract? | Man sollte den ganzen Vertrag in Ruhe lesen, vor allem das Kleingedruckte. Wichtig ist auch, wie lange der Vertrag läuft und wie man kündigen kann. | You should read the whole contract calmly, especially the fine print. It is also important how long the contract runs and how you can cancel. | das Kleingedruckte · kündigen
+? Finden Sie, dass sich die Menschen im Straßenverkehr an die Regeln halten? | Do you think people follow the rules in road traffic? | Die meisten halten sich an die Regeln, obwohl viele zu schnell fahren. Ich finde es deshalb richtig, dass es Kontrollen und Bußgelder gibt. | Most people follow the rules although many drive too fast. I therefore think it is right that there are checks and fines. | sich an die Regeln halten · das Bußgeld
