@@ -12,7 +12,7 @@
     "s": "German"
    },
    "color": "#b4610f",
-   "mb": 84,
+   "mb": 167,
    "levels": [
     {
      "id": "A1",
@@ -40,7 +40,8 @@
         "phrases": true,
         "dialogue": false,
         "grammar": false,
-        "reading": false
+        "reading": false,
+        "speaking": false
        }
       },
       {
@@ -65,7 +66,8 @@
         "phrases": true,
         "dialogue": true,
         "grammar": true,
-        "reading": true
+        "reading": true,
+        "speaking": false
        }
       },
       {
@@ -90,7 +92,8 @@
         "phrases": true,
         "dialogue": true,
         "grammar": true,
-        "reading": true
+        "reading": true,
+        "speaking": false
        }
       },
       {
@@ -114,7 +117,8 @@
         "phrases": true,
         "dialogue": true,
         "grammar": true,
-        "reading": true
+        "reading": true,
+        "speaking": false
        }
       },
       {
@@ -139,7 +143,8 @@
         "phrases": true,
         "dialogue": true,
         "grammar": true,
-        "reading": true
+        "reading": true,
+        "speaking": false
        }
       },
       {
@@ -163,7 +168,8 @@
         "phrases": true,
         "dialogue": true,
         "grammar": true,
-        "reading": true
+        "reading": true,
+        "speaking": false
        }
       },
       {
@@ -188,7 +194,8 @@
         "phrases": true,
         "dialogue": true,
         "grammar": true,
-        "reading": true
+        "reading": true,
+        "speaking": false
        },
        "gn": 3,
        "gs": [
@@ -219,7 +226,8 @@
         "phrases": true,
         "dialogue": true,
         "grammar": true,
-        "reading": true
+        "reading": true,
+        "speaking": false
        }
       },
       {
@@ -244,7 +252,8 @@
         "phrases": true,
         "dialogue": true,
         "grammar": true,
-        "reading": true
+        "reading": true,
+        "speaking": false
        }
       },
       {
@@ -269,7 +278,8 @@
         "phrases": true,
         "dialogue": true,
         "grammar": true,
-        "reading": true
+        "reading": true,
+        "speaking": false
        }
       },
       {
@@ -294,7 +304,8 @@
         "phrases": true,
         "dialogue": true,
         "grammar": true,
-        "reading": true
+        "reading": true,
+        "speaking": false
        }
       },
       {
@@ -320,7 +331,8 @@
         "phrases": false,
         "dialogue": false,
         "grammar": true,
-        "reading": false
+        "reading": false,
+        "speaking": false
        },
        "kind": "grammar",
        "gn": 5,
@@ -355,7 +367,8 @@
         "phrases": false,
         "dialogue": false,
         "grammar": true,
-        "reading": false
+        "reading": false,
+        "speaking": false
        },
        "kind": "grammar",
        "gn": 6,
@@ -391,7 +404,8 @@
         "phrases": false,
         "dialogue": false,
         "grammar": true,
-        "reading": false
+        "reading": false,
+        "speaking": false
        },
        "kind": "grammar",
        "gn": 5,
@@ -431,7 +445,8 @@
         "phrases": true,
         "dialogue": true,
         "grammar": true,
-        "reading": true
+        "reading": true,
+        "speaking": false
        }
       },
       {
@@ -456,7 +471,8 @@
         "phrases": true,
         "dialogue": true,
         "grammar": true,
-        "reading": true
+        "reading": true,
+        "speaking": false
        }
       },
       {
@@ -481,7 +497,8 @@
         "phrases": true,
         "dialogue": true,
         "grammar": true,
-        "reading": true
+        "reading": true,
+        "speaking": false
        }
       },
       {
@@ -506,7 +523,8 @@
         "phrases": true,
         "dialogue": true,
         "grammar": true,
-        "reading": true
+        "reading": true,
+        "speaking": false
        }
       },
       {
@@ -531,7 +549,8 @@
         "phrases": true,
         "dialogue": true,
         "grammar": true,
-        "reading": true
+        "reading": true,
+        "speaking": false
        }
       },
       {
@@ -556,7 +575,8 @@
         "phrases": true,
         "dialogue": true,
         "grammar": true,
-        "reading": true
+        "reading": true,
+        "speaking": false
        }
       },
       {
@@ -581,7 +601,8 @@
         "phrases": true,
         "dialogue": true,
         "grammar": true,
-        "reading": true
+        "reading": true,
+        "speaking": false
        }
       },
       {
@@ -605,7 +626,8 @@
         "phrases": true,
         "dialogue": true,
         "grammar": true,
-        "reading": true
+        "reading": true,
+        "speaking": false
        }
       },
       {
@@ -630,7 +652,8 @@
         "phrases": true,
         "dialogue": true,
         "grammar": true,
-        "reading": true
+        "reading": true,
+        "speaking": false
        }
       },
       {
@@ -654,7 +677,8 @@
         "phrases": true,
         "dialogue": true,
         "grammar": true,
-        "reading": true
+        "reading": true,
+        "speaking": false
        }
       },
       {
@@ -680,7 +704,8 @@
         "phrases": false,
         "dialogue": false,
         "grammar": true,
-        "reading": false
+        "reading": false,
+        "speaking": false
        },
        "kind": "grammar",
        "gn": 5,
@@ -715,7 +740,8 @@
         "phrases": false,
         "dialogue": false,
         "grammar": true,
-        "reading": false
+        "reading": false,
+        "speaking": false
        },
        "kind": "grammar",
        "gn": 6,
@@ -751,7 +777,8 @@
         "phrases": false,
         "dialogue": false,
         "grammar": true,
-        "reading": false
+        "reading": false,
+        "speaking": false
        },
        "kind": "grammar",
        "gn": 6,
@@ -793,7 +820,8 @@
         "phrases": true,
         "dialogue": true,
         "grammar": true,
-        "reading": true
+        "reading": true,
+        "speaking": false
        },
        "gn": 3,
        "gs": [
@@ -824,7 +852,8 @@
         "phrases": true,
         "dialogue": true,
         "grammar": true,
-        "reading": true
+        "reading": true,
+        "speaking": false
        }
       },
       {
@@ -849,7 +878,8 @@
         "phrases": true,
         "dialogue": true,
         "grammar": true,
-        "reading": true
+        "reading": true,
+        "speaking": false
        }
       },
       {
@@ -874,7 +904,8 @@
         "phrases": true,
         "dialogue": true,
         "grammar": true,
-        "reading": true
+        "reading": true,
+        "speaking": false
        }
       },
       {
@@ -899,7 +930,8 @@
         "phrases": true,
         "dialogue": true,
         "grammar": true,
-        "reading": true
+        "reading": true,
+        "speaking": false
        }
       },
       {
@@ -924,7 +956,8 @@
         "phrases": true,
         "dialogue": true,
         "grammar": true,
-        "reading": true
+        "reading": true,
+        "speaking": false
        }
       },
       {
@@ -949,7 +982,8 @@
         "phrases": true,
         "dialogue": true,
         "grammar": true,
-        "reading": true
+        "reading": true,
+        "speaking": false
        }
       },
       {
@@ -974,7 +1008,8 @@
         "phrases": true,
         "dialogue": true,
         "grammar": true,
-        "reading": true
+        "reading": true,
+        "speaking": false
        }
       },
       {
@@ -999,7 +1034,8 @@
         "phrases": true,
         "dialogue": true,
         "grammar": true,
-        "reading": true
+        "reading": true,
+        "speaking": false
        }
       },
       {
@@ -1024,7 +1060,8 @@
         "phrases": true,
         "dialogue": true,
         "grammar": true,
-        "reading": true
+        "reading": true,
+        "speaking": false
        }
       }
      ]
@@ -1055,7 +1092,8 @@
         "phrases": true,
         "dialogue": true,
         "grammar": true,
-        "reading": true
+        "reading": true,
+        "speaking": false
        }
       },
       {
@@ -1080,7 +1118,8 @@
         "phrases": true,
         "dialogue": true,
         "grammar": true,
-        "reading": true
+        "reading": true,
+        "speaking": false
        }
       },
       {
@@ -1105,7 +1144,8 @@
         "phrases": true,
         "dialogue": true,
         "grammar": true,
-        "reading": true
+        "reading": true,
+        "speaking": false
        }
       },
       {
@@ -1130,7 +1170,8 @@
         "phrases": true,
         "dialogue": true,
         "grammar": true,
-        "reading": true
+        "reading": true,
+        "speaking": false
        }
       },
       {
@@ -1155,7 +1196,8 @@
         "phrases": true,
         "dialogue": true,
         "grammar": true,
-        "reading": true
+        "reading": true,
+        "speaking": false
        }
       },
       {
@@ -1180,7 +1222,8 @@
         "phrases": true,
         "dialogue": true,
         "grammar": true,
-        "reading": true
+        "reading": true,
+        "speaking": false
        }
       },
       {
@@ -1205,7 +1248,8 @@
         "phrases": true,
         "dialogue": true,
         "grammar": true,
-        "reading": true
+        "reading": true,
+        "speaking": false
        }
       },
       {
@@ -1230,7 +1274,8 @@
         "phrases": true,
         "dialogue": true,
         "grammar": true,
-        "reading": true
+        "reading": true,
+        "speaking": false
        }
       },
       {
@@ -1255,7 +1300,8 @@
         "phrases": true,
         "dialogue": true,
         "grammar": true,
-        "reading": true
+        "reading": true,
+        "speaking": false
        }
       },
       {
@@ -1280,7 +1326,508 @@
         "phrases": true,
         "dialogue": true,
         "grammar": true,
-        "reading": true
+        "reading": true,
+        "speaking": false
+       }
+      },
+      {
+       "id": "u11",
+       "title": {
+        "t": "Gefühle und Charakter",
+        "s": "Feelings and character",
+        "a": "audio/de-en/d0946b8c9adf.mp3"
+       },
+       "img": "img/e/1f3ad.svg",
+       "emoji": "🎭",
+       "goals": [
+        "Describe moods and feelings in detail",
+        "Describe a person's character with its strengths and weaknesses",
+        "Use adjectives as nouns: der Bekannte, etwas Neues"
+       ],
+       "has": {
+        "letters": false,
+        "sounds": false,
+        "words": true,
+        "phrases": true,
+        "dialogue": true,
+        "grammar": true,
+        "reading": true,
+        "speaking": true
+       }
+      },
+      {
+       "id": "u12",
+       "title": {
+        "t": "Freundschaft und Partnerschaft",
+        "s": "Friendship and relationships",
+        "a": "audio/de-en/7fc1cf92c605.mp3"
+       },
+       "img": "img/e/1f91d.svg",
+       "emoji": "🤝",
+       "goals": [
+        "Talk about friendships, relationships and conflicts",
+        "Describe how a relationship has changed",
+        "Use reflexive verbs and einander correctly"
+       ],
+       "has": {
+        "letters": false,
+        "sounds": false,
+        "words": true,
+        "phrases": true,
+        "dialogue": true,
+        "grammar": true,
+        "reading": true,
+        "speaking": true
+       }
+      },
+      {
+       "id": "u13",
+       "title": {
+        "t": "Essen und Esskultur",
+        "s": "Food and food culture",
+        "a": "audio/de-en/ce4f37e723cf.mp3"
+       },
+       "img": "img/e/1f372.svg",
+       "emoji": "🍲",
+       "goals": [
+        "Talk about cooking, ingredients and eating habits",
+        "Describe a dish and how it is prepared",
+        "Use lassen for permission, causing something and leaving something"
+       ],
+       "has": {
+        "letters": false,
+        "sounds": false,
+        "words": true,
+        "phrases": true,
+        "dialogue": true,
+        "grammar": true,
+        "reading": true,
+        "speaking": true
+       }
+      },
+      {
+       "id": "u14",
+       "title": {
+        "t": "Stadt und Land",
+        "s": "City and countryside",
+        "a": "audio/de-en/9f0f95418b04.mp3"
+       },
+       "img": "img/e/1f3d8.svg",
+       "emoji": "🏘",
+       "goals": [
+        "Compare life in the city and in the countryside",
+        "Give advantages and disadvantages and weigh them",
+        "Compare with als, wie, immer + comparative and the superlative"
+       ],
+       "has": {
+        "letters": false,
+        "sounds": false,
+        "words": true,
+        "phrases": true,
+        "dialogue": true,
+        "grammar": true,
+        "reading": true,
+        "speaking": true
+       }
+      },
+      {
+       "id": "u15",
+       "title": {
+        "t": "Sport und Bewegung",
+        "s": "Sports and exercise",
+        "a": "audio/de-en/a2083e8321d6.mp3"
+       },
+       "img": "img/e/26bd.svg",
+       "emoji": "⚽",
+       "goals": [
+        "Talk about sports, training and competitions",
+        "Describe a match and its result",
+        "Tell separable and inseparable verb prefixes apart"
+       ],
+       "has": {
+        "letters": false,
+        "sounds": false,
+        "words": true,
+        "phrases": true,
+        "dialogue": true,
+        "grammar": true,
+        "reading": true,
+        "speaking": true
+       }
+      },
+      {
+       "id": "u16",
+       "title": {
+        "t": "Unterwegs in der Welt",
+        "s": "Out in the world",
+        "a": "audio/de-en/058514e3576f.mp3"
+       },
+       "img": "img/e/2708.svg",
+       "emoji": "✈",
+       "goals": [
+        "Talk about travel abroad, customs and culture shock",
+        "Tell a travel story in the simple past",
+        "Use the simple past of irregular verbs"
+       ],
+       "has": {
+        "letters": false,
+        "sounds": false,
+        "words": true,
+        "phrases": true,
+        "dialogue": true,
+        "grammar": true,
+        "reading": true,
+        "speaking": true
+       }
+      },
+      {
+       "id": "u17",
+       "title": {
+        "t": "Geld und Versicherungen",
+        "s": "Money and insurance",
+        "a": "audio/de-en/9aeef09e4223.mp3"
+       },
+       "img": "img/e/1f4b6.svg",
+       "emoji": "💶",
+       "goals": [
+        "Talk about insurance, taxes and saving for old age",
+        "Report a damage to an insurance company",
+        "Negate correctly with nicht, kein, weder … noch and nie"
+       ],
+       "has": {
+        "letters": false,
+        "sounds": false,
+        "words": true,
+        "phrases": true,
+        "dialogue": true,
+        "grammar": true,
+        "reading": true,
+        "speaking": true
+       }
+      },
+      {
+       "id": "u18",
+       "title": {
+        "t": "Recht im Alltag",
+        "s": "Law in everyday life",
+        "a": "audio/de-en/b29fca7a9829.mp3"
+       },
+       "img": "img/e/2696.svg",
+       "emoji": "⚖",
+       "goals": [
+        "Talk about rights, duties and contracts",
+        "Describe a legal problem and ask for advice",
+        "Give reasons and contrasts with weil, da, denn, deshalb, obwohl and trotzdem"
+       ],
+       "has": {
+        "letters": false,
+        "sounds": false,
+        "words": true,
+        "phrases": true,
+        "dialogue": true,
+        "grammar": true,
+        "reading": true,
+        "speaking": true
+       }
+      },
+      {
+       "id": "u19",
+       "title": {
+        "t": "Technik im Alltag",
+        "s": "Technology in everyday life",
+        "a": "audio/de-en/bcf3db2a8890.mp3"
+       },
+       "img": "img/e/1f4f1.svg",
+       "emoji": "📱",
+       "goals": [
+        "Describe technical problems and ask for help",
+        "Explain how to set up and use a device",
+        "Say what something is for with um … zu, damit and zum + infinitive"
+       ],
+       "has": {
+        "letters": false,
+        "sounds": false,
+        "words": true,
+        "phrases": true,
+        "dialogue": true,
+        "grammar": true,
+        "reading": true,
+        "speaking": true
+       }
+      },
+      {
+       "id": "u20",
+       "title": {
+        "t": "Natur und Tiere",
+        "s": "Nature and animals",
+        "a": "audio/de-en/4484d9bae0df.mp3"
+       },
+       "img": "img/e/1f333.svg",
+       "emoji": "🌳",
+       "goals": [
+        "Talk about nature, animals and their protection",
+        "Explain why species are threatened",
+        "Build adjectives with -los, -reich, -arm, -frei, -voll and un-"
+       ],
+       "has": {
+        "letters": false,
+        "sounds": false,
+        "words": true,
+        "phrases": true,
+        "dialogue": true,
+        "grammar": true,
+        "reading": true,
+        "speaking": true
+       }
+      },
+      {
+       "id": "u21",
+       "title": {
+        "t": "Schule und Erziehung",
+        "s": "School and bringing up children",
+        "a": "audio/de-en/d2899e9ea293.mp3"
+       },
+       "img": "img/e/1f392.svg",
+       "emoji": "🎒",
+       "goals": [
+        "Describe the German school system and compare it with other countries",
+        "Talk about bringing up children and give advice",
+        "Give polite advice with the Konjunktiv II: an deiner Stelle würde ich …"
+       ],
+       "has": {
+        "letters": false,
+        "sounds": false,
+        "words": true,
+        "phrases": true,
+        "dialogue": true,
+        "grammar": true,
+        "reading": true,
+        "speaking": true
+       }
+      },
+      {
+       "id": "u22",
+       "title": {
+        "t": "Deutsche Geschichte",
+        "s": "German history",
+        "a": "audio/de-en/a8475c59b5d9.mp3"
+       },
+       "img": "img/e/1f3db.svg",
+       "emoji": "🏛",
+       "goals": [
+        "Talk about important events in German history after 1945",
+        "Tell what happened in the right order",
+        "Use the past perfect with nachdem and bevor"
+       ],
+       "has": {
+        "letters": false,
+        "sounds": false,
+        "words": true,
+        "phrases": true,
+        "dialogue": true,
+        "grammar": true,
+        "reading": true,
+        "speaking": true
+       }
+      },
+      {
+       "id": "u23",
+       "title": {
+        "t": "Film, Musik und Bühne",
+        "s": "Film, music and the stage",
+        "a": "audio/de-en/1d190618c9cd.mp3"
+       },
+       "img": "img/e/1f3ac.svg",
+       "emoji": "🎬",
+       "goals": [
+        "Talk about movies, series, concerts and plays",
+        "Summarize a plot and give your opinion",
+        "Build nouns with -ung, -heit, -keit, -schaft and -nis"
+       ],
+       "has": {
+        "letters": false,
+        "sounds": false,
+        "words": true,
+        "phrases": true,
+        "dialogue": true,
+        "grammar": true,
+        "reading": true,
+        "speaking": true
+       }
+      },
+      {
+       "id": "u24",
+       "title": {
+        "t": "Wissenschaft im Alltag",
+        "s": "Science in everyday life",
+        "a": "audio/de-en/07fe53b6b038.mp3"
+       },
+       "img": "img/e/1f52c.svg",
+       "emoji": "🔬",
+       "goals": [
+        "Talk about research, experiments and discoveries",
+        "Explain causes and effects in simple terms",
+        "Use man, einen, einem, jemand, niemand and irgend- correctly"
+       ],
+       "has": {
+        "letters": false,
+        "sounds": false,
+        "words": true,
+        "phrases": true,
+        "dialogue": true,
+        "grammar": true,
+        "reading": true,
+        "speaking": true
+       }
+      },
+      {
+       "id": "u25",
+       "title": {
+        "t": "Besprechungen und Konflikte im Büro",
+        "s": "Meetings and conflicts at the office",
+        "a": "audio/de-en/8d349ead1ad7.mp3"
+       },
+       "img": "img/e/1f5c2.svg",
+       "emoji": "🗂",
+       "goals": [
+        "Take part in a meeting: suggest, agree and disagree politely",
+        "Talk about a conflict at work and find a solution",
+        "Express consequences with sodass, so … dass, also and folglich"
+       ],
+       "has": {
+        "letters": false,
+        "sounds": false,
+        "words": true,
+        "phrases": true,
+        "dialogue": true,
+        "grammar": true,
+        "reading": true,
+        "speaking": true
+       }
+      },
+      {
+       "id": "u26",
+       "title": {
+        "t": "Körper, Schlaf und Fitness",
+        "s": "Body, sleep and fitness",
+        "a": "audio/de-en/5ba4daeedc48.mp3"
+       },
+       "img": "img/e/1f4aa.svg",
+       "emoji": "💪",
+       "goals": [
+        "Talk about sleep, posture and a healthy lifestyle",
+        "Describe complaints and give tips",
+        "Put dative and accusative objects in the right order"
+       ],
+       "has": {
+        "letters": false,
+        "sounds": false,
+        "words": true,
+        "phrases": true,
+        "dialogue": true,
+        "grammar": true,
+        "reading": true,
+        "speaking": true
+       }
+      },
+      {
+       "id": "u27",
+       "title": {
+        "t": "Stadtleben und Verkehr",
+        "s": "City life and traffic",
+        "a": "audio/de-en/81decb32464e.mp3"
+       },
+       "img": "img/e/1f6b2.svg",
+       "emoji": "🚲",
+       "goals": [
+        "Talk about traffic, cycling and public space in the city",
+        "Discuss plans for a car-free city center",
+        "Use relative clauses with was, wo and wer"
+       ],
+       "has": {
+        "letters": false,
+        "sounds": false,
+        "words": true,
+        "phrases": true,
+        "dialogue": true,
+        "grammar": true,
+        "reading": true,
+        "speaking": true
+       }
+      },
+      {
+       "id": "u28",
+       "title": {
+        "t": "Werbung und Konsum",
+        "s": "Advertising and consumption",
+        "a": "audio/de-en/46d7f4bfc1d9.mp3"
+       },
+       "img": "img/e/1f6cd.svg",
+       "emoji": "🛍",
+       "goals": [
+        "Talk about advertising and how it influences us",
+        "Describe and compare products and shopping habits",
+        "Use adjective endings after viele, einige, wenige, alle and without an article"
+       ],
+       "has": {
+        "letters": false,
+        "sounds": false,
+        "words": true,
+        "phrases": true,
+        "dialogue": true,
+        "grammar": true,
+        "reading": true,
+        "speaking": true
+       }
+      },
+      {
+       "id": "u29",
+       "title": {
+        "t": "Glück und Lebensziele",
+        "s": "Happiness and goals in life",
+        "a": "audio/de-en/1ac5116600ff.mp3"
+       },
+       "img": "img/e/1f305.svg",
+       "emoji": "🌅",
+       "goals": [
+        "Talk about happiness, decisions and goals in life",
+        "Describe a turning point and what you learned from it",
+        "Use infinitive constructions: ohne zu, statt zu, brauchen nicht zu, scheinen zu"
+       ],
+       "has": {
+        "letters": false,
+        "sounds": false,
+        "words": true,
+        "phrases": true,
+        "dialogue": true,
+        "grammar": true,
+        "reading": true,
+        "speaking": true
+       }
+      },
+      {
+       "id": "u30",
+       "title": {
+        "t": "Deutschland, Österreich, Schweiz",
+        "s": "Germany, Austria, Switzerland",
+        "a": "audio/de-en/4c7aa77e69c3.mp3"
+       },
+       "img": "img/e/1f5fa.svg",
+       "emoji": "🗺",
+       "goals": [
+        "Talk about the German-speaking countries and their regions",
+        "Compare dialects, mentalities and clichés",
+        "Use masculine nouns of the n-declension correctly"
+       ],
+       "has": {
+        "letters": false,
+        "sounds": false,
+        "words": true,
+        "phrases": true,
+        "dialogue": true,
+        "grammar": true,
+        "reading": true,
+        "speaking": true
        }
       }
      ]
@@ -1311,7 +1858,8 @@
         "phrases": true,
         "dialogue": true,
         "grammar": true,
-        "reading": true
+        "reading": true,
+        "speaking": false
        }
       },
       {
@@ -1336,7 +1884,8 @@
         "phrases": true,
         "dialogue": true,
         "grammar": true,
-        "reading": true
+        "reading": true,
+        "speaking": false
        }
       },
       {
@@ -1361,7 +1910,8 @@
         "phrases": true,
         "dialogue": true,
         "grammar": true,
-        "reading": true
+        "reading": true,
+        "speaking": false
        }
       },
       {
@@ -1386,7 +1936,8 @@
         "phrases": true,
         "dialogue": true,
         "grammar": true,
-        "reading": true
+        "reading": true,
+        "speaking": false
        }
       },
       {
@@ -1411,7 +1962,8 @@
         "phrases": true,
         "dialogue": true,
         "grammar": true,
-        "reading": true
+        "reading": true,
+        "speaking": false
        }
       },
       {
@@ -1436,7 +1988,8 @@
         "phrases": true,
         "dialogue": true,
         "grammar": true,
-        "reading": true
+        "reading": true,
+        "speaking": false
        }
       },
       {
@@ -1461,7 +2014,8 @@
         "phrases": true,
         "dialogue": true,
         "grammar": true,
-        "reading": true
+        "reading": true,
+        "speaking": false
        }
       },
       {
@@ -1486,7 +2040,8 @@
         "phrases": true,
         "dialogue": true,
         "grammar": true,
-        "reading": true
+        "reading": true,
+        "speaking": false
        }
       },
       {
@@ -1511,7 +2066,8 @@
         "phrases": true,
         "dialogue": true,
         "grammar": true,
-        "reading": true
+        "reading": true,
+        "speaking": false
        }
       },
       {
@@ -1536,7 +2092,508 @@
         "phrases": true,
         "dialogue": true,
         "grammar": true,
-        "reading": true
+        "reading": true,
+        "speaking": false
+       }
+      },
+      {
+       "id": "u11",
+       "title": {
+        "t": "Bildung und Chancengleichheit",
+        "s": "Education and equal opportunity",
+        "a": "audio/de-en/1140b7ee4bb7.mp3"
+       },
+       "img": "img/e/1f393.svg",
+       "emoji": "🎓",
+       "goals": [
+        "Discuss how social background influences education",
+        "Argue for and against measures such as tuition fees and scholarships",
+        "Turn subordinate clauses into compact noun phrases"
+       ],
+       "has": {
+        "letters": false,
+        "sounds": false,
+        "words": true,
+        "phrases": true,
+        "dialogue": true,
+        "grammar": true,
+        "reading": true,
+        "speaking": true
+       }
+      },
+      {
+       "id": "u12",
+       "title": {
+        "t": "Migration und Identität",
+        "s": "Migration and identity",
+        "a": "audio/de-en/63603f59c8f5.mp3"
+       },
+       "img": "img/e/1f9f3.svg",
+       "emoji": "🧳",
+       "goals": [
+        "Talk about belonging, roots and living between cultures",
+        "Describe experiences of exclusion and of enrichment",
+        "Understand what the prefixes be-, ent-, er-, ver- and zer- add to a verb"
+       ],
+       "has": {
+        "letters": false,
+        "sounds": false,
+        "words": true,
+        "phrases": true,
+        "dialogue": true,
+        "grammar": true,
+        "reading": true,
+        "speaking": true
+       }
+      },
+      {
+       "id": "u13",
+       "title": {
+        "t": "Klimapolitik und Energiewende",
+        "s": "Climate policy and the energy transition",
+        "a": "audio/de-en/1518bfc972c6.mp3"
+       },
+       "img": "img/e/1f30d.svg",
+       "emoji": "🌍",
+       "goals": [
+        "Discuss the energy transition, its costs and its conflicts of goals",
+        "Weigh up arguments in a political debate",
+        "Use noun–verb combinations such as in Frage stellen and zur Verfügung stehen"
+       ],
+       "has": {
+        "letters": false,
+        "sounds": false,
+        "words": true,
+        "phrases": true,
+        "dialogue": true,
+        "grammar": true,
+        "reading": true,
+        "speaking": true
+       }
+      },
+      {
+       "id": "u14",
+       "title": {
+        "t": "Recht und Gerechtigkeit",
+        "s": "Law and justice",
+        "a": "audio/de-en/2ffebb569f62.mp3"
+       },
+       "img": "img/e/1f4dc.svg",
+       "emoji": "📜",
+       "goals": [
+        "Understand how courts and trials work in Germany",
+        "Discuss whether a ruling is just",
+        "Use zu + present participle and sein + zu + infinitive in formal language"
+       ],
+       "has": {
+        "letters": false,
+        "sounds": false,
+        "words": true,
+        "phrases": true,
+        "dialogue": true,
+        "grammar": true,
+        "reading": true,
+        "speaking": true
+       }
+      },
+      {
+       "id": "u15",
+       "title": {
+        "t": "Medien und Öffentlichkeit",
+        "s": "Media and the public sphere",
+        "a": "audio/de-en/b9ed96834c28.mp3"
+       },
+       "img": "img/e/1f4f0.svg",
+       "emoji": "📰",
+       "goals": [
+        "Discuss the role of journalism, press freedom and disinformation",
+        "Assess how reliable a source is",
+        "Name your source with laut, zufolge, nach and so"
+       ],
+       "has": {
+        "letters": false,
+        "sounds": false,
+        "words": true,
+        "phrases": true,
+        "dialogue": true,
+        "grammar": true,
+        "reading": true,
+        "speaking": true
+       }
+      },
+      {
+       "id": "u16",
+       "title": {
+        "t": "Freiheit und Verantwortung",
+        "s": "Freedom and responsibility",
+        "a": "audio/de-en/8870cedf86da.mp3"
+       },
+       "img": "img/e/1f9ed.svg",
+       "emoji": "🧭",
+       "goals": [
+        "Discuss moral dilemmas and where personal freedom ends",
+        "Justify a position and respond to objections",
+        "Form conditional clauses without wenn: verb first, sofern, vorausgesetzt, es sei denn"
+       ],
+       "has": {
+        "letters": false,
+        "sounds": false,
+        "words": true,
+        "phrases": true,
+        "dialogue": true,
+        "grammar": true,
+        "reading": true,
+        "speaking": true
+       }
+      },
+      {
+       "id": "u17",
+       "title": {
+        "t": "Geschichte und Erinnerungskultur",
+        "s": "History and the culture of remembrance",
+        "a": "audio/de-en/52301153895d.mp3"
+       },
+       "img": "img/e/1f56f.svg",
+       "emoji": "🕯",
+       "goals": [
+        "Talk about how Germany remembers the crimes of the Nazi period",
+        "Discuss why and how a society should remember",
+        "Shorten sentences with participial phrases"
+       ],
+       "has": {
+        "letters": false,
+        "sounds": false,
+        "words": true,
+        "phrases": true,
+        "dialogue": true,
+        "grammar": true,
+        "reading": true,
+        "speaking": true
+       }
+      },
+      {
+       "id": "u18",
+       "title": {
+        "t": "Stadtentwicklung und Wohnungsnot",
+        "s": "Urban development and the housing shortage",
+        "a": "audio/de-en/da8bb9814a5a.mp3"
+       },
+       "img": "img/e/1f3d9.svg",
+       "emoji": "🏙",
+       "goals": [
+        "Discuss causes of the housing shortage and possible remedies",
+        "Weigh up the interests of tenants, owners and the city",
+        "Use adjectives with fixed prepositions"
+       ],
+       "has": {
+        "letters": false,
+        "sounds": false,
+        "words": true,
+        "phrases": true,
+        "dialogue": true,
+        "grammar": true,
+        "reading": true,
+        "speaking": true
+       }
+      },
+      {
+       "id": "u19",
+       "title": {
+        "t": "Demografie und Generationen",
+        "s": "Demography and the generations",
+        "a": "audio/de-en/d8224799f800.mp3"
+       },
+       "img": "img/e/1f475.svg",
+       "emoji": "👵",
+       "goals": [
+        "Describe how an aging society changes work and pensions",
+        "Discuss what is fair between young and old",
+        "Say how, without what and instead of what something happens (indem, ohne dass, statt dass)"
+       ],
+       "has": {
+        "letters": false,
+        "sounds": false,
+        "words": true,
+        "phrases": true,
+        "dialogue": true,
+        "grammar": true,
+        "reading": true,
+        "speaking": true
+       }
+      },
+      {
+       "id": "u20",
+       "title": {
+        "t": "Gehirn und Lernen",
+        "s": "The brain and learning",
+        "a": "audio/de-en/387bbc13d5a2.mp3"
+       },
+       "img": "img/e/1f9e0.svg",
+       "emoji": "🧠",
+       "goals": [
+        "Explain how memory works and why we forget",
+        "Describe and recommend effective ways of learning",
+        "Use es and da(r)- to announce a following clause"
+       ],
+       "has": {
+        "letters": false,
+        "sounds": false,
+        "words": true,
+        "phrases": true,
+        "dialogue": true,
+        "grammar": true,
+        "reading": true,
+        "speaking": true
+       }
+      },
+      {
+       "id": "u21",
+       "title": {
+        "t": "Führen und Verhandeln",
+        "s": "Leading and negotiating",
+        "a": "audio/de-en/3ba310edfa02.mp3"
+       },
+       "img": "img/e/1f4bc.svg",
+       "emoji": "💼",
+       "goals": [
+        "Conduct a negotiation and look for a compromise",
+        "Talk about leadership, trust and dealing with mistakes",
+        "Express consequences with zu … um zu, zu … als dass and genug … um zu"
+       ],
+       "has": {
+        "letters": false,
+        "sounds": false,
+        "words": true,
+        "phrases": true,
+        "dialogue": true,
+        "grammar": true,
+        "reading": true,
+        "speaking": true
+       }
+      },
+      {
+       "id": "u22",
+       "title": {
+        "t": "Unternehmertum und Innovation",
+        "s": "Entrepreneurship and innovation",
+        "a": "audio/de-en/f76d75562286.mp3"
+       },
+       "img": "img/e/1f4c8.svg",
+       "emoji": "📈",
+       "goals": [
+        "Present a business idea and assess its chances",
+        "Discuss why people do or do not start companies",
+        "Understand and form adjectives in -fähig, -bedürftig, -pflichtig, -mäßig, -wert and -würdig"
+       ],
+       "has": {
+        "letters": false,
+        "sounds": false,
+        "words": true,
+        "phrases": true,
+        "dialogue": true,
+        "grammar": true,
+        "reading": true,
+        "speaking": true
+       }
+      },
+      {
+       "id": "u23",
+       "title": {
+        "t": "Sprache im Wandel",
+        "s": "Language in flux",
+        "a": "audio/de-en/6307d8105cbf.mp3"
+       },
+       "img": "img/e/1f5e3.svg",
+       "emoji": "🗣",
+       "goals": [
+        "Talk about how and why a language changes",
+        "Give your opinion on English words in German",
+        "Use English loanwords correctly: gender, plural and verb forms"
+       ],
+       "has": {
+        "letters": false,
+        "sounds": false,
+        "words": true,
+        "phrases": true,
+        "dialogue": true,
+        "grammar": true,
+        "reading": true,
+        "speaking": true
+       }
+      },
+      {
+       "id": "u24",
+       "title": {
+        "t": "Europa und Weltpolitik",
+        "s": "Europe and world politics",
+        "a": "audio/de-en/96f2c153ed23.mp3"
+       },
+       "img": "img/e/1f310.svg",
+       "emoji": "🌐",
+       "goals": [
+        "Explain how the European Union takes decisions",
+        "Discuss enlargement, sovereignty and the right of veto",
+        "Use nouns with their fixed prepositions"
+       ],
+       "has": {
+        "letters": false,
+        "sounds": false,
+        "words": true,
+        "phrases": true,
+        "dialogue": true,
+        "grammar": true,
+        "reading": true,
+        "speaking": true
+       }
+      },
+      {
+       "id": "u25",
+       "title": {
+        "t": "Ernährung und Landwirtschaft der Zukunft",
+        "s": "Food and farming of the future",
+        "a": "audio/de-en/96784906163a.mp3"
+       },
+       "img": "img/e/1f331.svg",
+       "emoji": "🌱",
+       "goals": [
+        "Discuss how the world can be fed without destroying nature",
+        "Explain what you look for when buying food",
+        "Use the passive with bekommen and the pattern gehören + participle"
+       ],
+       "has": {
+        "letters": false,
+        "sounds": false,
+        "words": true,
+        "phrases": true,
+        "dialogue": true,
+        "grammar": true,
+        "reading": true,
+        "speaking": true
+       }
+      },
+      {
+       "id": "u26",
+       "title": {
+        "t": "Mobilität der Zukunft",
+        "s": "The mobility of the future",
+        "a": "audio/de-en/654393c25026.mp3"
+       },
+       "img": "img/e/1f686.svg",
+       "emoji": "🚆",
+       "goals": [
+        "Describe how you get around and what would have to change",
+        "Discuss the transport transition in the city and in the countryside",
+        "Put time, reason, manner and place in the natural order"
+       ],
+       "has": {
+        "letters": false,
+        "sounds": false,
+        "words": true,
+        "phrases": true,
+        "dialogue": true,
+        "grammar": true,
+        "reading": true,
+        "speaking": true
+       }
+      },
+      {
+       "id": "u27",
+       "title": {
+        "t": "Digitale Gesellschaft und Privatsphäre",
+        "s": "Digital society and privacy",
+        "a": "audio/de-en/29d1115ec2ea.mp3"
+       },
+       "img": "img/e/1f512.svg",
+       "emoji": "🔒",
+       "goals": [
+        "Explain what happens to personal data online",
+        "Discuss how much privacy people are willing to give up",
+        "Use infinitive clauses in the passive and in the perfect"
+       ],
+       "has": {
+        "letters": false,
+        "sounds": false,
+        "words": true,
+        "phrases": true,
+        "dialogue": true,
+        "grammar": true,
+        "reading": true,
+        "speaking": true
+       }
+      },
+      {
+       "id": "u28",
+       "title": {
+        "t": "Humor, Ironie und Satire",
+        "s": "Humor, irony and satire",
+        "a": "audio/de-en/539284a85490.mp3"
+       },
+       "img": "img/e/1f60a.svg",
+       "emoji": "😊",
+       "goals": [
+        "Talk about what makes you laugh and where humor has its limits",
+        "Recognize irony and react to a joke",
+        "Understand the small words halt, eben, wohl, schon, bloß, ruhig and etwa"
+       ],
+       "has": {
+        "letters": false,
+        "sounds": false,
+        "words": true,
+        "phrases": true,
+        "dialogue": true,
+        "grammar": true,
+        "reading": true,
+        "speaking": true
+       }
+      },
+      {
+       "id": "u29",
+       "title": {
+        "t": "Zahlen, Daten, Grafiken",
+        "s": "Figures, data and charts",
+        "a": "audio/de-en/1d1e7fa4f67e.mp3"
+       },
+       "img": "img/e/1f522.svg",
+       "emoji": "🔢",
+       "goals": [
+        "Describe a chart and the development it shows",
+        "Judge how reliable a statistic is",
+        "Talk precisely about amounts and changes: um, auf, bei, fractions, jeder Dritte"
+       ],
+       "has": {
+        "letters": false,
+        "sounds": false,
+        "words": true,
+        "phrases": true,
+        "dialogue": true,
+        "grammar": true,
+        "reading": true,
+        "speaking": true
+       }
+      },
+      {
+       "id": "u30",
+       "title": {
+        "t": "Zukunftsvisionen",
+        "s": "Visions of the future",
+        "a": "audio/de-en/fd6799c9e517.mp3"
+       },
+       "img": "img/e/23f3.svg",
+       "emoji": "⏳",
+       "goals": [
+        "Talk about forecasts, hopes and fears for the future",
+        "Describe your own plans for the coming years",
+        "Use time expressions for the future, Futur I and Futur II"
+       ],
+       "has": {
+        "letters": false,
+        "sounds": false,
+        "words": true,
+        "phrases": true,
+        "dialogue": true,
+        "grammar": true,
+        "reading": true,
+        "speaking": true
        }
       }
      ]
@@ -1584,7 +2641,8 @@
         "phrases": true,
         "dialogue": true,
         "grammar": true,
-        "reading": true
+        "reading": true,
+        "speaking": false
        }
       },
       {
@@ -1609,7 +2667,8 @@
         "phrases": true,
         "dialogue": true,
         "grammar": true,
-        "reading": true
+        "reading": true,
+        "speaking": false
        }
       },
       {
@@ -1634,7 +2693,8 @@
         "phrases": true,
         "dialogue": true,
         "grammar": true,
-        "reading": true
+        "reading": true,
+        "speaking": false
        }
       },
       {
@@ -1659,7 +2719,8 @@
         "phrases": true,
         "dialogue": true,
         "grammar": true,
-        "reading": true
+        "reading": true,
+        "speaking": false
        }
       },
       {
@@ -1684,7 +2745,8 @@
         "phrases": true,
         "dialogue": true,
         "grammar": true,
-        "reading": true
+        "reading": true,
+        "speaking": false
        }
       },
       {
@@ -1709,7 +2771,8 @@
         "phrases": true,
         "dialogue": true,
         "grammar": true,
-        "reading": true
+        "reading": true,
+        "speaking": false
        }
       }
      ]
@@ -1740,7 +2803,8 @@
         "phrases": true,
         "dialogue": true,
         "grammar": true,
-        "reading": true
+        "reading": true,
+        "speaking": false
        }
       },
       {
@@ -1765,7 +2829,8 @@
         "phrases": true,
         "dialogue": true,
         "grammar": true,
-        "reading": true
+        "reading": true,
+        "speaking": false
        }
       },
       {
@@ -1790,7 +2855,8 @@
         "phrases": true,
         "dialogue": true,
         "grammar": true,
-        "reading": true
+        "reading": true,
+        "speaking": false
        }
       },
       {
@@ -1815,7 +2881,8 @@
         "phrases": true,
         "dialogue": true,
         "grammar": true,
-        "reading": true
+        "reading": true,
+        "speaking": false
        }
       },
       {
@@ -1840,7 +2907,8 @@
         "phrases": true,
         "dialogue": true,
         "grammar": true,
-        "reading": true
+        "reading": true,
+        "speaking": false
        }
       },
       {
@@ -1865,7 +2933,8 @@
         "phrases": true,
         "dialogue": true,
         "grammar": true,
-        "reading": true
+        "reading": true,
+        "speaking": false
        }
       },
       {
@@ -1890,7 +2959,8 @@
         "phrases": true,
         "dialogue": true,
         "grammar": true,
-        "reading": true
+        "reading": true,
+        "speaking": false
        }
       },
       {
@@ -1915,7 +2985,8 @@
         "phrases": true,
         "dialogue": true,
         "grammar": true,
-        "reading": true
+        "reading": true,
+        "speaking": false
        }
       },
       {
@@ -1940,7 +3011,8 @@
         "phrases": true,
         "dialogue": true,
         "grammar": true,
-        "reading": true
+        "reading": true,
+        "speaking": false
        }
       }
      ]
