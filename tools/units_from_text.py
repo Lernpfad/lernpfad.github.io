@@ -7,7 +7,7 @@ Fields are separated by " | ", alternatives by " // ". One unit starts with "@":
 @ B2 u11 🙂 Titel | Title
 G goal | goal | goal
 #W                              words:    t | s | emoji (add ~ for a symbolic picture; may be empty) | example | translation
-#P                              phrases:  t | s
+#P                              phrases:  t | s | other correct word orders (optional, ' // ' between them)
 #D Titel | Title | A Name f | B Name m     then lines   A: text | translation
 #G Titel | Title                grammar point (several allowed)
 E: explanation (\\n for a new paragraph)
@@ -74,10 +74,15 @@ def parse(text):
                 if e.endswith("~"): w["sym"] = True
                 u["words"].append(w)
             elif sec == "P":
-                t, s = F(line, 2); u["phrases"].append({"id": f"p{len(u['phrases']) + 1:02d}", "t": t, "s": s})
+                t, s, al = F(line, 2, 3)
+                x = {"id": f"p{len(u['phrases']) + 1:02d}", "t": t, "s": s}
+                if al: x["alts"] = alts(al)
+                u["phrases"].append(x)
             elif sec == "D":
-                sp, rest = line.split(": ", 1); t, s = F(rest, 2)
-                u["dialogue"]["lines"].append({"sp": sp, "t": t, "s": s})
+                sp, rest = line.split(": ", 1); t, s, al = F(rest, 2, 3)
+                x = {"sp": sp, "t": t, "s": s}
+                if al: x["alts"] = alts(al)
+                u["dialogue"]["lines"].append(x)
             elif sec == "G":
                 k, rest = line.split(": ", 1)
                 if k == "E": g["explain"] = rest.replace("\\n", "\n")
