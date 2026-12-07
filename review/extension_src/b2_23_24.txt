@@ -20,11 +20,11 @@ vorhersehbar | predictable |  | Das Ende war leider völlig vorhersehbar. | Unfo
 #P
 Worum geht es in dem Film? | What is the movie about?
 Der Film handelt von einer Familie in Hamburg. | The movie is about a family in Hamburg.
-Das Ende hat mich überrascht. | The ending surprised me.
-Ich kann die Serie nur empfehlen. | I can only recommend the series.
+Das Ende hat mich überrascht. | The ending surprised me. | Mich hat das Ende überrascht.
+Ich kann die Serie nur empfehlen. | I can highly recommend the series. | Die Serie kann ich nur empfehlen.
 Das ist nicht mein Geschmack. | That's not to my taste.
 Ich will nichts verraten. | I don't want to give anything away.
-Die Karten waren sofort ausverkauft. | The tickets sold out immediately.
+Die Karten waren sofort ausverkauft. | The tickets sold out immediately. | Sofort waren die Karten ausverkauft.
 Ich habe Gänsehaut bekommen. | I got goosebumps.
 #D Buch oder Film? | Book or movie? | A Greta f | B Anton m
 A: Anton, hast du schon die Verfilmung von dem Roman gesehen, den ich dir geliehen habe? | Anton, have you seen the film adaptation of the novel I lent you yet?
@@ -54,7 +54,7 @@ c: ___ Verfilmung des Romans kommt im Herbst ins Kino. | Der // Das // Die | 3 |
 c: Es gibt leider keine ___, noch Karten zu bekommen. | Möglichkeit // Möglichheit // Möglichung | 1 | Unfortunately there is no possibility of still getting tickets. | After -lich the ending is -keit: möglich → die Möglichkeit.
 t: Die ___ zwischen den beiden Figuren steht im Mittelpunkt des Films. {Freund} | Freundschaft | The friendship between the two characters is at the center of the movie. | Freund + -schaft → die Freundschaft.
 t: Die ___ der Landschaft hat mich beeindruckt. {schön} | Schönheit | The beauty of the landscape impressed me. | schön + -heit → die Schönheit.
-o: Musik ist meine große Leidenschaft. | Music is my great passion.
+o: Musik ist meine große Leidenschaft. | Music is my great passion. | Meine große Leidenschaft ist Musik.
 r: Use a noun instead of the verb. | Der Roman wurde im letzten Jahr verfilmt. | Die ___ des Romans erschien im letzten Jahr. | Verfilmung | The film adaptation of the novel came out last year. | verfilmen → die Verfilmung (verb stem + -ung).
 f: Which sentence is correct? | Jemand spricht über einen Theaterabend. | Die Vorstellung war ein großes Erlebnis. // Der Vorstellung war eine große Erlebnis. // Das Vorstellung war ein großer Erlebnis. | 1 | The performance was a great experience. | -ung is always die; Erlebnis is neuter: ein großes Erlebnis.
 #R Warum wir Serien lieben | Why we love series
@@ -85,14 +85,14 @@ Einige Anbieter zeigen deshalb wieder nur eine neue Folge pro Woche, und viele Z
 Der Film hat sehr gute Kritiken bekommen. | The movie got very good reviews.
 Wer spielt die Hauptrolle? | Who plays the leading role?
 Die Handlung ist ziemlich kompliziert. | The plot is quite complicated.
-Ich schaue Filme immer mit Untertiteln. | I always watch movies with subtitles.
+Ich schaue Filme immer mit Untertiteln. | I always watch movies with subtitles. | Ich schaue immer Filme mit Untertiteln.
 Das Ende war total vorhersehbar. | The ending was totally predictable.
 Wann kommt die neue Staffel? | When is the new season coming out?
-Es gab minutenlang Beifall. | There was applause for minutes.
+Es gab minutenlang Beifall. | There was applause for minutes. | Minutenlang gab es Beifall.
 Die Band steht schon auf der Bühne. | The band is already on stage.
 #K Ein Film, den ich empfehle | A movie I recommend
 Ich möchte euch heute einen Film empfehlen, den ich letzte Woche gesehen habe. | Today I'd like to recommend a movie to you that I saw last week.
-Er handelt von einem alten Mann, der zu Fuß quer durch Deutschland wandert. | It is about an old man who walks right across Germany on foot.
+Er handelt von einem alten Mann, der zu Fuß quer durch Deutschland läuft. | It is about an old man who walks right across Germany.
 Die Handlung ist einfach, aber sehr fesselnd erzählt. | The plot is simple but told in a very gripping way.
 Der Schauspieler in der Hauptrolle spielt so natürlich, dass man ihm jedes Wort glaubt. | The actor in the leading role acts so naturally that you believe his every word.
 Besonders gut gefallen hat mir die Filmmusik, die nie zu laut ist. | I particularly liked the score, which is never too loud.
@@ -112,31 +112,31 @@ entdecken | to discover |  | Forscher haben im Regenwald eine neue Pflanze entde
 erforschen | to research, to explore, to investigate |  | Das Institut erforscht, wie Kinder Sprachen lernen. | The institute is researching how children learn languages.
 das Labor | laboratory (plural: die Labore) |  | Im Labor müssen alle eine Schutzbrille tragen. | Everyone has to wear safety glasses in the laboratory.
 die Studie | study (plural: die Studien) | 📄~ | Laut einer neuen Studie schlafen die Deutschen zu wenig. | According to a new study, Germans sleep too little.
-beweisen | to prove |  | Man konnte nie beweisen, dass er den Fehler gemacht hatte. | It could never be proved that he had made the mistake.
+beweisen | to prove (bewies, hat bewiesen) |  | Man konnte nie beweisen, dass er den Fehler gemacht hatte. | It could never be proved that he had made the mistake.
 der Beweis | proof, evidence (plural: die Beweise) |  | Für diese Behauptung gibt es bisher keinen Beweis. | So far there is no proof for this claim.
 die Ursache | cause |  | Die Ursache des Brandes ist noch unbekannt. | The cause of the fire is still unknown.
 die Wirkung | effect |  | Das Medikament zeigt schon nach einer Stunde Wirkung. | The medicine takes effect after just one hour.
-messen | to measure | 🌡~ | Die Geräte messen die Temperatur jede Minute. | The devices measure the temperature every minute.
+messen | to measure (misst, maß, hat gemessen) | 🌡~ | Die Geräte messen die Temperatur jede Minute. | The devices measure the temperature every minute.
 das Ergebnis | result (plural: die Ergebnisse) |  | Die Ergebnisse der Untersuchung werden nächste Woche veröffentlicht. | The results of the investigation will be published next week.
 die Theorie | theory (plural: die Theorien) |  | In der Theorie klingt das einfach, in der Praxis ist es schwierig. | In theory that sounds simple; in practice it is difficult.
 neugierig | curious | 🔍~ | Kinder sind von Natur aus neugierig und fragen ständig warum. | Children are naturally curious and constantly ask why.
 das Weltall | space, the universe |  | Aus dem Weltall sieht die Erde wie eine blaue Kugel aus. | From space the earth looks like a blue ball.
 #P
 Wie funktioniert das eigentlich? | How does that actually work?
-Das ist wissenschaftlich bewiesen. | That is scientifically proven.
+Das ist wissenschaftlich bewiesen. | That is scientifically proven. | Wissenschaftlich ist das bewiesen.
 Woher weiß man das? | How do we know that?
-Das hängt von vielen Faktoren ab. | That depends on many factors.
+Das hängt von vielen Faktoren ab. | That depends on many factors. | Von vielen Faktoren hängt das ab.
 Das ist noch nicht ganz geklärt. | That hasn't been fully clarified yet.
 Einfach gesagt bedeutet das … | Simply put, that means …
 Daran wird noch geforscht. | Research on that is still ongoing.
 Das war reiner Zufall. | That was pure chance.
 #D Warum ist der Himmel blau? | Why is the sky blue? | A Ida f | B Ben m
-A: Papa, warum ist der Himmel eigentlich blau? | Dad, why is the sky actually blue?
+A: Papa, warum ist der Himmel eigentlich blau? | Dad, why is the sky actually blue? | Warum ist der Himmel eigentlich blau, Papa? // Papa, warum ist eigentlich der Himmel blau?
 B: Gute Frage. Das hat irgendetwas mit dem Licht der Sonne zu tun. | Good question. It has something to do with the light of the sun.
 A: Aber das Sonnenlicht ist doch weiß und nicht blau! | But sunlight is white, not blue!
 B: Es sieht nur weiß aus. In Wirklichkeit besteht es aus allen Farben, wie bei einem Regenbogen. | It only looks white. In reality it consists of all the colors, as in a rainbow.
 A: Und wie kommt dann das Blau an den Himmel? | And how does the blue get into the sky then?
-B: Wenn das Licht auf die Luft trifft, wird das blaue Licht am stärksten in alle Richtungen gestreut. | When the light hits the air, the blue light is scattered most strongly in all directions.
+B: Wenn das Licht auf die Luft trifft, wird das blaue Licht viel stärker in alle Richtungen gestreut als das rote. | When the light hits the air, the blue light is scattered in all directions much more strongly than the red.
 A: Das verstehe ich nicht ganz. Kann man das irgendwie sehen? | I don't quite understand that. Can you see it somehow?
 B: Ja, mit einem Experiment. Man braucht nur ein Glas Wasser, etwas Milch und eine Taschenlampe. | Yes, with an experiment. You only need a glass of water, a little milk and a flashlight.
 A: Toll, das probieren wir gleich aus! Und warum ist der Himmel abends rot? | Great, let's try that right now! And why is the sky red in the evening?
@@ -155,7 +155,7 @@ c: In diesem Labor ___ man immer eine Schutzbrille tragen. | müssen // muss // 
 c: So ein Erfolg macht ___ natürlich stolz. | man // einem // einen | 3 | A success like that naturally makes you proud. | machen takes the accusative, and the accusative of man is einen.
 c: Die Ärzte konnten ___ nicht sagen, woher die Krankheit kam. | einem // einen // man | 1 | The doctors couldn't tell you where the illness came from. | sagen takes the dative of the person, and the dative of man is einem.
 t: Ich habe das ___ schon einmal gelesen, aber ich weiß nicht mehr wo. | irgendwo | I've read that somewhere before, but I no longer know where. | An unknown place = irgendwo.
-t: Im Labor war ___, alle waren schon nach Hause gegangen. | niemand | There was no one in the laboratory; everyone had already gone home. | No one = niemand.
+t: Im Labor war ___, alle waren schon nach Hause gegangen. | niemand // keiner | There was no one in the laboratory; everyone had already gone home. | No one = niemand.
 o: Man lernt nie aus. | You never stop learning.
 r: Say it in general with man. | Die Leute wissen heute viel mehr über das Weltall. | ___ weiß heute viel mehr über das Weltall. | Man | We know much more about space today. | People in general = man, with the verb in the third person singular (weiß).
 f: Which sentence is correct? | Ein Lehrer erklärt eine Regel im Labor. | Wenn man ein Experiment macht, muss man genau messen. // Wenn man ein Experiment macht, muss er genau messen. // Wenn man ein Experiment machen, müssen man genau messen. | 1 | When you do an experiment, you have to measure exactly. | man is repeated (never replaced by er), and the verb stays in the third person singular.
@@ -174,7 +174,7 @@ Zunächst interessierte sich jedoch kaum jemand dafür. | At first, however, har
 Erst mehr als zehn Jahre später gelang es anderen Wissenschaftlern, aus dem Stoff ein Medikament herzustellen. | Only more than ten years later did other scientists succeed in producing a medicine from the substance.
 Seitdem hat das Penicillin unzählige Menschen vor dem Tod durch Infektionen gerettet. | Since then penicillin has saved countless people from death by infection.
 Fleming erhielt dafür 1945 zusammen mit zwei Kollegen den Nobelpreis für Medizin. | For this, Fleming received the Nobel Prize in Medicine in 1945 together with two colleagues.
-Ähnliche Geschichten gibt es viele: Auch die Röntgenstrahlen und die Mikrowelle wurden zufällig entdeckt. | There are many similar stories: X-rays and the microwave oven were also discovered by chance.
+Ähnliche Geschichten gibt es viele: Auch die Röntgenstrahlen und das Prinzip der Mikrowelle wurden zufällig entdeckt. | There are many similar stories: X-rays and the principle of the microwave oven were also discovered by chance.
 In allen diesen Fällen suchten die Forscher eigentlich nach etwas ganz anderem. | In all these cases the researchers were actually looking for something completely different.
 Trotzdem wäre es falsch zu glauben, dass man für solche Erfolge nur Glück braucht. | Still, it would be wrong to believe that all you need for such successes is luck.
 Der Zufall hilft nur demjenigen, der gut vorbereitet ist und erkennt, was er sieht. | Chance helps only the person who is well prepared and recognizes what they are seeing.
@@ -188,15 +188,15 @@ Ohne Wissen und Neugier wäre die Schale einfach im Müll gelandet. | Without kn
 #S
 Das Experiment ist gelungen. | The experiment was successful.
 Die Ursache ist noch unbekannt. | The cause is still unknown.
-Dafür gibt es keinen Beweis. | There is no proof of that.
-Man lernt aus Fehlern. | You learn from mistakes.
-Die Ergebnisse haben alle überrascht. | The results surprised everyone.
+Dafür gibt es keinen Beweis. | There is no proof of that. | Es gibt dafür keinen Beweis. // Es gibt keinen Beweis dafür.
+Man lernt aus Fehlern. | You learn from mistakes. | Aus Fehlern lernt man.
+Die Ergebnisse haben alle überrascht. | The results surprised everyone. | Alle haben die Ergebnisse überrascht.
 Kinder sind sehr neugierig. | Children are very curious.
 Wer hat das Penicillin entdeckt? | Who discovered penicillin?
-Irgendwann finden wir die Lösung. | At some point we'll find the solution.
+Irgendwann finden wir die Lösung. | At some point we'll find the solution. | Wir finden irgendwann die Lösung. // Wir finden die Lösung irgendwann.
 #K Eine Entdeckung, die mich fasziniert | A discovery that fascinates me
 Ich möchte über eine Entdeckung sprechen, die mich fasziniert. | I'd like to talk about a discovery that fascinates me.
-Es geht um das Penicillin, das vor fast hundert Jahren entdeckt wurde. | It is about penicillin, which was discovered almost a hundred years ago.
+Es geht um das Penicillin, das vor rund hundert Jahren entdeckt wurde. | It is about penicillin, which was discovered about a hundred years ago.
 Der Forscher fand es nicht durch einen Plan, sondern durch einen Zufall im Labor. | The researcher found it not through a plan but by chance in the laboratory.
 Er war neugierig genug, um eine verschimmelte Schale genauer zu untersuchen. | He was curious enough to examine a moldy dish more closely.
 Man kann sich heute kaum vorstellen, wie gefährlich einfache Infektionen früher waren. | Today you can hardly imagine how dangerous simple infections used to be.

@@ -8,7 +8,7 @@ das Abitur | high school diploma that qualifies for university | 🎓~ | Mit dem
 die Note | grade, mark (plural: die Noten) |  | In Deutschland ist die Eins die beste Note und die Sechs die schlechteste. | In Germany, one is the best grade and six the worst.
 sitzen bleiben | to repeat a year, to be held back |  | Wer zu viele schlechte Noten hat, bleibt sitzen. | Anyone with too many bad grades has to repeat the year.
 die Nachhilfe | private tutoring |  | Unser Sohn bekommt einmal pro Woche Nachhilfe in Mathematik. | Our son gets tutoring in math once a week.
-der Elternabend | parents' evening, parent-teacher meeting |  | Beim Elternabend stellt sich die neue Klassenlehrerin vor. | At the parents' evening the new class teacher introduces herself.
+der Elternabend | parents' night, parent-teacher meeting |  | Beim Elternabend stellt sich die neue Klassenlehrerin vor. | At parents' night the new homeroom teacher introduces herself.
 die Ganztagsschule | all-day school |  | In einer Ganztagsschule bleiben die Kinder bis sechzehn Uhr. | At an all-day school the children stay until four p.m.
 die Schulpflicht | compulsory schooling |  | In Deutschland beginnt die Schulpflicht mit sechs Jahren. | In Germany compulsory schooling begins at the age of six.
 die Klassenarbeit | written class test |  | Morgen schreiben wir eine Klassenarbeit in Englisch. | Tomorrow we're having a written test in English.
@@ -19,20 +19,20 @@ Grenzen setzen | to set limits, to set boundaries |  | Eltern müssen ihren Kind
 fördern | to support, to promote, to foster |  | Die Schule fördert begabte Kinder mit zusätzlichen Kursen. | The school supports gifted children with additional courses.
 #P
 Wie läuft es in der Schule? | How are things going at school?
-Er hat Schwierigkeiten in Mathe. | He is having difficulties in math.
+Er hat Schwierigkeiten in Mathe. | He is having difficulties in math. | Er hat in Mathe Schwierigkeiten. // In Mathe hat er Schwierigkeiten.
 An deiner Stelle würde ich mit der Lehrerin sprechen. | If I were you, I would talk to the teacher.
-Jedes Kind lernt in seinem eigenen Tempo. | Every child learns at their own pace.
+Jedes Kind lernt in seinem eigenen Tempo. | Every child learns at their own pace. | In seinem eigenen Tempo lernt jedes Kind.
 Das Zeugnis war besser als erwartet. | The report card was better than expected.
 Mach dir keinen Druck. | Don't put pressure on yourself.
-Wir sollten ihm mehr zutrauen. | We should have more confidence in him.
-Da bin ich ganz anderer Meinung. | I have a completely different opinion on that.
+Wir sollten ihm mehr zutrauen. | We should have more confidence in him. | Ihm sollten wir mehr zutrauen.
+Da bin ich ganz anderer Meinung. | I have a completely different opinion on that. | Ich bin da ganz anderer Meinung.
 #D Die Schulempfehlung | The school recommendation | A Nora f | B Theo m
 A: Theo, die Lehrerin hat heute die Empfehlung für Ben geschrieben: Gymnasium. | Theo, the teacher wrote the recommendation for Ben today: Gymnasium.
 B: Das ist doch wunderbar! Warum klingst du so unsicher? | But that's wonderful! Why do you sound so unsure?
 A: Ich frage mich, ob der Druck dort nicht zu groß für ihn wird. | I wonder whether the pressure there won't be too much for him.
-B: Seine Noten sind gut, und er lernt gern. Ich würde es an deiner Stelle versuchen. | His grades are good, and he likes learning. If I were you, I would try it.
+B: Seine Noten sind gut, und er lernt gern. Ich würde es einfach versuchen. | His grades are good, and he likes learning. I would simply give it a try.
 A: Aber sein bester Freund geht auf die Gesamtschule. Ben möchte unbedingt bei ihm bleiben. | But his best friend is going to the comprehensive school. Ben really wants to stay with him.
-B: Das verstehe ich. Wir könnten uns beide Schulen am Tag der offenen Tür ansehen. | I understand that. We could look at both schools on the open day.
+B: Das verstehe ich. Wir könnten uns beide Schulen am Tag der offenen Tür ansehen. | I understand that. We could look at both schools at their open house.
 A: Gute Idee. Auf der Gesamtschule kann er später schließlich auch das Abitur machen. | Good idea. After all, he can also do the Abitur later at the comprehensive school.
 B: Eben. Und wir sollten Ben selbst fragen, was er sich wünscht. | Exactly. And we should ask Ben himself what he wants.
 A: Du hast recht. Es wäre falsch, über seinen Kopf hinweg zu entscheiden. | You're right. It would be wrong to decide over his head.
@@ -51,15 +51,15 @@ X: An Ihrer Stelle würde ich zuerst mit dem Kind sprechen. | If I were you, I w
 X: Es wäre besser, wenn er Nachhilfe bekäme. | It would be better if he got tutoring.
 X: Wir könnten die Hausaufgaben gemeinsam ansehen. | We could look at the homework together.
 c: An deiner Stelle ___ ich nicht so viel schimpfen. | werde // würde // wurde | 2 | If I were you, I wouldn't scold so much. | Advice with an deiner Stelle needs the Konjunktiv II: würde + infinitive.
-c: Du ___ mit der Klassenlehrerin über das Problem sprechen. | solltest // sollst // sollest | 1 | You should talk to the class teacher about the problem. | Friendly advice uses the Konjunktiv II of sollen: du solltest.
+c: Du ___ mit der Klassenlehrerin über das Problem sprechen. | solltest // sollen // sollest | 1 | You should talk to the homeroom teacher about the problem. | Friendly advice uses the Konjunktiv II of sollen: du solltest.
 c: Es ___ gut, wenn ihr ihm mehr Zeit geben würdet. | wäre // würde // wird | 1 | It would be good if you gave him more time. | sein has its own Konjunktiv II form: es wäre.
 t: Wie ___ es, wenn wir die Schule gemeinsam besuchen? | wäre | How about visiting the school together? | The fixed pattern for a suggestion is Wie wäre es, wenn …?
 t: Wir ___ ihn selbst fragen, was er möchte. {können} | könnten | We could ask him himself what he wants. | A careful suggestion: Konjunktiv II of können → wir könnten.
-o: Du solltest ihm mehr zutrauen. | You should have more confidence in him.
+o: Du solltest ihm mehr zutrauen. | You should have more confidence in him. | Ihm solltest du mehr zutrauen.
 r: Turn the order into friendly advice. | Du sollst früher ins Bett gehen! | Du ___ früher ins Bett gehen. | solltest | You should go to bed earlier. | sollst is an order; the Konjunktiv II solltest sounds like friendly advice.
 f: Which reply fits? | Mein Sohn hat Angst vor der Klassenarbeit. Was soll ich tun? | Ich würde mit ihm zusammen üben und ihn beruhigen. // Ich werde mit ihm zusammen üben und ihn beruhigt. // Ich wäre mit ihm zusammen üben und ihn beruhigen. | 1 | I would practice with him and reassure him. | Advice: würde + infinitive at the end (üben, beruhigen).
 #R Vier Jahre zusammen, dann getrennt | Four years together, then separated
-In den meisten Ländern der Welt gehen Kinder acht oder neun Jahre lang gemeinsam zur Schule. | In most countries of the world, children go to school together for eight or nine years.
+In den meisten Ländern der Welt gehen Kinder mindestens acht oder neun Jahre lang gemeinsam zur Schule. | In most countries of the world, children go to school together for at least eight or nine years.
 In Deutschland ist das anders, denn in den meisten Bundesländern dauert die Grundschule nur vier Jahre. | In Germany this is different, because in most federal states elementary school lasts only four years.
 Danach, im Alter von etwa zehn Jahren, werden die Kinder auf verschiedene Schulformen verteilt. | After that, at the age of about ten, the children are distributed among different types of school.
 Wer gute Noten hat, wechselt meistens auf das Gymnasium und macht nach acht oder neun Jahren das Abitur. | Those with good grades usually move on to the Gymnasium and take the Abitur after eight or nine years.
@@ -68,11 +68,11 @@ Die Grundschullehrer schreiben für jedes Kind eine Empfehlung, aber in vielen B
 Über dieses System wird seit Jahrzehnten gestritten. | This system has been argued about for decades.
 Die Befürworter sagen, dass Kinder in Gruppen mit ähnlicher Leistung besser gefördert werden können. | Its supporters say that children can be supported better in groups of similar ability.
 Starke Schüler langweilen sich nicht, und schwächere bekommen mehr Unterstützung. | Strong students don't get bored, and weaker ones get more support.
-Die Kritiker halten dagegen, dass zehn Jahre viel zu früh sind, um über die Zukunft eines Kindes zu entscheiden. | The critics counter that ten is far too early to decide on a child's future.
+Die Kritiker halten dagegen, dass es mit zehn Jahren viel zu früh ist, um über die Zukunft eines Kindes zu entscheiden. | The critics counter that ten is far too early to decide on a child's future.
 Manche Kinder entwickeln sich einfach später als andere. | Some children simply develop later than others.
 Studien zeigen außerdem, dass die Herkunft der Eltern eine große Rolle spielt. | Studies also show that the parents' background plays a big role.
 Kinder von Akademikern gehen bei gleichen Noten viel häufiger aufs Gymnasium als Kinder aus ärmeren Familien. | With the same grades, children of university graduates go to the Gymnasium much more often than children from poorer families.
-Ein Grund dafür ist, dass diese Eltern öfter Nachhilfe bezahlen und bei den Hausaufgaben helfen können. | One reason for this is that these parents can more often pay for tutoring and help with homework.
+Ein Grund dafür ist, dass Akademiker ihren Kindern das Gymnasium eher zutrauen und sie beim Lernen besser unterstützen können. | One reason for this is that university graduates are more likely to believe their children can manage the Gymnasium and are better able to support them with their schoolwork.
 In den letzten Jahren hat sich allerdings einiges verändert. | In recent years, however, quite a lot has changed.
 Es gibt mehr Gesamtschulen und Ganztagsschulen, und der Wechsel zwischen den Schulformen ist leichter geworden. | There are more comprehensive schools and all-day schools, and changing between the types of school has become easier.
 Auch ohne Abitur kann man heute nach einer Ausbildung und einigen Jahren im Beruf studieren. | Even without the Abitur, you can now study after vocational training and a few years in a job.
@@ -83,11 +83,11 @@ Der Weg, den ein Kind mit zehn Jahren beginnt, ist also keine Einbahnstraße meh
 ? Was zeigen Studien über die Herkunft der Kinder? | What do studies show about the children's background? | Sie spielt keine Rolle mehr. // Kinder aus ärmeren Familien haben bessere Noten. // Kinder von Akademikern gehen bei gleichen Noten öfter aufs Gymnasium. | 3
 ? Was bedeutet der letzte Satz des Textes? | What does the last sentence of the text mean? | Man kann den Bildungsweg später noch ändern. // Kinder müssen immer auf derselben Schule bleiben. // Der Schulweg ist für Kinder gefährlich. | 1
 #S
-Morgen schreiben wir eine Klassenarbeit. | Tomorrow we're having a written test.
-Sie macht nächstes Jahr das Abitur. | She is taking the Abitur next year.
+Morgen schreiben wir eine Klassenarbeit. | Tomorrow we're having a written test. | Wir schreiben morgen eine Klassenarbeit.
+Sie macht nächstes Jahr das Abitur. | She is taking the Abitur next year. | Nächstes Jahr macht sie das Abitur. // Sie macht das Abitur nächstes Jahr.
 Lob ist wichtiger als Kritik. | Praise is more important than criticism.
-Er bekommt Nachhilfe in Englisch. | He gets tutoring in English.
-Wann ist der nächste Elternabend? | When is the next parents' evening?
+Er bekommt Nachhilfe in Englisch. | He gets tutoring in English. | Er bekommt in Englisch Nachhilfe. // In Englisch bekommt er Nachhilfe.
+Wann ist der nächste Elternabend? | When is the next parents' night?
 Kinder brauchen klare Grenzen. | Children need clear limits.
 Seine Noten sind besser geworden. | His grades have improved.
 Die Schule fördert jedes Kind. | The school supports every child.
@@ -101,35 +101,35 @@ Wenn ich heute noch einmal Schüler wäre, würde ich mehr Fremdsprachen lernen.
 Trotzdem denke ich gern an diese Zeit zurück. | Still, I like to think back on that time.
 ? Wie war Ihre Schulzeit? Was hat Ihnen gefallen, was nicht? | What were your school days like? What did you like, and what didn't you like? | Meine Schulzeit war insgesamt schön. Mir haben die Fächer Geschichte und Englisch gefallen, aber die vielen Klassenarbeiten fand ich anstrengend. | My school days were nice overall. I liked the subjects history and English, but I found the many tests exhausting. | das Fach · die Klassenarbeit
 ? Was würden Sie am Schulsystem ändern? | What would you change about the school system? | Ich würde die Kinder länger gemeinsam lernen lassen. Außerdem sollte es weniger Druck durch Noten geben. | I would let the children learn together for longer. Besides, there should be less pressure from grades. | würde · sollte · der Druck
-? Sollten Eltern streng sein? Was meinen Sie? | Should parents be strict? What do you think? | Meiner Meinung nach sollten Eltern klare Grenzen setzen, aber nicht ständig schimpfen. Kinder brauchen vor allem Lob und Vertrauen. | In my opinion, parents should set clear limits but not scold all the time. Children need praise and trust above all. | Grenzen setzen · loben
+? Sollten Eltern streng sein? Was meinen Sie? | Should parents be strict? What do you think? | Meiner Meinung nach sollten Eltern klare Grenzen setzen, aber nicht ständig schimpfen. Kinder brauchen vor allem Lob und Vertrauen. | In my opinion, parents should set clear limits but not scold all the time. Children need praise and trust above all. | Grenzen setzen · das Lob
 
 @ B2 u22 🏛 Deutsche Geschichte | German history
 G Talk about important events in German history after 1945 | Tell what happened in the right order | Use the past perfect with nachdem and bevor
 #W
 das Jahrhundert | century (plural: die Jahrhunderte) |  | Das zwanzigste Jahrhundert war in Europa eine Zeit großer Veränderungen. | The twentieth century was a time of great change in Europe.
 der Krieg | war (plural: die Kriege) |  | Nach dem Krieg waren viele deutsche Städte zerstört. | After the war many German cities were destroyed.
-der Frieden | peace | 🕯~ | Seit über siebzig Jahren herrscht in Westeuropa Frieden. | There has been peace in Western Europe for more than seventy years.
+der Frieden | peace | 🕯~ | Seit rund achtzig Jahren herrscht in Westeuropa Frieden. | There has been peace in Western Europe for about eighty years.
 die Mauer | wall; die Berliner Mauer = the Berlin Wall |  | Die Berliner Mauer teilte die Stadt achtundzwanzig Jahre lang. | The Berlin Wall divided the city for twenty-eight years.
 die Wiedervereinigung | reunification |  | Die Wiedervereinigung Deutschlands fand am 3. Oktober 1990 statt. | The reunification of Germany took place on October 3, 1990.
 die Grenze | border (plural: die Grenzen) |  | Bis 1989 war die Grenze zwischen Ost und West streng bewacht. | Until 1989 the border between East and West was strictly guarded.
 die Teilung | division |  | Die Teilung Deutschlands dauerte mehr als vierzig Jahre. | The division of Germany lasted more than forty years.
 die Diktatur | dictatorship |  | In einer Diktatur gibt es keine freien Wahlen. | In a dictatorship there are no free elections.
 die Demokratie | democracy | 🗳~ | In einer Demokratie wählen die Bürger ihre Regierung selbst. | In a democracy the citizens elect their government themselves.
-der Zeitzeuge | contemporary witness, eyewitness to history |  | In der Schule erzählte ein Zeitzeuge von seiner Kindheit in Ostberlin. | At school a contemporary witness talked about his childhood in East Berlin.
+der Zeitzeuge | contemporary witness, eyewitness to history (den / dem / des Zeitzeugen; female: die Zeitzeugin) |  | In der Schule erzählte ein Zeitzeuge von seiner Kindheit in Ostberlin. | At school a contemporary witness talked about his childhood in East Berlin.
 die Flucht | escape, flight |  | Die Flucht über die Grenze war lebensgefährlich. | Escaping across the border was life-threatening.
-fliehen | to flee, to escape |  | Viele Menschen flohen damals in den Westen. | Many people fled to the West at that time.
+fliehen | to flee, to escape (floh, ist geflohen) |  | Viele Menschen flohen damals in den Westen. | Many people fled to the West at that time.
 das Denkmal | monument, memorial (plural: die Denkmäler) | 🏛~ | Mitten in Berlin steht ein Denkmal für die Opfer des Krieges. | In the middle of Berlin there is a memorial to the victims of the war.
-gedenken + G | to commemorate, to remember |  | Am 9. November gedenkt man in Deutschland der Opfer der Diktatur. | On November 9, people in Germany commemorate the victims of the dictatorship.
+gedenken + G | to commemorate, to remember |  | Am 27. Januar gedenkt man in Deutschland der Opfer des Nationalsozialismus. | On January 27, people in Germany commemorate the victims of National Socialism.
 der Wiederaufbau | reconstruction |  | Der Wiederaufbau der Städte dauerte viele Jahre. | The reconstruction of the cities took many years.
 die Nachkriegszeit | postwar period |  | In der Nachkriegszeit fehlte es an Wohnungen und Lebensmitteln. | In the postwar period there was a shortage of housing and food.
 #P
 Das war vor meiner Zeit. | That was before my time.
-Daran kann ich mich noch gut erinnern. | I can still remember that well.
-Damals war vieles anders. | Many things were different back then.
-Das darf nie wieder passieren. | That must never happen again.
+Daran kann ich mich noch gut erinnern. | I can still remember that well. | Ich kann mich noch gut daran erinnern. // Ich kann mich daran noch gut erinnern.
+Damals war vieles anders. | Many things were different back then. | Vieles war damals anders.
+Das darf nie wieder passieren. | That must never happen again. | Nie wieder darf das passieren.
 Wie hast du diesen Tag erlebt? | How did you experience that day?
-Niemand hatte damit gerechnet. | Nobody had expected that.
-Aus der Geschichte kann man lernen. | You can learn from history.
+Niemand hatte damit gerechnet. | Nobody had expected that. | Damit hatte niemand gerechnet.
+Aus der Geschichte kann man lernen. | You can learn from history. | Man kann aus der Geschichte lernen.
 Das hat mein Leben verändert. | That changed my life.
 #D Die Nacht, in der die Mauer fiel | The night the Wall fell | A Lea f | B Bernd m
 A: Opa, wir sprechen in der Schule gerade über die Teilung Deutschlands. Du hast doch damals in Ostberlin gelebt, oder? | Grandpa, we're talking about the division of Germany at school right now. You lived in East Berlin back then, didn't you?
@@ -140,7 +140,7 @@ A: Und dann? Bist du sofort zur Grenze gegangen? | And then? Did you go to the b
 B: Ja, mit deiner Oma. Dort standen schon Tausende, und kurz vor Mitternacht öffneten die Soldaten das Tor. | Yes, with your grandma. Thousands were already standing there, and shortly before midnight the soldiers opened the gate.
 A: Hattest du keine Angst? | Weren't you afraid?
 B: Doch, ein bisschen. Bevor wir hinübergingen, hatten wir uns fest an den Händen genommen. | Yes, a little. Before we went across, we had taken each other firmly by the hand.
-A: Was habt ihr im Westen zuerst gemacht? | What did you do first in the West?
+A: Was habt ihr im Westen zuerst gemacht? | What did you do first in the West? | Was habt ihr zuerst im Westen gemacht?
 B: Wir sind einfach durch die Straßen gelaufen. Fremde Menschen umarmten uns, und alle weinten vor Freude. | We simply walked through the streets. Strangers hugged us, and everyone was crying with joy.
 #G Nachdem ich die Nachricht gehört hatte … | The past perfect
 E: The **past perfect (Plusquamperfekt)** describes something that happened **before another event in the past**. You form it with the simple past of **haben** or **sein** + **past participle**: ich **hatte** gehört, er **war** gegangen. The choice of *haben* or *sein* is the same as in the perfect tense.\nIt is typical after **nachdem** (after): **Nachdem** die Mauer **gefallen war**, **fuhren** viele Menschen in den Westen. The nachdem-clause has the past perfect; the main clause has the simple past or the perfect.\nWith **bevor** (before), the earlier action is in the main clause: **Bevor** wir hinübergingen, **hatten** wir lange **gewartet**.\nOther signal words: **vorher, zuvor, schon, noch nie**: Sie war sehr nervös, denn sie **hatte** den Westen **noch nie gesehen**.
@@ -156,11 +156,11 @@ X: Sie hatte ihre Schwester zwanzig Jahre lang nicht gesehen. | She hadn't seen 
 X: Bevor die Mauer gebaut wurde, waren schon Millionen Menschen geflohen. | Before the Wall was built, millions of people had already fled.
 X: Niemand hatte geglaubt, dass sich die Grenze so schnell öffnen würde. | Nobody had believed that the border would open so quickly.
 c: Nachdem er die Nachricht ___, lief er sofort auf die Straße. | gehört hat // gehört hatte // hörte | 2 | After he had heard the news, he immediately ran out into the street. | The hearing happened before the running (simple past), so nachdem takes the past perfect.
-c: Viele Menschen ___ schon geflohen, bevor die Mauer gebaut wurde. | waren // hatten // sind | 1 | Many people had already fled before the Wall was built. | fliehen forms its perfect tenses with sein; past perfect → waren geflohen.
-c: Sie war aufgeregt, denn sie ___ noch nie im Westen gewesen. | hatte // ist // war | 3 | She was excited because she had never been to the West before. | The past perfect of sein is war … gewesen.
+c: Viele Menschen ___ schon geflohen, bevor die Mauer gebaut wurde. | waren // hatten // wurden | 1 | Many people had already fled before the Wall was built. | fliehen forms its perfect tenses with sein; past perfect → waren geflohen.
+c: Sie war aufgeregt, denn sie ___ noch nie im Westen gewesen. | hatte // wurde // war | 3 | She was excited because she had never been to the West before. | The past perfect of sein is war … gewesen.
 t: Nachdem die Grenze geöffnet worden ___, feierten die Menschen die ganze Nacht. | war | After the border had been opened, people celebrated all night. | Passive in the past perfect: geöffnet worden + war.
-t: Er erzählte, dass er vorher zehn Jahre in Leipzig gelebt ___. | hatte | He said that he had previously lived in Leipzig for ten years. | leben forms its perfect tenses with haben; before another past event → hatte gelebt.
-o: Wir hatten lange auf diesen Tag gewartet. | We had waited a long time for this day.
+t: Bevor er nach Berlin zog, ___ er zehn Jahre in Leipzig gelebt. | hatte | Before he moved to Berlin, he had lived in Leipzig for ten years. | leben forms its perfect tenses with haben; before another past event → hatte gelebt.
+o: Wir hatten lange auf diesen Tag gewartet. | We had waited a long time for this day. | Wir hatten auf diesen Tag lange gewartet. // Auf diesen Tag hatten wir lange gewartet. // Lange hatten wir auf diesen Tag gewartet.
 r: Join the sentences with nachdem. | Zuerst fiel die Mauer. Dann besuchte er seine Tante im Westen. | Nachdem die Mauer ___, besuchte er seine Tante im Westen. | gefallen war | After the Wall had fallen, he visited his aunt in the West. | The earlier event needs the past perfect; fallen takes sein → gefallen war (verb at the end).
 f: Which sentence is correct? | Eine Zeitzeugin erzählt von 1989. | Nachdem wir die Nachricht gehört hatten, fuhren wir zur Grenze. // Nachdem wir die Nachricht hörten, wir fuhren zur Grenze. // Nachdem wir hatten die Nachricht gehört, fuhren wir zur Grenze. | 1 | After we had heard the news, we drove to the border. | Past perfect in the nachdem-clause with the verb at the end; then the main clause starts with its verb.
 #R Ein geteiltes Land | A divided country
@@ -190,14 +190,14 @@ Die Unterschiede zwischen Ost und West sind bis heute nicht ganz verschwunden, d
 ? Wie verlief die Öffnung der Grenze? | How did the opening of the border go? | Es gab schwere Kämpfe. // Sie verlief friedlich. // Sie dauerte mehrere Wochen. | 2
 ? Warum ist der 3. Oktober ein Feiertag? | Why is October 3 a holiday? | Weil an diesem Tag die Wiedervereinigung stattfand. // Weil an diesem Tag die Mauer fiel. // Weil an diesem Tag der Krieg endete. | 1
 #S
-Die Mauer fiel im November 1989. | The Wall fell in November 1989.
-Viele Menschen flohen in den Westen. | Many people fled to the West.
+Die Mauer fiel im November 1989. | The Wall fell in November 1989. | Im November 1989 fiel die Mauer.
+Viele Menschen flohen in den Westen. | Many people fled to the West. | In den Westen flohen viele Menschen.
 Der Krieg hatte alles zerstört. | The war had destroyed everything.
 Die Soldaten öffneten die Tore. | The soldiers opened the gates.
-Das Denkmal steht mitten in der Stadt. | The memorial stands in the middle of the city.
-Die Teilung dauerte vierzig Jahre. | The division lasted forty years.
+Das Denkmal steht mitten in der Stadt. | The memorial stands in the middle of the city. | Mitten in der Stadt steht das Denkmal.
+Die Teilung dauerte über vierzig Jahre. | The division lasted more than forty years.
 Mein Großvater ist ein Zeitzeuge. | My grandfather is a contemporary witness.
-Wir leben seit Jahrzehnten in Frieden. | We have been living in peace for decades.
+Wir leben seit Jahrzehnten in Frieden. | We have been living in peace for decades. | Seit Jahrzehnten leben wir in Frieden.
 #K Ein wichtiges Ereignis | An important event
 Ich möchte über ein Ereignis sprechen, das mich sehr beeindruckt hat. | I'd like to talk about an event that impressed me very much.
 Letztes Jahr besuchte ich in Berlin die Gedenkstätte an der Bernauer Straße. | Last year I visited the memorial on Bernauer Straße in Berlin.
@@ -208,4 +208,4 @@ Mir wurde klar, dass Frieden und Freiheit nicht selbstverständlich sind. | I re
 Deshalb finde ich es wichtig, dass junge Menschen solche Orte besuchen. | That is why I think it is important for young people to visit such places.
 ? Welches Ereignis aus der Geschichte Ihres Landes ist besonders wichtig? | Which event in your country's history is particularly important? | Ein wichtiges Ereignis war für mein Land das Ende des Krieges. Danach begann der Wiederaufbau, und das Leben der Menschen wurde langsam besser. | An important event for my country was the end of the war. After that, reconstruction began, and people's lives slowly got better. | der Krieg · der Wiederaufbau
 ? Warum sollte man sich mit Geschichte beschäftigen? | Why should we concern ourselves with history? | Meiner Meinung nach kann man aus der Geschichte lernen. Wer weiß, wie eine Diktatur entsteht, kann die Demokratie besser schützen. | In my opinion, you can learn from history. Those who know how a dictatorship comes about can protect democracy better. | die Diktatur · die Demokratie
-? Haben Sie schon einmal ein Denkmal oder ein Museum zur Geschichte besucht? | Have you ever visited a monument or a history museum? | Ja, ich habe in Berlin ein Museum über die Teilung Deutschlands besucht. Nachdem ich die Fotos gesehen hatte, verstand ich die Zeit viel besser. | Yes, I visited a museum about the division of Germany in Berlin. After I had seen the photos, I understood that time much better. | das Museum · nachdem · hatte gesehen
+? Haben Sie schon einmal ein Denkmal oder ein historisches Museum besucht? | Have you ever visited a monument or a history museum? | Ja, ich habe in Berlin ein Museum über die Teilung Deutschlands besucht. Nachdem ich die Fotos gesehen hatte, verstand ich die Zeit viel besser. | Yes, I visited a museum about the division of Germany in Berlin. After I had seen the photos, I understood that time much better. | das Museum · nachdem · hatte gesehen

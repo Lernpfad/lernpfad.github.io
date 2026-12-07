@@ -21,11 +21,11 @@ anfeuern | to cheer on | 📢~ | Die Zuschauer haben ihre Mannschaft bis zur let
 Ich bin total außer Atem. | I'm completely out of breath.
 Wie ist das Spiel ausgegangen? | How did the game end?
 Wir haben drei zu eins gewonnen. | We won three to one.
-Ich muss mich erst aufwärmen. | I have to warm up first.
+Ich muss mich erst aufwärmen. | I have to warm up first. | Erst muss ich mich aufwärmen.
 Dabei sein ist alles. | Taking part is what counts.
 Gib nicht auf! | Don't give up!
 Ich bin völlig aus der Übung. | I'm completely out of practice.
-Sport ist für mich ein guter Ausgleich. | For me, sports are a good way to balance things out.
+Sport ist für mich ein guter Ausgleich. | For me, sports are a good way to balance things out. | Für mich ist Sport ein guter Ausgleich. // Sport ist ein guter Ausgleich für mich.
 #D Das erste Training | The first training session | A Yasmin f | B Jan m
 A: Na, Jan, wie war dein erstes Training im Laufverein? | So, Jan, how was your first training session at the running club?
 B: Anstrengend! Ich habe überall Muskelkater und kann kaum die Treppe hinuntergehen. | Exhausting! I have sore muscles everywhere and can hardly walk down the stairs.
@@ -36,7 +36,7 @@ B: Schlecht. Nach zwei Kilometern war ich völlig außer Atem. | Bad. After two 
 A: Gib nicht auf! In vier Wochen schaffst du locker fünf Kilometer. | Don't give up! In four weeks you'll easily manage five kilometers.
 B: Das hoffe ich. Der Trainer will, dass wir im Mai an einem Wettkampf teilnehmen. | I hope so. The coach wants us to take part in a competition in May.
 A: Super! Dann komme ich mit und feuere dich an. | Great! Then I'll come along and cheer you on.
-B: Abgemacht. Aber erwarte bitte keinen Sieg von mir. | Deal. But please don't expect a victory from me.
+B: Abgemacht. Aber erwarte bitte keinen Sieg von mir. | Deal. But please don't expect a victory from me. | Abgemacht. Aber erwarte bitte von mir keinen Sieg. // Abgemacht. Aber bitte erwarte keinen Sieg von mir. // Abgemacht. Aber erwarte von mir bitte keinen Sieg.
 #G anfangen, aber beginnen | Separable and inseparable prefixes
 E: German verbs with a prefix are either **separable** or **inseparable**.\n**Separable** prefixes are stressed and go to the end of the main clause: **an**feuern → Wir feuern die Mannschaft **an**. In the participle, **ge** stands in the middle: an**ge**feuert. With *zu*: an**zu**feuern. Typical separable prefixes: **ab-, an-, auf-, aus-, ein-, mit-, teil-, vor-, zu-, zurück-, statt-**.\n**Inseparable** prefixes are unstressed and never leave the verb: **ver**lieren → Wir **verlieren** das Spiel. The participle has **no ge-**: verloren, besucht, erreicht. The inseparable prefixes are **be-, emp-, ent-, er-, ge-, miss-, ver-, zer-**.\nA few prefixes (**über-, unter-, um-, durch-, wieder-**) can be both. Many of these verbs are inseparable when the meaning is not literal: **unterbrechen** (to interrupt) → Der Schiedsrichter **unterbricht** das Spiel. Er hat es **unterbrochen**.
 TH: infinitive ¦ present ¦ participle ¦ with zu
@@ -72,7 +72,7 @@ Im vergangenen Herbst nahm er zum ersten Mal an einem Halbmarathon teil. | Last 
 Seine Frau und seine beiden Töchter standen an der Strecke und riefen seinen Namen. | His wife and his two daughters stood by the course and called his name.
 Bei Kilometer achtzehn wollte er aufhören, aber er überwand sich und lief weiter. | At kilometer eighteen he wanted to stop, but he forced himself and kept running.
 Er kam als einer der Letzten ins Ziel, doch das war ihm völlig egal. | He was one of the last to cross the finish line, but he didn't care at all.
-Für ihn war dieser Tag ein größerer Sieg als jede gute Note in der Schule. | For him, this day was a bigger victory than any good grade at school.
+Für ihn war dieser Tag ein größerer Sieg als jede gute Note in der Schule. | For him, this day was a bigger victory than any good grade in school.
 Heute leitet Thomas selbst eine Gruppe für Anfänger. | Today Thomas himself leads a group for beginners.
 Den neuen Läufern sagt er immer denselben Satz: Der schwerste Schritt ist der aus der Haustür. | He always tells the new runners the same sentence: the hardest step is the one out the front door.
 ? Warum begann Thomas mit dem Laufen? | Why did Thomas start running? | Weil sein Arzt ihn gewarnt hatte. // Weil er einen Wettkampf gewinnen wollte. // Weil seine Töchter ihn darum gebeten hatten. | 1
@@ -84,11 +84,11 @@ Den neuen Läufern sagt er immer denselben Satz: Der schwerste Schritt ist der a
 Das Spiel endete unentschieden. | The game ended in a tie.
 Unsere Mannschaft hat gewonnen. | Our team won.
 Ich habe schrecklichen Muskelkater. | My muscles are terribly sore.
-Du musst dich vor dem Sport dehnen. | You have to stretch before doing sports.
+Du musst dich vor dem Sport dehnen. | You have to stretch before doing sports. | Vor dem Sport musst du dich dehnen.
 Der Gegner war sehr stark. | The opponent was very strong.
-Welche Sportart machst du am liebsten? | Which sport do you like doing best?
+Welche Sportart betreibst du am liebsten? | Which sport do you like doing best?
 Die Niederlage war verdient. | The defeat was deserved.
-Sie nimmt an einem Turnier teil. | She is taking part in a tournament.
+Sie nimmt an einem Turnier teil. | She is taking part in a tournament. | An einem Turnier nimmt sie teil.
 #K Sport in meinem Alltag | Sports in my everyday life
 Sport spielt in meinem Alltag eine wichtige Rolle. | Sports play an important role in my everyday life.
 Zweimal pro Woche gehe ich nach der Arbeit schwimmen. | Twice a week I go swimming after work.
@@ -97,9 +97,9 @@ Inzwischen freue ich mich darauf, denn das Schwimmen ist ein guter Ausgleich zum
 Meine Ausdauer ist viel besser geworden, und ich schlafe auch ruhiger. | My endurance has become much better, and I also sleep more peacefully.
 An Wettkämpfen nehme ich nicht teil, weil mir der Spaß wichtiger ist als die Leistung. | I don't take part in competitions because fun is more important to me than performance.
 Ich kann jedem nur empfehlen, eine Sportart zu suchen, die zu ihm passt. | I can only recommend that everyone look for a sport that suits them.
-? Welche Sportart machen Sie oder würden Sie gern machen? | Which sport do you do or would you like to do? | Ich gehe regelmäßig joggen, weil man dafür nur ein Paar Schuhe braucht. Gern würde ich auch in einer Mannschaft spielen, zum Beispiel Volleyball. | I go jogging regularly because all you need for it is a pair of shoes. I would also like to play on a team, for example volleyball. | joggen · die Mannschaft
+? Welche Sportart betreiben Sie oder würden Sie gern betreiben? | Which sport do you do or would you like to do? | Ich gehe regelmäßig joggen, weil man dafür nur ein Paar Schuhe braucht. Gern würde ich auch in einer Mannschaft spielen, zum Beispiel Volleyball. | I go jogging regularly because all you need for it is a pair of shoes. I would also like to play on a team, for example volleyball. | joggen · die Mannschaft
 ? Was halten Sie von Leistungssport bei Kindern? | What do you think of competitive sports for children? | Ich finde, dass Kinder vor allem Spaß am Sport haben sollten. Zu viele Wettkämpfe und zu viel Druck sind meiner Meinung nach nicht gesund. | I think that children should above all enjoy sports. In my opinion, too many competitions and too much pressure are not healthy. | der Wettkampf · der Druck
-? Wie motivieren Sie sich, wenn Sie keine Lust auf Sport haben? | How do you motivate yourself when you don't feel like doing sports? | Ich verabrede mich mit einem Freund, dann kann ich nicht so leicht absagen. Außerdem denke ich daran, wie gut ich mich danach fühle. | I arrange to meet a friend, then I can't cancel so easily. Besides, I think about how good I feel afterward. | sich verabreden · sich überwinden
+? Wie motivieren Sie sich, wenn Sie keine Lust auf Sport haben? | How do you motivate yourself when you don't feel like doing sports? | Ich verabrede mich mit einem Freund, dann kann ich nicht so leicht absagen. Außerdem denke ich daran, wie gut ich mich danach fühle. | I arrange to meet a friend, then I can't cancel so easily. Besides, I think about how good I feel afterward. | sich verabreden · absagen
 
 @ B2 u16 ✈ Unterwegs in der Welt | Out in the world
 G Talk about travel abroad, customs and culture shock | Tell a travel story in the simple past | Use the simple past of irregular verbs
@@ -117,27 +117,27 @@ der Aufenthalt | stay |  | Während unseres Aufenthalts in Wien haben wir drei M
 die Impfung | vaccination | 💉 | Für manche Länder ist eine Impfung gegen Gelbfieber vorgeschrieben. | For some countries a vaccination against yellow fever is required.
 einheimisch | local, native; die Einheimischen = the locals |  | Am besten fragt man die Einheimischen nach einem guten Restaurant. | It's best to ask the locals for a good restaurant.
 die Währung | currency | 💶~ | In der Schweiz ist die Währung nicht der Euro, sondern der Franken. | In Switzerland the currency is not the euro but the franc.
-Geld wechseln | to change money |  | Ich muss am Flughafen noch Geld wechseln. | I still have to change money at the airport.
+Geld wechseln | to exchange money |  | Ich muss am Flughafen noch Geld wechseln. | I still have to exchange money at the airport.
 das Abenteuer | adventure |  | Die Reise mit dem Fahrrad durch die Türkei war ein großes Abenteuer. | The bike trip through Turkey was a great adventure.
 abgelegen | remote, isolated |  | Wir haben in einem abgelegenen Dorf in den Bergen übernachtet. | We spent the night in a remote village in the mountains.
 #P
-Ich bin zum ersten Mal hier. | It's my first time here.
+Ich bin zum ersten Mal hier. | It's my first time here. | Ich bin hier zum ersten Mal. // Zum ersten Mal bin ich hier.
 Könnten Sie das bitte aufschreiben? | Could you write that down, please?
-Ist das bei Ihnen so üblich? | Is that customary where you live?
-Das ist bei uns ganz anders. | That's completely different where I come from.
-Ich möchte niemanden beleidigen. | I don't want to offend anyone.
-Wir haben uns mit Händen und Füßen verständigt. | We communicated with gestures.
-Daran muss ich mich erst gewöhnen. | I have to get used to that first.
-Ich habe mich sofort wie zu Hause gefühlt. | I felt at home right away.
+Ist das bei Ihnen so üblich? | Is that customary where you live? | Ist das so üblich bei Ihnen?
+Das ist bei uns ganz anders. | That's completely different where I come from. | Bei uns ist das ganz anders.
+Ich möchte niemanden beleidigen. | I don't want to offend anyone. | Niemanden möchte ich beleidigen.
+Wir haben uns mit Händen und Füßen verständigt. | We communicated with gestures. | Mit Händen und Füßen haben wir uns verständigt.
+Daran muss ich mich erst gewöhnen. | I have to get used to that first. | Ich muss mich erst daran gewöhnen. // Ich muss mich daran erst gewöhnen.
+Ich habe mich sofort wie zu Hause gefühlt. | I felt at home right away. | Sofort habe ich mich wie zu Hause gefühlt.
 #D Ein Jahr in Kanada | A year in Canada | A Shadi f | B Simon m
 A: Simon, du bist wieder da! Wie war dein Jahr in Kanada? | Simon, you're back! How was your year in Canada?
-B: Unglaublich. Ich blieb erst drei Monate in Toronto und zog dann in ein abgelegenes Dorf im Norden. | Incredible. I first stayed in Toronto for three months and then moved to a remote village in the north.
+B: Unglaublich. Ich bin erst drei Monate in Toronto geblieben und dann in ein abgelegenes Dorf im Norden gezogen. | Incredible. I first stayed in Toronto for three months and then moved to a remote village in the north.
 A: Das klingt nach einem Abenteuer. Hattest du am Anfang kein Heimweh? | That sounds like an adventure. Weren't you homesick at first?
 B: Doch, sehr sogar. In den ersten Wochen kam mir alles fremd vor. | Yes, very much so. In the first weeks everything seemed strange to me.
-A: Was war denn der größte Kulturschock für dich? | What was the biggest culture shock for you?
-B: Die Entfernungen! Zum nächsten Supermarkt fuhren wir fast zwei Stunden. | The distances! We drove almost two hours to the nearest supermarket.
-A: Und wie waren die Menschen dort? | And what were the people there like?
-B: Sehr herzlich. Die Nachbarn luden mich gleich am ersten Abend zum Essen ein. | Very warm. The neighbors invited me to dinner on the very first evening.
+A: Was war denn der größte Kulturschock für dich? | What was the biggest culture shock for you? | Was war denn für dich der größte Kulturschock?
+B: Die Entfernungen! Zum nächsten Supermarkt sind wir fast zwei Stunden gefahren. | The distances! We drove almost two hours to the nearest supermarket.
+A: Und wie waren die Menschen dort? | And what were the people there like? | Und wie waren dort die Menschen?
+B: Sehr herzlich. Die Nachbarn haben mich gleich am ersten Abend zum Essen eingeladen. | Very warm. The neighbors invited me to dinner on the very first evening.
 A: So eine Gastfreundschaft erlebt man nicht überall. Würdest du wieder hinfahren? | You don't experience hospitality like that everywhere. Would you go there again?
 B: Sofort. Ehrlich gesagt habe ich jetzt schon wieder Fernweh. | Right away. To be honest, I already have wanderlust again.
 #G Er kam, sah und blieb | The simple past of irregular verbs
@@ -158,7 +158,7 @@ c: Der Bus ___ erst um Mitternacht im Dorf an. | kam // kamte // kommte | 1 | Th
 c: Ich ___ nicht, dass man dort ein Visum braucht. | wisste // wusste // weißte | 2 | I didn't know that you need a visa there. | wissen is a mixed verb: vowel change and -te → wusste.
 t: Die Familie ___ uns zum Tee ein. {einladen} | lud | The family invited us to tea. | einladen is irregular: er lud … ein.
 t: Nach dem Studium ___ sie für ein Jahr nach Spanien. {gehen} | ging | After her studies she went to Spain for a year. | gehen is irregular: ich ging, sie ging.
-o: Wir blieben drei Wochen in Istanbul. | We stayed in Istanbul for three weeks.
+o: Wir blieben drei Wochen in Istanbul. | We stayed in Istanbul for three weeks. | Drei Wochen blieben wir in Istanbul. // Wir blieben in Istanbul drei Wochen.
 r: Tell it in the simple past. | Er nimmt den Nachtzug nach Wien. | Er ___ den Nachtzug nach Wien. | nahm | He took the night train to Vienna. | nehmen is irregular: the simple past is nahm, without an ending in the er-form.
 f: Which sentence continues the story correctly? | Am ersten Tag verloren wir unseren Stadtplan. | Zum Glück half uns eine einheimische Frau. // Zum Glück helfte uns eine einheimische Frau. // Zum Glück hilf uns eine einheimische Frau. | 1 | Luckily a local woman helped us. | helfen is irregular: the simple past is half.
 #R Der Tee in Isfahan | The tea in Isfahan
@@ -169,7 +169,7 @@ Der Beamte lächelte jedoch nur, stempelte ihren Pass und wünschte ihr eine gut
 In Isfahan verlief sie sich gleich am ersten Abend in den engen Gassen der Altstadt. | In Isfahan she got lost in the narrow alleys of the old town on the very first evening.
 Ihr Telefon hatte keinen Empfang, und es wurde langsam dunkel. | Her phone had no reception, and it was slowly getting dark.
 Eine ältere Frau bemerkte, dass Lea Hilfe brauchte, und sprach sie auf Persisch an. | An elderly woman noticed that Lea needed help and spoke to her in Persian.
-Die beiden verstanden kein Wort voneinander und verständigten sich mit Händen und Füßen. | The two didn't understand a word the other said and communicated with gestures.
+Keine verstand die Sprache der anderen, und so verständigten sie sich mit Händen und Füßen. | Neither understood the other's language, so they communicated with gestures.
 Statt ihr nur den Weg zu zeigen, nahm die Frau sie mit zu sich nach Hause. | Instead of just showing her the way, the woman took her home with her.
 Dort saß die ganze Familie auf dem Teppich, und sofort stand ein Glas Tee vor Lea. | There the whole family was sitting on the carpet, and at once there was a glass of tea in front of Lea.
 Die Tochter sprach etwas Englisch und erklärte, dass ein Gast im Iran als Geschenk gilt. | The daughter spoke a little English and explained that in Iran a guest is considered a gift.
@@ -187,15 +187,15 @@ Mit der Familie in Isfahan schreibt sie sich bis heute. | She still writes to th
 ? Wie hat die Reise Leas Verhalten verändert? | How did the trip change Lea's behavior? | Sie hilft jetzt selbst Fremden in ihrer Stadt. // Sie reist nicht mehr allein. // Sie lernt jetzt Persisch an der Universität. | 1
 #S
 Jedes Land hat seine eigenen Sitten. | Every country has its own customs.
-Ich hatte am Anfang großes Heimweh. | At first I was very homesick.
-Wir blieben eine Woche in Lissabon. | We stayed in Lisbon for a week.
-Wo kann ich hier Geld wechseln? | Where can I change money here?
-Für dieses Land brauchen Sie ein Visum. | You need a visa for this country.
+Ich hatte am Anfang großes Heimweh. | At first I was very homesick. | Am Anfang hatte ich großes Heimweh.
+Wir blieben eine Woche in Lissabon. | We stayed in Lisbon for a week. | Eine Woche blieben wir in Lissabon. // Wir blieben in Lissabon eine Woche.
+Wo kann ich hier Geld wechseln? | Where can I exchange money here?
+Für dieses Land brauchen Sie ein Visum. | You need a visa for this country. | Sie brauchen für dieses Land ein Visum.
 Die Reise war ein echtes Abenteuer. | The trip was a real adventure.
 Das Dorf liegt sehr abgelegen. | The village is very remote.
 Die Einheimischen waren sehr freundlich. | The locals were very friendly.
-#K Meine schönste Reise | My most beautiful trip
-Meine schönste Reise machte ich vor drei Jahren nach Portugal. | I took my most beautiful trip three years ago, to Portugal.
+#K Meine schönste Reise | My best trip
+Meine schönste Reise machte ich vor drei Jahren nach Portugal. | I took my best trip three years ago, to Portugal.
 Ich flog zuerst nach Lissabon und fuhr dann mit dem Zug an die Küste. | I first flew to Lisbon and then took the train to the coast.
 Dort blieb ich zwei Wochen in einem kleinen, abgelegenen Fischerdorf. | There I stayed for two weeks in a small, remote fishing village.
 Am Anfang war mir vieles fremd, zum Beispiel das späte Abendessen. | At first many things were unfamiliar to me, for example the late dinner.

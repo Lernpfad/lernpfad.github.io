@@ -7,22 +7,22 @@ die Emissionen | emissions (plural) |  | Die Emissionen im Verkehr sind seit Jah
 der ökologische Fußabdruck | ecological footprint |  | Flugreisen vergrößern den ökologischen Fußabdruck erheblich. | Air travel increases one's ecological footprint considerably.
 die Klimaneutralität | climate neutrality |  | Deutschland hat sich verpflichtet, bis 2045 Klimaneutralität zu erreichen. | Germany has committed itself to achieving climate neutrality by 2045.
 die Windkraft | wind power | 🌬~ | An der Küste liefert die Windkraft bereits den größten Teil des Stroms. | On the coast, wind power already supplies most of the electricity.
-die Speichertechnologie | storage technology |  | Ohne leistungsfähige Speichertechnologie bleibt Solarstrom nachts ungenutzt. | Without efficient storage technology, solar power remains unused at night.
+die Speichertechnologie | storage technology |  | Ohne leistungsfähige Speichertechnologie lässt sich Solarstrom nachts nicht nutzen. | Without powerful storage technology, solar power cannot be used at night.
 das Stromnetz | power grid | ⚡~ | Das Stromnetz muss ausgebaut werden, um den Windstrom nach Süden zu leiten. | The power grid has to be expanded in order to carry the wind power south.
 der Emissionshandel | emissions trading |  | Der Emissionshandel macht den Ausstoß von Kohlendioxid schrittweise teurer. | Emissions trading gradually makes it more expensive to emit carbon dioxide.
 die Subvention | subsidy |  | Umweltverbände fordern den Abbau klimaschädlicher Subventionen. | Environmental groups are calling for the reduction of climate-damaging subsidies.
 der Zielkonflikt | conflict of objectives, trade-off |  | Zwischen Naturschutz und dem Bau neuer Windräder besteht ein Zielkonflikt. | There is a conflict of objectives between nature conservation and the construction of new wind turbines.
 die Versorgungssicherheit | security of supply |  | Die Versorgungssicherheit hat für die Industrie oberste Priorität. | Security of supply has top priority for industry.
 fossil | fossil (fuels) |  | Noch immer stammt ein großer Teil der Wärme aus fossilen Brennstoffen. | A large share of heat still comes from fossil fuels.
-etw. eindämmen | to contain something, to curb something |  | Nur gemeinsam lässt sich die Erderwärmung eindämmen. | Global warming can only be curbed together.
+etw. eindämmen | to contain something, to curb something |  | Nur gemeinsam lässt sich die Erderwärmung eindämmen. | Only by working together can we curb global warming.
 der Kipppunkt | tipping point |  | Forscher warnen, dass einige Kipppunkte des Klimasystems bald erreicht sein könnten. | Researchers warn that some tipping points of the climate system could soon be reached.
 etw. umsetzen | to implement something, to put something into practice |  | Die Beschlüsse sind ehrgeizig, werden aber nur schleppend umgesetzt. | The resolutions are ambitious but are being implemented only sluggishly.
 #P
 Die Sache hat einen Haken. | There is a catch.
 Die Zeit drängt. | Time is pressing.
-Hier prallen unterschiedliche Interessen aufeinander. | Different interests clash here.
+Hier prallen unterschiedliche Interessen aufeinander. | Different interests clash here. | Unterschiedliche Interessen prallen hier aufeinander.
 Das steht in keinem Verhältnis zum Nutzen. | That is out of all proportion to the benefit.
-Daran wird man sich messen lassen müssen. | One will have to be judged by that.
+Daran wird man sich messen lassen müssen. | One will have to be judged by that. | Man wird sich daran messen lassen müssen.
 Das lässt sich nicht von heute auf morgen ändern. | That cannot be changed overnight.
 Wer soll das bezahlen? | Who is supposed to pay for that?
 Es führt kein Weg daran vorbei, jetzt zu handeln. | There is no way around acting now.
@@ -54,7 +54,7 @@ c: Auch ein höherer Preis für Kohlendioxid wird in Betracht ___. | gestellt //
 c: Die Industrie ___ wegen der hohen Energiepreise unter Druck. | steht // stellt // setzt | 1 | Industry is under pressure because of high energy prices. | The state is expressed with stehen: unter Druck stehen.
 t: Jeder kann einen Beitrag zum Klimaschutz ___. | leisten | Everyone can make a contribution to climate protection. | The verb that goes with Beitrag is leisten.
 t: Umweltverbände üben ___ an der langsamen Umsetzung. | Kritik | Environmental groups criticize the slow implementation. | kritisieren = Kritik üben an + dative.
-o: Das Gesetz tritt nächstes Jahr in Kraft. | The law comes into force next year.
+o: Das Gesetz tritt nächstes Jahr in Kraft. | The law comes into force next year. | Nächstes Jahr tritt das Gesetz in Kraft.
 r: Say it with a noun–verb combination. | Die Anwohner bezweifeln den Nutzen des Projekts. | Die Anwohner stellen den Nutzen des Projekts ___. | in Frage // infrage | The residents question the benefit of the project. | bezweifeln = in Frage stellen (also written infrage).
 f: Which sentence means the same? | Die Pläne waren für alle verfügbar. | Die Pläne standen allen zur Verfügung. // Die Pläne stellten allen zur Verfügung. // Die Pläne zogen allen in Betracht. | 1 | The plans were available to everyone. | verfügbar sein = zur Verfügung stehen; stellen would need an object.
 #R Das Dilemma der Energiewende | The dilemma of the energy transition
@@ -66,7 +66,7 @@ Die Energieversorgung soll zugleich klimafreundlich, bezahlbar und sicher sein, 
 Wind und Sonne liefern Strom günstig, aber unregelmäßig. | Wind and sun supply electricity cheaply but irregularly.
 An windstillen Wintertagen müssen daher andere Kraftwerke einspringen, solange leistungsfähige Speicher fehlen. | On windless winter days other power plants therefore have to step in as long as efficient storage is lacking.
 Hinzu kommt ein geografisches Problem: Der meiste Windstrom entsteht im Norden, während die großen Industriebetriebe im Süden angesiedelt sind. | Added to this is a geographical problem: most wind power is generated in the north, while the large industrial plants are located in the south.
-Die dafür notwendigen Leitungen werden seit über einem Jahrzehnt geplant, sind aber erst zu einem Teil fertiggestellt. | The lines needed for this have been planned for more than a decade but have so far been only partly completed.
+Die für den Transport notwendigen Leitungen werden seit über einem Jahrzehnt geplant, sind aber erst zu einem Teil fertiggestellt. | The lines needed to transport it have been planned for more than a decade but have so far been only partly completed.
 Schuld daran sind langwierige Genehmigungsverfahren und zahlreiche Klagen von Anwohnern. | Lengthy approval procedures and numerous lawsuits by residents are to blame for this.
 Umstritten ist auch die Verteilung der Kosten. | The distribution of the costs is also contentious.
 Wer ein eigenes Haus besitzt, kann von Solaranlagen und Förderprogrammen profitieren. | Those who own their own home can benefit from solar installations and support programs.
@@ -83,10 +83,10 @@ Ob die Wende gelingt, entscheidet sich weniger an der Technik als an der Frage, 
 ? Wovon hängt der Erfolg nach Ansicht des Autors vor allem ab? | In the author's view, what does success mainly depend on? | davon, ob die Menschen die Wende als gerecht empfinden // von neuen technischen Erfindungen // von der Zahl der Windräder | 1
 #S
 Die Zeit zum Handeln ist knapp. | Time to act is short.
-Das Gesetz tritt bald in Kraft. | The law will soon come into force.
-Wir müssen die Emissionen senken. | We have to reduce emissions.
+Das Gesetz tritt bald in Kraft. | The law will soon come into force. | Bald tritt das Gesetz in Kraft.
+Wir müssen die Emissionen senken. | We have to reduce emissions. | Die Emissionen müssen wir senken.
 Die Pläne stehen zur Verfügung. | The plans are available.
-Niemand stellt das Ziel in Frage. | Nobody questions the goal.
+Niemand stellt das Ziel in Frage. | Nobody questions the goal. | Das Ziel stellt niemand in Frage.
 Das Stromnetz muss ausgebaut werden. | The power grid has to be expanded.
 Die Kosten sind ungerecht verteilt. | The costs are unfairly distributed.
 Fossile Energie hat keine Zukunft. | Fossil energy has no future.
@@ -100,12 +100,12 @@ Denkbar wäre, die Einnahmen aus dem Emissionshandel an alle Bürger zurückzuza
 Nur wenn die Wende als fair empfunden wird, findet sie dauerhaft Akzeptanz. | Only if the transition is perceived as fair will it gain lasting acceptance.
 ? Was halten Sie von Windrädern in der Nähe von Wohngebieten? | What do you think of wind turbines near residential areas? | Ich kann den Widerstand der Anwohner nachvollziehen, halte die Anlagen aber für notwendig. Eine finanzielle Beteiligung der Gemeinden könnte die Akzeptanz erhöhen. | I can understand the residents' resistance, but I consider the turbines necessary. A financial share for the municipalities could increase acceptance. | die Akzeptanz · nachvollziehen
 ? Welchen Beitrag kann der Einzelne zum Klimaschutz leisten? | What contribution can the individual make to climate protection? | Jeder kann einen Beitrag leisten, indem er weniger fliegt und Energie spart. Entscheidend sind aus meiner Sicht jedoch die politischen Rahmenbedingungen. | Everyone can make a contribution by flying less and saving energy. From my point of view, however, the political framework is decisive. | einen Beitrag leisten · die Rahmenbedingungen
-? Sollte Energie teurer werden, um das Klima zu schützen? | Should energy become more expensive in order to protect the climate? | Höhere Preise setzen zwar die richtigen Anreize, treffen aber Menschen mit geringem Einkommen besonders hart. Deshalb müsste es einen sozialen Ausgleich geben. | Higher prices do set the right incentives, but they hit people on low incomes particularly hard. That is why there would have to be social compensation. | der Anreiz · der soziale Ausgleich
+? Sollte Energie teurer werden, um das Klima zu schützen? | Should energy become more expensive in order to protect the climate? | Höhere Preise setzen zwar die richtigen Anreize, treffen aber Menschen mit geringem Einkommen besonders hart. Deshalb müsste es einen sozialen Ausgleich geben. | Higher prices do set the right incentives, but they hit people with low incomes particularly hard. That is why there would have to be social compensation. | der Anreiz · der soziale Ausgleich
 
 @ C1 u14 📜 Recht und Gerechtigkeit | Law and justice
 G Understand how courts and trials work in Germany | Discuss whether a ruling is just | Use zu + present participle and sein + zu + infinitive in formal language
 #W
-die Rechtsprechung | case law, jurisdiction, administration of justice |  | Die Rechtsprechung zu diesem Thema hat sich in den letzten Jahren gewandelt. | Case law on this subject has changed in recent years.
+die Rechtsprechung | case law, court rulings; administration of justice |  | Die Rechtsprechung zu diesem Thema hat sich in den letzten Jahren gewandelt. | Case law on this subject has changed in recent years.
 das Urteil | judgment, verdict, ruling |  | Das Urteil wird am kommenden Dienstag verkündet. | The verdict will be announced next Tuesday.
 das Grundgesetz | the Basic Law (German constitution) | 📜~ | Das Grundgesetz trat im Mai 1949 in Kraft. | The Basic Law came into force in May 1949.
 das Grundrecht | fundamental right, basic right (plural: die Grundrechte) |  | Die Meinungsfreiheit gehört zu den wichtigsten Grundrechten. | Freedom of expression is one of the most important fundamental rights.
@@ -115,7 +115,7 @@ der Angeklagte | defendant, the accused (ein Angeklagter / eine Angeklagte) |  |
 die Verteidigung | defense |  | Die Verteidigung forderte einen Freispruch aus Mangel an Beweisen. | The defense demanded an acquittal for lack of evidence.
 die Staatsanwaltschaft | public prosecutor's office |  | Die Staatsanwaltschaft ermittelt wegen des Verdachts auf Betrug. | The public prosecutor's office is investigating on suspicion of fraud.
 der Freispruch | acquittal |  | Das Verfahren endete überraschend mit einem Freispruch. | The proceedings surprisingly ended in an acquittal.
-die Berufung | appeal; Berufung einlegen = to lodge an appeal |  | Gegen das Urteil kann innerhalb einer Woche Berufung eingelegt werden. | An appeal against the judgment can be lodged within one week.
+die Berufung | appeal; Berufung einlegen = to file an appeal |  | Gegen das Urteil kann innerhalb einer Woche Berufung eingelegt werden. | An appeal against the judgment can be filed within one week.
 die Unschuldsvermutung | presumption of innocence |  | Bis zu einem rechtskräftigen Urteil gilt die Unschuldsvermutung. | The presumption of innocence applies until a final judgment.
 verhältnismäßig | proportionate; relatively |  | Eine Strafe muss in jedem Fall verhältnismäßig sein. | A punishment must be proportionate in every case.
 rechtskräftig | final, legally binding |  | Das Urteil ist noch nicht rechtskräftig. | The judgment is not yet final.
@@ -123,24 +123,24 @@ gegen etw. verstoßen | to violate something, to breach something |  | Die Regel
 die Rechtssicherheit | legal certainty |  | Unternehmen brauchen Rechtssicherheit, um langfristig planen zu können. | Companies need legal certainty in order to be able to plan for the long term.
 #P
 Im Zweifel für den Angeklagten. | When in doubt, for the accused.
-Recht haben und Recht bekommen sind zweierlei. | Being in the right and being proved right in court are two different things.
-Das ist rechtlich nicht haltbar. | That is not legally tenable.
-Dagegen werde ich Einspruch einlegen. | I will lodge an objection against that.
-Unwissenheit schützt vor Strafe nicht. | Ignorance of the law is no excuse.
-Das Urteil hat mich fassungslos gemacht. | The verdict left me stunned.
-Hier steht Aussage gegen Aussage. | It is one person's word against another's here.
-Das muss ein Gericht klären. | A court has to settle that.
+Recht haben und Recht bekommen sind zweierlei. | Being in the right and being proved right in court are two different things. | Recht bekommen und Recht haben sind zweierlei.
+Das ist rechtlich nicht haltbar. | That is not legally tenable. | Rechtlich ist das nicht haltbar.
+Dagegen werde ich Einspruch einlegen. | I will file an objection to that. | Ich werde dagegen Einspruch einlegen. // Ich werde Einspruch dagegen einlegen.
+Unwissenheit schützt vor Strafe nicht. | Ignorance of the law is no excuse. | Unwissenheit schützt nicht vor Strafe.
+Das Urteil hat mich fassungslos gemacht. | The verdict left me stunned. | Mich hat das Urteil fassungslos gemacht.
+Hier steht Aussage gegen Aussage. | It is one person's word against another's here. | Aussage steht hier gegen Aussage.
+Das muss ein Gericht klären. | A court has to settle that. | Ein Gericht muss das klären.
 #D Ein mildes Urteil? | A lenient verdict? | A Paulina f | B Richard m
 A: Hast du von dem Urteil gegen den Raser gelesen? Zwei Jahre auf Bewährung, obwohl ein Mensch schwer verletzt wurde! | Have you read about the verdict against the speeding driver? A two-year suspended sentence, although a person was seriously injured!
 B: Ich habe den Fall verfolgt. Empörend klingt es, aber juristisch ist das Urteil nachvollziehbar. | I followed the case. It sounds outrageous, but legally the verdict is understandable.
 A: Nachvollziehbar? Der Mann ist mit hundert durch die Innenstadt gefahren! | Understandable? The man drove through the city center at a hundred!
 B: Gewiss. Aber das Gericht hatte zu prüfen, ob er die Folgen bewusst in Kauf genommen hat, und das ließ sich nicht beweisen. | Certainly. But the court had to examine whether he knowingly accepted the consequences, and that could not be proved.
-A: Für das Opfer muss das wie Hohn klingen. | To the victim that must sound like mockery.
+A: Für das Opfer muss das wie Hohn klingen. | To the victim that must sound like mockery. | Das muss für das Opfer wie Hohn klingen.
 B: Das verstehe ich. Doch ein Urteil soll kein Bedürfnis nach Rache befriedigen, es muss verhältnismäßig sein. | I understand that. Yet a verdict is not meant to satisfy a desire for revenge; it has to be proportionate.
 A: Und wenn er es wieder tut? | And what if he does it again?
-B: Dann muss er die Strafe absitzen. Außerdem ist der Führerschein für fünf Jahre entzogen. | Then he has to serve the sentence. Besides, his driver's license has been revoked for five years.
+B: Dann muss er die Strafe absitzen. Außerdem wurde ihm der Führerschein für fünf Jahre entzogen. | Then he has to serve the sentence. Besides, his driver's license has been revoked for five years.
 A: Trotzdem bleibt bei mir das Gefühl, dass Recht und Gerechtigkeit hier auseinanderfallen. | Still, I'm left with the feeling that law and justice diverge here.
-B: Das Gefühl kenne ich. Übrigens hat die Staatsanwaltschaft Berufung eingelegt, rechtskräftig ist also noch nichts. | I know that feeling. Incidentally, the public prosecutor's office has lodged an appeal, so nothing is final yet.
+B: Das Gefühl kenne ich. Übrigens hat die Staatsanwaltschaft Berufung eingelegt, rechtskräftig ist also noch nichts. | I know that feeling. Incidentally, the public prosecutor's office has filed an appeal, so nothing is final yet.
 #G Die zu prüfenden Unterlagen | zu + present participle and sein / haben + zu
 E: Legal and official German uses three compact ways to express **must, can or should** without a modal verb.\n**sein + zu + infinitive** has a **passive** meaning: Der Antrag **ist** bis Freitag **einzureichen**. (= muss eingereicht werden) · Das Urteil **ist** nicht mehr **anzufechten**. (= kann nicht angefochten werden). Whether it means *must* or *can* follows from the context.\n**haben + zu + infinitive** has an **active** meaning (*must*): Das Gericht **hat** die Beweise **zu prüfen**. (= muss prüfen)\n**zu + present participle** (the Gerundivum) puts the same idea **before a noun** as an adjective with endings: die **zu prüfenden** Unterlagen (= die Unterlagen, die geprüft werden müssen) · eine nicht **zu unterschätzende** Gefahr (= die nicht unterschätzt werden darf). With separable verbs, *zu* stands in the middle: die **einzureichenden** Dokumente.\nThese forms are typical of laws, contracts and administrative letters; in conversation, use *müssen* or *können* with the passive.
 TH: form ¦ meaning ¦ example
@@ -155,7 +155,7 @@ c: Alle Unterlagen ___ bis zum fünfzehnten Mai einzureichen. | haben // sind //
 c: Der Zeuge ___ die Wahrheit zu sagen. | hat // ist // wird | 1 | The witness has to tell the truth. | Active meaning (he must tell) → haben + zu + infinitive.
 c: Die ___ Strafe beträgt fünfhundert Euro. | zu zahlende // zahlende // zu gezahlte | 1 | The fine to be paid amounts to five hundred euros. | That must be paid = zu + present participle + ending → die zu zahlende Strafe.
 t: Das Urteil ist nicht mehr ___ ändern. | zu | The judgment can no longer be changed. | sein + zu + infinitive: ist nicht mehr zu ändern = can no longer be changed.
-t: Die ___ Dokumente finden Sie in der Anlage. {ausfüllen} | auszufüllenden | You will find the documents to be filled in in the attachment. | Separable verb: zu stands in the middle, plus participle and plural ending → die auszufüllenden Dokumente.
+t: Die ___ Dokumente finden Sie in der Anlage. {ausfüllen} | auszufüllenden | You will find the documents to be filled out in the attachment. | Separable verb: zu stands in the middle, plus participle and plural ending → die auszufüllenden Dokumente.
 o: Die Frist ist unbedingt einzuhalten. | The deadline must be met without fail.
 r: Say it with sein + zu + infinitive. | Der Vertrag muss bis Montag unterschrieben werden. | Der Vertrag ist bis Montag ___. | zu unterschreiben | The contract is to be signed by Monday. | muss … werden (passive) = ist … zu + infinitive.
 f: Which sentence means the same? | Das sind die Fragen, die noch geklärt werden müssen. | Das sind die noch zu klärenden Fragen. // Das sind die noch klärenden Fragen. // Das sind die noch geklärten Fragen. | 1 | Those are the questions still to be clarified. | Must be clarified = zu + present participle: die zu klärenden Fragen.
@@ -168,13 +168,13 @@ In einem Rechtsstaat darf nur verurteilt werden, wem die Tat zweifelsfrei nachge
 Bleiben Zweifel, so ist der Angeklagte freizusprechen, selbst wenn vieles gegen ihn spricht. | If doubts remain, the defendant is to be acquitted, even if much speaks against him.
 Dieser Grundsatz mag im Einzelfall schwer zu ertragen sein, schützt aber jeden Bürger davor, unschuldig verurteilt zu werden. | This principle may be hard to bear in an individual case, but it protects every citizen from being convicted when innocent.
 Auch bei der Höhe der Strafe sind den Richtern Grenzen gesetzt. | The judges are also subject to limits with regard to the severity of the sentence.
-Sie haben nicht nur die Tat zu berücksichtigen, sondern ebenso das Vorleben des Täters, sein Geständnis und die Aussicht, dass er sich künftig an die Gesetze hält. | They have to take into account not only the offense but also the offender's past life, his confession and the prospect that he will abide by the law in future.
+Sie haben nicht nur die Tat zu berücksichtigen, sondern ebenso das Vorleben des Täters, sein Geständnis und die Aussicht, dass er sich künftig an die Gesetze hält. | They have to take into account not only the offense but also the offender's past life, his confession and the prospect that he will abide by the law in the future.
 Das deutsche Strafrecht zielt nämlich weniger auf Vergeltung als darauf, weitere Taten zu verhindern. | German criminal law aims less at retribution than at preventing further offenses.
 Dass diese Logik Opfern und Angehörigen oft kalt erscheint, bestreiten auch Richter nicht. | Even judges do not deny that this logic often seems cold to victims and their families.
 Die Hamburger Richterin Annette Vogel plädiert deshalb dafür, Urteile verständlicher zu begründen. | The Hamburg judge Annette Vogel therefore argues for explaining verdicts more comprehensibly.
 Viele Entscheidungen würden abgelehnt, weil niemand die Gründe kenne, nicht weil sie falsch seien. | Many decisions are rejected, she says, because nobody knows the reasons, not because they are wrong.
-In einigen Bundesländern erläutern Gerichte ihre Urteile inzwischen in kurzen, allgemein verständlichen Mitteilungen. | In some federal states, courts now explain their rulings in short, generally comprehensible statements.
-Erste Untersuchungen deuten darauf hin, dass dies das Vertrauen in die Justiz stärkt. | Initial studies indicate that this strengthens trust in the justice system.
+Viele Gerichte erläutern wichtige Urteile inzwischen in kurzen, allgemein verständlichen Pressemitteilungen. | Many courts now explain important rulings in short, generally comprehensible press releases.
+Befürworter erwarten, dass dies das Vertrauen in die Justiz stärkt. | Supporters expect this to strengthen trust in the justice system.
 Kritik an Urteilen bleibt gleichwohl legitim und sogar notwendig. | Criticism of rulings nevertheless remains legitimate and even necessary.
 Problematisch wird sie erst dort, wo Richter persönlich bedroht werden oder Politiker die Unabhängigkeit der Gerichte in Frage stellen. | It only becomes problematic where judges are personally threatened or politicians call the independence of the courts into question.
 Denn ein Gericht, das nach Beifall urteilt, wäre keines mehr. | For a court that rules according to applause would no longer be a court.
@@ -187,10 +187,10 @@ Denn ein Gericht, das nach Beifall urteilt, wäre keines mehr. | For a court tha
 Ist das Urteil schon rechtskräftig? | Is the verdict final yet?
 Der Angeklagte bestreitet alles. | The defendant denies everything.
 Die Frist ist einzuhalten. | The deadline must be met.
-Er hat Berufung eingelegt. | He has lodged an appeal.
+Er hat Berufung eingelegt. | He has filed an appeal.
 Das verstößt gegen das Grundgesetz. | That violates the Basic Law.
 Die Strafe muss verhältnismäßig sein. | The punishment must be proportionate.
-Der Prozess endete mit einem Freispruch. | The trial ended in an acquittal.
+Der Prozess endete mit einem Freispruch. | The trial ended in an acquittal. | Mit einem Freispruch endete der Prozess.
 Sie will die Firma verklagen. | She wants to sue the company.
 #K Recht ist nicht gleich Gerechtigkeit | Law is not the same as justice
 Die Begriffe Recht und Gerechtigkeit werden oft gleichgesetzt, bedeuten aber nicht dasselbe. | The terms law and justice are often equated, but they do not mean the same thing.
@@ -200,6 +200,6 @@ Deshalb kann ein Urteil juristisch einwandfrei sein und dennoch als ungerecht em
 Ich halte es trotzdem für richtig, dass Gerichte nicht nach der öffentlichen Stimmung entscheiden. | I nevertheless think it is right that courts do not decide according to the public mood.
 Die Unschuldsvermutung schützt schließlich jeden von uns vor einer falschen Verurteilung. | After all, the presumption of innocence protects each of us from a wrongful conviction.
 Wünschenswert wäre allerdings, dass Urteile verständlicher erklärt werden. | It would be desirable, however, for verdicts to be explained more comprehensibly.
-? Haben Sie schon einmal ein Urteil als ungerecht empfunden? | Have you ever felt that a verdict was unjust? | Ja, bei einem Fall von Steuerbetrug erschien mir die Strafe viel zu milde. Als ich die Begründung las, konnte ich die Entscheidung allerdings besser nachvollziehen. | Yes, in a case of tax fraud the sentence seemed far too lenient to me. When I read the reasoning, however, I was better able to understand the decision. | das Urteil · nachvollziehen
-? Sollten Strafen Ihrer Meinung nach härter sein? | In your opinion, should punishments be harsher? | Härtere Strafen schrecken nach meiner Überzeugung kaum ab. Wichtiger ist, dass Taten schnell aufgeklärt werden und die Strafe verhältnismäßig bleibt. | In my conviction, harsher punishments are hardly a deterrent. It is more important that offenses are solved quickly and that the punishment remains proportionate. | verhältnismäßig · abschrecken
+? Haben Sie schon einmal ein Urteil als ungerecht empfunden? | Have you ever felt that a verdict was unjust? | Ja, bei einem Fall von Steuerbetrug erschien mir die Strafe viel zu milde. Als ich die Begründung las, konnte ich die Entscheidung allerdings besser nachvollziehen. | Yes, in a case of tax fraud the sentence seemed far too lenient to me. When I read the reasoning, however, I was better able to understand the decision. | die Begründung · nachvollziehen
+? Sollten Strafen Ihrer Meinung nach härter sein? | In your opinion, should punishments be harsher? | Härtere Strafen schrecken nach meiner Überzeugung kaum ab. Wichtiger ist, dass Taten schnell aufgeklärt werden und die Strafe verhältnismäßig bleibt. | I am convinced that harsher punishments are hardly a deterrent. It is more important that offenses are solved quickly and that the punishment remains proportionate. | verhältnismäßig · abschrecken
 ? Warum ist die Unabhängigkeit der Gerichte wichtig? | Why is the independence of the courts important? | Nur unabhängige Gerichte können auch gegen den Staat oder gegen Mächtige entscheiden. Ohne sie gäbe es keine Rechtssicherheit für die Bürger. | Only independent courts can also rule against the state or against the powerful. Without them there would be no legal certainty for citizens. | die Unabhängigkeit · die Rechtssicherheit

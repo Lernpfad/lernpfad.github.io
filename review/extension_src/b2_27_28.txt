@@ -2,10 +2,10 @@
 G Talk about traffic, cycling and public space in the city | Discuss plans for a car-free city center | Use relative clauses with was, wo and wer
 #W
 die Innenstadt | city center, downtown | 🏙~ | In der Innenstadt findet man samstags kaum einen Parkplatz. | On Saturdays you can hardly find a parking space in the city center.
-der Radweg | bike path, cycle lane | 🚲~ | Die Stadt will in den nächsten Jahren hundert Kilometer neue Radwege bauen. | The city wants to build a hundred kilometers of new bike paths in the coming years.
+der Radweg | bike path, bike lane | 🚲~ | Die Stadt will in den nächsten Jahren hundert Kilometer neue Radwege bauen. | The city wants to build a hundred kilometers of new bike paths in the coming years.
 die Fußgängerzone | pedestrian zone |  | In der Fußgängerzone dürfen keine Autos fahren. | No cars are allowed in the pedestrian zone.
 die Parkgebühr | parking fee |  | Die Parkgebühr beträgt hier drei Euro pro Stunde. | The parking fee here is three euros per hour.
-die Baustelle | construction site, roadworks |  | Wegen einer Baustelle ist die Straße bis Oktober gesperrt. | Because of roadworks the street is closed until October.
+die Baustelle | construction site, road construction |  | Wegen einer Baustelle ist die Straße bis Oktober gesperrt. | Because of construction the street is closed until October.
 der Berufsverkehr | rush-hour traffic |  | Im Berufsverkehr brauche ich für zehn Kilometer fast eine Stunde. | In rush-hour traffic I need almost an hour for ten kilometers.
 die Kreuzung | intersection, crossroads |  | An der nächsten Kreuzung müssen Sie links abbiegen. | At the next intersection you have to turn left.
 der Zebrastreifen | crosswalk, zebra crossing | 🦓~ | Am Zebrastreifen müssen Autos für Fußgänger anhalten. | At the crosswalk cars have to stop for pedestrians.
@@ -13,25 +13,25 @@ das Tempolimit | speed limit |  | In vielen Wohngebieten gilt ein Tempolimit von
 der Bürgersteig | sidewalk |  | Fahrräder gehören auf die Straße und nicht auf den Bürgersteig. | Bicycles belong on the street and not on the sidewalk.
 die Grünfläche | green space (plural: die Grünflächen) | 🌳~ | Die Bürger wünschen sich mehr Grünflächen statt neuer Parkplätze. | The citizens want more green spaces instead of new parking lots.
 autofrei | car-free |  | Am Sonntag ist die ganze Altstadt autofrei. | On Sunday the whole old town is car-free.
-der E-Roller | e-scooter |  | Überall auf dem Bürgersteig stehen E-Roller herum. | E-scooters are standing around everywhere on the sidewalk.
+der E-Roller | e-scooter (also: der E-Scooter; E-Roller can also mean an electric moped) |  | Überall auf dem Bürgersteig stehen E-Roller herum. | E-scooters are standing around everywhere on the sidewalk.
 das Carsharing | car sharing |  | Seit wir Carsharing nutzen, brauchen wir kein eigenes Auto mehr. | Since we started using car sharing, we no longer need a car of our own.
 überqueren | to cross (a street) |  | Überqueren Sie die Straße nur an der Ampel. | Cross the street only at the traffic light.
 die Vorfahrt | right of way |  | Wer von rechts kommt, hat hier Vorfahrt. | Whoever comes from the right has the right of way here.
 #P
-Hier ist Parken verboten. | Parking is prohibited here.
+Hier ist Parken verboten. | Parking is prohibited here. | Parken ist hier verboten.
 Ich stehe im Stau. | I'm stuck in a traffic jam.
 Wie komme ich am schnellsten ins Zentrum? | What's the fastest way to the city center?
 Die Straße ist gesperrt. | The street is closed.
-Sie haben mir die Vorfahrt genommen! | You took my right of way!
+Sie haben mir die Vorfahrt genommen! | I had the right of way!
 Mit dem Rad bin ich schneller als mit dem Auto. | I'm faster by bike than by car.
-Steigen Sie am besten am Hauptbahnhof um. | It's best to change at the main station.
+Steigen Sie am besten am Hauptbahnhof um. | It's best to change at the main station. | Am besten steigen Sie am Hauptbahnhof um.
 Das ist nur für Anwohner. | That is for residents only.
 #D Autofrei oder nicht? | Car-free or not? | A Helena f | B Tarek m
 A: Tarek, hast du gelesen, dass die Stadt die ganze Innenstadt autofrei machen will? | Tarek, have you read that the city wants to make the whole city center car-free?
 B: Ja, und ich halte das für einen Fehler. Wer soll dann noch in meinem Laden einkaufen? | Yes, and I think it's a mistake. Who is going to shop in my store then?
-A: In anderen Städten kommen seitdem sogar mehr Kunden. Alles, was man braucht, erreicht man zu Fuß. | In other cities even more customers have come since then. You can reach everything you need on foot.
+A: In autofreien Städten kommen sogar mehr Kunden. Alles, was man braucht, erreicht man zu Fuß. | In car-free cities even more customers come. You can reach everything you need on foot.
 B: Mag sein. Aber viele meiner Kunden kommen aus den Vororten, wo kaum ein Bus fährt. | Maybe. But many of my customers come from the suburbs, where hardly any bus runs.
-A: Dafür sind neue Parkhäuser am Rand der Innenstadt geplant, und von dort fahren kostenlose Busse. | That's why new parking garages are planned on the edge of the city center, and free buses run from there.
+A: Dafür sind neue Parkhäuser am Rand der Innenstadt geplant, und von dort fahren kostenlose Busse. | For that, new parking garages are planned on the edge of the city center, and free buses run from there.
 B: Und wie bekomme ich meine Waren geliefert? | And how do I get my goods delivered?
 A: Lieferwagen dürfen morgens bis zehn Uhr hineinfahren. Das steht alles im Plan. | Delivery vans are allowed to drive in until ten in the morning. It's all in the plan.
 B: Hm. Ehrlich gesagt nervt mich der Berufsverkehr vor meiner Tür auch. | Hmm. To be honest, the rush-hour traffic outside my door annoys me too.
@@ -52,7 +52,7 @@ c: Ich komme aus Münster, ___ fast jeder mit dem Fahrrad fährt. | wo // was //
 c: ___ bei Rot über die Kreuzung fährt, bekommt ein Bußgeld. | Was // Wo // Wer | 3 | Anyone who drives through the intersection on red gets a fine. | A general statement about people begins with wer.
 t: Die Fußgängerzone wird größer, ___ die Geschäftsleute zuerst kritisierten. | was | The pedestrian zone is getting bigger, which the store owners criticized at first. | The relative clause refers to the whole sentence, so you use was.
 t: Es gibt nichts, ___ gegen mehr Radwege spricht. | was | There is nothing to be said against more bike paths. | After nichts the relative word is was.
-o: Wer Rad fährt, lebt gesünder. | Those who cycle live more healthily.
+o: Wer Rad fährt, lebt gesünder. | Those who cycle live more healthily. | Gesünder lebt, wer Rad fährt.
 r: Join the two sentences with a relative clause. | Die Innenstadt wird autofrei. Das freut viele Anwohner. | Die Innenstadt wird autofrei, ___ viele Anwohner freut. | was | The city center is becoming car-free, which pleases many residents. | Das refers to the whole first sentence → relative word was, verb at the end.
 f: Which sentence is correct? | Jemand beschreibt sein Stadtviertel. | Das ist das Viertel, wo ich aufgewachsen bin. // Das ist das Viertel, was ich aufgewachsen bin. // Das ist das Viertel, wer ich aufgewachsen bin. | 1 | That is the neighborhood where I grew up. | A place is taken up with wo (or in dem).
 #R Die Stadt der kurzen Wege | The city of short distances
@@ -64,7 +64,7 @@ Gleichzeitig leiden die Bewohner unter Lärm, schlechter Luft und gefährlichen 
 Eine Idee, die immer mehr Anhänger findet, ist die sogenannte Stadt der kurzen Wege. | One idea that is finding more and more supporters is the so-called city of short distances.
 Alles, was man im Alltag braucht, soll in fünfzehn Minuten zu Fuß oder mit dem Rad erreichbar sein. | Everything you need in everyday life should be reachable within fifteen minutes on foot or by bike.
 Dazu gehören Arbeit, Schule, Arzt, Supermarkt und ein Park. | This includes work, school, the doctor, the supermarket and a park.
-In Paris wurden dafür in wenigen Jahren mehr als tausend Kilometer Radwege gebaut. | In Paris, more than a thousand kilometers of bike paths were built for this in just a few years.
+In Paris ist das Netz der Radwege dafür in wenigen Jahren auf mehr als tausend Kilometer gewachsen. | In Paris, the network of bike paths has grown to more than a thousand kilometers for this in just a few years.
 Straßen vor Schulen wurden für Autos gesperrt, und am Ufer der Seine, wo früher eine Schnellstraße verlief, gehen heute Familien spazieren. | Streets in front of schools were closed to cars, and on the banks of the Seine, where an expressway used to run, families now go for walks.
 Auch deutsche Städte probieren neue Lösungen aus. | German cities are also trying out new solutions.
 In Hamburg entsteht ein ganzes Stadtviertel fast ohne private Parkplätze, und in vielen Innenstädten gilt inzwischen ein Tempolimit von dreißig. | In Hamburg a whole neighborhood is being built almost without private parking spaces, and in many city centers a speed limit of thirty now applies.
@@ -80,14 +80,14 @@ Wer einmal auf einem Platz Kaffee getrunken hat, auf dem früher Autos parkten, 
 ? Welche Sorge haben Geschäftsleute? | What worry do store owners have? | dass die Mieten steigen // dass sie Kunden verlieren // dass es zu viele Radfahrer gibt | 2
 ? Was zeigt die Erfahrung laut Text? | What does experience show, according to the text? | Die meisten Menschen gewöhnen sich an die Veränderung und schätzen sie. // Die Läden müssen fast immer schließen. // Der Widerstand wird mit der Zeit stärker. | 1
 #S
-Die Innenstadt ist heute gesperrt. | The city center is closed today.
-Hier gilt ein Tempolimit von dreißig. | A speed limit of thirty applies here.
-Wer hat an dieser Kreuzung Vorfahrt? | Who has the right of way at this intersection?
-Im Berufsverkehr nehme ich das Rad. | In rush-hour traffic I take my bike.
-Bitte nicht auf dem Bürgersteig fahren! | Please don't ride on the sidewalk!
+Die Innenstadt ist heute gesperrt. | The city center is closed today. | Heute ist die Innenstadt gesperrt.
+Hier gilt ein Tempolimit von dreißig. | A speed limit of thirty applies here. | Ein Tempolimit von dreißig gilt hier.
+Wer hat an dieser Kreuzung Vorfahrt? | Who has the right of way at this intersection? | Wer hat Vorfahrt an dieser Kreuzung?
+Im Berufsverkehr nehme ich das Rad. | In rush-hour traffic I take my bike. | Ich nehme im Berufsverkehr das Rad. // Ich nehme das Rad im Berufsverkehr.
+Bitte nicht auf dem Bürgersteig fahren! | Please don't ride on the sidewalk! | Nicht auf dem Bürgersteig fahren, bitte! // Bitte auf dem Bürgersteig nicht fahren!
 Das ist alles, was ich weiß. | That is all I know.
 Wir brauchen mehr Grünflächen. | We need more green spaces.
-Die Parkgebühren sind schon wieder gestiegen. | The parking fees have gone up yet again.
+Die Parkgebühren sind schon wieder gestiegen. | The parking fees have gone up yet again. | Schon wieder sind die Parkgebühren gestiegen.
 #K Verkehr in meiner Stadt | Traffic in my city
 Ich möchte über den Verkehr in meiner Stadt sprechen. | I'd like to talk about traffic in my city.
 Morgens im Berufsverkehr stehen die Autos oft kilometerlang im Stau. | In the morning rush hour the cars are often backed up for kilometers.
@@ -96,8 +96,8 @@ Leider gibt es noch zu wenige Radwege, was das Fahren manchmal gefährlich macht
 Besonders an großen Kreuzungen muss man sehr aufpassen. | You have to be very careful, especially at big intersections.
 Ich fände es gut, wenn die Innenstadt autofrei wäre. | I would like it if the city center were car-free.
 Wer einmal eine ruhige Fußgängerzone erlebt hat, will keine lauten Straßen mehr. | Anyone who has once experienced a quiet pedestrian zone no longer wants noisy streets.
-? Wie kommen Sie zur Arbeit oder zum Unterricht? | How do you get to work or to class? | Ich fahre mit der Straßenbahn, weil ich im Zentrum keinen Parkplatz finde. Bei gutem Wetter nehme ich manchmal das Fahrrad. | I take the tram because I can't find a parking space downtown. In good weather I sometimes take my bike. | die Straßenbahn · der Parkplatz
-? Was halten Sie von autofreien Innenstädten? | What do you think of car-free city centers? | Ich finde die Idee gut, weil es dann weniger Lärm und bessere Luft gibt. Wichtig ist aber, dass Busse und Bahnen oft genug fahren. | I think the idea is good because there is then less noise and better air. But it is important that buses and trains run often enough. | autofrei · der Lärm
+? Wie kommen Sie zur Arbeit oder zum Unterricht? | How do you get to work or to class? | Ich fahre mit der Straßenbahn, weil ich im Zentrum keinen Parkplatz finde. Bei gutem Wetter nehme ich manchmal das Fahrrad. | I take the streetcar because I can't find a parking space downtown. In good weather I sometimes take my bike. | die Straßenbahn · der Parkplatz
+? Was halten Sie von autofreien Innenstädten? | What do you think of car-free city centers? | Ich finde die Idee gut, weil es dann weniger Lärm und bessere Luft gibt. Wichtig ist aber, dass Busse und Bahnen oft genug fahren. | I think the idea is good because there is then less noise and better air. But it is important that buses and trains run often enough. | der Lärm · oft genug
 ? Was sollte Ihre Stadt für Radfahrer und Fußgänger tun? | What should your city do for cyclists and pedestrians? | Die Stadt sollte breitere Radwege bauen und mehr Zebrastreifen einrichten. Außerdem wäre ein Tempolimit von dreißig in Wohngebieten sinnvoll. | The city should build wider bike paths and put in more crosswalks. A speed limit of thirty in residential areas would also make sense. | der Radweg · das Tempolimit
 
 @ B2 u28 🛍 Werbung und Konsum | Advertising and consumption
@@ -109,12 +109,12 @@ die Zielgruppe | target group, target audience |  | Die Zielgruppe der Werbung s
 beeinflussen | to influence |  | Werbung beeinflusst uns stärker, als wir glauben. | Advertising influences us more strongly than we think.
 überzeugen | to convince, to persuade |  | Der Verkäufer hat mich mit guten Argumenten überzeugt. | The salesperson convinced me with good arguments.
 verlockend | tempting |  | Das Angebot klingt verlockend, aber ich brauche das Gerät eigentlich nicht. | The offer sounds tempting, but I don't actually need the device.
-der Impulskauf | impulse purchase (plural: die Impulskäufe) |  | Die Süßigkeiten an der Kasse sind typische Impulskäufe. | The candy at the checkout is a typical impulse buy for many people.
-das Sonderangebot | special offer |  | Nur diese Woche gibt es Kaffee im Sonderangebot. | Coffee is on special offer this week only.
+der Impulskauf | impulse purchase (plural: die Impulskäufe) |  | Die Süßigkeiten an der Kasse sind typische Impulskäufe. | The candy at the checkout is a typical impulse buy.
+das Sonderangebot | special offer |  | Nur diese Woche gibt es Kaffee im Sonderangebot. | Coffee is on sale this week only.
 der Ausverkauf | clearance sale |  | Im Ausverkauf am Ende des Winters sind Jacken viel billiger. | In the clearance sale at the end of winter, jackets are much cheaper.
 preiswert | inexpensive, good value |  | Das Restaurant ist preiswert, und das Essen schmeckt trotzdem sehr gut. | The restaurant is inexpensive, and the food still tastes very good.
 die Rücksendung | return (of goods) | 📦~ | Die Rücksendung ist bei diesem Geschäft kostenlos. | Returns are free with this store.
-der Trend | trend |  | Kleidung aus zweiter Hand liegt gerade im Trend. | Secondhand clothing is on trend right now.
+der Trend | trend |  | Kleidung aus zweiter Hand liegt gerade im Trend. | Secondhand clothing is in style right now.
 sich etwas gönnen | to treat oneself to something |  | Nach der Prüfung gönne ich mir ein Wochenende am Meer. | After the exam I'm treating myself to a weekend by the sea.
 das Bedürfnis | need (plural: die Bedürfnisse) |  | Gute Werbung weckt Bedürfnisse, die wir vorher nicht hatten. | Good advertising awakens needs that we didn't have before.
 der Preisvergleich | price comparison |  | Vor größeren Käufen mache ich immer einen Preisvergleich im Internet. | Before larger purchases I always do a price comparison on the internet.
@@ -122,25 +122,25 @@ die Kundenbewertung | customer review (plural: die Kundenbewertungen) |  | Ich l
 #P
 Das ist ein echtes Schnäppchen. | That's a real bargain.
 Ich schaue mich nur um. | I'm just looking around.
-Das brauche ich eigentlich gar nicht. | I don't actually need that at all.
+Das brauche ich eigentlich gar nicht. | I don't actually need that at all. | Ich brauche das eigentlich gar nicht. // Eigentlich brauche ich das gar nicht.
 Lohnt sich der Aufpreis? | Is the extra charge worth it?
-Davon lasse ich mich nicht beeinflussen. | I don't let that influence me.
+Davon lasse ich mich nicht beeinflussen. | I don't let that influence me. | Ich lasse mich davon nicht beeinflussen. // Ich lasse mich nicht davon beeinflussen.
 Ich überlege es mir noch. | I'll think it over.
 Das ist sein Geld wert. | It's worth the money.
-Darauf falle ich nicht herein. | I won't fall for that.
+Darauf falle ich nicht herein. | I won't fall for that. | Ich falle darauf nicht herein. // Ich falle nicht darauf herein.
 #D Nur noch heute! | Today only! | A Lina f | B David m
 A: David, schau mal, diese Kopfhörer kosten nur noch heute sechzig Euro statt hundertzwanzig! | David, look, these headphones cost only sixty euros instead of a hundred and twenty, today only!
 B: Brauchst du denn neue Kopfhörer? Deine alten sind doch erst ein Jahr alt. | Do you need new headphones? Yours are only a year old.
 A: Eigentlich nicht. Aber so ein verlockendes Angebot kommt nicht so schnell wieder. | Not really. But a tempting offer like this won't come again so soon.
 B: Genau das sollst du denken. Der Zeitdruck ist ein alter Trick der Werbung. | That's exactly what you're supposed to think. Time pressure is an old advertising trick.
-A: Meinst du? Es gibt aber viele gute Kundenbewertungen. | Do you think so? But there are many good customer reviews.
+A: Meinst du? Es gibt aber viele gute Kundenbewertungen. | Do you think so? But there are many good customer reviews. | Meinst du? Aber es gibt viele gute Kundenbewertungen.
 B: Manche Bewertungen sind gekauft. Hast du schon einen Preisvergleich gemacht? | Some reviews are paid for. Have you done a price comparison yet?
 A: Moment … Oh. In zwei anderen Geschäften kosten sie immer nur fünfundsechzig Euro. | Hold on … Oh. In two other stores they always cost only sixty-five euros.
 B: Siehst du? Der alte Preis von hundertzwanzig war nie echt. | You see? The old price of a hundred and twenty was never real.
 A: Wie ärgerlich! Fast hätte ich schon wieder einen Impulskauf gemacht. | How annoying! I almost made another impulse purchase.
 B: Schlaf eine Nacht darüber. Wenn du sie morgen noch willst, kannst du sie immer noch bestellen. | Sleep on it. If you still want them tomorrow, you can still order them.
 #G Viele gute Angebote, alle guten Angebote | Adjective endings after quantity words
-E: After **quantity words**, the adjective ending depends on the word.\nAfter **viele, einige, wenige, mehrere, andere** (plural), the adjective has the **same ending as the quantity word**, as if there were no article: **viele gute** Angebote (nom./acc.), mit **vielen guten** Angeboten (dat.), der Preis **vieler guter** Angebote (gen.).\nAfter **alle, beide, keine, manche** and possessives (meine, deine …), the adjective takes **-en** in all cases: **alle guten** Angebote, **keine neuen** Produkte, **manche günstigen** Preise.\n**Without any article**, the adjective itself shows gender and case with the ending of *der/die/das*: **guter** Kaffee (der), **frische** Milch (die), **kaltes** Wasser (das), mit **frischem** Brot (dem).\nAfter numbers there is no article either: **zwei neue** Kopfhörer, mit **drei alten** Freunden.
+E: After **quantity words**, the adjective ending depends on the word.\nAfter **viele, einige, wenige, mehrere, andere** (plural), the adjective has the **same ending as the quantity word**, as if there were no article: **viele gute** Angebote (nom./acc.), mit **vielen guten** Angeboten (dat.), der Preis **vieler guter** Angebote (gen.).\nAfter **alle, beide, keine** and possessives (meine, deine …) in the **plural**, the adjective takes **-en** in all cases: **alle guten** Angebote, **keine neuen** Produkte, **meine alten** Kopfhörer. After *manche* both endings are correct: manche günstige / günstigen Preise.\n**Without any article**, the adjective itself shows gender and case with the ending of *der/die/das*: **guter** Kaffee (der), **frische** Milch (die), **kaltes** Wasser (das), mit **frischem** Brot (dem).\nAfter numbers there is no article either: **zwei neue** Kopfhörer, mit **drei alten** Freunden.
 TH: ¦ viele / einige / wenige ¦ alle / keine / meine
 T: nominative ¦ viele gute Angebote ¦ alle guten Angebote
 T: accusative ¦ viele gute Angebote ¦ alle guten Angebote
@@ -177,7 +177,7 @@ Wer müde in der Schlange steht, greift hier besonders leicht zu. | People stand
 Verbraucherschützer raten deshalb, niemals hungrig einkaufen zu gehen und immer einen Einkaufszettel zu schreiben. | Consumer advocates therefore advise never going shopping hungry and always writing a shopping list.
 Ein Blick nach unten ins Regal lohnt sich ebenfalls, denn dort stehen oft Produkte mit gleicher Qualität zum halben Preis. | A look down at the bottom of the shelf is also worthwhile, because products of the same quality at half the price are often found there.
 Wer die Tricks kennt, fällt nicht mehr so leicht auf sie herein. | Those who know the tricks no longer fall for them so easily.
-? Warum liegt am Eingang oft Obst und Gemüse? | Why are fruit and vegetables often at the entrance? | Weil es dort am kühlsten ist. // Weil es die Kunden in gute Stimmung bringen soll. // Weil es am schnellsten verdirbt. | 2
+? Warum liegen am Eingang oft Obst und Gemüse? | Why are fruit and vegetables often at the entrance? | Weil es dort am kühlsten ist. // Weil es die Kunden in gute Stimmung bringen soll. // Weil es am schnellsten verdirbt. | 2
 ? Wo stehen Milch und Butter meistens? | Where are milk and butter usually located? | ganz hinten im Laden // direkt an der Kasse // gleich am Eingang | 1
 ? Welche Produkte stehen auf Augenhöhe? | Which products are at eye level? | die preiswerten Produkte // die Süßigkeiten für Kinder // die teuersten Marken | 3
 ? Warum sind die Einkaufswagen größer geworden? | Why have shopping carts become bigger? | Damit man unbewusst mehr hineinlegt. // Damit Familien bequemer einkaufen können. // Weil die Verpackungen größer geworden sind. | 1
@@ -186,14 +186,14 @@ Wer die Tricks kennt, fällt nicht mehr so leicht auf sie herein. | Those who kn
 Die Marke ist sehr bekannt. | The brand is very well known.
 Das Angebot klingt verlockend. | The offer sounds tempting.
 Werbung beeinflusst unsere Entscheidungen. | Advertising influences our decisions.
-Ich lese immer die Kundenbewertungen. | I always read the customer reviews.
+Ich lese immer die Kundenbewertungen. | I always read the customer reviews. | Ich lese die Kundenbewertungen immer. // Die Kundenbewertungen lese ich immer.
 Die Rücksendung ist kostenlos. | Returns are free.
-Heute gönne ich mir etwas. | Today I'm treating myself to something.
+Heute gönne ich mir etwas. | Today I'm treating myself to something. | Ich gönne mir heute etwas.
 Es gibt viele gute Angebote. | There are many good offers.
 Das Gerät ist wirklich preiswert. | The device is really good value.
 #K Wie ich einkaufe | How I shop
 Ich möchte kurz beschreiben, wie ich einkaufe. | I'd like to describe briefly how I shop.
-Früher habe ich viele unnötige Dinge gekauft, nur weil sie im Sonderangebot waren. | I used to buy many unnecessary things just because they were on special offer.
+Früher habe ich viele unnötige Dinge gekauft, nur weil sie im Sonderangebot waren. | I used to buy many unnecessary things just because they were on sale.
 Heute schreibe ich vor jedem Einkauf einen Zettel und halte mich daran. | Today I write a list before every shopping trip and stick to it.
 Bei teuren Geräten mache ich zuerst einen Preisvergleich und lese einige Kundenbewertungen. | For expensive devices I first do a price comparison and read some customer reviews.
 Dann warte ich ein paar Tage, um keinen Impulskauf zu machen. | Then I wait a few days so as not to make an impulse purchase.
@@ -201,4 +201,4 @@ Bekannte Marken sind mir nicht wichtig, die Qualität muss stimmen. | Well-known
 Trotzdem gönne ich mir manchmal etwas Schönes, ohne ein schlechtes Gewissen zu haben. | Still, I sometimes treat myself to something nice without feeling guilty.
 ? Lassen Sie sich von Werbung beeinflussen? | Do you let advertising influence you? | Ich glaube, dass Werbung jeden ein bisschen beeinflusst. Wenn ich einen lustigen Werbespot sehe, erinnere ich mich im Geschäft an die Marke. | I think advertising influences everyone a little. When I see a funny commercial, I remember the brand in the store. | beeinflussen · der Werbespot · die Marke
 ? Kaufen Sie lieber im Geschäft oder im Internet ein? | Do you prefer to shop in a store or on the internet? | Kleidung kaufe ich lieber im Geschäft, weil ich sie anprobieren möchte. Technische Geräte bestelle ich im Internet, weil der Preisvergleich dort einfacher ist. | I prefer to buy clothes in a store because I want to try them on. I order technical devices on the internet because comparing prices is easier there. | anprobieren · der Preisvergleich
-? Was war Ihr letzter Impulskauf? | What was your last impulse purchase? | Letzte Woche habe ich an der Kasse eine teure Schokolade gekauft, obwohl sie nicht auf meinem Zettel stand. Das Angebot war einfach zu verlockend. | Last week I bought an expensive chocolate at the checkout although it wasn't on my list. The offer was simply too tempting. | der Impulskauf · verlockend
+? Was war Ihr letzter Impulskauf? | What was your last impulse purchase? | Letzte Woche habe ich an der Kasse eine teure Schokolade gekauft, obwohl sie nicht auf meinem Zettel stand. Das Angebot war einfach zu verlockend. | Last week I bought an expensive chocolate at the checkout although it wasn't on my list. The offer was simply too tempting. | an der Kasse · verlockend

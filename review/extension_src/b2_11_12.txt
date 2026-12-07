@@ -1,13 +1,13 @@
 @ B2 u11 🎭 Gefühle und Charakter | Feelings and character
 G Describe moods and feelings in detail | Describe a person's character with its strengths and weaknesses | Use adjectives as nouns: der Bekannte, etwas Neues
 #W
-die Stimmung | mood, atmosphere |  | Nach der guten Nachricht war die Stimmung im ganzen Büro ausgezeichnet. | After the good news, the mood in the whole office was excellent.
-die Laune | mood (of one person); gute / schlechte Laune haben = to be in a good / bad mood |  | Morgens vor dem ersten Kaffee hat mein Bruder immer schlechte Laune. | In the morning, before his first coffee, my brother is always in a bad mood.
+die Stimmung | atmosphere, mood (in a group or place) |  | Nach der guten Nachricht war die Stimmung im ganzen Büro ausgezeichnet. | After the good news, the mood in the whole office was excellent.
+die Laune | a person's mood, temper; gute / schlechte Laune haben = to be in a good / bad mood |  | Morgens vor dem ersten Kaffee hat mein Bruder immer schlechte Laune. | In the morning, before his first coffee, my brother is always in a bad mood.
 die Eigenschaft | characteristic, quality |  | Ehrlichkeit ist für mich die wichtigste Eigenschaft eines Freundes. | For me, honesty is the most important quality in a friend.
 zuverlässig | reliable |  | Auf Jonas kann man sich verlassen, er ist absolut zuverlässig. | You can count on Jonas; he is absolutely reliable.
 geduldig | patient |  | Eine gute Lehrerin bleibt geduldig, auch wenn sie etwas dreimal erklären muss. | A good teacher stays patient even when she has to explain something three times.
-ehrgeizig | ambitious |  | Sie ist sehr ehrgeizig und will in zwei Jahren Abteilungsleiterin sein. | She is very ambitious and wants to be head of department in two years.
-schüchtern | shy |  | Als Kind war ich so schüchtern, dass ich in der Schule kaum gesprochen habe. | As a child I was so shy that I hardly spoke at school.
+ehrgeizig | ambitious |  | Sie ist sehr ehrgeizig und will in zwei Jahren Abteilungsleiterin sein. | She is very ambitious and wants to be department head in two years.
+schüchtern | shy |  | Als Kind war ich so schüchtern, dass ich in der Schule kaum gesprochen habe. | As a child I was so shy that I hardly spoke in school.
 großzügig | generous |  | Mein Onkel ist großzügig: Er lädt immer die ganze Familie zum Essen ein. | My uncle is generous: he always invites the whole family out to eat.
 neidisch | envious, jealous (of what someone has); neidisch sein auf + A |  | Viele Kollegen waren neidisch auf ihren Erfolg. | Many colleagues were envious of her success.
 enttäuscht | disappointed; enttäuscht sein von + D |  | Ich war enttäuscht von dem Film, weil das Ende so langweilig war. | I was disappointed by the movie because the ending was so boring.
@@ -18,13 +18,13 @@ die Sehnsucht | longing, yearning; Sehnsucht haben nach + D |  | Im Winter habe 
 verlegen | embarrassed, self-conscious |  | Er wurde ganz verlegen, als alle für ihn gesungen haben. | He got quite embarrassed when everyone sang for him.
 das Selbstbewusstsein | self-confidence |  | Seit sie die Prüfung bestanden hat, hat sie viel mehr Selbstbewusstsein. | Since she passed the exam, she has had much more self-confidence.
 #P
-Ich bin gerade nicht gut drauf. | I'm not in a good mood right now.
-Das hat mich wirklich gefreut. | That really made me happy.
-Das geht mir auf die Nerven. | That gets on my nerves.
-Ich mache mir Sorgen um dich. | I'm worried about you.
+Ich bin gerade nicht gut drauf. | I'm not in a good mood right now. | Gerade bin ich nicht gut drauf.
+Das hat mich wirklich gefreut. | That really made me happy. | Mich hat das wirklich gefreut.
+Das geht mir auf die Nerven. | That gets on my nerves. | Mir geht das auf die Nerven.
+Ich mache mir Sorgen um dich. | I'm worried about you. | Um dich mache ich mir Sorgen. // Ich mache mir um dich Sorgen.
 Nimm es nicht persönlich. | Don't take it personally.
-Da fällt mir ein Stein vom Herzen. | That's a load off my mind.
-Ich an deiner Stelle wäre auch sauer. | If I were you, I'd be angry too.
+Da fällt mir ein Stein vom Herzen. | That's a load off my mind. | Mir fällt da ein Stein vom Herzen.
+Ich an deiner Stelle wäre auch sauer. | If I were you, I'd be angry too. | An deiner Stelle wäre ich auch sauer. // Ich wäre an deiner Stelle auch sauer.
 Er ist ein Mensch, auf den man sich verlassen kann. | He is someone you can rely on.
 #D Was ist denn mit dir los? | What's the matter with you? | A Paula f | B Stefan m
 A: Stefan, du siehst so bedrückt aus. Was ist denn mit dir los? | Stefan, you look so down. What's the matter with you?
@@ -50,9 +50,9 @@ X: Die Jugendlichen im Verein sind sehr ehrgeizig. | The young people in the clu
 c: Gestern habe ich einen alten ___ im Supermarkt getroffen. | Bekannte // Bekannten // Bekannter | 2 | Yesterday I met an old acquaintance at the supermarket. | Accusative masculine after einen: the adjective noun ends in -en → einen Bekannten.
 c: Ein ___ hat mir auf der Straße den Weg gezeigt. | Fremder // Fremde // Fremden | 1 | A stranger showed me the way on the street. | Nominative masculine after ein: the ending shows the gender → ein Fremder.
 c: Gibt es in der Firma etwas ___? | Neue // Neuen // Neues | 3 | Is there anything new at the company? | After etwas the adjective noun is neuter and ends in -es → etwas Neues.
-t: Ich wünsche dir alles ___ zum Geburtstag! | Gute | I wish you all the best for your birthday! | After alles the adjective noun ends in -e → alles Gute.
+t: Ich wünsche dir alles ___ zum Geburtstag! | Gute // Liebe | I wish you all the best for your birthday! | After alles the adjective noun ends in -e → alles Gute.
 t: Meine Schwester ist mit einem ___ verheiratet. {deutsch} | Deutschen | My sister is married to a German. | Dative masculine after einem: ending -en → mit einem Deutschen.
-o: Das Wichtigste ist die Gesundheit. | The most important thing is health.
+o: Das Wichtigste ist die Gesundheit. | The most important thing is health. | Die Gesundheit ist das Wichtigste.
 r: Shorten it with an adjective noun. | Am Wochenende haben wir etwas gemacht, das besonders war. | Am Wochenende haben wir etwas ___ gemacht. | Besonderes | On the weekend we did something special. | etwas + adjective noun with -es and a capital letter → etwas Besonderes.
 f: Which sentence is correct? | Sie sprechen über die Leute, die im Büro angestellt sind. | Die Angestellten sind mit der Stimmung im Büro zufrieden. // Die Angestellte sind mit der Stimmung im Büro zufrieden. // Die Angestellter sind mit der Stimmung im Büro zufrieden. | 1 | The employees are happy with the mood in the office. | Plural with the definite article: the adjective noun ends in -en → die Angestellten.
 #R Der stille Kollege | The quiet colleague
@@ -80,14 +80,14 @@ Hinter einem stillen Gesicht steckt manchmal der zuverlässigste Kollege der gan
 ? Was hat sich zwischen Jana und Herrn Brandt verändert? | What has changed between Jana and Mr. Brandt? | Sie arbeiten nicht mehr zusammen. // Sie verstehen sich jetzt gut. // Sie streiten sich häufiger. | 2
 ? Was möchte der Text vor allem zeigen? | What does the text mainly want to show? | Dass stille Menschen schlechte Kollegen sind. // Dass Projekte oft scheitern. // Dass der erste Eindruck täuschen kann. | 3
 #S
-Ich habe heute richtig gute Laune. | I'm in a really good mood today.
-Sie ist geduldig und zuverlässig. | She is patient and reliable.
-Reg dich bitte nicht so auf! | Please don't get so upset!
-Er war von dem Konzert begeistert. | He was thrilled by the concert.
+Ich habe heute richtig gute Laune. | I'm in a really good mood today. | Heute habe ich richtig gute Laune.
+Sie ist geduldig und zuverlässig. | She is patient and reliable. | Sie ist zuverlässig und geduldig.
+Reg dich bitte nicht so auf! | Please don't get so upset! | Bitte reg dich nicht so auf!
+Er war von dem Konzert begeistert. | He was thrilled by the concert. | Er war begeistert von dem Konzert.
 Wir waren alle sehr erleichtert. | We were all very relieved.
 Mein Nachbar ist ein großzügiger Mensch. | My neighbor is a generous person.
-Sei nicht neidisch auf deine Schwester. | Don't be envious of your sister.
-Ich wünsche dir alles Gute. | I wish you all the best.
+Sei nicht neidisch auf deine Schwester. | Don't be envious of your sister. | Sei auf deine Schwester nicht neidisch. // Sei nicht auf deine Schwester neidisch.
+Ich wünsche dir alles Gute. | I wish you all the best. | Alles Gute wünsche ich dir.
 #K Meine beste Freundin | My best friend
 Ich möchte euch heute meine beste Freundin vorstellen. | Today I'd like to introduce my best friend to you.
 Sie heißt Carla, und wir kennen uns seit der Schulzeit. | Her name is Carla, and we have known each other since our school days.
@@ -98,7 +98,7 @@ Manchmal regt sie sich zu schnell über Kleinigkeiten auf, aber das dauert nie l
 Ich bin sehr dankbar, dass ich einen Menschen wie sie kenne. | I'm very grateful that I know a person like her.
 ? Welche Eigenschaften sind Ihnen bei Freunden wichtig? | Which qualities are important to you in friends? | Am wichtigsten ist mir, dass ein Freund zuverlässig und ehrlich ist. Außerdem sollte er geduldig sein und zuhören können. | What matters most to me is that a friend is reliable and honest. He should also be patient and able to listen. | zuverlässig · ehrlich · geduldig
 ? Worüber regen Sie sich im Alltag auf? | What do you get upset about in everyday life? | Ich rege mich oft über unpünktliche Züge auf. Auch laute Nachbarn gehen mir manchmal auf die Nerven. | I often get upset about trains that are late. Loud neighbors also get on my nerves sometimes. | sich aufregen über · auf die Nerven gehen
-? Erzählen Sie von einem Moment, in dem Sie erleichtert waren. | Tell us about a moment when you were relieved. | Letztes Jahr hatte ich eine wichtige Prüfung. Als ich erfuhr, dass ich bestanden hatte, fiel mir ein Stein vom Herzen. | Last year I had an important exam. When I learned that I had passed, it was a load off my mind. | erleichtert · ein Stein vom Herzen
+? Erzählen Sie von einem Moment, in dem Sie erleichtert waren. | Tell us about a moment when you were relieved. | Letztes Jahr hatte ich eine wichtige Prüfung. Als ich erfuhr, dass ich bestanden hatte, fiel mir ein Stein vom Herzen. | Last year I had an important exam. When I learned that I had passed, it was a load off my mind. | bestehen · ein Stein vom Herzen
 
 @ B2 u12 🤝 Freundschaft und Partnerschaft | Friendship and relationships
 G Talk about friendships, relationships and conflicts | Describe how a relationship has changed | Use reflexive verbs and einander correctly
@@ -111,8 +111,8 @@ sich trennen von + D | to separate from, to break up with |  | Meine Cousine hat
 der Kompromiss | compromise; einen Kompromiss schließen = to reach a compromise |  | In jeder Beziehung muss man manchmal einen Kompromiss schließen. | In every relationship you sometimes have to reach a compromise.
 die Eifersucht | jealousy (in love or friendship) |  | Seine ständige Eifersucht hat die Beziehung kaputt gemacht. | His constant jealousy ruined the relationship.
 treu | faithful, loyal |  | Ein treuer Freund ist auch in schweren Zeiten für dich da. | A loyal friend is there for you in hard times too.
-aufrichtig | sincere, honest |  | Ich schätze sie, weil sie immer aufrichtig sagt, was sie denkt. | I value her because she always sincerely says what she thinks.
-sich streiten mit + D | to argue with, to quarrel with |  | Die Geschwister streiten sich ständig miteinander über das Aufräumen. | The siblings constantly argue with each other about tidying up.
+aufrichtig | sincere, honest |  | Ich schätze sie, weil sie immer aufrichtig sagt, was sie denkt. | I value her because she always says honestly what she thinks.
+sich streiten mit + D | to argue with, to quarrel with |  | Unser Sohn streitet sich ständig mit seiner Schwester über das Aufräumen. | Our son constantly argues with his sister about cleaning up.
 sich versöhnen mit + D | to make up with, to reconcile with |  | Nach zwei Wochen hat er sich endlich mit seinem Bruder versöhnt. | After two weeks he finally made up with his brother.
 die Gemeinsamkeit | something in common, common ground |  | Wir haben viele Gemeinsamkeiten: Wir lieben beide Bücher und lange Spaziergänge. | We have a lot in common: we both love books and long walks.
 sich aussprechen | to talk things out |  | Wir haben uns gestern Abend lange ausgesprochen, und jetzt ist alles wieder gut. | We talked things out for a long time last night, and now everything is fine again.
@@ -122,12 +122,12 @@ die Fernbeziehung | long-distance relationship |  | Sie führen seit einem Jahr 
 #P
 Wir verstehen uns blendend. | We get along brilliantly.
 Wir haben uns aus den Augen verloren. | We lost touch with each other.
-Auf sie kann ich mich immer verlassen. | I can always rely on her.
-Ich möchte das gern mit dir klären. | I'd like to sort this out with you.
+Auf sie kann ich mich immer verlassen. | I can always rely on her. | Ich kann mich immer auf sie verlassen. // Ich kann mich auf sie immer verlassen.
+Ich möchte das gern mit dir klären. | I'd like to sort this out with you. | Das möchte ich gern mit dir klären. // Ich möchte das mit dir gern klären.
 Es tut mir leid, ich habe es nicht so gemeint. | I'm sorry, I didn't mean it like that.
 Wir haben uns auseinandergelebt. | We have grown apart.
 Schwamm drüber! | Let's forget about it!
-Wir gehen durch dick und dünn. | We stick together through thick and thin.
+Wir gehen zusammen durch dick und dünn. | We stick together through thick and thin. | Zusammen gehen wir durch dick und dünn.
 #D Funkstille | Radio silence | A Miriam f | B Sven m
 A: Sag mal, Sven, hast du in letzter Zeit etwas von Daniel gehört? | Tell me, Sven, have you heard anything from Daniel lately?
 B: Nein, seit drei Monaten herrscht Funkstille. Wir haben uns gestritten. | No, there has been radio silence for three months. We had an argument.
@@ -140,7 +140,7 @@ B: Nein. Ehrlich gesagt vermisse ich ihn, aber ich will nicht den ersten Schritt
 A: Zwanzig Jahre Freundschaft sind wichtiger als dein Stolz. Ruf ihn an! | Twenty years of friendship are more important than your pride. Call him!
 B: Na gut. Ich lade ihn am Samstag zum Essen ein und wir versöhnen uns. | All right. I'll invite him to dinner on Saturday and we'll make up.
 #G Wir kennen uns, wir helfen einander | Reflexive verbs and “each other”
-E: Many verbs about relationships are **reflexive**: **sich verlieben, sich trennen, sich streiten, sich versöhnen, sich aussprechen**. Most take the **accusative** pronoun (ich verliebe **mich**, du trennst **dich**). When the sentence already has an accusative object, the pronoun is **dative**: Ich wünsche **mir** einen ehrlichen Freund. Du machst **dir** zu viele Sorgen.\nIn the plural, **uns / euch / sich** can also mean **each other**: Wir kennen **uns** seit Jahren. Sie lieben **sich**. To make this meaning clear, or after a preposition, use **einander**: Sie helfen **einander**. The preposition and *einander* are written as one word: **miteinander, voneinander, aneinander, füreinander, übereinander**.\nWord order: the reflexive pronoun comes right after the conjugated verb, or right after the subject in a subordinate clause: …, weil er **sich** von ihr getrennt hat.
+E: Many verbs about relationships are **reflexive**: **sich verlieben, sich trennen, sich streiten, sich versöhnen, sich aussprechen**. Most take the **accusative** pronoun (ich verliebe **mich**, du trennst **dich**). When the sentence already has an accusative object, the pronoun is **dative**: Ich wünsche **mir** einen ehrlichen Freund. Du machst **dir** zu viele Sorgen.\nIn the plural, **uns / euch / sich** can also mean **each other**: Wir kennen **uns** seit Jahren. Sie lieben **sich**. To make this meaning clear, or after a preposition, use **einander**: Sie helfen **einander**. The preposition and *einander* are written as one word: **miteinander, voneinander, aneinander, füreinander, übereinander**.\nWord order: in a main clause the reflexive pronoun comes right after the conjugated verb (Er **trennt sich** von ihr). If a pronoun subject follows the verb, it comes after that subject: Hast du **dich** versöhnt? Gestern haben wir **uns** gestritten. In a subordinate clause it comes right after the subject: …, weil er **sich** von ihr getrennt hat.
 TH: ¦ accusative ¦ dative
 T: ich ¦ mich ¦ mir
 T: du ¦ dich ¦ dir
@@ -157,12 +157,12 @@ c: Ich mache ___ Sorgen um unsere Freundschaft. | mich // mir // sich | 2 | I'm 
 c: Gute Freunde können sich ___ verlassen. | aufeinander // miteinander // voneinander | 1 | Good friends can rely on each other. | sich verlassen takes auf, so the form is auf + einander → aufeinander.
 t: Die beiden haben ___ letztes Jahr getrennt. | sich | The two of them broke up last year. | Third person plural: the reflexive pronoun is sich.
 t: Wir haben viel ___ gelernt. {von} | voneinander | We have learned a lot from each other. | Preposition + einander is written as one word → voneinander.
-o: Wir streiten uns fast nie. | We almost never argue.
+o: Wir streiten uns fast nie. | We almost never argue. | Fast nie streiten wir uns.
 r: Say it with a reflexive verb in the perfect tense. | Zwischen Tom und Lea gab es gestern einen Streit. | Tom und Lea haben ___ gestern gestritten. | sich | Tom and Lea had an argument yesterday. | sich streiten is reflexive; for two people (sie) the pronoun is sich.
 f: Which reply fits? | Seid ihr eigentlich noch sauer aufeinander? | Nein, wir haben uns längst ausgesprochen. // Nein, wir haben sich längst ausgesprochen. // Nein, wir haben euch längst ausgesprochen. | 1 | No, we talked things out a long time ago. | With wir the reflexive pronoun is uns: wir haben uns ausgesprochen.
 #R Freunde fürs Leben? | Friends for life?
 Fast jeder Mensch wünscht sich Freunde, auf die er sich ein Leben lang verlassen kann. | Almost everyone wishes for friends they can rely on for a lifetime.
-Doch Forscher haben herausgefunden, dass wir etwa alle sieben Jahre die Hälfte unserer Freunde verlieren. | But researchers have found that we lose about half of our friends every seven years.
+Doch eine niederländische Studie hat gezeigt, dass wir innerhalb von sieben Jahren etwa die Hälfte unserer Freunde verlieren. | But a Dutch study has shown that within seven years we lose about half of our friends.
 Der Grund ist meistens kein Streit, sondern eine Veränderung im Leben. | The reason is usually not an argument but a change in life.
 Man zieht in eine andere Stadt, wechselt die Arbeitsstelle oder gründet eine Familie. | You move to another city, change jobs or start a family.
 Für lange Abende mit alten Freunden bleibt dann immer weniger Zeit. | There is then less and less time for long evenings with old friends.
@@ -179,20 +179,20 @@ Wichtig ist auch, nach einem Streit den ersten Schritt zu machen und sich auszus
 Echte Freunde müssen nicht immer einer Meinung sein. | True friends don't always have to agree.
 Aber sie bleiben aufrichtig und lassen einander nicht im Stich. | But they stay sincere and don't let each other down.
 Am Ende zählt nicht, wie viele Freunde man hat, sondern wie gut man einander kennt. | In the end, what counts is not how many friends you have but how well you know each other.
-? Was haben Forscher über Freundschaften herausgefunden? | What have researchers found out about friendships? | Dass man etwa alle sieben Jahre die Hälfte der Freunde verliert. // Dass Freundschaften immer sieben Jahre dauern. // Dass die meisten Menschen sieben enge Freunde haben. | 1
+? Was haben Forscher über Freundschaften herausgefunden? | What have researchers found out about friendships? | Dass man innerhalb von sieben Jahren etwa die Hälfte der Freunde verliert. // Dass Freundschaften immer sieben Jahre dauern. // Dass die meisten Menschen sieben enge Freunde haben. | 1
 ? Warum enden die meisten Freundschaften? | Why do most friendships end? | Wegen eines großen Streits. // Weil sich das Leben verändert. // Weil Freunde zu oft anrufen. | 2
 ? Was empfiehlt Hanna Lorenz? | What does Hanna Lorenz recommend? | Möglichst viele neue Freunde zu suchen. // Streit immer zu vermeiden. // Feste Gewohnheiten wie ein Telefonat am Sonntag. | 3
 ? Was müssen echte Freunde laut Text nicht? | According to the text, what do true friends not have to do? | einander helfen // immer die gleiche Meinung haben // aufrichtig sein | 2
 ? Wie beurteilt die Psychologin das Ende mancher Freundschaften? | How does the psychologist judge the end of some friendships? | Sie hält es für ganz normal. // Sie findet es sehr traurig. // Sie glaubt, dass man etwas falsch gemacht hat. | 1
 #S
-Wir kennen uns seit der Grundschule. | We have known each other since elementary school.
-Sie haben sich letztes Jahr getrennt. | They broke up last year.
-Er hat mich nie im Stich gelassen. | He has never let me down.
+Wir kennen uns seit der Grundschule. | We have known each other since elementary school. | Seit der Grundschule kennen wir uns.
+Sie haben sich letztes Jahr getrennt. | They broke up last year. | Letztes Jahr haben sie sich getrennt.
+Er hat mich nie im Stich gelassen. | He has never let me down. | Nie hat er mich im Stich gelassen.
 Wir sollten uns endlich aussprechen. | We should finally talk things out.
 Hast du dich mit ihm versöhnt? | Have you made up with him?
 Wir halten den Kontakt. | We keep in touch.
-In einer Beziehung braucht man Kompromisse. | In a relationship you need compromises.
-Sie reden nicht mehr miteinander. | They don't talk to each other anymore.
+In einer Beziehung braucht man Kompromisse. | In a relationship you need compromises. | Man braucht in einer Beziehung Kompromisse.
+Sie reden nicht mehr miteinander. | They don't talk to each other anymore. | Sie reden miteinander nicht mehr.
 #K Eine alte Freundschaft | An old friendship
 Ich möchte von meinem ältesten Freund erzählen. | I'd like to tell you about my oldest friend.
 Wir haben uns mit sechs Jahren in der ersten Klasse kennengelernt. | We met in first grade at the age of six.

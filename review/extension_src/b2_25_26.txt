@@ -6,7 +6,7 @@ das Protokoll | minutes (of a meeting) | 📝~ | Wer schreibt heute das Protokol
 der Vorschlag | suggestion, proposal (plural: die Vorschläge) | 💡~ | Ihr Vorschlag, die Besprechung zu verkürzen, gefällt mir. | I like your suggestion to shorten the meeting.
 etwas vorschlagen | to suggest something, to propose something |  | Ich schlage vor, dass wir uns nächste Woche noch einmal treffen. | I suggest that we meet again next week.
 zustimmen + D | to agree with, to consent to |  | In diesem Punkt stimme ich Ihnen völlig zu. | On this point I agree with you completely.
-widersprechen + D | to contradict, to disagree with |  | Da muss ich Ihnen leider widersprechen. | I'm afraid I have to disagree with you there.
+widersprechen + D | to contradict, to disagree with (widerspricht, widersprach, hat widersprochen) |  | Da muss ich Ihnen leider widersprechen. | I'm afraid I have to disagree with you there.
 Aufgaben verteilen | to assign tasks, to distribute tasks |  | Am Ende der Besprechung verteilen wir die Aufgaben. | At the end of the meeting we'll assign the tasks.
 die Zuständigkeit | responsibility, area of responsibility |  | Die Zuständigkeiten im Team sind leider nicht klar geregelt. | Unfortunately, the responsibilities in the team are not clearly defined.
 der Abgabetermin | deadline, due date | 📅~ | Der Abgabetermin für den Bericht ist nächsten Freitag. | The deadline for the report is next Friday.
@@ -18,12 +18,12 @@ sich einigen auf + A | to agree on |  | Nach zwei Stunden haben wir uns auf eine
 die Arbeitsbelastung | workload |  | Die Arbeitsbelastung ist in den letzten Monaten stark gestiegen. | The workload has increased sharply in recent months.
 der Zeitdruck | time pressure |  | Unter Zeitdruck macht man leichter Fehler. | You make mistakes more easily under time pressure.
 #P
-Darf ich kurz etwas dazu sagen? | May I briefly say something about that?
-Das sehe ich ein wenig anders. | I see that a little differently.
-Können wir auf den Punkt zurückkommen? | Can we come back to the point?
+Darf ich kurz etwas dazu sagen? | May I briefly say something about that? | Darf ich dazu kurz etwas sagen? // Darf ich kurz dazu etwas sagen?
+Das sehe ich ein wenig anders. | I see that a little differently. | Ich sehe das ein wenig anders.
+Können wir auf den Punkt zurückkommen? | Can we come back to that point?
 Wer übernimmt diese Aufgabe? | Who is taking on this task?
-Das schaffe ich bis Freitag nicht. | I can't manage that by Friday.
-Darf ich kurz einhaken? | May I come in here for a moment?
+Das schaffe ich bis Freitag nicht. | I can't manage that by Friday. | Ich schaffe das bis Freitag nicht. // Bis Freitag schaffe ich das nicht. // Das schaffe ich nicht bis Freitag. // Ich schaffe das nicht bis Freitag.
+Darf ich kurz einhaken? | May I jump in for a moment?
 Wie können wir das lösen? | How can we solve this?
 Dann sind wir uns ja einig. | Then we agree.
 #D Wer macht was? | Who does what? | A Jana f | B Fabian m
@@ -35,10 +35,10 @@ A: Nein, in der Besprechung haben wir die Aufgaben verteilt. Es steht auch im Pr
 B: Oh nein, das Protokoll habe ich nicht gelesen. Das tut mir wirklich leid. | Oh no, I didn't read the minutes. I'm really sorry about that.
 A: Ich war ehrlich gesagt ziemlich verärgert. Jetzt stehen wir beide unter Zeitdruck. | To be honest, I was pretty annoyed. Now we're both under time pressure.
 B: Das verstehe ich. Ich schlage vor, dass ich heute länger bleibe und meinen Teil fertig mache. | I understand that. I suggest that I stay longer today and finish my part.
-A: Einverstanden. Und in Zukunft schreiben wir die Zuständigkeiten gleich in eine gemeinsame Liste. | Agreed. And in future we'll write the responsibilities straight into a shared list.
+A: Einverstanden. Und in Zukunft schreiben wir die Zuständigkeiten gleich in eine gemeinsame Liste. | Agreed. And in the future we'll write the responsibilities straight into a shared list.
 B: Gute Idee. Dann passiert so ein Missverständnis nicht noch einmal. | Good idea. Then a misunderstanding like this won't happen again.
 #G Sodass, so … dass, also, folglich | Expressing consequences
-E: A **consequence** can be expressed in a subordinate clause or in a main clause.\n**sodass** introduces a subordinate clause (verb at the **end**) and always comes **after** the main clause: Die Besprechung dauerte drei Stunden, **sodass** ich den Zug **verpasste**.\nWith **so + adjective/adverb … dass**, the *so* stands in the first clause and stresses the degree: Die Arbeitsbelastung war **so** hoch, **dass** zwei Kollegen krank **wurden**. With a noun you use **solch- / so ein-**: Es war **so ein** Stress, **dass** …\n**also, deshalb, folglich, infolgedessen** are adverbs in a **main clause**; the verb comes right after them: Der Bericht fehlt, **also müssen** wir den Termin verschieben. *folglich* and *infolgedessen* are formal and typical of written texts.\nDo not confuse **sodass** (consequence) with **damit** (purpose): Ich schreibe es auf, **damit** ich es nicht vergesse.
+E: A **consequence** can be expressed in a subordinate clause or in a main clause.\n**sodass** introduces a subordinate clause (verb at the **end**) and always comes **after** the main clause: Die Besprechung dauerte drei Stunden, **sodass** ich den Zug **verpasste**.\nWith **so + adjective/adverb … dass**, the *so* stands in the first clause and stresses the degree: Die Arbeitsbelastung war **so** hoch, **dass** zwei Kollegen krank **wurden**. With a noun you use **solch- / so ein-**: Es war **so ein** Stress, **dass** …\n**also, deshalb, folglich, infolgedessen** are adverbs in a **main clause**; at the start of the clause the verb comes right after them (they can also stand after the verb: Wir müssen **also** den Termin verschieben): Der Bericht fehlt, **also müssen** wir den Termin verschieben. *folglich* and *infolgedessen* are formal and typical of written texts.\nDo not confuse **sodass** (consequence) with **damit** (purpose): Ich schreibe es auf, **damit** ich es nicht vergesse.
 TH: connector ¦ clause type ¦ example
 T: sodass ¦ subordinate, verb last ¦ …, sodass wir neu planen mussten.
 T: so … dass ¦ subordinate, verb last ¦ Es war so laut, dass ich nichts verstand.
@@ -46,14 +46,14 @@ T: also / deshalb ¦ main clause, verb second ¦ …, also planen wir neu.
 T: folglich / infolgedessen ¦ main clause, formal ¦ …, folglich wurde der Termin verschoben.
 X: Niemand hatte das Protokoll gelesen, sodass die Aufgaben liegen blieben. | Nobody had read the minutes, so the tasks were left undone.
 X: Der Zeitdruck war so groß, dass wir am Wochenende arbeiten mussten. | The time pressure was so great that we had to work on the weekend.
-X: Die Kollegin ist krank, also übernehme ich ihre Präsentation. | My colleague is ill, so I'm taking over her presentation.
+X: Die Kollegin ist krank, also übernehme ich ihre Präsentation. | My colleague is sick, so I'm taking over her presentation.
 X: Der Kunde hat nicht bezahlt, folglich wurde die Lieferung gestoppt. | The client did not pay; consequently the delivery was stopped.
 c: Er sprach ___ leise, dass ihn in der Besprechung niemand verstand. | so // sodass // also | 1 | He spoke so quietly that nobody understood him in the meeting. | Before an adverb the degree is marked with so; the dass-clause follows.
 c: Der Abgabetermin wurde verschoben, ___ wir eine Woche mehr Zeit haben. | also // folglich // sodass | 3 | The deadline was postponed, so we have one more week. | The verb haben is at the end, so you need the subordinating connector sodass.
 c: Ich habe morgen Urlaub, ___ kann ich nicht an der Besprechung teilnehmen. | sodass // also // dass | 2 | I'm on vacation tomorrow, so I can't take part in the meeting. | The verb kann follows directly: a main clause with also.
 t: Die Liste war ___ lang, dass wir sie auf zwei Tage verteilt haben. | so | The list was so long that we spread it over two days. | so + adjective … dass expresses the degree and its consequence.
-t: Zwei Kollegen sind krank, ___ müssen wir die Aufgaben neu verteilen. | also // deshalb // folglich // daher // deswegen | Two colleagues are ill, so we have to reassign the tasks. | A consequence in a main clause (verb directly after it) → also / deshalb / folglich.
-o: Also verschieben wir die Besprechung. | So we're postponing the meeting.
+t: Zwei Kollegen sind krank, ___ müssen wir die Aufgaben neu verteilen. | also // deshalb // folglich // daher // deswegen // darum // infolgedessen // somit | Two colleagues are sick, so we have to reassign the tasks. | A consequence in a main clause (verb directly after it) → also / deshalb / folglich.
+o: Also verschieben wir die Besprechung. | So we're postponing the meeting. | Wir verschieben also die Besprechung. // Wir verschieben die Besprechung also.
 r: Join the sentences with sodass. | Der Drucker war kaputt. Wir konnten das Protokoll nicht ausdrucken. | Der Drucker war kaputt, sodass wir das Protokoll nicht ausdrucken ___. | konnten | The printer was broken, so we couldn't print out the minutes. | After sodass the conjugated verb goes to the end of the clause.
 f: Which sentence is correct? | Jana erklärt, warum sie verärgert ist. | Der Teil fehlte, sodass wir den Termin nicht einhalten konnten. // Der Teil fehlte, sodass konnten wir den Termin nicht einhalten. // Der Teil fehlte, also wir den Termin nicht einhalten konnten. | 1 | The part was missing, so we couldn't meet the deadline. | sodass sends the verb to the end; also would be followed directly by the verb.
 #R Wenn zwei sich streiten | When two people quarrel
@@ -64,7 +64,7 @@ Oft beginnt ein Konflikt mit einer Kleinigkeit. | A conflict often begins with a
 Ein Kollege antwortet nicht auf eine Nachricht, eine Kollegin kommt immer zu spät zur Besprechung. | One colleague doesn't reply to a message; another always comes late to the meeting.
 Wenn niemand darüber spricht, wächst der Ärger langsam weiter. | If nobody talks about it, the anger slowly keeps growing.
 Irgendwann reden die beiden nur noch das Nötigste miteinander, und das ganze Team leidet darunter. | At some point the two only talk to each other about what is strictly necessary, and the whole team suffers.
-Die Beraterin Sabine Kraus hilft Firmen seit fünfzehn Jahren, solche Situationen zu lösen. | The consultant Sabine Kraus has been helping companies resolve such situations for fifteen years.
+Die Beraterin Sabine Kraus hilft Firmen seit fünfzehn Jahren, solche Konflikte zu lösen. | The consultant Sabine Kraus has been helping companies resolve such conflicts for fifteen years.
 Ihrer Erfahrung nach machen die meisten Menschen denselben Fehler. | In her experience, most people make the same mistake.
 Sie sprechen nicht mit dem Kollegen, sondern über ihn, zum Beispiel in der Kaffeeküche. | They don't talk to the colleague but about him, for example in the office kitchen.
 Kraus empfiehlt, ein Problem früh und unter vier Augen anzusprechen. | Kraus recommends raising a problem early and in private.
@@ -83,12 +83,12 @@ Ein Team ganz ohne Konflikte gibt es nicht, sagt Kraus, aber gute Teams streiten
 #S
 Wer schreibt das Protokoll? | Who is taking the minutes?
 Ich stimme Ihnen völlig zu. | I agree with you completely.
-Da muss ich leider widersprechen. | I'm afraid I have to disagree there.
-Der Abgabetermin ist am Freitag. | The deadline is on Friday.
+Da muss ich leider widersprechen. | I'm afraid I have to disagree there. | Leider muss ich da widersprechen. // Ich muss da leider widersprechen.
+Der Abgabetermin ist am Freitag. | The deadline is on Friday. | Am Freitag ist der Abgabetermin.
 Wir stehen unter großem Zeitdruck. | We are under a lot of time pressure.
 Können wir das kurz klären? | Can we sort that out quickly?
 Ich habe einen anderen Vorschlag. | I have a different suggestion.
-Wir haben uns auf Montag geeinigt. | We agreed on Monday.
+Wir haben uns auf Montag geeinigt. | We agreed on Monday. | Auf Montag haben wir uns geeinigt.
 #K Eine Besprechung leiten | Chairing a meeting
 Guten Morgen zusammen, schön, dass alle da sind. | Good morning, everyone; it's good that you're all here.
 Auf der Tagesordnung stehen heute drei Punkte. | There are three items on the agenda today.
@@ -97,9 +97,9 @@ Frau Lindner, könnten Sie bitte heute das Protokoll schreiben? | Ms. Lindner, c
 Ich schlage vor, dass jeder kurz berichtet, woran er gerade arbeitet. | I suggest that everyone briefly reports what they are working on at the moment.
 Wenn es Unstimmigkeiten gibt, klären wir sie am besten sofort. | If there are any disagreements, it is best to sort them out right away.
 Zum Schluss einigen wir uns auf einen Termin für das nächste Treffen. | Finally, we'll agree on a date for the next meeting.
-? Wie widersprechen Sie höflich in einer Besprechung? | How do you disagree politely in a meeting? | Ich sage zum Beispiel: Ich verstehe Ihren Punkt, aber ich sehe das etwas anders. Dann erkläre ich ruhig meine Gründe. | I say, for example: I understand your point, but I see it a little differently. Then I calmly explain my reasons. | Ich sehe das anders · der Grund
-? Was tun Sie, wenn die Arbeitsbelastung zu hoch ist? | What do you do when the workload is too high? | Ich spreche früh mit meinem Vorgesetzten und erkläre, welche Aufgaben ich nicht schaffe. Gemeinsam überlegen wir, was wichtiger ist. | I talk to my superior early on and explain which tasks I can't manage. Together we consider what is more important. | der Vorgesetzte · die Arbeitsbelastung
-? Erzählen Sie von einem Missverständnis bei der Arbeit. | Tell us about a misunderstanding at work. | Einmal dachten ein Kollege und ich, dass der andere den Kunden anruft. Folglich rief niemand an, und wir mussten uns beim Kunden entschuldigen. | Once a colleague and I each thought the other would call the client. Consequently nobody called, and we had to apologize to the client. | das Missverständnis · folglich
+? Wie widersprechen Sie höflich in einer Besprechung? | How do you disagree politely in a meeting? | Ich sage zum Beispiel: Ich verstehe Ihren Standpunkt, aber ich sehe das etwas anders. Dann erkläre ich ruhig meine Gründe. | I say, for example: I understand your position, but I see it a little differently. Then I calmly explain my reasons. | Ich sehe das anders · der Grund
+? Was tun Sie, wenn die Arbeitsbelastung zu hoch ist? | What do you do when the workload is too high? | Ich spreche früh mit meinem Vorgesetzten und erkläre, welche Aufgaben ich nicht schaffe. Gemeinsam überlegen wir, was wichtiger ist. | I talk to my superior early on and explain which tasks I can't manage. Together we consider what is more important. | der Vorgesetzte · schaffen
+? Erzählen Sie von einem Missverständnis bei der Arbeit. | Tell us about a misunderstanding at work. | Einmal dachten ein Kollege und ich, dass der andere den Kunden anruft. Folglich rief niemand an, und wir mussten uns beim Kunden entschuldigen. | Once a colleague and I each thought the other would call the client. Consequently nobody called, and we had to apologize to the client. | folglich · sich entschuldigen
 
 @ B2 u26 💪 Körper, Schlaf und Fitness | Body, sleep and fitness
 G Talk about sleep, posture and a healthy lifestyle | Describe complaints and give tips | Put dative and accusative objects in the right order
@@ -111,21 +111,21 @@ ausgeschlafen | well rested, having had enough sleep | 😊~ | Wer ausgeschlafen
 die Schlafstörung | sleep disorder, trouble sleeping (plural: die Schlafstörungen) |  | Seit dem Jobwechsel leidet er unter Schlafstörungen. | Since changing jobs he has been suffering from sleep problems.
 die Entspannung | relaxation | 🧘~ | Ein warmes Bad am Abend sorgt für Entspannung. | A warm bath in the evening helps you relax.
 die Verspannung | muscle tension, stiffness |  | Vom vielen Sitzen bekomme ich Verspannungen im Nacken. | Sitting so much gives me tension in my neck.
-die Haltung | posture |  | Achten Sie am Schreibtisch auf eine gerade Haltung. | Pay attention to an upright posture at your desk.
+die Haltung | posture |  | Achten Sie am Schreibtisch auf eine gerade Haltung. | Make sure you sit up straight at your desk.
 die Wirbelsäule | spine |  | Schwimmen ist gut für die Wirbelsäule. | Swimming is good for the spine.
 das Gelenk | joint (plural: die Gelenke) | 🦵~ | Bei kaltem Wetter tun mir die Gelenke weh. | In cold weather my joints hurt.
 das Übergewicht | excess weight, being overweight |  | Übergewicht erhöht das Risiko für viele Krankheiten. | Being overweight increases the risk of many diseases.
-abnehmen | to lose weight |  | Sie hat in einem halben Jahr acht Kilo abgenommen. | She lost eight kilos in half a year.
-zunehmen | to gain weight; to increase |  | Im Urlaub nehme ich jedes Mal zwei Kilo zu. | On vacation I gain two kilos every time.
+abnehmen | to lose weight (nimmt ab, nahm ab, hat abgenommen) |  | Sie hat in einem halben Jahr acht Kilo abgenommen. | She lost eight kilos in half a year.
+zunehmen | to gain weight; to increase (nimmt zu, nahm zu, hat zugenommen) |  | Im Urlaub nehme ich jedes Mal zwei Kilo zu. | On vacation I gain two kilos every time.
 der Bewegungsmangel | lack of exercise |  | Bewegungsmangel ist eine der häufigsten Ursachen für Rückenschmerzen. | Lack of exercise is one of the most common causes of back pain.
 der Puls | pulse | 💓 | Nach dem Treppensteigen war mein Puls bei hundertvierzig. | After climbing the stairs my pulse was a hundred and forty.
 sich schonen | to take it easy, to rest (after illness or injury) | 🛌~ | Nach der Operation müssen Sie sich zwei Wochen schonen. | After the operation you have to take it easy for two weeks.
 #P
 Ich bin völlig erschöpft. | I'm completely exhausted.
 Ich habe kein Auge zugemacht. | I didn't sleep a wink.
-Mir tut alles weh. | Everything hurts.
+Mir tut alles weh. | Everything hurts. | Alles tut mir weh.
 Ich fühle mich wie neugeboren. | I feel like a new person.
-Das tut dem Rücken gut. | That is good for your back.
+Das tut dem Rücken gut. | That is good for your back. | Dem Rücken tut das gut.
 Gönn dir eine Pause. | Treat yourself to a break.
 Bewegung ist die beste Medizin. | Exercise is the best medicine.
 Ich muss wieder fit werden. | I have to get fit again.
@@ -134,8 +134,8 @@ A: Arman, du gähnst ja schon wieder. Hast du schlecht geschlafen? | Arman, you'
 B: Ich habe kaum ein Auge zugemacht. Das geht schon seit Wochen so. | I hardly slept a wink. It has been like this for weeks.
 A: Das klingt nach einer richtigen Schlafstörung. Woran liegt es denn? | That sounds like a real sleep disorder. What's causing it?
 B: Ich weiß es nicht genau. Abends bin ich todmüde, aber im Bett denke ich an die Arbeit. | I don't know exactly. In the evening I'm dead tired, but in bed I think about work.
-A: Schaust du vor dem Schlafen noch auf dein Handy? | Do you still look at your phone before going to sleep?
-B: Ja, meistens lese ich noch die Nachrichten. Ist das so schlimm? | Yes, usually I still read the news. Is that so bad?
+A: Schaust du vor dem Schlafen noch auf dein Handy? | Do you look at your phone right before going to sleep?
+B: Ja, meistens lese ich noch die Nachrichten. Ist das so schlimm? | Yes, I usually read the news first. Is that so bad?
 A: Mein Arzt hat es mir verboten. Das helle Licht hält das Gehirn wach. | My doctor forbade me to do it. The bright light keeps the brain awake.
 B: Und was empfiehlst du mir stattdessen? | And what do you recommend to me instead?
 A: Ein Buch und eine Tasse Kräutertee. Und tagsüber mehr Bewegung, das hilft mir am meisten. | A book and a cup of herbal tea. And more exercise during the day; that helps me most.
@@ -155,7 +155,7 @@ c: Das ist ein gutes Buch über Schlaf. Ich leihe ___ gern. | es dir // dir es /
 c: Zu wenig Schlaf schadet ___. | das Immunsystem // des Immunsystems // dem Immunsystem | 3 | Too little sleep harms the immune system. | schaden takes only a dative object → dem Immunsystem.
 t: Die Trainerin zeigt ___ Teilnehmern eine neue Übung. | den | The trainer shows the participants a new exercise. | The people are the dative object; dative plural → den Teilnehmern.
 t: Der Spaziergang hat ___ gutgetan. {ich} | mir | The walk did me good. | guttun takes the dative → mir.
-o: Ich empfehle dir einen Spaziergang. | I recommend a walk to you.
+o: Ich empfehle dir einen Spaziergang. | I recommend a walk to you. | Dir empfehle ich einen Spaziergang. // Einen Spaziergang empfehle ich dir.
 r: Replace both objects with pronouns. | Die Ärztin erklärt dem Patienten die Übung. | Die Ärztin erklärt ___. | sie ihm | The doctor explains it to him. | Two pronouns: accusative first (die Übung → sie), then dative (dem Patienten → ihm).
 f: Which reply fits? | Kannst du mir die Übungen noch einmal zeigen? | Klar, ich zeige sie dir gleich. // Klar, ich zeige dir sie gleich. // Klar, ich zeige dich sie gleich. | 1 | Sure, I'll show them to you right away. | With two pronouns the accusative (sie) comes before the dative (dir).
 #R Die unterschätzte Nacht | The underrated night
@@ -164,9 +164,9 @@ Wer lange arbeitet und wenig schläft, gilt in manchen Firmen sogar als besonder
 Schlafforscher halten das für einen gefährlichen Irrtum. | Sleep researchers consider this a dangerous mistake.
 Während wir schlafen, arbeitet der Körper nämlich auf Hochtouren. | While we sleep, the body is in fact working at full speed.
 Das Gehirn sortiert die Eindrücke des Tages und speichert, was wir gelernt haben. | The brain sorts the impressions of the day and stores what we have learned.
-Das Immunsystem bildet neue Abwehrkräfte, und die Muskeln erholen sich. | The immune system builds up new defenses, and the muscles recover.
+Das Immunsystem stärkt die Abwehrkräfte, und die Muskeln erholen sich. | The immune system strengthens the body's defenses, and the muscles recover.
 Erwachsene brauchen dafür im Durchschnitt sieben bis acht Stunden pro Nacht. | For this, adults need an average of seven to eight hours a night.
-Wer regelmäßig weniger als sechs Stunden schläft, wird häufiger krank und nimmt leichter zu. | People who regularly sleep less than six hours get ill more often and gain weight more easily.
+Wer regelmäßig weniger als sechs Stunden schläft, wird häufiger krank und nimmt leichter zu. | People who regularly sleep less than six hours get sick more often and gain weight more easily.
 Auch das Risiko für Herzkrankheiten und Unfälle steigt deutlich. | The risk of heart disease and accidents also rises significantly.
 Bei Kindern und Jugendlichen leiden außerdem die Noten, weil sie sich in der Schule schlechter konzentrieren können. | In children and teenagers, grades suffer too because they find it harder to concentrate at school.
 Trotzdem schläft in Deutschland etwa jeder Dritte schlecht. | Nevertheless, about one in three people in Germany sleeps badly.
@@ -185,14 +185,14 @@ Schlaf ist also kein Luxus und keine verlorene Zeit, sondern die Grundlage für 
 ? Warum stören Handys den Schlaf? | Why do phones disturb sleep? | Weil die Nachrichten zu spannend sind. // Weil ihr Licht dem Körper Tag signalisiert. // Weil sie zu laut sind. | 2
 ? Welche Haltung hat der Text zum Schlaf? | What attitude does the text take toward sleep? | Schlaf ist notwendig und wird unterschätzt. // Schlaf ist vor allem für Kinder wichtig. // Zu viel Schlaf ist gefährlich. | 1
 #S
-Ich bin heute nicht ausgeschlafen. | I haven't had enough sleep today.
+Ich bin heute nicht ausgeschlafen. | I haven't had enough sleep today. | Heute bin ich nicht ausgeschlafen.
 Bewegung stärkt das Immunsystem. | Exercise strengthens the immune system.
 Achte auf deine Haltung! | Watch your posture!
 Er will fünf Kilo abnehmen. | He wants to lose five kilos.
 Du musst dich noch schonen. | You still have to take it easy.
-Das tut meinem Rücken gut. | That is good for my back.
+Das tut meinem Rücken gut. | That is good for my back. | Meinem Rücken tut das gut.
 Mein Puls ist zu hoch. | My pulse is too high.
-Ich habe Verspannungen im Nacken. | I have tension in my neck.
+Ich habe Verspannungen im Nacken. | I have tension in my neck. | Im Nacken habe ich Verspannungen. // Ich habe im Nacken Verspannungen.
 #K So bleibe ich gesund | How I stay healthy
 Ich möchte erzählen, was ich für meine Gesundheit tue. | I'd like to tell you what I do for my health.
 Ich sitze bei der Arbeit acht Stunden am Schreibtisch, deshalb ist Bewegung für mich besonders wichtig. | I sit at a desk for eight hours at work, so exercise is particularly important for me.
@@ -201,6 +201,6 @@ Meine Ärztin hat sie mir empfohlen, weil ich oft Verspannungen im Nacken hatte.
 In der Mittagspause gehe ich spazieren, das tut meinem Kreislauf gut. | During my lunch break I go for a walk; that is good for my circulation.
 Außerdem achte ich darauf, mindestens sieben Stunden zu schlafen. | I also make sure I sleep at least seven hours.
 Wenn ich ausgeschlafen bin, habe ich bessere Laune und mehr Energie. | When I'm well rested, I'm in a better mood and have more energy.
-? Was tun Sie, um fit zu bleiben? | What do you do to stay fit? | Ich fahre jeden Tag mit dem Fahrrad zur Arbeit und gehe am Wochenende wandern. Außerdem versuche ich, Treppen statt Aufzüge zu benutzen. | I cycle to work every day and go hiking on the weekend. I also try to use stairs instead of elevators. | das Fahrrad · wandern
+? Was tun Sie, um fit zu bleiben? | What do you do to stay fit? | Ich fahre jeden Tag mit dem Fahrrad zur Arbeit und gehe am Wochenende wandern. Außerdem versuche ich, die Treppe statt den Aufzug zu nehmen. | I cycle to work every day and go hiking on the weekend. I also try to take the stairs instead of the elevator. | das Fahrrad · wandern
 ? Schlafen Sie genug? Was hilft Ihnen beim Einschlafen? | Do you get enough sleep? What helps you fall asleep? | Unter der Woche schlafe ich leider zu wenig. Beim Einschlafen hilft mir ein Buch, und das Handy lege ich in ein anderes Zimmer. | During the week I unfortunately sleep too little. A book helps me fall asleep, and I put my phone in another room. | einschlafen · helfen
 ? Welche Tipps würden Sie jemandem geben, der Rückenschmerzen hat? | What tips would you give someone who has back pain? | Ich würde ihm empfehlen, sich mehr zu bewegen und auf die Haltung zu achten. Wenn die Schmerzen bleiben, sollte er zum Arzt gehen. | I would recommend that he move more and watch his posture. If the pain persists, he should see a doctor. | empfehlen · die Haltung

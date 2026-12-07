@@ -11,7 +11,7 @@ der Geschmack | taste, flavor |  | Frische Kräuter geben dem Essen einen besond
 köstlich | delicious |  | Das Essen bei deiner Großmutter war wieder einmal köstlich. | The food at your grandmother's was delicious once again.
 herzhaft | savory, hearty |  | Zum Frühstück esse ich lieber etwas Herzhaftes als etwas Süßes. | For breakfast I prefer to eat something savory rather than something sweet.
 roh | raw | 🥕 | Karotten kann man gekocht oder roh essen. | You can eat carrots cooked or raw.
-verderben | to go bad, to spoil |  | Im Sommer verdirbt Milch ohne Kühlschrank sehr schnell. | In summer, milk goes bad very quickly without a refrigerator.
+verderben | to go bad, to spoil (verdirbt, verdarb, ist verdorben) |  | Im Sommer verdirbt Milch ohne Kühlschrank sehr schnell. | In summer, milk goes bad very quickly without a refrigerator.
 haltbar | long-lasting, keeps (for food) |  | Reis und Nudeln sind sehr lange haltbar. | Rice and pasta keep for a very long time.
 das Mindesthaltbarkeitsdatum | best-before date |  | Viele Lebensmittel sind auch nach dem Mindesthaltbarkeitsdatum noch gut. | Many foods are still good even after the best-before date.
 die Lebensmittelverschwendung | food waste | 🗑~ | Mit einem Einkaufszettel kann man Lebensmittelverschwendung vermeiden. | With a shopping list you can avoid food waste.
@@ -20,9 +20,9 @@ regional | regional, local |  | Auf dem Wochenmarkt kaufe ich regionales Obst un
 #P
 Das schmeckt ausgezeichnet. | That tastes excellent.
 Könnte ich das Rezept haben? | Could I have the recipe?
-Ich bin schon satt, danke. | I'm already full, thank you.
+Ich bin schon satt, danke. | I'm already full, thank you. | Danke, ich bin schon satt.
 Greifen Sie zu! | Help yourself!
-Das Essen ist mir zu scharf. | The food is too spicy for me.
+Das Essen ist mir zu scharf. | The food is too spicy for me. | Mir ist das Essen zu scharf.
 Lass es dir schmecken! | Enjoy your meal!
 Ich vertrage keine Milchprodukte. | I can't tolerate dairy products.
 Was können Sie heute empfehlen? | What can you recommend today?
@@ -43,21 +43,21 @@ TH: ich ¦ du ¦ er / sie / es ¦ wir ¦ ihr ¦ sie / Sie
 T: lasse ¦ lässt ¦ lässt ¦ lassen ¦ lasst ¦ lassen
 X: Lass die Suppe noch zehn Minuten kochen. | Let the soup cook for another ten minutes.
 X: Wir lassen uns das Essen heute nach Hause liefern. | We're having the food delivered to our home today.
-X: Ich habe die Einkäufe im Auto gelassen. | I left the shopping in the car.
+X: Ich habe die Einkäufe im Auto gelassen. | I left the groceries in the car.
 X: Sie hat sich die Haare schneiden lassen. | She had her hair cut.
 c: Meine Mutter ___ mich nie allein kochen, als ich klein war. | ließ // lässt // gelassen | 1 | My mother never let me cook alone when I was little. | The time is past (als ich klein war), so you need the simple past → ließ.
 c: Wir haben die Küche letzte Woche neu streichen ___. | gelassen // lassen // lässt | 2 | We had the kitchen repainted last week. | Perfect tense with a second verb: haben + infinitive + lassen (not gelassen).
 c: Ich habe meine Tasche im Restaurant ___. | lassen // gelassen // ließ | 2 | I left my bag at the restaurant. | lassen stands alone here, so the participle is gelassen.
 t: ___ du mich bitte einmal probieren? | Lässt | Will you let me taste it, please? | With du the verb changes its vowel: du lässt.
 t: Den Teig muss man eine Stunde ruhen ___. | lassen | You have to let the dough rest for an hour. | After the modal verb müssen, lassen is an infinitive at the end.
-o: Lass mich bitte das Gemüse schneiden. | Please let me cut the vegetables.
+o: Lass mich bitte das Gemüse schneiden. | Please let me cut the vegetables. | Lass mich das Gemüse bitte schneiden. // Bitte lass mich das Gemüse schneiden.
 r: Say that you don't do it yourself (use lassen). | Ein Lieferdienst bringt uns heute Abend das Essen. | Wir ___ uns heute Abend das Essen bringen. | lassen | We're having the food brought to us tonight. | lassen + infinitive = to have something done by someone else; with wir → lassen.
 f: Which reply fits? | Soll ich dir beim Kochen helfen? | Nein danke, lass mich das ruhig allein machen. // Nein danke, lass mich das ruhig allein zu machen. // Nein danke, lässt mich das ruhig allein machen. | 1 | No thanks, just let me do it by myself. | Imperative for du: lass; the second verb is an infinitive without zu.
 #R Zu gut für die Tonne | Too good for the trash can
 In Deutschland landen jedes Jahr rund elf Millionen Tonnen Lebensmittel im Müll. | In Germany, about eleven million tons of food end up in the trash every year.
 Mehr als die Hälfte davon werfen nicht Supermärkte oder Restaurants weg, sondern private Haushalte. | More than half of this is thrown away not by supermarkets or restaurants but by private households.
 Die Gründe sind bekannt: Man kauft zu viel ein, kocht zu große Portionen oder vergisst die Vorräte im Kühlschrank. | The reasons are well known: people buy too much, cook portions that are too big or forget the supplies in the fridge.
-Ein großes Missverständnis ist außerdem das Mindesthaltbarkeitsdatum. | Another big misunderstanding is the best-before date.
+Ein großes Missverständnis gibt es außerdem beim Mindesthaltbarkeitsdatum. | There is also a big misunderstanding about the best-before date.
 Viele Menschen glauben, dass ein Joghurt nach diesem Datum sofort verdorben ist. | Many people believe that a yogurt has gone bad immediately after this date.
 Das stimmt nicht, denn das Datum sagt nur, bis wann der Hersteller die volle Qualität garantiert. | That isn't true, because the date only says until when the manufacturer guarantees full quality.
 Oft sind die Produkte noch Wochen später in Ordnung. | Often the products are still fine weeks later.
@@ -81,11 +81,11 @@ Sie findet, dass man Lebensmittel mehr schätzt, wenn man weiß, wie viel Arbeit
 Die Zubereitung ist ganz einfach. | The preparation is very easy.
 Das Gemüse wird nur kurz gedünstet. | The vegetables are only steamed briefly.
 Welche Zutaten brauchen wir noch? | Which ingredients do we still need?
-Der Fisch ist leider verdorben. | Unfortunately, the fish has gone bad.
+Der Fisch ist leider verdorben. | Unfortunately, the fish has gone bad. | Leider ist der Fisch verdorben.
 Nudeln sind lange haltbar. | Pasta keeps for a long time.
-Ich kaufe am liebsten regional ein. | I prefer to buy local products.
+Ich kaufe am liebsten regional ein. | I prefer to buy local products. | Am liebsten kaufe ich regional ein.
 Lass die Soße nicht zu lange kochen. | Don't let the sauce cook for too long.
-Als Beilage nehme ich einen Salat. | I'll have a salad as a side dish.
+Als Beilage nehme ich einen Salat. | I'll have a salad as a side dish. | Ich nehme als Beilage einen Salat. // Ich nehme einen Salat als Beilage.
 #K Mein Lieblingsgericht | My favorite dish
 Ich möchte euch mein Lieblingsgericht vorstellen. | I'd like to introduce my favorite dish to you.
 Es ist ein Eintopf mit Linsen, Karotten und frischen Kräutern. | It is a stew with lentils, carrots and fresh herbs.
@@ -93,9 +93,9 @@ Die Zutaten sind günstig, und die Zubereitung ist überhaupt nicht schwer. | Th
 Zuerst brate ich Zwiebeln in etwas Öl, dann gebe ich das Gemüse dazu. | First I fry onions in a little oil, then I add the vegetables.
 Danach lasse ich alles etwa eine halbe Stunde kochen. | After that I let everything cook for about half an hour.
 Am Ende würze ich den Eintopf mit Salz, Pfeffer und Zitrone. | At the end I season the stew with salt, pepper and lemon.
-Dazu esse ich am liebsten frisches Brot als Beilage. | I like to eat fresh bread with it as a side dish.
+Dazu esse ich am liebsten frisches Brot. | I like to eat fresh bread with it.
 ? Was kochen Sie gern, und wie bereiten Sie es zu? | What do you like to cook, and how do you prepare it? | Ich koche gern Reis mit Gemüse. Zuerst brate ich das Gemüse kurz an, dann würze ich alles und lasse es zehn Minuten kochen. | I like to cook rice with vegetables. First I fry the vegetables briefly, then I season everything and let it cook for ten minutes. | braten · würzen · kochen lassen
-? Was tun Sie gegen Lebensmittelverschwendung? | What do you do against food waste? | Ich schreibe vor dem Einkaufen immer einen Zettel und kaufe nur, was ich brauche. Reste friere ich ein, damit nichts verdirbt. | I always write a list before shopping and buy only what I need. I freeze leftovers so that nothing goes bad. | der Einkaufszettel · einfrieren · verderben
+? Was tun Sie gegen Lebensmittelverschwendung? | What do you do to avoid food waste? | Ich schreibe vor dem Einkaufen immer einen Einkaufszettel und kaufe nur, was ich brauche. Reste friere ich ein, damit nichts verdirbt. | I always write a list before shopping and buy only what I need. I freeze leftovers so that nothing goes bad. | der Einkaufszettel · einfrieren · verderben
 ? Welche Rolle spielt regionales Essen für Sie? | What role does local food play for you? | Mir ist regionales Obst und Gemüse wichtig, weil es frisch ist und einen besseren Geschmack hat. Außerdem sind die Transportwege kürzer. | Local fruit and vegetables are important to me because they are fresh and taste better. Besides, the transport routes are shorter. | regional · der Geschmack · frisch
 
 @ B2 u14 🏘 Stadt und Land | City and countryside
@@ -111,7 +111,7 @@ das Stadtviertel | neighborhood, district of a city | 🏘 | In unserem Stadtvie
 die Landflucht | rural exodus, migration from the countryside to the cities |  | Wegen der Landflucht stehen in manchen Dörfern viele Häuser leer. | Because of the rural exodus, many houses stand empty in some villages.
 die Ruhe | quiet, peace |  | Nach einer Woche in der Stadt genieße ich die Ruhe auf dem Land. | After a week in the city, I enjoy the quiet of the countryside.
 die Hektik | hustle and bustle, rush |  | Die Hektik am Hauptbahnhof macht mich jeden Morgen nervös. | The hustle and bustle at the main station makes me nervous every morning.
-die Gemeinde | municipality, community |  | Die Gemeinde baut im nächsten Jahr einen neuen Kindergarten. | The municipality is building a new kindergarten next year.
+die Gemeinde | municipality, community |  | Die Gemeinde baut im nächsten Jahr einen neuen Kindergarten. | The municipality is building a new preschool next year.
 das Grundstück | plot of land, property |  | Auf dem Land kostet ein Grundstück viel weniger als in der Stadt. | In the countryside a plot of land costs much less than in the city.
 der Bauernhof | farm | 🐄 | Die Kinder verbringen die Ferien auf einem Bauernhof in Bayern. | The children are spending the vacation on a farm in Bavaria.
 anonym | anonymous |  | Manche finden das Leben in der Großstadt zu anonym. | Some people find life in the big city too anonymous.
@@ -121,10 +121,10 @@ die Nachbarschaftshilfe | neighborly help, neighborhood support |  | Im Dorf fun
 Beides hat seinen Reiz. | Both have their appeal.
 Auf der einen Seite …, auf der anderen Seite … | On the one hand …, on the other hand …
 Ich könnte mir nicht vorstellen, auf dem Land zu leben. | I couldn't imagine living in the countryside.
-Hier ist nichts los. | Nothing is going on here.
-Man ist auf das Auto angewiesen. | You depend on the car.
-Alles ist zu Fuß erreichbar. | Everything is within walking distance.
-Dafür ist die Miete viel günstiger. | On the other hand, the rent is much cheaper.
+Hier ist nichts los. | Nothing is going on here. | Nichts ist hier los.
+Man ist auf das Auto angewiesen. | You depend on the car. | Auf das Auto ist man angewiesen.
+Alles ist zu Fuß erreichbar. | Everything is within walking distance. | Zu Fuß ist alles erreichbar.
+Dafür ist die Miete viel günstiger. | On the other hand, the rent is much cheaper. | Die Miete ist dafür viel günstiger.
 Das kommt darauf an. | That depends.
 #D Raus aufs Land? | Out to the countryside? | A Clara f | B Moritz m
 A: Moritz, stimmt es, dass ihr aus Hamburg wegziehen wollt? | Moritz, is it true that you want to move away from Hamburg?
@@ -146,16 +146,16 @@ T: groß ¦ größer ¦ am größten
 T: hoch ¦ höher ¦ am höchsten
 T: gut ¦ besser ¦ am besten
 X: Die Luft auf dem Land ist viel sauberer als in der Stadt. | The air in the countryside is much cleaner than in the city.
-X: Unser Vorort ist genauso gut angebunden wie die Innenstadt. | Our suburb is just as well connected as the city center.
+X: Unser Vorort ist genauso gut angebunden wie die Innenstadt. | Our suburb is just as well connected as downtown.
 X: Immer mehr junge Leute ziehen in die Großstädte. | More and more young people are moving to the big cities.
 X: München ist die teuerste Stadt Deutschlands. | Munich is the most expensive city in Germany.
 c: Ein Grundstück auf dem Land ist viel günstiger ___ in der Stadt. | wie // als // so | 2 | A plot of land in the countryside is much cheaper than in the city. | After a comparative (günstiger) you use als.
 c: Das Leben im Dorf ist nicht so anonym ___ in der Großstadt. | wie // als // denn | 1 | Life in the village is not as anonymous as in the big city. | so + basic form of the adjective is followed by wie.
-c: Die Mieten in der Innenstadt werden ___ höher. | mehr // viel mehr // immer | 3 | The rents in the city center are getting higher and higher. | immer + comparative = more and more.
+c: Die Mieten in der Innenstadt werden ___ höher. | mehr // viel mehr // immer | 3 | Rents downtown are getting higher and higher. | immer + comparative = more and more.
 t: Von allen Stadtvierteln ist unseres am ___. {ruhig} | ruhigsten | Of all the neighborhoods, ours is the quietest. | After the verb sein the superlative is am + -sten → am ruhigsten.
 t: Hamburg hat ___ Einwohner als Köln. {viel} | mehr | Hamburg has more inhabitants than Cologne. | viel has an irregular comparative: mehr.
-o: Auf dem Land ist es am ruhigsten. | It is quietest in the countryside.
-r: Say the same thing with a comparative and als. | Die Kleinstadt ist nicht so teuer wie die Großstadt. | Die Kleinstadt ist ___ als die Großstadt. | günstiger // billiger // preiswerter | The small town is cheaper than the big city. | nicht so teuer wie = cheaper than: comparative + als.
+o: Auf dem Land ist es am ruhigsten. | It is quietest in the countryside. | Am ruhigsten ist es auf dem Land. // Es ist auf dem Land am ruhigsten.
+r: Say the same thing with a comparative and als. | Die Kleinstadt ist nicht so teuer wie die Großstadt. | Die Kleinstadt ist ___ als die Großstadt. | günstiger // billiger // preiswerter // weniger teuer | The small town is cheaper than the big city. | nicht so teuer wie = cheaper than: comparative + als.
 f: Which sentence is correct? | Zwei Freunde vergleichen ihre Wohnorte. | Bei uns ist die Anbindung besser als bei euch. // Bei uns ist die Anbindung besser wie bei euch. // Bei uns ist die Anbindung mehr gut als bei euch. | 1 | Our connection is better than yours. | gut → besser (never mehr gut), and after a comparative comes als.
 #R Zurück aufs Land | Back to the countryside
 Jahrzehntelang zogen junge Menschen in Deutschland vom Land in die Stadt. | For decades, young people in Germany moved from the countryside to the city.
@@ -184,12 +184,12 @@ Nur wenn ihre Freunde von einem Konzert in Berlin erzählen, wird sie manchmal e
 #S
 In der Großstadt ist immer etwas los. | There is always something going on in the big city.
 Unser Vorort hat eine gute Anbindung. | Our suburb has a good transport connection.
-Auf dem Land ist es ruhiger als hier. | It is quieter in the countryside than here.
+Auf dem Land ist es ruhiger als hier. | It is quieter in the countryside than here. | Es ist auf dem Land ruhiger als hier.
 Die Mieten werden immer höher. | The rents are getting higher and higher.
-Ich mag die Hektik der Stadt nicht. | I don't like the hustle and bustle of the city.
-Das Dorf hat nur achthundert Einwohner. | The village has only eight hundred inhabitants.
-Die Lebensqualität ist hier sehr hoch. | The quality of life is very high here.
-Wir suchen ein Grundstück am Stadtrand. | We are looking for a plot of land on the outskirts.
+Ich mag die Hektik der Stadt nicht. | I don't like the hustle and bustle of the city. | Die Hektik der Stadt mag ich nicht.
+Das Dorf hat nur achthundert Einwohner. | The village has only eight hundred inhabitants. | Nur achthundert Einwohner hat das Dorf.
+Die Lebensqualität ist hier sehr hoch. | The quality of life is very high here. | Hier ist die Lebensqualität sehr hoch.
+Wir suchen ein Grundstück am Stadtrand. | We are looking for a plot of land on the outskirts. | Wir suchen am Stadtrand ein Grundstück.
 #K Stadt oder Land? | City or countryside?
 Viele Menschen fragen sich, ob sie lieber in der Stadt oder auf dem Land leben möchten. | Many people ask themselves whether they would rather live in the city or in the countryside.
 Meiner Meinung nach hat beides Vor- und Nachteile. | In my opinion, both have advantages and disadvantages.

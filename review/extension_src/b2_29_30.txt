@@ -5,7 +5,7 @@ das Lebensziel | goal in life (plural: die Lebensziele) |  | Ihr größtes Leben
 ein Ziel erreichen | to reach a goal, to achieve a goal |  | Mit Geduld und kleinen Schritten kann man fast jedes Ziel erreichen. | With patience and small steps you can reach almost any goal.
 die Entscheidung | decision; eine Entscheidung treffen = to make a decision |  | Der Umzug nach Deutschland war die schwerste Entscheidung meines Lebens. | Moving to Germany was the hardest decision of my life.
 die Herausforderung | challenge |  | Die neue Stelle ist eine große Herausforderung für mich. | The new job is a big challenge for me.
-scheitern | to fail |  | Sein erstes Geschäft ist gescheitert, aber er hat nicht aufgegeben. | His first business failed, but he didn't give up.
+scheitern | to fail (ist gescheitert) |  | Sein erstes Geschäft ist gescheitert, aber er hat nicht aufgegeben. | His first business failed, but he didn't give up.
 der Rückschlag | setback (plural: die Rückschläge) |  | Nach jedem Rückschlag ist sie wieder aufgestanden. | After every setback she got back up again.
 der Mut | courage | 🦁~ | Es braucht Mut, mit vierzig noch einmal neu anzufangen. | It takes courage to start over again at forty.
 bereuen | to regret |  | Ich habe es nie bereut, diesen Beruf gewählt zu haben. | I have never regretted choosing this profession.
@@ -16,24 +16,24 @@ verwirklichen | to make something come true, to realize |  | Mit sechzig hat er 
 die Lebensfreude | joy of living, zest for life |  | Meine Großmutter hat ihre Lebensfreude bis ins hohe Alter behalten. | My grandmother kept her zest for life into old age.
 der Neuanfang | new beginning, fresh start |  | Der Umzug in eine andere Stadt war für ihn ein Neuanfang. | Moving to another city was a fresh start for him.
 sich etwas vornehmen | to resolve to do something, to plan to do something |  | Ich habe mir vorgenommen, dieses Jahr mehr zu lesen. | I have resolved to read more this year.
-aufgeben | to give up |  | Egal, was passiert: Gib deine Träume nicht auf. | No matter what happens: don't give up your dreams.
+aufgeben | to give up (gibt auf, gab auf, hat aufgegeben) |  | Egal, was passiert: Gib deine Träume nicht auf. | No matter what happens: don't give up your dreams.
 #P
-Ich bin mit meinem Leben zufrieden. | I'm happy with my life.
-Das würde ich wieder so machen. | I would do it the same way again.
+Ich bin mit meinem Leben zufrieden. | I'm happy with my life. | Mit meinem Leben bin ich zufrieden. // Ich bin zufrieden mit meinem Leben.
+Das würde ich wieder so machen. | I would do it the same way again. | Ich würde das wieder so machen.
 Man lebt nur einmal. | You only live once.
 Es ist nie zu spät. | It's never too late.
 Ich habe einen Traum. | I have a dream.
-Das war ein Wendepunkt in meinem Leben. | That was a turning point in my life.
+Das war ein Wendepunkt in meinem Leben. | That was a turning point in my life. | Das war in meinem Leben ein Wendepunkt.
 Geld allein macht nicht glücklich. | Money alone doesn't make you happy.
-Ich blicke zuversichtlich in die Zukunft. | I look to the future with confidence.
+Ich blicke zuversichtlich in die Zukunft. | I look to the future with confidence. | Zuversichtlich blicke ich in die Zukunft.
 #D Der Sprung ins kalte Wasser | Taking the plunge | A Mona f | B Kai m
 A: Kai, stimmt es, dass du deine Stelle bei der Bank gekündigt hast? | Kai, is it true that you quit your job at the bank?
-B: Ja, nach zwölf Jahren. Ab März mache ich eine Ausbildung zum Tischler. | Yes, after twelve years. Starting in March I'm training to be a carpenter.
+B: Ja, nach zwölf Jahren. Seit März mache ich eine Ausbildung zum Tischler. | Yes, after twelve years. Since March I've been training to be a carpenter.
 A: Wow, das nenne ich einen Neuanfang! Hattest du keine Angst vor dieser Entscheidung? | Wow, that's what I call a fresh start! Weren't you afraid of this decision?
 B: Doch, sehr. Ich habe monatelang überlegt, ohne mit jemandem darüber zu sprechen. | Yes, very. I thought about it for months without talking to anyone about it.
 A: Und was hat dir am Ende den Mut gegeben? | And what gave you the courage in the end?
 B: Mein Vater. Er hat sein Leben lang von einer eigenen Werkstatt geträumt, statt es einfach zu versuchen. | My father. He dreamed of his own workshop all his life instead of simply trying it.
-A: Und du wolltest das nicht irgendwann bereuen. | And you didn't want to regret that someday.
+A: Und du wolltest das nicht irgendwann bereuen. | And you didn't want to regret that someday. | Und das wolltest du nicht irgendwann bereuen.
 B: Genau. Ich verdiene jetzt viel weniger, aber die Arbeit scheint mich wirklich glücklich zu machen. | Exactly. I earn much less now, but the work really seems to make me happy.
 A: Das sieht man dir an. Du strahlst ja richtig! | You can tell by looking at you. You're positively beaming!
 B: Danke. Vielleicht scheitere ich, aber dann habe ich es wenigstens versucht. | Thanks. Maybe I'll fail, but then at least I'll have tried.
@@ -48,23 +48,23 @@ X: Sie hat die Stelle angenommen, ohne lange nachzudenken. | She accepted the jo
 X: Statt sich zu beschweren, sucht er nach einer Lösung. | Instead of complaining, he looks for a solution.
 X: Du brauchst keine Angst zu haben. | You don't need to be afraid.
 X: Der Neuanfang scheint ihr gutzutun. | The fresh start seems to be doing her good.
-c: Er hat gekündigt, ___ vorher mit seiner Frau zu sprechen. | ohne // statt // um | 1 | He quit without talking to his wife beforehand. | Without doing something = ohne … zu.
+c: Er hat gekündigt, ___ vorher mit seiner Frau zu sprechen. | ohne // damit // um | 1 | He quit without talking to his wife beforehand. | Without doing something = ohne … zu.
 c: Statt immer nur zu planen, solltest du endlich ___. | anfangen // angefangen // anzufangen | 1 | Instead of only ever planning, you should finally start. | After the modal verb solltest comes a plain infinitive without zu.
 c: Du ___ dich nicht zu entschuldigen. | musst // brauchst // sollst | 2 | You don't need to apologize. | Only brauchen is used with nicht + zu + infinitive.
 t: Sie scheint mit ihrer Entscheidung sehr zufrieden ___ sein. | zu | She seems to be very happy with her decision. | scheinen takes zu + infinitive.
-t: Er ging nach Hause, ohne das Problem ___. {lösen} | zu lösen | He went home without solving the problem. | ohne … zu + infinitive at the end.
+t: Er ging nach Hause, ohne das Problem ___. {lösen} | zu lösen // gelöst zu haben | He went home without solving the problem. | ohne … zu + infinitive at the end.
 o: Sie scheint sehr glücklich zu sein. | She seems to be very happy.
 r: Say it with statt … zu. | Er wartet nicht länger. Er handelt sofort. | Statt länger ___, handelt er sofort. | zu warten | Instead of waiting any longer, he acts immediately. | Instead of doing something = statt … zu + infinitive.
 f: Which sentence is correct? | Mona spricht über Kais Entscheidung. | Er hat gekündigt, ohne es zu bereuen. // Er hat gekündigt, ohne es bereuen. // Er hat gekündigt, ohne zu es bereuen. | 1 | He quit without regretting it. | ohne … zu: zu stands directly before the infinitive at the end.
 #R Was Menschen am Ende bereuen | What people regret in the end
-Die australische Krankenschwester Bronnie Ware hat viele Jahre lang schwerkranke Menschen in ihren letzten Wochen begleitet. | For many years the Australian nurse Bronnie Ware cared for seriously ill people in their final weeks.
+Die australische Pflegerin Bronnie Ware hat viele Jahre lang schwerkranke Menschen in ihren letzten Wochen begleitet. | For many years the Australian caregiver Bronnie Ware cared for seriously ill people in their final weeks.
 In langen Gesprächen fragte sie ihre Patienten, was sie in ihrem Leben gern anders gemacht hätten. | In long conversations she asked her patients what they would have liked to do differently in their lives.
 Die Antworten ähnelten sich so sehr, dass sie später ein Buch darüber schrieb. | The answers were so similar that she later wrote a book about them.
 Am häufigsten hörte sie den Satz: Ich wünschte, ich hätte den Mut gehabt, mein eigenes Leben zu leben. | The sentence she heard most often was: I wish I had had the courage to live my own life.
 Viele hatten einen Beruf gewählt, den ihre Eltern wollten, oder Träume aufgegeben, um die Erwartungen anderer zu erfüllen. | Many had chosen a profession their parents wanted or given up dreams in order to meet other people's expectations.
 An zweiter Stelle stand der Wunsch, weniger gearbeitet zu haben. | In second place was the wish to have worked less.
 Vor allem Männer bereuten, dass sie die Kindheit ihrer Kinder verpasst hatten. | Men above all regretted having missed their children's childhood.
-Andere sagten, sie hätten ihre Gefühle zu selten gezeigt, um Streit zu vermeiden. | Others said they had shown their feelings too rarely in order to avoid arguments.
+Andere sagten, sie hätten ihre Gefühle oft verschwiegen, um Streit zu vermeiden. | Others said they had often kept their feelings to themselves in order to avoid arguments.
 Viele vermissten alte Freunde, zu denen sie den Kontakt verloren hatten. | Many missed old friends with whom they had lost touch.
 Und schließlich wünschten sich einige, sie hätten sich erlaubt, glücklicher zu sein. | And finally, some wished they had allowed themselves to be happier.
 Auffällig ist, was auf dieser Liste fehlt. | What is striking is what is missing from this list.
@@ -77,18 +77,18 @@ Das bedeutet nicht, dass man jede verrückte Idee sofort verwirklichen sollte. |
 Aber es lohnt sich, ab und zu innezuhalten und sich zu fragen, ob man wirklich das Leben führt, das man führen möchte. | But it is worth pausing now and then and asking yourself whether you are really leading the life you want to lead.
 ? Wen hat Bronnie Ware begleitet? | Whom did Bronnie Ware care for? | junge Eltern // schwerkranke Menschen am Ende ihres Lebens // erfolgreiche Unternehmer | 2
 ? Was bereuten die meisten Menschen? | What did most people regret? | dass sie nicht ihr eigenes Leben gelebt hatten // dass sie zu wenig verdient hatten // dass sie zu viel gereist waren | 1
-? Was bereuten vor allem Männer? | What did men above all regret? | zu wenig Sport gemacht zu haben // keine Karriere gemacht zu haben // zu viel gearbeitet zu haben | 3
+? Was bereuten vor allem Männer? | What did men above all regret? | zu wenig Sport gemacht zu haben // keine Karriere gemacht zu haben // die Kindheit ihrer Kinder verpasst zu haben | 3
 ? Was fehlt auf der Liste? | What is missing from the list? | der Wunsch nach mehr Freunden // der Wunsch nach mehr Geld und Besitz // der Wunsch nach mehr Mut | 2
 ? Was empfiehlt der Text am Ende? | What does the text recommend at the end? | regelmäßig zu prüfen, ob man so lebt, wie man möchte // jede Idee sofort zu verwirklichen // weniger über das Leben nachzudenken | 1
 #S
 Das war eine schwere Entscheidung. | That was a difficult decision.
 Ich bereue nichts. | I regret nothing.
-Sie hat ihr Ziel erreicht. | She has reached her goal.
+Sie hat ihr Ziel erreicht. | She has reached her goal. | Ihr Ziel hat sie erreicht.
 Gib nicht so schnell auf! | Don't give up so quickly!
-Ich bin dankbar für diese Chance. | I'm grateful for this chance.
+Ich bin dankbar für diese Chance. | I'm grateful for this chance. | Ich bin für diese Chance dankbar. // Für diese Chance bin ich dankbar.
 Jeder Rückschlag macht dich stärker. | Every setback makes you stronger.
 Er scheint glücklich zu sein. | He seems to be happy.
-Ich habe mir viel vorgenommen. | I have big plans for myself.
+Ich habe mir viel vorgenommen. | I have big plans for myself. | Viel habe ich mir vorgenommen.
 #K Ein Wendepunkt in meinem Leben | A turning point in my life
 Ich möchte von einem Wendepunkt in meinem Leben erzählen. | I'd like to tell you about a turning point in my life.
 Vor fünf Jahren habe ich mich entschieden, in ein anderes Land zu ziehen. | Five years ago I decided to move to another country.
@@ -97,9 +97,9 @@ Am Anfang gab es viele Rückschläge, vor allem wegen der Sprache. | In the begi
 Statt aufzugeben, habe ich jeden Tag gelernt und neue Menschen kennengelernt. | Instead of giving up, I studied every day and met new people.
 Heute bin ich dankbar für diese Herausforderung, weil sie mich stärker gemacht hat. | Today I'm grateful for this challenge because it made me stronger.
 Ich habe es keinen Tag bereut. | I haven't regretted it for a single day.
-? Was bedeutet Glück für Sie? | What does happiness mean to you? | Glück bedeutet für mich, gesund zu sein und Zeit mit meiner Familie zu verbringen. Geld ist wichtig, aber es allein macht nicht glücklich. | For me, happiness means being healthy and spending time with my family. Money is important, but it alone doesn't make you happy. | das Glück · Zeit verbringen
-? Welches Ziel möchten Sie in den nächsten Jahren erreichen? | Which goal would you like to achieve in the next few years? | Ich habe mir vorgenommen, mein Deutsch so zu verbessern, dass ich im Beruf alles verstehe. Außerdem möchte ich irgendwann ein eigenes Projekt leiten. | I have resolved to improve my German so that I understand everything at work. Besides, I would like to lead a project of my own someday. | sich etwas vornehmen · ein Ziel erreichen
-? Gibt es etwas, das Sie gern früher gemacht hätten? | Is there something you would have liked to do earlier? | Ich hätte gern früher eine Fremdsprache gelernt. Aber ich glaube, es ist nie zu spät, etwas Neues anzufangen. | I would have liked to learn a foreign language earlier. But I believe it is never too late to start something new. | hätte gern · nie zu spät
+? Was bedeutet Glück für Sie? | What does happiness mean to you? | Glück bedeutet für mich, gesund zu sein und Zeit mit meiner Familie zu verbringen. Geld ist wichtig, aber Geld allein macht nicht glücklich. | For me, happiness means being healthy and spending time with my family. Money is important, but money alone doesn't make you happy. | das Glück · Zeit verbringen
+? Welches Ziel möchten Sie in den nächsten Jahren erreichen? | Which goal would you like to achieve in the next few years? | Ich habe mir vorgenommen, mein Deutsch so zu verbessern, dass ich im Beruf alles verstehe. Außerdem möchte ich irgendwann ein eigenes Projekt leiten. | I have resolved to improve my German so that I understand everything at work. Besides, I would like to lead a project of my own someday. | sich etwas vornehmen · verbessern
+? Gibt es etwas, was Sie gern früher gemacht hätten? | Is there something you would have liked to do earlier? | Ich hätte gern früher eine Fremdsprache gelernt. Aber ich glaube, es ist nie zu spät, etwas Neues anzufangen. | I would have liked to learn a foreign language earlier. But I believe it is never too late to start something new. | hätte gern · nie zu spät
 
 @ B2 u30 🗺 Deutschland, Österreich, Schweiz | Germany, Austria, Switzerland
 G Talk about the German-speaking countries and their regions | Compare dialects, mentalities and clichés | Use masculine nouns of the n-declension correctly
@@ -111,7 +111,7 @@ das Hochdeutsch | standard German, High German |  | In der Schule und im Fernseh
 der Föderalismus | federalism |  | Wegen des Föderalismus hat jedes Bundesland ein eigenes Schulsystem. | Because of federalism, every federal state has its own school system.
 die Bevölkerung | population |  | Etwa ein Viertel der Bevölkerung hat eine Einwanderungsgeschichte. | About a quarter of the population has a history of immigration.
 die Region | region (plural: die Regionen) |  | Jede Region hat ihre eigenen Feste und Gerichte. | Every region has its own festivals and dishes.
-das Gebirge | mountain range, mountains |  | Die Alpen sind das höchste Gebirge Europas. | The Alps are the highest mountain range in Europe.
+das Gebirge | mountain range, mountains |  | Die Alpen sind das höchste Gebirge Mitteleuropas. | The Alps are the highest mountain range in Central Europe.
 die Mentalität | mentality |  | Man sagt, die Mentalität im Norden sei ruhiger als im Süden. | People say the mentality in the north is calmer than in the south.
 das Klischee | cliché, stereotype (plural: die Klischees) |  | Dass alle Deutschen pünktlich sind, ist ein Klischee. | That all Germans are punctual is a cliché.
 der Kanton | canton (Swiss state; plural: die Kantone) |  | Die Schweiz besteht aus sechsundzwanzig Kantonen. | Switzerland consists of twenty-six cantons.
@@ -119,10 +119,10 @@ die Tradition | tradition |  | In Österreich hat die Kaffeehauskultur eine lang
 die Spezialität | specialty (plural: die Spezialitäten) | 🍽~ | Käsefondue ist eine bekannte Schweizer Spezialität. | Cheese fondue is a well-known Swiss specialty.
 die Neutralität | neutrality |  | Die Schweiz ist für ihre Neutralität bekannt. | Switzerland is known for its neutrality.
 die Amtssprache | official language |  | Die Schweiz hat vier Amtssprachen. | Switzerland has four official languages.
-sich unterscheiden von + D | to differ from |  | Das österreichische Deutsch unterscheidet sich in vielen Wörtern vom deutschen. | Austrian German differs from German German in many words.
+sich unterscheiden von + D | to differ from |  | Das österreichische Deutsch unterscheidet sich in vielen Wörtern vom Deutsch in Deutschland. | Austrian German differs in many words from the German of Germany.
 #P
-Woher genau kommen Sie? | Where exactly are you from?
-Das sagt man bei uns anders. | We say that differently where I come from.
+Woher genau kommen Sie? | Where exactly are you from? | Woher kommen Sie genau?
+Das sagt man bei uns anders. | We say that differently where I come from. | Bei uns sagt man das anders. // Man sagt das bei uns anders.
 Das ist typisch norddeutsch. | That is typically northern German.
 Wie heißt das auf Hochdeutsch? | What is that called in standard German?
 Das ist nur ein Klischee. | That is just a cliché.
@@ -141,7 +141,7 @@ B: Die vielen Wörter für dasselbe Ding. Ich wollte beim Bäcker ein Brötchen 
 A: Und in Berlin heißt es Schrippe! Jede Region hat eben ihre Tradition. | And in Berlin it's called a Schrippe! Every region simply has its tradition.
 B: Genau das gefällt mir. Die Länder unterscheiden sich stark, obwohl alle Deutsch sprechen. | That's exactly what I like. The countries differ greatly although everyone speaks German.
 #G Der Kollege, den Kollegen | The n-declension
-E: A group of **masculine nouns** takes the ending **-n** or **-en** in **all cases except the nominative singular**. This is called the **n-declension**.\nIt includes: masculine nouns ending in **-e** for people and animals (der **Kollege**, der Junge, der Kunde, der Zeuge, der Experte, der Löwe; nationalities such as der Schwede, der Franzose, der Türke); nouns with foreign endings **-ent, -ant, -ist, -at, -oge** (der **Student**, der Präsident, der Praktikant, der **Tourist**, der Polizist, der Journalist, der Soldat, der Biologe); and a few others: der **Mensch**, der **Nachbar**, der **Herr** (den Herr**n**, plural die Herr**en**), der Bauer, der Held.\nExamples: Ich kenne **den Kollegen**. Ich helfe **dem Touristen**. Das ist das Büro **des Präsidenten**.\nA few nouns add **-ns** in the genitive: der Name → des Name**ns**, der Gedanke → des Gedanke**ns**, das Herz → des Herze**ns**.
+E: A group of **masculine nouns** takes the ending **-n** or **-en** in **all cases except the nominative singular**. This is called the **n-declension**.\nIt includes: masculine nouns ending in **-e** for people and animals (der **Kollege**, der Junge, der Kunde, der Zeuge, der Experte, der Löwe; nationalities such as der Schwede, der Franzose, der Türke); nouns for people with the foreign endings **-ent, -ant, -ist, -at, -oge** (der **Student**, der Präsident, der Praktikant, der **Tourist**, der Polizist, der Journalist, der Soldat, der Biologe; but not things: der Moment, der Apparat); and a few others: der **Mensch**, der **Nachbar**, der **Herr** (den Herr**n**, plural die Herr**en**), der Bauer, der Held.\nExamples: Ich kenne **den Kollegen**. Ich helfe **dem Touristen**. Das ist das Büro **des Präsidenten**.\nA few nouns add **-ns** in the genitive: der Name → des Name**ns**, der Gedanke → des Gedanke**ns**, das Herz → des Herze**ns**.
 TH: ¦ singular ¦ plural
 T: nominative ¦ der Kollege ¦ die Kollegen
 T: accusative ¦ den Kollegen ¦ die Kollegen
@@ -155,8 +155,8 @@ c: Ich habe gestern mit einem ___ aus Wien telefoniert. | Kunde // Kunden // Kun
 c: Der ___ aus Bern spricht vier Sprachen. | Kollege // Kollegen // Kolleges | 1 | The colleague from Bern speaks four languages. | Nominative singular is the only form without -n → der Kollege.
 c: Können Sie bitte ___ Huber ausrichten, dass ich später komme? | Herr // Herrn // Herren | 2 | Could you please tell Mr. Huber that I'll come later? | Dative singular of Herr is Herrn (plural: Herren).
 t: Die Polizei sucht einen ___ für den Unfall. {Zeuge} | Zeugen | The police are looking for a witness to the accident. | Accusative singular in the n-declension: einen Zeugen.
-t: Wie ist die Adresse Ihres ___? {Nachbar} | Nachbarn | What is your neighbor's address? | Genitive singular in the n-declension: des / Ihres Nachbarn, without -s.
-o: Ich kenne den Studenten aus Graz. | I know the student from Graz.
+t: Wie ist die Adresse Ihres ___? {Nachbar} | Nachbarn // Nachbars | What is your neighbor's address? | Genitive singular in the n-declension: des / Ihres Nachbarn (des Nachbars exists but is rare).
+o: Ich kenne den Studenten aus Graz. | I know the student from Graz. | Den Studenten aus Graz kenne ich.
 r: Put the noun in the accusative. | Der Tourist fragt nach dem Weg. | Ich helfe gern und begleite den ___ zum Bahnhof. | Touristen | I'm happy to help and accompany the tourist to the station. | Nouns ending in -ist belong to the n-declension: den Touristen.
 f: Which sentence is correct? | Jemand erzählt von der Arbeit. | Ich arbeite mit einem Schweizer Kollegen zusammen. // Ich arbeite mit einem Schweizer Kollege zusammen. // Ich arbeite mit einem Schweizer Kolleges zusammen. | 1 | I work together with a Swiss colleague. | After mit comes the dative; Kollege takes -n → einem Kollegen.
 #R Drei Länder, eine Sprache? | Three countries, one language?
@@ -170,7 +170,7 @@ Die Tomate heißt dort Paradeiser, der Januar heißt Jänner, und statt einer T�
 Noch größer ist der Unterschied in der Schweiz. | The difference is even greater in Switzerland.
 Dort sprechen die Menschen im Alltag Schweizerdeutsch, das viele Deutsche ohne Untertitel nicht verstehen. | There people speak Swiss German in everyday life, which many Germans don't understand without subtitles.
 Geschrieben wird dagegen fast immer auf Hochdeutsch, allerdings ohne den Buchstaben ß. | Writing, by contrast, is almost always in standard German, though without the letter ß.
-Außerdem ist Deutsch in der Schweiz nur eine von vier Amtssprachen neben Französisch, Italienisch und Rätoromanisch. | Moreover, German is only one of four official languages in Switzerland, alongside French, Italian and Romansh.
+Außerdem ist Deutsch in der Schweiz nur eine von vier Landessprachen neben Französisch, Italienisch und Rätoromanisch. | Moreover, German is only one of four national languages in Switzerland, alongside French, Italian and Romansh.
 Auch die politischen Systeme haben ihre Besonderheiten. | The political systems also have their special features.
 Alle drei Länder sind Bundesstaaten, in denen die Bundesländer oder Kantone vieles selbst entscheiden. | All three countries are federal states in which the federal states or cantons decide many things themselves.
 In der Schweiz stimmt die Bevölkerung außerdem mehrmals im Jahr direkt über wichtige Fragen ab. | In Switzerland, moreover, the population votes directly on important questions several times a year.
@@ -185,13 +185,13 @@ Gerade die Unterschiede machen den deutschsprachigen Raum für Lernende so inter
 ? Wie beurteilt der Text die Klischees über die drei Länder? | How does the text judge the clichés about the three countries? | Sie stimmen vollständig. // Sie zeigen nur einen Teil der Wahrheit. // Sie sind beleidigend und gefährlich. | 2
 #S
 Deutschland hat sechzehn Bundesländer. | Germany has sixteen federal states.
-Ich verstehe diesen Dialekt nicht. | I don't understand this dialect.
-In Österreich sagt man vieles anders. | In Austria many things are said differently.
-Klischees stimmen nur selten. | Clichés are rarely true.
-Kennst du den neuen Kollegen schon? | Do you know the new colleague yet?
+Ich verstehe diesen Dialekt nicht. | I don't understand this dialect. | Diesen Dialekt verstehe ich nicht.
+In Österreich sagt man vieles anders. | In Austria many things are said differently. | Man sagt in Österreich vieles anders. // Vieles sagt man in Österreich anders.
+Klischees stimmen nur selten. | Clichés are rarely true. | Nur selten stimmen Klischees.
+Kennst du den neuen Kollegen schon? | Do you know the new colleague yet? | Kennst du schon den neuen Kollegen?
 Jede Region hat ihre Spezialitäten. | Every region has its specialties.
-In der Schule lernt man Hochdeutsch. | At school you learn standard German.
-Wien ist die Hauptstadt von Österreich. | Vienna is the capital of Austria.
+In der Schule lernt man Hochdeutsch. | At school you learn standard German. | Man lernt in der Schule Hochdeutsch. // Hochdeutsch lernt man in der Schule.
+Wien ist die Hauptstadt von Österreich. | Vienna is the capital of Austria. | Die Hauptstadt von Österreich ist Wien.
 #K Mein Land und seine Regionen | My country and its regions
 Ich möchte euch etwas über mein Heimatland erzählen. | I'd like to tell you something about my home country.
 Es besteht aus vielen Regionen, die sich stark voneinander unterscheiden. | It consists of many regions that differ greatly from one another.

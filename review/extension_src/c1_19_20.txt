@@ -4,16 +4,16 @@ G Describe how an aging society changes work and pensions | Discuss what is fair
 der demografische Wandel | demographic change |  | Der demografische Wandel stellt die Sozialsysteme vor große Aufgaben. | Demographic change presents the social systems with major challenges.
 die Alterung | aging |  | Die Alterung der Bevölkerung lässt sich kurzfristig nicht aufhalten. | The aging of the population cannot be stopped in the short term.
 die Geburtenrate | birth rate | 👶~ | Die Geburtenrate liegt seit Jahrzehnten unter dem Wert, der die Bevölkerungszahl stabil hielte. | For decades the birth rate has been below the level that would keep the population stable.
-die Lebenserwartung | life expectancy |  | Die Lebenserwartung ist in hundert Jahren um mehr als dreißig Jahre gestiegen. | Life expectancy has risen by more than thirty years in a hundred years.
+die Lebenserwartung | life expectancy |  | Die Lebenserwartung ist in hundert Jahren um mehr als zwanzig Jahre gestiegen. | Life expectancy has risen by more than twenty years in a hundred years.
 die Rentenversicherung | pension insurance (the statutory pension scheme) |  | In die gesetzliche Rentenversicherung zahlen Arbeitnehmer und Arbeitgeber je zur Hälfte ein. | Employees and employers each pay half into the statutory pension scheme.
 der Generationenvertrag | intergenerational contract (those who work pay the pensions of the old) |  | Der Generationenvertrag funktioniert nur, solange genügend Junge nachkommen. | The intergenerational contract works only as long as enough young people follow.
 die Altersarmut | old-age poverty |  | Wer lange in Teilzeit gearbeitet hat, ist besonders von Altersarmut bedroht. | Those who worked part-time for a long time are particularly at risk of old-age poverty.
 der Ruhestand | retirement |  | Sie freut sich auf den Ruhestand, fürchtet aber auch die Leere. | She is looking forward to retirement but also fears the emptiness.
 die Pflegebedürftigkeit | need for long-term care |  | Mit dem Alter steigt das Risiko der Pflegebedürftigkeit deutlich an. | With age, the risk of needing long-term care rises markedly.
 die Zuwanderung | immigration |  | Ohne Zuwanderung würde die Zahl der Arbeitskräfte rasch sinken. | Without immigration the number of workers would fall rapidly.
-der Beitragszahler | contributor (person who pays contributions) |  | Immer weniger Beitragszahler müssen für immer mehr Rentner aufkommen. | Fewer and fewer contributors have to pay for more and more pensioners.
+der Beitragszahler | contributor (person who pays contributions) |  | Immer weniger Beitragszahler müssen für immer mehr Rentner aufkommen. | Fewer and fewer contributors have to pay for more and more retirees.
 das Renteneintrittsalter | retirement age |  | Das Renteneintrittsalter wird schrittweise auf siebenundsechzig Jahre erhöht. | The retirement age is gradually being raised to sixty-seven.
-die Erwerbstätigen | the working population, people in employment (plural) |  | Die Zahl der Erwerbstätigen war noch nie so hoch wie heute. | The number of people in employment has never been as high as it is today.
+die Erwerbstätigen | the working population, people in employment (plural) |  | Die Zahl der Erwerbstätigen erreichte 2024 einen historischen Höchststand. | The number of people in employment reached an all-time high in 2024.
 etw. finanzieren | to finance, to fund something |  | Die Reform soll über höhere Steuern finanziert werden. | The reform is to be funded through higher taxes.
 generationengerecht | fair to all generations |  | Eine generationengerechte Politik denkt auch an die, die noch nicht wählen dürfen. | A policy that is fair to all generations also thinks of those who are not yet allowed to vote.
 rüstig | sprightly, fit and active (of older people) | 👵~ | Mit fünfundachtzig ist meine Großmutter noch erstaunlich rüstig. | At eighty-five my grandmother is still astonishingly sprightly.
@@ -22,17 +22,17 @@ Wir werden alle nicht jünger. | None of us is getting any younger.
 Man ist so alt, wie man sich fühlt. | You're as old as you feel.
 Die Rechnung geht nicht mehr auf. | The numbers no longer add up.
 Das geht auf Kosten der Jüngeren. | That comes at the expense of the younger generation.
-Davon kann man kaum leben. | One can hardly live on that.
-Ich habe mein Leben lang eingezahlt. | I've paid in all my life.
+Davon kann man kaum leben. | One can hardly live on that. | Man kann davon kaum leben. // Man kann kaum davon leben.
+Ich habe mein Leben lang eingezahlt. | I've paid in all my life. | Mein Leben lang habe ich eingezahlt.
 Alt werden ist nichts für Feiglinge. | Growing old is not for cowards.
-Das Problem ist seit Langem bekannt. | The problem has long been known.
+Das Problem ist seit Langem bekannt. | The problem has long been known. | Seit Langem ist das Problem bekannt.
 #D Der letzte Arbeitstag | The last day at work | A Ronja f | B Herbert m
 A: Herbert, stimmt es, dass du Ende des Monats in den Ruhestand gehst? | Herbert, is it true that you're retiring at the end of the month?
 B: Ja, nach einundvierzig Jahren im Betrieb. Ganz wohl ist mir dabei allerdings nicht. | Yes, after forty-one years with the company. I don't feel entirely comfortable about it, though.
 A: Warum denn? Du hast es dir doch redlich verdient. | Why? You've certainly earned it.
 B: Schon, aber ich habe immer gearbeitet, ohne mir Gedanken darüber zu machen, was danach kommt. | True, but I always worked without giving any thought to what comes afterward.
 A: Ich beneide dich trotzdem. Meine Generation zahlt Beiträge, ohne dass jemand weiß, ob wir je eine vernünftige Rente bekommen. | I envy you all the same. My generation pays contributions without anyone knowing whether we'll ever get a decent pension.
-B: Das verstehe ich. Als ich anfing, kamen auf einen Rentner noch viel mehr Beitragszahler als heute. | I understand that. When I started, there were far more contributors per pensioner than today.
+B: Das verstehe ich. Als ich anfing, kamen auf einen Rentner noch viel mehr Beitragszahler als heute. | I understand that. When I started, there were far more contributors per retiree than today.
 A: Eben. Statt das Problem zu lösen, verschiebt die Politik es von Wahl zu Wahl. | Exactly. Instead of solving the problem, politicians postpone it from election to election.
 B: Vielleicht lässt es sich ja entschärfen, indem Leute wie ich freiwillig etwas länger bleiben. | Perhaps it can be eased by people like me voluntarily staying a little longer.
 A: Würdest du das denn wollen? | Would you actually want that?
@@ -53,16 +53,16 @@ c: Die Beiträge wurden angehoben, ___ die Betroffenen vorher informiert wurden.
 c: ___ mit dreiundsechzig aufzuhören, arbeitete sie bis siebzig weiter. | Indem // Dadurch // Statt | 3 | Instead of stopping at sixty-three, she went on working until seventy. | Only statt can be followed by an infinitive with zu; it names the alternative she did not choose.
 t: Die Lebenserwartung ist ___ gestiegen, dass sich die Ernährung verbessert hat. | dadurch | Life expectancy has risen because nutrition has improved. | dadurch, dass names the means or cause; dadurch can stand inside the main clause.
 t: Er ging in den Ruhestand, ohne ___ seine Nachfolge geregelt war. | dass | He retired without his succession having been arranged. | The subjects differ (er / seine Nachfolge), so an infinitive is impossible → ohne dass.
-o: Sie hilft, indem sie zuhört. | She helps by listening.
-r: Join the two sentences with one word. | Viele Rentner bleiben fit. Sie engagieren sich ehrenamtlich. | Viele Rentner bleiben fit, ___ sie sich ehrenamtlich engagieren. | indem | Many pensioners stay fit by doing volunteer work. | The second sentence names the means → indem; the verb goes to the end.
+o: Sie hilft, indem sie zuhört. | She helps by listening. | Indem sie zuhört, hilft sie.
+r: Join the two sentences so that the second names the means (by …ing). | Viele Rentner bleiben fit. Sie engagieren sich ehrenamtlich. | Viele Rentner bleiben fit, ___ sie sich ehrenamtlich engagieren. | indem | Many retirees stay fit by doing volunteer work. | The second sentence names the means → indem; the verb goes to the end.
 f: Which sentence means the same? | Er hat die Wohnung verkauft und seine Kinder nicht gefragt. | Er hat die Wohnung verkauft, ohne seine Kinder zu fragen. // Er hat die Wohnung verkauft, statt seine Kinder zu fragen. // Er hat die Wohnung verkauft, indem er seine Kinder fragte. | 1 | He sold the apartment without asking his children. | Something expected did not happen → ohne … zu (same subject).
 #R Wenn die geburtenstarken Jahrgänge gehen | When the baby boomers leave
-Deutschland altert, und zwar schneller als die meisten anderen Industrieländer. | Germany is aging, and faster than most other industrialized countries.
-Seit Jahrzehnten bringt jede Frau im Durchschnitt weniger als anderthalb Kinder zur Welt, während die Lebenserwartung stetig gestiegen ist. | For decades each woman has on average given birth to fewer than one and a half children, while life expectancy has risen steadily.
+Deutschland altert und gehört schon heute zu den ältesten Gesellschaften der Welt. | Germany is aging and is already one of the oldest societies in the world.
+Seit Jahrzehnten bringen Frauen im Durchschnitt nur etwa anderthalb Kinder zur Welt, während die Lebenserwartung stetig gestiegen ist. | For decades women have on average given birth to only about one and a half children, while life expectancy has risen steadily.
 In den kommenden Jahren gehen zudem die geburtenstarken Jahrgänge der fünfziger und sechziger Jahre in den Ruhestand. | In the coming years, moreover, the baby boomers born in the 1950s and 1960s will retire.
 Für die gesetzliche Rentenversicherung ist das eine gewaltige Belastung, denn sie beruht auf dem sogenannten Generationenvertrag. | For the statutory pension scheme this is an enormous burden, because it is based on the so-called intergenerational contract.
 Die Erwerbstätigen von heute zahlen mit ihren Beiträgen die Renten von heute und erwerben dadurch selbst einen Anspruch für später. | Today's workers pay today's pensions with their contributions and thereby acquire an entitlement of their own for later.
-Kamen Anfang der sechziger Jahre noch sechs Beitragszahler auf einen Rentner, so sind es inzwischen nur noch etwa zwei. | Whereas at the beginning of the 1960s there were still six contributors per pensioner, there are now only about two.
+Kamen Anfang der sechziger Jahre noch sechs Beitragszahler auf einen Rentner, so sind es inzwischen nur noch etwa zwei. | Whereas at the beginning of the 1960s there were still six contributors per retiree, there are now only about two.
 Wie sich das System stabilisieren lässt, ist politisch heftig umstritten. | How the system can be stabilized is the subject of fierce political dispute.
 Grundsätzlich gibt es nur wenige Stellschrauben: höhere Beiträge, niedrigere Renten, ein späteres Renteneintrittsalter oder mehr Geld aus Steuern. | In principle there are only a few levers: higher contributions, lower pensions, a later retirement age or more money from taxes.
 Jede dieser Lösungen belastet eine andere Gruppe. | Each of these solutions puts a burden on a different group.
@@ -78,18 +78,18 @@ Viele Ältere sind heute so rüstig wie nie zuvor und engagieren sich in Familie
 Eine alternde Gesellschaft ist deshalb nicht zwangsläufig eine schwache, wohl aber eine, die ihre Lasten neu verteilen muss. | An aging society is therefore not necessarily a weak one, but it is one that has to redistribute its burdens.
 ? Warum altert die deutsche Gesellschaft? | Why is German society aging? | Weil wenige Kinder geboren werden und die Menschen länger leben. // Weil viele junge Menschen auswandern. // Weil das Rentenalter gesenkt wurde. | 1
 ? Wie funktioniert der Generationenvertrag? | How does the intergenerational contract work? | Jeder spart sein Leben lang für die eigene Rente. // Die Arbeitenden von heute bezahlen die Renten von heute. // Der Staat bezahlt alle Renten aus Steuern. | 2
-? Wie hat sich das Verhältnis von Beitragszahlern zu Rentnern verändert? | How has the ratio of contributors to pensioners changed? | von zwei auf sechs // Es ist gleich geblieben. // von sechs auf etwa zwei | 3
+? Wie hat sich das Verhältnis von Beitragszahlern zu Rentnern verändert? | How has the ratio of contributors to retirees changed? | von zwei auf sechs // Es ist gleich geblieben. // von sechs auf etwa zwei | 3
 ? Was soll das Beispiel des Dachdeckers zeigen? | What is the example of the roofer meant to show? | dass Handwerker zu früh in Rente gehen // dass nicht jeder Beruf bis ins hohe Alter ausgeübt werden kann // dass Handwerker hohe Renten bekommen | 2
 ? Wie beurteilt der Text die alternde Gesellschaft am Ende? | How does the text assess the aging society at the end? | nicht nur als Problem, sondern auch als Gewinn // als unlösbare Krise // als Folge falscher Zuwanderungspolitik | 1
 #S
 Die Gesellschaft wird immer älter. | Society is getting older and older.
-Er geht nächstes Jahr in den Ruhestand. | He is retiring next year.
+Er geht nächstes Jahr in den Ruhestand. | He is retiring next year. | Nächstes Jahr geht er in den Ruhestand.
 Die Lebenserwartung ist deutlich gestiegen. | Life expectancy has risen markedly.
-Viele fürchten sich vor Altersarmut. | Many are afraid of old-age poverty.
+Viele fürchten sich vor Altersarmut. | Many are afraid of old-age poverty. | Vor Altersarmut fürchten sich viele.
 Wer finanziert die Renten von morgen? | Who will fund tomorrow's pensions?
-Sie bleibt fit, indem sie viel wandert. | She stays fit by hiking a lot.
+Sie bleibt fit, indem sie viel wandert. | She stays fit by hiking a lot. | Indem sie viel wandert, bleibt sie fit.
 Das Renteneintrittsalter wurde angehoben. | The retirement age was raised.
-Ohne Zuwanderung fehlen bald Arbeitskräfte. | Without immigration there will soon be a shortage of workers.
+Ohne Zuwanderung fehlen bald Arbeitskräfte. | Without immigration there will soon be a shortage of workers. | Bald fehlen ohne Zuwanderung Arbeitskräfte. // Arbeitskräfte fehlen ohne Zuwanderung bald. // Ohne Zuwanderung fehlen Arbeitskräfte bald.
 #K Jung und Alt | Young and old
 Die Alterung der Gesellschaft wird oft nur als Problem beschrieben. | The aging of society is often described only as a problem.
 Ich sehe darin auch eine Chance, sofern wir die Lasten gerecht verteilen. | I also see an opportunity in it, provided that we share the burdens fairly.
@@ -98,15 +98,15 @@ Ebenso wenig darf man Menschen, die jahrzehntelang gearbeitet haben, die Rente k
 Sinnvoll wäre es, den Übergang in den Ruhestand flexibler zu gestalten. | It would make sense to make the transition to retirement more flexible.
 Wer kann und möchte, sollte länger arbeiten dürfen, ohne dafür bestraft zu werden. | Those who can and want to should be allowed to work longer without being penalized for it.
 Generationengerecht ist eine Lösung nur dann, wenn beide Seiten etwas beitragen. | A solution is fair to all generations only if both sides contribute something.
-? Wie ist das Verhältnis zwischen den Generationen in Ihrer Familie? | What is the relationship between the generations like in your family? | In meiner Familie leben drei Generationen eng zusammen. Die Großeltern helfen bei der Kinderbetreuung, und wir unterstützen sie, indem wir Einkäufe und Arztbesuche übernehmen. | In my family three generations live closely together. The grandparents help with childcare, and we support them by taking care of shopping and visits to the doctor. | indem · die Generation
-? Sollten die Menschen länger arbeiten? | Should people work longer? | Das hängt meiner Meinung nach stark vom Beruf ab. Wer im Büro arbeitet, kann oft länger bleiben, während körperlich schwere Arbeit das kaum zulässt. | In my opinion that depends heavily on the occupation. Those who work in an office can often stay longer, whereas physically hard work hardly permits it. | das Renteneintrittsalter · körperlich
+? Wie ist das Verhältnis zwischen den Generationen in Ihrer Familie? | What is the relationship between the generations like in your family? | In meiner Familie leben drei Generationen eng zusammen. Die Großeltern helfen bei der Kinderbetreuung, und wir unterstützen sie, indem wir für sie einkaufen und sie zum Arzt begleiten. | In my family three generations live closely together. The grandparents help with childcare, and we support them by doing their shopping and taking them to the doctor. | indem · die Generation
+? Sollten die Menschen länger arbeiten? | Should people work longer? | Das hängt meiner Meinung nach stark vom Beruf ab. Wer im Büro arbeitet, kann oft länger bleiben, während körperlich schwere Arbeit das kaum zulässt. | In my opinion that depends heavily on the occupation. Those who work in an office can often stay longer, whereas physically hard work hardly permits it. | abhängen von · körperlich
 ? Wie möchten Sie im Alter leben? | How would you like to live in old age? | Ich möchte möglichst lange selbstständig bleiben, statt auf fremde Hilfe angewiesen zu sein. Deshalb versuche ich schon jetzt, gesund zu leben und Freundschaften zu pflegen. | I would like to remain independent for as long as possible instead of depending on other people's help. That is why I am already trying to live healthily and to cultivate friendships. | selbstständig · statt … zu
 
 @ C1 u20 🧠 Gehirn und Lernen | The brain and learning
 G Explain how memory works and why we forget | Describe and recommend effective ways of learning | Use es and da(r)- to announce a following clause
 #W
 das Gedächtnis | memory | 🧠~ | Mit zunehmendem Alter lässt das Gedächtnis für Namen nach. | With increasing age, memory for names declines.
-die Nervenzelle | nerve cell, neuron |  | Das menschliche Gehirn besteht aus etwa 86 Milliarden Nervenzellen. | The human brain consists of about 86 billion nerve cells.
+die Nervenzelle | nerve cell, neuron |  | Das menschliche Gehirn enthält etwa 86 Milliarden Nervenzellen. | The human brain contains about 86 billion nerve cells.
 die Aufmerksamkeit | attention |  | Nach zwanzig Minuten lässt die Aufmerksamkeit der Zuhörer spürbar nach. | After twenty minutes the listeners' attention flags noticeably.
 die Wahrnehmung | perception |  | Unsere Wahrnehmung filtert den größten Teil aller Eindrücke heraus. | Our perception filters out the majority of all impressions.
 sich (D) etw. einprägen | to memorize something, to commit something to memory |  | Zahlen kann ich mir nur schwer einprägen. | I find it hard to memorize numbers.
@@ -122,14 +122,14 @@ die Lernstrategie | learning strategy |  | Eine wirksame Lernstrategie besteht d
 kognitiv | cognitive |  | Bewegung verbessert nachweislich die kognitive Leistung. | Exercise demonstrably improves cognitive performance.
 die Eselsbrücke | mnemonic, memory aid |  | Mit einer Eselsbrücke merke ich mir die Reihenfolge der Planeten. | I use a mnemonic to remember the order of the planets.
 #P
-Das kann ich mir einfach nicht merken. | I just can't remember that.
-Es liegt mir auf der Zunge. | It's on the tip of my tongue.
+Das kann ich mir einfach nicht merken. | I just can't remember that. | Ich kann mir das einfach nicht merken.
+Es liegt mir auf der Zunge. | It's on the tip of my tongue. | Mir liegt es auf der Zunge.
 Ich hatte einen Blackout. | My mind went blank.
 Das ist reine Übungssache. | That is purely a matter of practice.
 Das geht zum einen Ohr rein und zum anderen wieder raus. | It goes in one ear and out the other.
-Jetzt fällt es mir wieder ein. | Now it's coming back to me.
-Ich kann mich beim besten Willen nicht erinnern. | I can't remember for the life of me.
-Darüber muss ich eine Nacht schlafen. | I have to sleep on it.
+Jetzt fällt es mir wieder ein. | Now it's coming back to me. | Es fällt mir jetzt wieder ein.
+Ich kann mich beim besten Willen nicht erinnern. | I can't remember for the life of me. | Beim besten Willen kann ich mich nicht erinnern.
+Darüber muss ich eine Nacht schlafen. | I have to sleep on it. | Ich muss eine Nacht darüber schlafen. // Ich muss darüber eine Nacht schlafen.
 #D Vor der Prüfung | Before the exam | A Marlene f | B Laurin m
 A: Laurin, du siehst furchtbar aus. Hast du etwa die ganze Nacht gelernt? | Laurin, you look terrible. Don't tell me you studied all night?
 B: Bis vier Uhr morgens. Übermorgen ist die Anatomieprüfung, und ich kann mir die Namen der Nerven einfach nicht einprägen. | Until four in the morning. The anatomy exam is the day after tomorrow, and I just can't memorize the names of the nerves.
@@ -158,7 +158,7 @@ c: Dass man sich so wenig merkt, liegt häufig ___, dass man abgelenkt ist. | da
 c: Ich finde ___ erstaunlich, wie viel sich das Gehirn merken kann. | darüber // dabei // es | 3 | I find it astonishing how much the brain can remember. | The clause is the object of finden → it is announced by es.
 t: Achten Sie ___, vor einer Prüfung ausreichend zu schlafen. | darauf | Make sure you get enough sleep before an exam. | achten auf → darauf before the infinitive clause.
 t: ___ ist kaum zu glauben, dass wir jede Nacht mehrere Stunden träumen. | Es | It is hard to believe that we dream for several hours every night. | The dass-clause is the subject; es holds its place at the beginning.
-o: Darauf kommt es an. | That is what matters.
+o: Darauf kommt es an. | That is what matters. | Es kommt darauf an.
 r: Put the dass-clause first. | Es ist kein Geheimnis, dass Bewegung dem Gehirn guttut. | Dass Bewegung dem Gehirn guttut, ___ kein Geheimnis. | ist | That exercise is good for the brain is no secret. | When the dass-clause comes first, the placeholder es disappears and the verb follows directly.
 f: Which sentence is correct? | Eine Studentin beschreibt ihre Gewohnheiten. | Ich habe mich daran gewöhnt, jeden Abend zwanzig Minuten zu wiederholen. // Ich habe mich darauf gewöhnt, jeden Abend zwanzig Minuten zu wiederholen. // Ich habe mich es gewöhnt, jeden Abend zwanzig Minuten zu wiederholen. | 1 | I have gotten used to reviewing for twenty minutes every evening. | sich gewöhnen an → daran.
 #R Warum wir vergessen und wie wir behalten | Why we forget and how we remember
@@ -176,7 +176,7 @@ Eine zentrale Rolle spielt außerdem der Schlaf. | Sleep also plays a central ro
 Während wir schlafen, werden die Eindrücke des Tages geordnet und ins Langzeitgedächtnis übertragen. | While we sleep, the day's impressions are sorted and transferred to long-term memory.
 Wer die Nacht vor der Prüfung durchlernt, schadet sich daher doppelt: Er ist unkonzentriert und hat das Gelernte schlechter gespeichert. | Those who study through the night before the exam therefore harm themselves twice over: they are unfocused and have stored what they learned less well.
 Unterschätzt wird schließlich die Wirkung von Ablenkung. | Finally, the effect of distraction is underestimated.
-Versuche haben gezeigt, dass schon ein ausgeschaltetes Handy auf dem Tisch die Aufmerksamkeit messbar verringert. | Experiments have shown that even a switched-off cell phone on the table measurably reduces attention.
+Einer viel zitierten Studie zufolge verringert schon ein ausgeschaltetes Handy auf dem Tisch die geistige Leistungsfähigkeit. | According to a much-cited study, even a switched-off cell phone on the table reduces mental performance.
 Das Gehirn kann sich nämlich nicht zwei anspruchsvollen Aufgaben gleichzeitig widmen, es springt lediglich rasch zwischen ihnen hin und her. | The brain cannot devote itself to two demanding tasks at once; it merely jumps back and forth between them quickly.
 Hilfreich ist es dagegen, Neues mit bereits Bekanntem zu verknüpfen, etwa durch Bilder, Beispiele oder eine Eselsbrücke. | It is helpful, by contrast, to link new things with what is already known, for instance through images, examples or a mnemonic.
 Erfolgreiches Lernen hängt also weniger von Begabung ab als davon, ob man die Arbeitsweise des eigenen Gehirns kennt. | Successful learning therefore depends less on talent than on whether you know how your own brain works.
@@ -186,14 +186,14 @@ Erfolgreiches Lernen hängt also weniger von Begabung ab als davon, ob man die A
 ? Was passiert, wenn man die Nacht vor der Prüfung durchlernt? | What happens if you study through the night before the exam? | Man ist unkonzentriert und behält weniger. // Man behält mehr, ist aber müde. // Es hat keine Auswirkungen. | 1
 ? Welche Schlussfolgerung zieht der Text? | What conclusion does the text draw? | Begabung ist das Wichtigste. // Wer weiß, wie das Gehirn arbeitet, lernt erfolgreicher. // Lernen mit dem Handy ist besonders wirksam. | 2
 #S
-Ich kann mir Namen schlecht merken. | I'm bad at remembering names.
-Das Gedächtnis lässt im Alter nach. | Memory declines in old age.
-Schlaf ist wichtig für das Lernen. | Sleep is important for learning.
-Es kommt auf die Wiederholung an. | It all depends on reviewing.
+Ich kann mir Namen schlecht merken. | I'm bad at remembering names. | Namen kann ich mir schlecht merken.
+Das Gedächtnis lässt im Alter nach. | Memory declines in old age. | Im Alter lässt das Gedächtnis nach.
+Schlaf ist wichtig für das Lernen. | Sleep is important for learning. | Schlaf ist für das Lernen wichtig. // Für das Lernen ist Schlaf wichtig.
+Es kommt auf die Wiederholung an. | It all depends on reviewing. | Auf die Wiederholung kommt es an.
 Ich habe eine gute Eselsbrücke. | I have a good mnemonic.
 Das Handy ist eine ständige Ablenkung. | The cell phone is a constant distraction.
 Achte darauf, regelmäßig Pausen zu machen. | Make sure you take regular breaks.
-Neues sollte man mit Bekanntem verknüpfen. | New things should be linked with what is already known.
+Neues sollte man mit Bekanntem verknüpfen. | New things should be linked with what is already known. | Man sollte Neues mit Bekanntem verknüpfen.
 #K So lerne ich | How I learn
 Früher habe ich vor Prüfungen nächtelang gelernt und trotzdem vieles vergessen. | I used to study night after night before exams and still forgot a great deal.
 Inzwischen achte ich darauf, den Stoff auf mehrere Wochen zu verteilen. | Now I make sure to spread the material over several weeks.
@@ -203,5 +203,5 @@ Neue Wörter verknüpfe ich mit Bildern oder kleinen Geschichten. | I link new w
 Es fällt mir schwer, das Handy wegzulegen, aber es lohnt sich. | I find it hard to put the phone away, but it is worth it.
 Am meisten hat mich überrascht, wie sehr ausreichender Schlaf das Gedächtnis stärkt. | What surprised me most was how much sufficient sleep strengthens memory.
 ? Wie lernen Sie neue Wörter? | How do you learn new words? | Ich schreibe neue Wörter mit einem Beispielsatz auf und wiederhole sie nach einem, drei und sieben Tagen. Außerdem achte ich darauf, sie möglichst bald in einem Gespräch zu verwenden. | I write down new words with an example sentence and review them after one, three and seven days. I also make sure to use them in a conversation as soon as possible. | achten auf · wiederholen
-? Was lenkt Sie beim Lernen ab, und was tun Sie dagegen? | What distracts you when studying, and what do you do about it? | Am stärksten lenkt mich mein Handy ab. Deshalb lege ich es in ein anderes Zimmer, bevor ich anfange, und es ist erstaunlich, wie viel ruhiger ich dann arbeite. | My phone distracts me most. That is why I put it in another room before I start, and it is astonishing how much more calmly I then work. | die Ablenkung · es ist erstaunlich
-? Kennen Sie eine gute Eselsbrücke? | Do you know a good mnemonic? | Um mir den Artikel eines Wortes einzuprägen, stelle ich mir das Ding in einer bestimmten Farbe vor. Maskuline Wörter sind bei mir blau, also sehe ich einen blauen Tisch vor mir. | To memorize the article of a word, I picture the thing in a particular color. Masculine words are blue for me, so I see a blue table in front of me. | die Eselsbrücke · sich einprägen
+? Was lenkt Sie beim Lernen ab, und was tun Sie dagegen? | What distracts you when studying, and what do you do about it? | Am stärksten lenkt mich mein Handy ab. Deshalb lege ich es in ein anderes Zimmer, bevor ich anfange, und es ist erstaunlich, wie viel ruhiger ich dann arbeite. | My phone distracts me most. That is why I put it in another room before I start, and it is astonishing how much more calmly I then work. | ablenken · es ist erstaunlich
+? Kennen Sie eine gute Eselsbrücke? | Do you know a good mnemonic? | Um mir den Artikel eines Wortes einzuprägen, stelle ich mir das Ding in einer bestimmten Farbe vor. Maskuline Wörter sind bei mir blau, also sehe ich einen blauen Tisch vor mir. | To memorize the article of a word, I picture the thing in a particular color. Masculine words are blue for me, so I see a blue table in front of me. | sich etw. einprägen · sich etw. vorstellen
