@@ -115,7 +115,7 @@
     {
       "id": "w11",
       "t": "verderben",
-      "s": "to go bad, to spoil",
+      "s": "to go bad, to spoil (verdirbt, verdarb, ist verdorben)",
       "emoji": "",
       "ex": {
         "t": "Im Sommer verdirbt Milch ohne Kühlschrank sehr schnell.",
@@ -188,7 +188,10 @@
     {
       "id": "p03",
       "t": "Ich bin schon satt, danke.",
-      "s": "I'm already full, thank you."
+      "s": "I'm already full, thank you.",
+      "alts": [
+        "Danke, ich bin schon satt."
+      ]
     },
     {
       "id": "p04",
@@ -198,7 +201,10 @@
     {
       "id": "p05",
       "t": "Das Essen ist mir zu scharf.",
-      "s": "The food is too spicy for me."
+      "s": "The food is too spicy for me.",
+      "alts": [
+        "Mir ist das Essen zu scharf."
+      ]
     },
     {
       "id": "p06",
@@ -303,7 +309,7 @@
         },
         {
           "t": "Ich habe die Einkäufe im Auto gelassen.",
-          "s": "I left the shopping in the car."
+          "s": "I left the groceries in the car."
         },
         {
           "t": "Sie hat sich die Haare schneiden lassen.",
@@ -368,7 +374,11 @@
         {
           "type": "order",
           "t": "Lass mich bitte das Gemüse schneiden.",
-          "s": "Please let me cut the vegetables."
+          "s": "Please let me cut the vegetables.",
+          "alts": [
+            "Lass mich das Gemüse bitte schneiden.",
+            "Bitte lass mich das Gemüse schneiden."
+          ]
         },
         {
           "type": "type",
@@ -436,8 +446,8 @@
         "s": "The reasons are well known: people buy too much, cook portions that are too big or forget the supplies in the fridge."
       },
       {
-        "t": "Ein großes Missverständnis ist außerdem das Mindesthaltbarkeitsdatum.",
-        "s": "Another big misunderstanding is the best-before date."
+        "t": "Ein großes Missverständnis gibt es außerdem beim Mindesthaltbarkeitsdatum.",
+        "s": "There is also a big misunderstanding about the best-before date."
       },
       {
         "t": "Viele Menschen glauben, dass ein Joghurt nach diesem Datum sofort verdorben ist.",
@@ -574,7 +584,10 @@
     },
     {
       "t": "Der Fisch ist leider verdorben.",
-      "s": "Unfortunately, the fish has gone bad."
+      "s": "Unfortunately, the fish has gone bad.",
+      "alts": [
+        "Leider ist der Fisch verdorben."
+      ]
     },
     {
       "t": "Nudeln sind lange haltbar.",
@@ -582,7 +595,10 @@
     },
     {
       "t": "Ich kaufe am liebsten regional ein.",
-      "s": "I prefer to buy local products."
+      "s": "I prefer to buy local products.",
+      "alts": [
+        "Am liebsten kaufe ich regional ein."
+      ]
     },
     {
       "t": "Lass die Soße nicht zu lange kochen.",
@@ -590,7 +606,11 @@
     },
     {
       "t": "Als Beilage nehme ich einen Salat.",
-      "s": "I'll have a salad as a side dish."
+      "s": "I'll have a salad as a side dish.",
+      "alts": [
+        "Ich nehme als Beilage einen Salat.",
+        "Ich nehme einen Salat als Beilage."
+      ]
     }
   ],
   "speaking": {
@@ -624,8 +644,8 @@
         "s": "At the end I season the stew with salt, pepper and lemon."
       },
       {
-        "t": "Dazu esse ich am liebsten frisches Brot als Beilage.",
-        "s": "I like to eat fresh bread with it as a side dish."
+        "t": "Dazu esse ich am liebsten frisches Brot.",
+        "s": "I like to eat fresh bread with it."
       }
     ],
     "prompts": [
@@ -643,10 +663,10 @@
       {
         "q": {
           "t": "Was tun Sie gegen Lebensmittelverschwendung?",
-          "s": "What do you do against food waste?"
+          "s": "What do you do to avoid food waste?"
         },
         "a": {
-          "t": "Ich schreibe vor dem Einkaufen immer einen Zettel und kaufe nur, was ich brauche. Reste friere ich ein, damit nichts verdirbt.",
+          "t": "Ich schreibe vor dem Einkaufen immer einen Einkaufszettel und kaufe nur, was ich brauche. Reste friere ich ein, damit nichts verdirbt.",
           "s": "I always write a list before shopping and buy only what I need. I freeze leftovers so that nothing goes bad."
         },
         "h": "der Einkaufszettel · einfrieren · verderben"

@@ -119,7 +119,7 @@
       "emoji": "",
       "ex": {
         "t": "Die Gemeinde baut im nächsten Jahr einen neuen Kindergarten.",
-        "s": "The municipality is building a new kindergarten next year."
+        "s": "The municipality is building a new preschool next year."
       }
     },
     {
@@ -192,22 +192,34 @@
     {
       "id": "p04",
       "t": "Hier ist nichts los.",
-      "s": "Nothing is going on here."
+      "s": "Nothing is going on here.",
+      "alts": [
+        "Nichts ist hier los."
+      ]
     },
     {
       "id": "p05",
       "t": "Man ist auf das Auto angewiesen.",
-      "s": "You depend on the car."
+      "s": "You depend on the car.",
+      "alts": [
+        "Auf das Auto ist man angewiesen."
+      ]
     },
     {
       "id": "p06",
       "t": "Alles ist zu Fuß erreichbar.",
-      "s": "Everything is within walking distance."
+      "s": "Everything is within walking distance.",
+      "alts": [
+        "Zu Fuß ist alles erreichbar."
+      ]
     },
     {
       "id": "p07",
       "t": "Dafür ist die Miete viel günstiger.",
-      "s": "On the other hand, the rent is much cheaper."
+      "s": "On the other hand, the rent is much cheaper.",
+      "alts": [
+        "Die Miete ist dafür viel günstiger."
+      ]
     },
     {
       "id": "p08",
@@ -298,7 +310,7 @@
         },
         {
           "t": "Unser Vorort ist genauso gut angebunden wie die Innenstadt.",
-          "s": "Our suburb is just as well connected as the city center."
+          "s": "Our suburb is just as well connected as downtown."
         },
         {
           "t": "Immer mehr junge Leute ziehen in die Großstädte.",
@@ -343,7 +355,7 @@
             "immer"
           ],
           "answer": 2,
-          "s": "The rents in the city center are getting higher and higher.",
+          "s": "Rents downtown are getting higher and higher.",
           "why": "immer + comparative = more and more."
         },
         {
@@ -369,7 +381,11 @@
         {
           "type": "order",
           "t": "Auf dem Land ist es am ruhigsten.",
-          "s": "It is quietest in the countryside."
+          "s": "It is quietest in the countryside.",
+          "alts": [
+            "Am ruhigsten ist es auf dem Land.",
+            "Es ist auf dem Land am ruhigsten."
+          ]
         },
         {
           "type": "type",
@@ -379,7 +395,8 @@
           "answer": [
             "günstiger",
             "billiger",
-            "preiswerter"
+            "preiswerter",
+            "weniger teuer"
           ],
           "s": "The small town is cheaper than the big city.",
           "why": "nicht so teuer wie = cheaper than: comparative + als."
@@ -587,7 +604,10 @@
     },
     {
       "t": "Auf dem Land ist es ruhiger als hier.",
-      "s": "It is quieter in the countryside than here."
+      "s": "It is quieter in the countryside than here.",
+      "alts": [
+        "Es ist auf dem Land ruhiger als hier."
+      ]
     },
     {
       "t": "Die Mieten werden immer höher.",
@@ -595,19 +615,31 @@
     },
     {
       "t": "Ich mag die Hektik der Stadt nicht.",
-      "s": "I don't like the hustle and bustle of the city."
+      "s": "I don't like the hustle and bustle of the city.",
+      "alts": [
+        "Die Hektik der Stadt mag ich nicht."
+      ]
     },
     {
       "t": "Das Dorf hat nur achthundert Einwohner.",
-      "s": "The village has only eight hundred inhabitants."
+      "s": "The village has only eight hundred inhabitants.",
+      "alts": [
+        "Nur achthundert Einwohner hat das Dorf."
+      ]
     },
     {
       "t": "Die Lebensqualität ist hier sehr hoch.",
-      "s": "The quality of life is very high here."
+      "s": "The quality of life is very high here.",
+      "alts": [
+        "Hier ist die Lebensqualität sehr hoch."
+      ]
     },
     {
       "t": "Wir suchen ein Grundstück am Stadtrand.",
-      "s": "We are looking for a plot of land on the outskirts."
+      "s": "We are looking for a plot of land on the outskirts.",
+      "alts": [
+        "Wir suchen am Stadtrand ein Grundstück."
+      ]
     }
   ],
   "speaking": {

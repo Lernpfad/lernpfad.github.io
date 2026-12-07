@@ -15,7 +15,7 @@
     {
       "id": "w01",
       "t": "die Stimmung",
-      "s": "mood, atmosphere",
+      "s": "atmosphere, mood (in a group or place)",
       "emoji": "",
       "ex": {
         "t": "Nach der guten Nachricht war die Stimmung im ganzen Büro ausgezeichnet.",
@@ -25,7 +25,7 @@
     {
       "id": "w02",
       "t": "die Laune",
-      "s": "mood (of one person); gute / schlechte Laune haben = to be in a good / bad mood",
+      "s": "a person's mood, temper; gute / schlechte Laune haben = to be in a good / bad mood",
       "emoji": "",
       "ex": {
         "t": "Morgens vor dem ersten Kaffee hat mein Bruder immer schlechte Laune.",
@@ -69,7 +69,7 @@
       "emoji": "",
       "ex": {
         "t": "Sie ist sehr ehrgeizig und will in zwei Jahren Abteilungsleiterin sein.",
-        "s": "She is very ambitious and wants to be head of department in two years."
+        "s": "She is very ambitious and wants to be department head in two years."
       }
     },
     {
@@ -79,7 +79,7 @@
       "emoji": "",
       "ex": {
         "t": "Als Kind war ich so schüchtern, dass ich in der Schule kaum gesprochen habe.",
-        "s": "As a child I was so shy that I hardly spoke at school."
+        "s": "As a child I was so shy that I hardly spoke in school."
       }
     },
     {
@@ -177,22 +177,35 @@
     {
       "id": "p01",
       "t": "Ich bin gerade nicht gut drauf.",
-      "s": "I'm not in a good mood right now."
+      "s": "I'm not in a good mood right now.",
+      "alts": [
+        "Gerade bin ich nicht gut drauf."
+      ]
     },
     {
       "id": "p02",
       "t": "Das hat mich wirklich gefreut.",
-      "s": "That really made me happy."
+      "s": "That really made me happy.",
+      "alts": [
+        "Mich hat das wirklich gefreut."
+      ]
     },
     {
       "id": "p03",
       "t": "Das geht mir auf die Nerven.",
-      "s": "That gets on my nerves."
+      "s": "That gets on my nerves.",
+      "alts": [
+        "Mir geht das auf die Nerven."
+      ]
     },
     {
       "id": "p04",
       "t": "Ich mache mir Sorgen um dich.",
-      "s": "I'm worried about you."
+      "s": "I'm worried about you.",
+      "alts": [
+        "Um dich mache ich mir Sorgen.",
+        "Ich mache mir um dich Sorgen."
+      ]
     },
     {
       "id": "p05",
@@ -202,12 +215,19 @@
     {
       "id": "p06",
       "t": "Da fällt mir ein Stein vom Herzen.",
-      "s": "That's a load off my mind."
+      "s": "That's a load off my mind.",
+      "alts": [
+        "Mir fällt da ein Stein vom Herzen."
+      ]
     },
     {
       "id": "p07",
       "t": "Ich an deiner Stelle wäre auch sauer.",
-      "s": "If I were you, I'd be angry too."
+      "s": "If I were you, I'd be angry too.",
+      "alts": [
+        "An deiner Stelle wäre ich auch sauer.",
+        "Ich wäre an deiner Stelle auch sauer."
+      ]
     },
     {
       "id": "p08",
@@ -350,7 +370,8 @@
           "type": "type",
           "t": "Ich wünsche dir alles ___ zum Geburtstag!",
           "answer": [
-            "Gute"
+            "Gute",
+            "Liebe"
           ],
           "s": "I wish you all the best for your birthday!",
           "why": "After alles the adjective noun ends in -e → alles Gute."
@@ -368,7 +389,10 @@
         {
           "type": "order",
           "t": "Das Wichtigste ist die Gesundheit.",
-          "s": "The most important thing is health."
+          "s": "The most important thing is health.",
+          "alts": [
+            "Die Gesundheit ist das Wichtigste."
+          ]
         },
         {
           "type": "type",
@@ -570,19 +594,31 @@
   "sentences": [
     {
       "t": "Ich habe heute richtig gute Laune.",
-      "s": "I'm in a really good mood today."
+      "s": "I'm in a really good mood today.",
+      "alts": [
+        "Heute habe ich richtig gute Laune."
+      ]
     },
     {
       "t": "Sie ist geduldig und zuverlässig.",
-      "s": "She is patient and reliable."
+      "s": "She is patient and reliable.",
+      "alts": [
+        "Sie ist zuverlässig und geduldig."
+      ]
     },
     {
       "t": "Reg dich bitte nicht so auf!",
-      "s": "Please don't get so upset!"
+      "s": "Please don't get so upset!",
+      "alts": [
+        "Bitte reg dich nicht so auf!"
+      ]
     },
     {
       "t": "Er war von dem Konzert begeistert.",
-      "s": "He was thrilled by the concert."
+      "s": "He was thrilled by the concert.",
+      "alts": [
+        "Er war begeistert von dem Konzert."
+      ]
     },
     {
       "t": "Wir waren alle sehr erleichtert.",
@@ -594,11 +630,18 @@
     },
     {
       "t": "Sei nicht neidisch auf deine Schwester.",
-      "s": "Don't be envious of your sister."
+      "s": "Don't be envious of your sister.",
+      "alts": [
+        "Sei auf deine Schwester nicht neidisch.",
+        "Sei nicht auf deine Schwester neidisch."
+      ]
     },
     {
       "t": "Ich wünsche dir alles Gute.",
-      "s": "I wish you all the best."
+      "s": "I wish you all the best.",
+      "alts": [
+        "Alles Gute wünsche ich dir."
+      ]
     }
   ],
   "speaking": {
@@ -668,7 +711,7 @@
           "t": "Letztes Jahr hatte ich eine wichtige Prüfung. Als ich erfuhr, dass ich bestanden hatte, fiel mir ein Stein vom Herzen.",
           "s": "Last year I had an important exam. When I learned that I had passed, it was a load off my mind."
         },
-        "h": "erleichtert · ein Stein vom Herzen"
+        "h": "bestehen · ein Stein vom Herzen"
       }
     ]
   }

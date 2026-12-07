@@ -148,11 +148,11 @@
     {
       "id": "w14",
       "t": "Geld wechseln",
-      "s": "to change money",
+      "s": "to exchange money",
       "emoji": "",
       "ex": {
         "t": "Ich muss am Flughafen noch Geld wechseln.",
-        "s": "I still have to change money at the airport."
+        "s": "I still have to exchange money at the airport."
       }
     },
     {
@@ -180,7 +180,11 @@
     {
       "id": "p01",
       "t": "Ich bin zum ersten Mal hier.",
-      "s": "It's my first time here."
+      "s": "It's my first time here.",
+      "alts": [
+        "Ich bin hier zum ersten Mal.",
+        "Zum ersten Mal bin ich hier."
+      ]
     },
     {
       "id": "p02",
@@ -190,32 +194,51 @@
     {
       "id": "p03",
       "t": "Ist das bei Ihnen so üblich?",
-      "s": "Is that customary where you live?"
+      "s": "Is that customary where you live?",
+      "alts": [
+        "Ist das so üblich bei Ihnen?"
+      ]
     },
     {
       "id": "p04",
       "t": "Das ist bei uns ganz anders.",
-      "s": "That's completely different where I come from."
+      "s": "That's completely different where I come from.",
+      "alts": [
+        "Bei uns ist das ganz anders."
+      ]
     },
     {
       "id": "p05",
       "t": "Ich möchte niemanden beleidigen.",
-      "s": "I don't want to offend anyone."
+      "s": "I don't want to offend anyone.",
+      "alts": [
+        "Niemanden möchte ich beleidigen."
+      ]
     },
     {
       "id": "p06",
       "t": "Wir haben uns mit Händen und Füßen verständigt.",
-      "s": "We communicated with gestures."
+      "s": "We communicated with gestures.",
+      "alts": [
+        "Mit Händen und Füßen haben wir uns verständigt."
+      ]
     },
     {
       "id": "p07",
       "t": "Daran muss ich mich erst gewöhnen.",
-      "s": "I have to get used to that first."
+      "s": "I have to get used to that first.",
+      "alts": [
+        "Ich muss mich erst daran gewöhnen.",
+        "Ich muss mich daran erst gewöhnen."
+      ]
     },
     {
       "id": "p08",
       "t": "Ich habe mich sofort wie zu Hause gefühlt.",
-      "s": "I felt at home right away."
+      "s": "I felt at home right away.",
+      "alts": [
+        "Sofort habe ich mich wie zu Hause gefühlt."
+      ]
     }
   ],
   "dialogue": {
@@ -241,7 +264,7 @@
       },
       {
         "sp": "B",
-        "t": "Unglaublich. Ich blieb erst drei Monate in Toronto und zog dann in ein abgelegenes Dorf im Norden.",
+        "t": "Unglaublich. Ich bin erst drei Monate in Toronto geblieben und dann in ein abgelegenes Dorf im Norden gezogen.",
         "s": "Incredible. I first stayed in Toronto for three months and then moved to a remote village in the north."
       },
       {
@@ -257,21 +280,27 @@
       {
         "sp": "A",
         "t": "Was war denn der größte Kulturschock für dich?",
-        "s": "What was the biggest culture shock for you?"
+        "s": "What was the biggest culture shock for you?",
+        "alts": [
+          "Was war denn für dich der größte Kulturschock?"
+        ]
       },
       {
         "sp": "B",
-        "t": "Die Entfernungen! Zum nächsten Supermarkt fuhren wir fast zwei Stunden.",
+        "t": "Die Entfernungen! Zum nächsten Supermarkt sind wir fast zwei Stunden gefahren.",
         "s": "The distances! We drove almost two hours to the nearest supermarket."
       },
       {
         "sp": "A",
         "t": "Und wie waren die Menschen dort?",
-        "s": "And what were the people there like?"
+        "s": "And what were the people there like?",
+        "alts": [
+          "Und wie waren dort die Menschen?"
+        ]
       },
       {
         "sp": "B",
-        "t": "Sehr herzlich. Die Nachbarn luden mich gleich am ersten Abend zum Essen ein.",
+        "t": "Sehr herzlich. Die Nachbarn haben mich gleich am ersten Abend zum Essen eingeladen.",
         "s": "Very warm. The neighbors invited me to dinner on the very first evening."
       },
       {
@@ -372,7 +401,11 @@
         {
           "type": "order",
           "t": "Wir blieben drei Wochen in Istanbul.",
-          "s": "We stayed in Istanbul for three weeks."
+          "s": "We stayed in Istanbul for three weeks.",
+          "alts": [
+            "Drei Wochen blieben wir in Istanbul.",
+            "Wir blieben in Istanbul drei Wochen."
+          ]
         },
         {
           "type": "type",
@@ -482,8 +515,8 @@
         "s": "An elderly woman noticed that Lea needed help and spoke to her in Persian."
       },
       {
-        "t": "Die beiden verstanden kein Wort voneinander und verständigten sich mit Händen und Füßen.",
-        "s": "The two didn't understand a word the other said and communicated with gestures."
+        "t": "Keine verstand die Sprache der anderen, und so verständigten sie sich mit Händen und Füßen.",
+        "s": "Neither understood the other's language, so they communicated with gestures."
       },
       {
         "t": "Statt ihr nur den Weg zu zeigen, nahm die Frau sie mit zu sich nach Hause.",
@@ -596,19 +629,29 @@
     },
     {
       "t": "Ich hatte am Anfang großes Heimweh.",
-      "s": "At first I was very homesick."
+      "s": "At first I was very homesick.",
+      "alts": [
+        "Am Anfang hatte ich großes Heimweh."
+      ]
     },
     {
       "t": "Wir blieben eine Woche in Lissabon.",
-      "s": "We stayed in Lisbon for a week."
+      "s": "We stayed in Lisbon for a week.",
+      "alts": [
+        "Eine Woche blieben wir in Lissabon.",
+        "Wir blieben in Lissabon eine Woche."
+      ]
     },
     {
       "t": "Wo kann ich hier Geld wechseln?",
-      "s": "Where can I change money here?"
+      "s": "Where can I exchange money here?"
     },
     {
       "t": "Für dieses Land brauchen Sie ein Visum.",
-      "s": "You need a visa for this country."
+      "s": "You need a visa for this country.",
+      "alts": [
+        "Sie brauchen für dieses Land ein Visum."
+      ]
     },
     {
       "t": "Die Reise war ein echtes Abenteuer.",
@@ -626,12 +669,12 @@
   "speaking": {
     "title": {
       "t": "Meine schönste Reise",
-      "s": "My most beautiful trip"
+      "s": "My best trip"
     },
     "lines": [
       {
         "t": "Meine schönste Reise machte ich vor drei Jahren nach Portugal.",
-        "s": "I took my most beautiful trip three years ago, to Portugal."
+        "s": "I took my best trip three years ago, to Portugal."
       },
       {
         "t": "Ich flog zuerst nach Lissabon und fuhr dann mit dem Zug an die Küste.",

@@ -100,7 +100,7 @@
       "emoji": "",
       "ex": {
         "t": "Ich schätze sie, weil sie immer aufrichtig sagt, was sie denkt.",
-        "s": "I value her because she always sincerely says what she thinks."
+        "s": "I value her because she always says honestly what she thinks."
       }
     },
     {
@@ -109,8 +109,8 @@
       "s": "to argue with, to quarrel with",
       "emoji": "",
       "ex": {
-        "t": "Die Geschwister streiten sich ständig miteinander über das Aufräumen.",
-        "s": "The siblings constantly argue with each other about tidying up."
+        "t": "Unser Sohn streitet sich ständig mit seiner Schwester über das Aufräumen.",
+        "s": "Our son constantly argues with his sister about cleaning up."
       }
     },
     {
@@ -188,12 +188,20 @@
     {
       "id": "p03",
       "t": "Auf sie kann ich mich immer verlassen.",
-      "s": "I can always rely on her."
+      "s": "I can always rely on her.",
+      "alts": [
+        "Ich kann mich immer auf sie verlassen.",
+        "Ich kann mich auf sie immer verlassen."
+      ]
     },
     {
       "id": "p04",
       "t": "Ich möchte das gern mit dir klären.",
-      "s": "I'd like to sort this out with you."
+      "s": "I'd like to sort this out with you.",
+      "alts": [
+        "Das möchte ich gern mit dir klären.",
+        "Ich möchte das mit dir gern klären."
+      ]
     },
     {
       "id": "p05",
@@ -212,8 +220,11 @@
     },
     {
       "id": "p08",
-      "t": "Wir gehen durch dick und dünn.",
-      "s": "We stick together through thick and thin."
+      "t": "Wir gehen zusammen durch dick und dünn.",
+      "s": "We stick together through thick and thin.",
+      "alts": [
+        "Zusammen gehen wir durch dick und dünn."
+      ]
     }
   ],
   "dialogue": {
@@ -291,7 +302,7 @@
         "t": "Wir kennen uns, wir helfen einander",
         "s": "Reflexive verbs and “each other”"
       },
-      "explain": "Many verbs about relationships are **reflexive**: **sich verlieben, sich trennen, sich streiten, sich versöhnen, sich aussprechen**. Most take the **accusative** pronoun (ich verliebe **mich**, du trennst **dich**). When the sentence already has an accusative object, the pronoun is **dative**: Ich wünsche **mir** einen ehrlichen Freund. Du machst **dir** zu viele Sorgen.\nIn the plural, **uns / euch / sich** can also mean **each other**: Wir kennen **uns** seit Jahren. Sie lieben **sich**. To make this meaning clear, or after a preposition, use **einander**: Sie helfen **einander**. The preposition and *einander* are written as one word: **miteinander, voneinander, aneinander, füreinander, übereinander**.\nWord order: the reflexive pronoun comes right after the conjugated verb, or right after the subject in a subordinate clause: …, weil er **sich** von ihr getrennt hat.",
+      "explain": "Many verbs about relationships are **reflexive**: **sich verlieben, sich trennen, sich streiten, sich versöhnen, sich aussprechen**. Most take the **accusative** pronoun (ich verliebe **mich**, du trennst **dich**). When the sentence already has an accusative object, the pronoun is **dative**: Ich wünsche **mir** einen ehrlichen Freund. Du machst **dir** zu viele Sorgen.\nIn the plural, **uns / euch / sich** can also mean **each other**: Wir kennen **uns** seit Jahren. Sie lieben **sich**. To make this meaning clear, or after a preposition, use **einander**: Sie helfen **einander**. The preposition and *einander* are written as one word: **miteinander, voneinander, aneinander, füreinander, übereinander**.\nWord order: in a main clause the reflexive pronoun comes right after the conjugated verb (Er **trennt sich** von ihr). If a pronoun subject follows the verb, it comes after that subject: Hast du **dich** versöhnt? Gestern haben wir **uns** gestritten. In a subordinate clause it comes right after the subject: …, weil er **sich** von ihr getrennt hat.",
       "examples": [
         {
           "t": "Wir haben uns auf einer Hochzeit kennengelernt.",
@@ -369,7 +380,10 @@
         {
           "type": "order",
           "t": "Wir streiten uns fast nie.",
-          "s": "We almost never argue."
+          "s": "We almost never argue.",
+          "alts": [
+            "Fast nie streiten wir uns."
+          ]
         },
         {
           "type": "type",
@@ -448,8 +462,8 @@
         "s": "Almost everyone wishes for friends they can rely on for a lifetime."
       },
       {
-        "t": "Doch Forscher haben herausgefunden, dass wir etwa alle sieben Jahre die Hälfte unserer Freunde verlieren.",
-        "s": "But researchers have found that we lose about half of our friends every seven years."
+        "t": "Doch eine niederländische Studie hat gezeigt, dass wir innerhalb von sieben Jahren etwa die Hälfte unserer Freunde verlieren.",
+        "s": "But a Dutch study has shown that within seven years we lose about half of our friends."
       },
       {
         "t": "Der Grund ist meistens kein Streit, sondern eine Veränderung im Leben.",
@@ -523,7 +537,7 @@
           "s": "What have researchers found out about friendships?"
         },
         "options": [
-          "Dass man etwa alle sieben Jahre die Hälfte der Freunde verliert.",
+          "Dass man innerhalb von sieben Jahren etwa die Hälfte der Freunde verliert.",
           "Dass Freundschaften immer sieben Jahre dauern.",
           "Dass die meisten Menschen sieben enge Freunde haben."
         ],
@@ -582,15 +596,24 @@
   "sentences": [
     {
       "t": "Wir kennen uns seit der Grundschule.",
-      "s": "We have known each other since elementary school."
+      "s": "We have known each other since elementary school.",
+      "alts": [
+        "Seit der Grundschule kennen wir uns."
+      ]
     },
     {
       "t": "Sie haben sich letztes Jahr getrennt.",
-      "s": "They broke up last year."
+      "s": "They broke up last year.",
+      "alts": [
+        "Letztes Jahr haben sie sich getrennt."
+      ]
     },
     {
       "t": "Er hat mich nie im Stich gelassen.",
-      "s": "He has never let me down."
+      "s": "He has never let me down.",
+      "alts": [
+        "Nie hat er mich im Stich gelassen."
+      ]
     },
     {
       "t": "Wir sollten uns endlich aussprechen.",
@@ -606,11 +629,17 @@
     },
     {
       "t": "In einer Beziehung braucht man Kompromisse.",
-      "s": "In a relationship you need compromises."
+      "s": "In a relationship you need compromises.",
+      "alts": [
+        "Man braucht in einer Beziehung Kompromisse."
+      ]
     },
     {
       "t": "Sie reden nicht mehr miteinander.",
-      "s": "They don't talk to each other anymore."
+      "s": "They don't talk to each other anymore.",
+      "alts": [
+        "Sie reden miteinander nicht mehr."
+      ]
     }
   ],
   "speaking": {

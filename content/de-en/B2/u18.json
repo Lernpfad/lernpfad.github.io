@@ -29,8 +29,8 @@
       "s": "right; law (as a system); das Recht haben, etwas zu tun = to have the right to do something",
       "emoji": "⚖",
       "ex": {
-        "t": "Jeder Kunde hat das Recht, die Ware innerhalb von zwei Wochen zurückzuschicken.",
-        "s": "Every customer has the right to send the goods back within two weeks."
+        "t": "Wer im Internet bestellt, hat das Recht, die Ware innerhalb von zwei Wochen zurückzuschicken.",
+        "s": "Anyone who orders online has the right to send the goods back within two weeks."
       },
       "sym": true
     },
@@ -89,7 +89,7 @@
     {
       "id": "w08",
       "t": "die Strafe",
-      "s": "punishment, penalty, fine",
+      "s": "punishment, penalty",
       "emoji": "",
       "ex": {
         "t": "Für Fahren ohne Fahrschein muss man sechzig Euro Strafe zahlen.",
@@ -132,8 +132,8 @@
       "s": "fraud",
       "emoji": "",
       "ex": {
-        "t": "Der Anruf von der angeblichen Bank war ein Betrug.",
-        "s": "The call from the supposed bank was a fraud."
+        "t": "Der Anruf von der angeblichen Bank war Betrug.",
+        "s": "The call from the supposed bank was a scam."
       }
     },
     {
@@ -163,7 +163,7 @@
       "emoji": "",
       "ex": {
         "t": "Im Kleingedruckten stand, dass sich der Vertrag automatisch verlängert.",
-        "s": "The fine print said that the contract is extended automatically."
+        "s": "The fine print said that the contract renews automatically."
       }
     },
     {
@@ -181,27 +181,43 @@
     {
       "id": "p01",
       "t": "Das ist gesetzlich verboten.",
-      "s": "That is prohibited by law."
+      "s": "That is prohibited by law.",
+      "alts": [
+        "Gesetzlich ist das verboten."
+      ]
     },
     {
       "id": "p02",
       "t": "Dazu bin ich nicht verpflichtet.",
-      "s": "I'm not obliged to do that."
+      "s": "I'm not obliged to do that.",
+      "alts": [
+        "Ich bin dazu nicht verpflichtet.",
+        "Ich bin nicht dazu verpflichtet."
+      ]
     },
     {
       "id": "p03",
       "t": "Ich möchte den Vertrag kündigen.",
-      "s": "I'd like to cancel the contract."
+      "s": "I'd like to cancel the contract.",
+      "alts": [
+        "Den Vertrag möchte ich kündigen."
+      ]
     },
     {
       "id": "p04",
-      "t": "Ich habe das Recht auf eine Erklärung.",
-      "s": "I have the right to an explanation."
+      "t": "Ich habe ein Recht auf eine Erklärung.",
+      "s": "I have a right to an explanation.",
+      "alts": [
+        "Auf eine Erklärung habe ich ein Recht."
+      ]
     },
     {
       "id": "p05",
       "t": "Das lasse ich mir nicht gefallen.",
-      "s": "I won't put up with that."
+      "s": "I won't put up with that.",
+      "alts": [
+        "Ich lasse mir das nicht gefallen."
+      ]
     },
     {
       "id": "p06",
@@ -216,7 +232,10 @@
     {
       "id": "p08",
       "t": "Da kann man leider nichts machen.",
-      "s": "Unfortunately, nothing can be done about that."
+      "s": "Unfortunately, nothing can be done about that.",
+      "alts": [
+        "Leider kann man da nichts machen."
+      ]
     }
   ],
   "dialogue": {
@@ -253,7 +272,10 @@
       {
         "sp": "B",
         "t": "Wie lange läuft dein Vertrag denn noch?",
-        "s": "How much longer does your contract run?"
+        "s": "How much longer does your contract run?",
+        "alts": [
+          "Wie lange läuft denn dein Vertrag noch?"
+        ]
       },
       {
         "sp": "A",
@@ -268,7 +290,11 @@
       {
         "sp": "A",
         "t": "Im Ernst? Davon stand nichts im Vertrag.",
-        "s": "Seriously? There was nothing about that in the contract."
+        "s": "Seriously? There was nothing about that in the contract.",
+        "alts": [
+          "Im Ernst? Im Vertrag stand davon nichts.",
+          "Im Ernst? Davon stand im Vertrag nichts."
+        ]
       },
       {
         "sp": "B",
@@ -354,7 +380,9 @@
           "type": "type",
           "t": "___ sie den Vertrag gekündigt hatte, bekam sie weiter Rechnungen.",
           "answer": [
-            "Obwohl"
+            "Obwohl",
+            "Obgleich",
+            "Obschon"
           ],
           "s": "Although she had canceled the contract, she kept getting bills.",
           "why": "A contrast in a subordinate clause (verb at the end) → obwohl."
@@ -365,15 +393,22 @@
           "answer": [
             "deshalb",
             "deswegen",
-            "daher"
+            "daher",
+            "darum",
+            "also",
+            "folglich",
+            "somit"
           ],
           "s": "The cancellation period was over, so he couldn't send the goods back.",
-          "why": "The second clause gives the result and the verb follows directly → deshalb / deswegen / daher."
+          "why": "The second clause gives the result and the verb follows directly → deshalb / deswegen / daher / darum."
         },
         {
           "type": "order",
           "t": "Trotzdem muss ich weiter zahlen.",
-          "s": "Nevertheless I have to keep paying."
+          "s": "Nevertheless I have to keep paying.",
+          "alts": [
+            "Ich muss trotzdem weiter zahlen."
+          ]
         },
         {
           "type": "type",
@@ -570,7 +605,10 @@
     },
     {
       "t": "Ich habe den Vertrag schon unterschrieben.",
-      "s": "I have already signed the contract."
+      "s": "I have already signed the contract.",
+      "alts": [
+        "Den Vertrag habe ich schon unterschrieben."
+      ]
     },
     {
       "t": "Wir brauchen einen guten Anwalt.",
@@ -578,15 +616,24 @@
     },
     {
       "t": "Gab es Zeugen für den Unfall?",
-      "s": "Were there witnesses to the accident?"
+      "s": "Were there witnesses to the accident?",
+      "alts": [
+        "Gab es für den Unfall Zeugen?"
+      ]
     },
     {
       "t": "Sie hat Anzeige bei der Polizei erstattet.",
-      "s": "She filed a report with the police."
+      "s": "She filed a report with the police.",
+      "alts": [
+        "Sie hat bei der Polizei Anzeige erstattet."
+      ]
     },
     {
       "t": "Lies immer das Kleingedruckte!",
-      "s": "Always read the fine print!"
+      "s": "Always read the fine print!",
+      "alts": [
+        "Lies das Kleingedruckte immer!"
+      ]
     },
     {
       "t": "Er musste ein Bußgeld zahlen.",
@@ -616,8 +663,8 @@
         "s": "Unfortunately I hadn't read the fine print."
       },
       {
-        "t": "Nach einem halben Jahr wurde der Vertrag deshalb plötzlich doppelt so teuer.",
-        "s": "After half a year the contract therefore suddenly became twice as expensive."
+        "t": "Deshalb wusste ich nicht, dass der Vertrag nach einem halben Jahr doppelt so teuer wird.",
+        "s": "So I didn't know that the contract would become twice as expensive after half a year."
       },
       {
         "t": "Ich wollte sofort kündigen, obwohl der Vertrag noch achtzehn Monate lief.",
@@ -661,8 +708,8 @@
           "s": "Do you think people follow the rules in road traffic?"
         },
         "a": {
-          "t": "Die meisten halten sich an die Regeln, obwohl viele zu schnell fahren. Ich finde es deshalb richtig, dass es Kontrollen und Bußgelder gibt.",
-          "s": "Most people follow the rules although many drive too fast. I therefore think it is right that there are checks and fines."
+          "t": "Die meisten halten sich an die Regeln, obwohl manche zu schnell fahren. Ich finde es deshalb richtig, dass es Kontrollen und Bußgelder gibt.",
+          "s": "Most people follow the rules although some drive too fast. I therefore think it is right that there are checks and fines."
         },
         "h": "sich an die Regeln halten · das Bußgeld"
       }

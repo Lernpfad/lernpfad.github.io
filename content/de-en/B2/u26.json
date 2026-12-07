@@ -92,7 +92,7 @@
       "emoji": "",
       "ex": {
         "t": "Achten Sie am Schreibtisch auf eine gerade Haltung.",
-        "s": "Pay attention to an upright posture at your desk."
+        "s": "Make sure you sit up straight at your desk."
       }
     },
     {
@@ -129,7 +129,7 @@
     {
       "id": "w12",
       "t": "abnehmen",
-      "s": "to lose weight",
+      "s": "to lose weight (nimmt ab, nahm ab, hat abgenommen)",
       "emoji": "",
       "ex": {
         "t": "Sie hat in einem halben Jahr acht Kilo abgenommen.",
@@ -139,7 +139,7 @@
     {
       "id": "w13",
       "t": "zunehmen",
-      "s": "to gain weight; to increase",
+      "s": "to gain weight; to increase (nimmt zu, nahm zu, hat zugenommen)",
       "emoji": "",
       "ex": {
         "t": "Im Urlaub nehme ich jedes Mal zwei Kilo zu.",
@@ -192,7 +192,10 @@
     {
       "id": "p03",
       "t": "Mir tut alles weh.",
-      "s": "Everything hurts."
+      "s": "Everything hurts.",
+      "alts": [
+        "Alles tut mir weh."
+      ]
     },
     {
       "id": "p04",
@@ -202,7 +205,10 @@
     {
       "id": "p05",
       "t": "Das tut dem Rücken gut.",
-      "s": "That is good for your back."
+      "s": "That is good for your back.",
+      "alts": [
+        "Dem Rücken tut das gut."
+      ]
     },
     {
       "id": "p06",
@@ -259,12 +265,12 @@
       {
         "sp": "A",
         "t": "Schaust du vor dem Schlafen noch auf dein Handy?",
-        "s": "Do you still look at your phone before going to sleep?"
+        "s": "Do you look at your phone right before going to sleep?"
       },
       {
         "sp": "B",
         "t": "Ja, meistens lese ich noch die Nachrichten. Ist das so schlimm?",
-        "s": "Yes, usually I still read the news. Is that so bad?"
+        "s": "Yes, I usually read the news first. Is that so bad?"
       },
       {
         "sp": "A",
@@ -373,7 +379,11 @@
         {
           "type": "order",
           "t": "Ich empfehle dir einen Spaziergang.",
-          "s": "I recommend a walk to you."
+          "s": "I recommend a walk to you.",
+          "alts": [
+            "Dir empfehle ich einen Spaziergang.",
+            "Einen Spaziergang empfehle ich dir."
+          ]
         },
         {
           "type": "type",
@@ -453,8 +463,8 @@
         "s": "The brain sorts the impressions of the day and stores what we have learned."
       },
       {
-        "t": "Das Immunsystem bildet neue Abwehrkräfte, und die Muskeln erholen sich.",
-        "s": "The immune system builds up new defenses, and the muscles recover."
+        "t": "Das Immunsystem stärkt die Abwehrkräfte, und die Muskeln erholen sich.",
+        "s": "The immune system strengthens the body's defenses, and the muscles recover."
       },
       {
         "t": "Erwachsene brauchen dafür im Durchschnitt sieben bis acht Stunden pro Nacht.",
@@ -462,7 +472,7 @@
       },
       {
         "t": "Wer regelmäßig weniger als sechs Stunden schläft, wird häufiger krank und nimmt leichter zu.",
-        "s": "People who regularly sleep less than six hours get ill more often and gain weight more easily."
+        "s": "People who regularly sleep less than six hours get sick more often and gain weight more easily."
       },
       {
         "t": "Auch das Risiko für Herzkrankheiten und Unfälle steigt deutlich.",
@@ -579,7 +589,10 @@
   "sentences": [
     {
       "t": "Ich bin heute nicht ausgeschlafen.",
-      "s": "I haven't had enough sleep today."
+      "s": "I haven't had enough sleep today.",
+      "alts": [
+        "Heute bin ich nicht ausgeschlafen."
+      ]
     },
     {
       "t": "Bewegung stärkt das Immunsystem.",
@@ -599,7 +612,10 @@
     },
     {
       "t": "Das tut meinem Rücken gut.",
-      "s": "That is good for my back."
+      "s": "That is good for my back.",
+      "alts": [
+        "Meinem Rücken tut das gut."
+      ]
     },
     {
       "t": "Mein Puls ist zu hoch.",
@@ -607,7 +623,11 @@
     },
     {
       "t": "Ich habe Verspannungen im Nacken.",
-      "s": "I have tension in my neck."
+      "s": "I have tension in my neck.",
+      "alts": [
+        "Im Nacken habe ich Verspannungen.",
+        "Ich habe im Nacken Verspannungen."
+      ]
     }
   ],
   "speaking": {
@@ -652,8 +672,8 @@
           "s": "What do you do to stay fit?"
         },
         "a": {
-          "t": "Ich fahre jeden Tag mit dem Fahrrad zur Arbeit und gehe am Wochenende wandern. Außerdem versuche ich, Treppen statt Aufzüge zu benutzen.",
-          "s": "I cycle to work every day and go hiking on the weekend. I also try to use stairs instead of elevators."
+          "t": "Ich fahre jeden Tag mit dem Fahrrad zur Arbeit und gehe am Wochenende wandern. Außerdem versuche ich, die Treppe statt den Aufzug zu nehmen.",
+          "s": "I cycle to work every day and go hiking on the weekend. I also try to take the stairs instead of the elevator."
         },
         "h": "das Fahrrad · wandern"
       },

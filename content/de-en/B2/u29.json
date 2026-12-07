@@ -55,7 +55,7 @@
     {
       "id": "w05",
       "t": "scheitern",
-      "s": "to fail",
+      "s": "to fail (ist gescheitert)",
       "emoji": "",
       "ex": {
         "t": "Sein erstes Geschäft ist gescheitert, aber er hat nicht aufgegeben.",
@@ -167,7 +167,7 @@
     {
       "id": "w16",
       "t": "aufgeben",
-      "s": "to give up",
+      "s": "to give up (gibt auf, gab auf, hat aufgegeben)",
       "emoji": "",
       "ex": {
         "t": "Egal, was passiert: Gib deine Träume nicht auf.",
@@ -179,12 +179,19 @@
     {
       "id": "p01",
       "t": "Ich bin mit meinem Leben zufrieden.",
-      "s": "I'm happy with my life."
+      "s": "I'm happy with my life.",
+      "alts": [
+        "Mit meinem Leben bin ich zufrieden.",
+        "Ich bin zufrieden mit meinem Leben."
+      ]
     },
     {
       "id": "p02",
       "t": "Das würde ich wieder so machen.",
-      "s": "I would do it the same way again."
+      "s": "I would do it the same way again.",
+      "alts": [
+        "Ich würde das wieder so machen."
+      ]
     },
     {
       "id": "p03",
@@ -204,7 +211,10 @@
     {
       "id": "p06",
       "t": "Das war ein Wendepunkt in meinem Leben.",
-      "s": "That was a turning point in my life."
+      "s": "That was a turning point in my life.",
+      "alts": [
+        "Das war in meinem Leben ein Wendepunkt."
+      ]
     },
     {
       "id": "p07",
@@ -214,7 +224,10 @@
     {
       "id": "p08",
       "t": "Ich blicke zuversichtlich in die Zukunft.",
-      "s": "I look to the future with confidence."
+      "s": "I look to the future with confidence.",
+      "alts": [
+        "Zuversichtlich blicke ich in die Zukunft."
+      ]
     }
   ],
   "dialogue": {
@@ -240,8 +253,8 @@
       },
       {
         "sp": "B",
-        "t": "Ja, nach zwölf Jahren. Ab März mache ich eine Ausbildung zum Tischler.",
-        "s": "Yes, after twelve years. Starting in March I'm training to be a carpenter."
+        "t": "Ja, nach zwölf Jahren. Seit März mache ich eine Ausbildung zum Tischler.",
+        "s": "Yes, after twelve years. Since March I've been training to be a carpenter."
       },
       {
         "sp": "A",
@@ -266,7 +279,10 @@
       {
         "sp": "A",
         "t": "Und du wolltest das nicht irgendwann bereuen.",
-        "s": "And you didn't want to regret that someday."
+        "s": "And you didn't want to regret that someday.",
+        "alts": [
+          "Und das wolltest du nicht irgendwann bereuen."
+        ]
       },
       {
         "sp": "B",
@@ -317,7 +333,7 @@
           "t": "Er hat gekündigt, ___ vorher mit seiner Frau zu sprechen.",
           "options": [
             "ohne",
-            "statt",
+            "damit",
             "um"
           ],
           "answer": 0,
@@ -361,7 +377,8 @@
           "type": "type",
           "t": "Er ging nach Hause, ohne das Problem ___.",
           "answer": [
-            "zu lösen"
+            "zu lösen",
+            "gelöst zu haben"
           ],
           "s": "He went home without solving the problem.",
           "why": "ohne … zu + infinitive at the end.",
@@ -435,8 +452,8 @@
     },
     "text": [
       {
-        "t": "Die australische Krankenschwester Bronnie Ware hat viele Jahre lang schwerkranke Menschen in ihren letzten Wochen begleitet.",
-        "s": "For many years the Australian nurse Bronnie Ware cared for seriously ill people in their final weeks."
+        "t": "Die australische Pflegerin Bronnie Ware hat viele Jahre lang schwerkranke Menschen in ihren letzten Wochen begleitet.",
+        "s": "For many years the Australian caregiver Bronnie Ware cared for seriously ill people in their final weeks."
       },
       {
         "t": "In langen Gesprächen fragte sie ihre Patienten, was sie in ihrem Leben gern anders gemacht hätten.",
@@ -463,8 +480,8 @@
         "s": "Men above all regretted having missed their children's childhood."
       },
       {
-        "t": "Andere sagten, sie hätten ihre Gefühle zu selten gezeigt, um Streit zu vermeiden.",
-        "s": "Others said they had shown their feelings too rarely in order to avoid arguments."
+        "t": "Andere sagten, sie hätten ihre Gefühle oft verschwiegen, um Streit zu vermeiden.",
+        "s": "Others said they had often kept their feelings to themselves in order to avoid arguments."
       },
       {
         "t": "Viele vermissten alte Freunde, zu denen sie den Kontakt verloren hatten.",
@@ -540,7 +557,7 @@
         "options": [
           "zu wenig Sport gemacht zu haben",
           "keine Karriere gemacht zu haben",
-          "zu viel gearbeitet zu haben"
+          "die Kindheit ihrer Kinder verpasst zu haben"
         ],
         "answer": 2
       },
@@ -581,7 +598,10 @@
     },
     {
       "t": "Sie hat ihr Ziel erreicht.",
-      "s": "She has reached her goal."
+      "s": "She has reached her goal.",
+      "alts": [
+        "Ihr Ziel hat sie erreicht."
+      ]
     },
     {
       "t": "Gib nicht so schnell auf!",
@@ -589,7 +609,11 @@
     },
     {
       "t": "Ich bin dankbar für diese Chance.",
-      "s": "I'm grateful for this chance."
+      "s": "I'm grateful for this chance.",
+      "alts": [
+        "Ich bin für diese Chance dankbar.",
+        "Für diese Chance bin ich dankbar."
+      ]
     },
     {
       "t": "Jeder Rückschlag macht dich stärker.",
@@ -601,7 +625,10 @@
     },
     {
       "t": "Ich habe mir viel vorgenommen.",
-      "s": "I have big plans for myself."
+      "s": "I have big plans for myself.",
+      "alts": [
+        "Viel habe ich mir vorgenommen."
+      ]
     }
   ],
   "speaking": {
@@ -646,8 +673,8 @@
           "s": "What does happiness mean to you?"
         },
         "a": {
-          "t": "Glück bedeutet für mich, gesund zu sein und Zeit mit meiner Familie zu verbringen. Geld ist wichtig, aber es allein macht nicht glücklich.",
-          "s": "For me, happiness means being healthy and spending time with my family. Money is important, but it alone doesn't make you happy."
+          "t": "Glück bedeutet für mich, gesund zu sein und Zeit mit meiner Familie zu verbringen. Geld ist wichtig, aber Geld allein macht nicht glücklich.",
+          "s": "For me, happiness means being healthy and spending time with my family. Money is important, but money alone doesn't make you happy."
         },
         "h": "das Glück · Zeit verbringen"
       },
@@ -660,11 +687,11 @@
           "t": "Ich habe mir vorgenommen, mein Deutsch so zu verbessern, dass ich im Beruf alles verstehe. Außerdem möchte ich irgendwann ein eigenes Projekt leiten.",
           "s": "I have resolved to improve my German so that I understand everything at work. Besides, I would like to lead a project of my own someday."
         },
-        "h": "sich etwas vornehmen · ein Ziel erreichen"
+        "h": "sich etwas vornehmen · verbessern"
       },
       {
         "q": {
-          "t": "Gibt es etwas, das Sie gern früher gemacht hätten?",
+          "t": "Gibt es etwas, was Sie gern früher gemacht hätten?",
           "s": "Is there something you would have liked to do earlier?"
         },
         "a": {

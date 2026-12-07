@@ -111,7 +111,7 @@
       "emoji": "",
       "ex": {
         "t": "Sie sollten das Programm aktualisieren, die neue Version ist sicherer.",
-        "s": "You should update the program; the new version is safer."
+        "s": "You should update the program; the new version is more secure."
       }
     },
     {
@@ -196,7 +196,10 @@
     {
       "id": "p04",
       "t": "Ich kenne mich damit nicht aus.",
-      "s": "I'm not familiar with that."
+      "s": "I'm not familiar with that.",
+      "alts": [
+        "Damit kenne ich mich nicht aus."
+      ]
     },
     {
       "id": "p05",
@@ -216,7 +219,12 @@
     {
       "id": "p08",
       "t": "Dafür gibt es bestimmt eine einfache Lösung.",
-      "s": "There is surely a simple solution for that."
+      "s": "There is surely a simple solution for that.",
+      "alts": [
+        "Es gibt dafür bestimmt eine einfache Lösung.",
+        "Bestimmt gibt es dafür eine einfache Lösung.",
+        "Es gibt bestimmt eine einfache Lösung dafür."
+      ]
     }
   ],
   "dialogue": {
@@ -309,7 +317,7 @@
           "s": "You need about ten minutes to set up the device."
         },
         {
-          "t": "Wozu ist diese Taste?",
+          "t": "Wozu dient diese Taste?",
           "s": "What is this button for?"
         }
       ],
@@ -363,7 +371,9 @@
           "type": "type",
           "t": "Ich erkläre es langsam, ___ alle es verstehen.",
           "answer": [
-            "damit"
+            "damit",
+            "sodass",
+            "so dass"
           ],
           "s": "I'm explaining it slowly so that everyone understands it.",
           "why": "Different subjects (ich / alle) → damit."
@@ -379,7 +389,8 @@
           "cue": "Ich lade das Handy auf. Ich möchte später telefonieren.",
           "t": "Ich lade das Handy auf, um später ___.",
           "answer": [
-            "zu telefonieren"
+            "zu telefonieren",
+            "telefonieren zu können"
           ],
           "s": "I'm charging the phone in order to make a call later.",
           "why": "Same subject in both parts → um … zu + infinitive; möchte is dropped."
@@ -426,8 +437,8 @@
   ],
   "reading": {
     "title": {
-      "t": "Ein Tag ohne Handy",
-      "s": "A day without a phone"
+      "t": "Eine Woche ohne Handy",
+      "s": "A week without a phone"
     },
     "text": [
       {
@@ -569,7 +580,10 @@
   "sentences": [
     {
       "t": "Mein Computer ist schon wieder abgestürzt.",
-      "s": "My computer has crashed yet again."
+      "s": "My computer has crashed yet again.",
+      "alts": [
+        "Schon wieder ist mein Computer abgestürzt."
+      ]
     },
     {
       "t": "Der Akku ist fast leer.",
@@ -577,7 +591,10 @@
     },
     {
       "t": "Ich muss das Programm aktualisieren.",
-      "s": "I have to update the program."
+      "s": "I have to update the program.",
+      "alts": [
+        "Das Programm muss ich aktualisieren."
+      ]
     },
     {
       "t": "Hast du ein Ladekabel dabei?",
@@ -593,7 +610,11 @@
     },
     {
       "t": "Der Kundendienst hat mir sofort geholfen.",
-      "s": "Customer service helped me right away."
+      "s": "Customer service helped me right away.",
+      "alts": [
+        "Sofort hat mir der Kundendienst geholfen.",
+        "Mir hat der Kundendienst sofort geholfen."
+      ]
     },
     {
       "t": "Wozu braucht man diese Einstellung?",
@@ -632,7 +653,7 @@
       },
       {
         "t": "Seitdem aktualisiere ich alle Programme regelmäßig.",
-        "s": "Since then I have updated all programs regularly."
+        "s": "Since then I've been updating all programs regularly."
       }
     ],
     "prompts": [
@@ -645,7 +666,7 @@
           "t": "Am wichtigsten ist für mich mein Handy. Ich benutze es, um Nachrichten zu schreiben, Fahrkarten zu kaufen und den Weg zu finden.",
           "s": "My phone is the most important one for me. I use it to write messages, buy tickets and find my way."
         },
-        "h": "um … zu · das Gerät"
+        "h": "um … zu · benutzen"
       },
       {
         "q": {

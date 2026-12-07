@@ -26,7 +26,7 @@
     {
       "id": "w02",
       "t": "der Radweg",
-      "s": "bike path, cycle lane",
+      "s": "bike path, bike lane",
       "emoji": "🚲",
       "ex": {
         "t": "Die Stadt will in den nächsten Jahren hundert Kilometer neue Radwege bauen.",
@@ -57,11 +57,11 @@
     {
       "id": "w05",
       "t": "die Baustelle",
-      "s": "construction site, roadworks",
+      "s": "construction site, road construction",
       "emoji": "",
       "ex": {
         "t": "Wegen einer Baustelle ist die Straße bis Oktober gesperrt.",
-        "s": "Because of roadworks the street is closed until October."
+        "s": "Because of construction the street is closed until October."
       }
     },
     {
@@ -139,7 +139,7 @@
     {
       "id": "w13",
       "t": "der E-Roller",
-      "s": "e-scooter",
+      "s": "e-scooter (also: der E-Scooter; E-Roller can also mean an electric moped)",
       "emoji": "",
       "ex": {
         "t": "Überall auf dem Bürgersteig stehen E-Roller herum.",
@@ -181,7 +181,10 @@
     {
       "id": "p01",
       "t": "Hier ist Parken verboten.",
-      "s": "Parking is prohibited here."
+      "s": "Parking is prohibited here.",
+      "alts": [
+        "Parken ist hier verboten."
+      ]
     },
     {
       "id": "p02",
@@ -201,7 +204,7 @@
     {
       "id": "p05",
       "t": "Sie haben mir die Vorfahrt genommen!",
-      "s": "You took my right of way!"
+      "s": "I had the right of way!"
     },
     {
       "id": "p06",
@@ -211,7 +214,10 @@
     {
       "id": "p07",
       "t": "Steigen Sie am besten am Hauptbahnhof um.",
-      "s": "It's best to change at the main station."
+      "s": "It's best to change at the main station.",
+      "alts": [
+        "Am besten steigen Sie am Hauptbahnhof um."
+      ]
     },
     {
       "id": "p08",
@@ -247,8 +253,8 @@
       },
       {
         "sp": "A",
-        "t": "In anderen Städten kommen seitdem sogar mehr Kunden. Alles, was man braucht, erreicht man zu Fuß.",
-        "s": "In other cities even more customers have come since then. You can reach everything you need on foot."
+        "t": "In autofreien Städten kommen sogar mehr Kunden. Alles, was man braucht, erreicht man zu Fuß.",
+        "s": "In car-free cities even more customers come. You can reach everything you need on foot."
       },
       {
         "sp": "B",
@@ -258,7 +264,7 @@
       {
         "sp": "A",
         "t": "Dafür sind neue Parkhäuser am Rand der Innenstadt geplant, und von dort fahren kostenlose Busse.",
-        "s": "That's why new parking garages are planned on the edge of the city center, and free buses run from there."
+        "s": "For that, new parking garages are planned on the edge of the city center, and free buses run from there."
       },
       {
         "sp": "B",
@@ -371,7 +377,10 @@
         {
           "type": "order",
           "t": "Wer Rad fährt, lebt gesünder.",
-          "s": "Those who cycle live more healthily."
+          "s": "Those who cycle live more healthily.",
+          "alts": [
+            "Gesünder lebt, wer Rad fährt."
+          ]
         },
         {
           "type": "type",
@@ -463,8 +472,8 @@
         "s": "This includes work, school, the doctor, the supermarket and a park."
       },
       {
-        "t": "In Paris wurden dafür in wenigen Jahren mehr als tausend Kilometer Radwege gebaut.",
-        "s": "In Paris, more than a thousand kilometers of bike paths were built for this in just a few years."
+        "t": "In Paris ist das Netz der Radwege dafür in wenigen Jahren auf mehr als tausend Kilometer gewachsen.",
+        "s": "In Paris, the network of bike paths has grown to more than a thousand kilometers for this in just a few years."
       },
       {
         "t": "Straßen vor Schulen wurden für Autos gesperrt, und am Ufer der Seine, wo früher eine Schnellstraße verlief, gehen heute Familien spazieren.",
@@ -569,23 +578,40 @@
   "sentences": [
     {
       "t": "Die Innenstadt ist heute gesperrt.",
-      "s": "The city center is closed today."
+      "s": "The city center is closed today.",
+      "alts": [
+        "Heute ist die Innenstadt gesperrt."
+      ]
     },
     {
       "t": "Hier gilt ein Tempolimit von dreißig.",
-      "s": "A speed limit of thirty applies here."
+      "s": "A speed limit of thirty applies here.",
+      "alts": [
+        "Ein Tempolimit von dreißig gilt hier."
+      ]
     },
     {
       "t": "Wer hat an dieser Kreuzung Vorfahrt?",
-      "s": "Who has the right of way at this intersection?"
+      "s": "Who has the right of way at this intersection?",
+      "alts": [
+        "Wer hat Vorfahrt an dieser Kreuzung?"
+      ]
     },
     {
       "t": "Im Berufsverkehr nehme ich das Rad.",
-      "s": "In rush-hour traffic I take my bike."
+      "s": "In rush-hour traffic I take my bike.",
+      "alts": [
+        "Ich nehme im Berufsverkehr das Rad.",
+        "Ich nehme das Rad im Berufsverkehr."
+      ]
     },
     {
       "t": "Bitte nicht auf dem Bürgersteig fahren!",
-      "s": "Please don't ride on the sidewalk!"
+      "s": "Please don't ride on the sidewalk!",
+      "alts": [
+        "Nicht auf dem Bürgersteig fahren, bitte!",
+        "Bitte auf dem Bürgersteig nicht fahren!"
+      ]
     },
     {
       "t": "Das ist alles, was ich weiß.",
@@ -597,7 +623,10 @@
     },
     {
       "t": "Die Parkgebühren sind schon wieder gestiegen.",
-      "s": "The parking fees have gone up yet again."
+      "s": "The parking fees have gone up yet again.",
+      "alts": [
+        "Schon wieder sind die Parkgebühren gestiegen."
+      ]
     }
   ],
   "speaking": {
@@ -643,7 +672,7 @@
         },
         "a": {
           "t": "Ich fahre mit der Straßenbahn, weil ich im Zentrum keinen Parkplatz finde. Bei gutem Wetter nehme ich manchmal das Fahrrad.",
-          "s": "I take the tram because I can't find a parking space downtown. In good weather I sometimes take my bike."
+          "s": "I take the streetcar because I can't find a parking space downtown. In good weather I sometimes take my bike."
         },
         "h": "die Straßenbahn · der Parkplatz"
       },
@@ -656,7 +685,7 @@
           "t": "Ich finde die Idee gut, weil es dann weniger Lärm und bessere Luft gibt. Wichtig ist aber, dass Busse und Bahnen oft genug fahren.",
           "s": "I think the idea is good because there is then less noise and better air. But it is important that buses and trains run often enough."
         },
-        "h": "autofrei · der Lärm"
+        "h": "der Lärm · oft genug"
       },
       {
         "q": {

@@ -192,12 +192,18 @@
     {
       "id": "p03",
       "t": "Das Ende hat mich überrascht.",
-      "s": "The ending surprised me."
+      "s": "The ending surprised me.",
+      "alts": [
+        "Mich hat das Ende überrascht."
+      ]
     },
     {
       "id": "p04",
       "t": "Ich kann die Serie nur empfehlen.",
-      "s": "I can only recommend the series."
+      "s": "I can highly recommend the series.",
+      "alts": [
+        "Die Serie kann ich nur empfehlen."
+      ]
     },
     {
       "id": "p05",
@@ -212,7 +218,10 @@
     {
       "id": "p07",
       "t": "Die Karten waren sofort ausverkauft.",
-      "s": "The tickets sold out immediately."
+      "s": "The tickets sold out immediately.",
+      "alts": [
+        "Sofort waren die Karten ausverkauft."
+      ]
     },
     {
       "id": "p08",
@@ -374,7 +383,10 @@
         {
           "type": "order",
           "t": "Musik ist meine große Leidenschaft.",
-          "s": "Music is my great passion."
+          "s": "Music is my great passion.",
+          "alts": [
+            "Meine große Leidenschaft ist Musik."
+          ]
         },
         {
           "type": "type",
@@ -594,7 +606,10 @@
     },
     {
       "t": "Ich schaue Filme immer mit Untertiteln.",
-      "s": "I always watch movies with subtitles."
+      "s": "I always watch movies with subtitles.",
+      "alts": [
+        "Ich schaue immer Filme mit Untertiteln."
+      ]
     },
     {
       "t": "Das Ende war total vorhersehbar.",
@@ -606,7 +621,10 @@
     },
     {
       "t": "Es gab minutenlang Beifall.",
-      "s": "There was applause for minutes."
+      "s": "There was applause for minutes.",
+      "alts": [
+        "Minutenlang gab es Beifall."
+      ]
     },
     {
       "t": "Die Band steht schon auf der Bühne.",
@@ -624,8 +642,8 @@
         "s": "Today I'd like to recommend a movie to you that I saw last week."
       },
       {
-        "t": "Er handelt von einem alten Mann, der zu Fuß quer durch Deutschland wandert.",
-        "s": "It is about an old man who walks right across Germany on foot."
+        "t": "Er handelt von einem alten Mann, der zu Fuß quer durch Deutschland läuft.",
+        "s": "It is about an old man who walks right across Germany."
       },
       {
         "t": "Die Handlung ist einfach, aber sehr fesselnd erzählt.",

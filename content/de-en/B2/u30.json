@@ -89,8 +89,8 @@
       "s": "mountain range, mountains",
       "emoji": "",
       "ex": {
-        "t": "Die Alpen sind das höchste Gebirge Europas.",
-        "s": "The Alps are the highest mountain range in Europe."
+        "t": "Die Alpen sind das höchste Gebirge Mitteleuropas.",
+        "s": "The Alps are the highest mountain range in Central Europe."
       }
     },
     {
@@ -170,8 +170,8 @@
       "s": "to differ from",
       "emoji": "",
       "ex": {
-        "t": "Das österreichische Deutsch unterscheidet sich in vielen Wörtern vom deutschen.",
-        "s": "Austrian German differs from German German in many words."
+        "t": "Das österreichische Deutsch unterscheidet sich in vielen Wörtern vom Deutsch in Deutschland.",
+        "s": "Austrian German differs in many words from the German of Germany."
       }
     }
   ],
@@ -179,12 +179,19 @@
     {
       "id": "p01",
       "t": "Woher genau kommen Sie?",
-      "s": "Where exactly are you from?"
+      "s": "Where exactly are you from?",
+      "alts": [
+        "Woher kommen Sie genau?"
+      ]
     },
     {
       "id": "p02",
       "t": "Das sagt man bei uns anders.",
-      "s": "We say that differently where I come from."
+      "s": "We say that differently where I come from.",
+      "alts": [
+        "Bei uns sagt man das anders.",
+        "Man sagt das bei uns anders."
+      ]
     },
     {
       "id": "p03",
@@ -292,7 +299,7 @@
         "t": "Der Kollege, den Kollegen",
         "s": "The n-declension"
       },
-      "explain": "A group of **masculine nouns** takes the ending **-n** or **-en** in **all cases except the nominative singular**. This is called the **n-declension**.\nIt includes: masculine nouns ending in **-e** for people and animals (der **Kollege**, der Junge, der Kunde, der Zeuge, der Experte, der Löwe; nationalities such as der Schwede, der Franzose, der Türke); nouns with foreign endings **-ent, -ant, -ist, -at, -oge** (der **Student**, der Präsident, der Praktikant, der **Tourist**, der Polizist, der Journalist, der Soldat, der Biologe); and a few others: der **Mensch**, der **Nachbar**, der **Herr** (den Herr**n**, plural die Herr**en**), der Bauer, der Held.\nExamples: Ich kenne **den Kollegen**. Ich helfe **dem Touristen**. Das ist das Büro **des Präsidenten**.\nA few nouns add **-ns** in the genitive: der Name → des Name**ns**, der Gedanke → des Gedanke**ns**, das Herz → des Herze**ns**.",
+      "explain": "A group of **masculine nouns** takes the ending **-n** or **-en** in **all cases except the nominative singular**. This is called the **n-declension**.\nIt includes: masculine nouns ending in **-e** for people and animals (der **Kollege**, der Junge, der Kunde, der Zeuge, der Experte, der Löwe; nationalities such as der Schwede, der Franzose, der Türke); nouns for people with the foreign endings **-ent, -ant, -ist, -at, -oge** (der **Student**, der Präsident, der Praktikant, der **Tourist**, der Polizist, der Journalist, der Soldat, der Biologe; but not things: der Moment, der Apparat); and a few others: der **Mensch**, der **Nachbar**, der **Herr** (den Herr**n**, plural die Herr**en**), der Bauer, der Held.\nExamples: Ich kenne **den Kollegen**. Ich helfe **dem Touristen**. Das ist das Büro **des Präsidenten**.\nA few nouns add **-ns** in the genitive: der Name → des Name**ns**, der Gedanke → des Gedanke**ns**, das Herz → des Herze**ns**.",
       "examples": [
         {
           "t": "Ich habe einem Touristen den Weg zum Dom erklärt.",
@@ -362,16 +369,20 @@
           "type": "type",
           "t": "Wie ist die Adresse Ihres ___?",
           "answer": [
-            "Nachbarn"
+            "Nachbarn",
+            "Nachbars"
           ],
           "s": "What is your neighbor's address?",
-          "why": "Genitive singular in the n-declension: des / Ihres Nachbarn, without -s.",
+          "why": "Genitive singular in the n-declension: des / Ihres Nachbarn (des Nachbars exists but is rare).",
           "hint": "Nachbar"
         },
         {
           "type": "order",
           "t": "Ich kenne den Studenten aus Graz.",
-          "s": "I know the student from Graz."
+          "s": "I know the student from Graz.",
+          "alts": [
+            "Den Studenten aus Graz kenne ich."
+          ]
         },
         {
           "type": "type",
@@ -476,8 +487,8 @@
         "s": "Writing, by contrast, is almost always in standard German, though without the letter ß."
       },
       {
-        "t": "Außerdem ist Deutsch in der Schweiz nur eine von vier Amtssprachen neben Französisch, Italienisch und Rätoromanisch.",
-        "s": "Moreover, German is only one of four official languages in Switzerland, alongside French, Italian and Romansh."
+        "t": "Außerdem ist Deutsch in der Schweiz nur eine von vier Landessprachen neben Französisch, Italienisch und Rätoromanisch.",
+        "s": "Moreover, German is only one of four national languages in Switzerland, alongside French, Italian and Romansh."
       },
       {
         "t": "Auch die politischen Systeme haben ihre Besonderheiten.",
@@ -578,19 +589,32 @@
     },
     {
       "t": "Ich verstehe diesen Dialekt nicht.",
-      "s": "I don't understand this dialect."
+      "s": "I don't understand this dialect.",
+      "alts": [
+        "Diesen Dialekt verstehe ich nicht."
+      ]
     },
     {
       "t": "In Österreich sagt man vieles anders.",
-      "s": "In Austria many things are said differently."
+      "s": "In Austria many things are said differently.",
+      "alts": [
+        "Man sagt in Österreich vieles anders.",
+        "Vieles sagt man in Österreich anders."
+      ]
     },
     {
       "t": "Klischees stimmen nur selten.",
-      "s": "Clichés are rarely true."
+      "s": "Clichés are rarely true.",
+      "alts": [
+        "Nur selten stimmen Klischees."
+      ]
     },
     {
       "t": "Kennst du den neuen Kollegen schon?",
-      "s": "Do you know the new colleague yet?"
+      "s": "Do you know the new colleague yet?",
+      "alts": [
+        "Kennst du schon den neuen Kollegen?"
+      ]
     },
     {
       "t": "Jede Region hat ihre Spezialitäten.",
@@ -598,11 +622,18 @@
     },
     {
       "t": "In der Schule lernt man Hochdeutsch.",
-      "s": "At school you learn standard German."
+      "s": "At school you learn standard German.",
+      "alts": [
+        "Man lernt in der Schule Hochdeutsch.",
+        "Hochdeutsch lernt man in der Schule."
+      ]
     },
     {
       "t": "Wien ist die Hauptstadt von Österreich.",
-      "s": "Vienna is the capital of Austria."
+      "s": "Vienna is the capital of Austria.",
+      "alts": [
+        "Die Hauptstadt von Österreich ist Wien."
+      ]
     }
   ],
   "speaking": {

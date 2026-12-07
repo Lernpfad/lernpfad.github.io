@@ -8,7 +8,7 @@
   },
   "goals": [
     "Talk about insurance, taxes and saving for old age",
-    "Report a damage to an insurance company",
+    "File a claim with an insurance company",
     "Negate correctly with nicht, kein, weder … noch and nie"
   ],
   "words": [
@@ -55,7 +55,7 @@
     {
       "id": "w05",
       "t": "einen Schaden melden",
-      "s": "to report a damage, to file a claim",
+      "s": "to report damage, to file a claim",
       "emoji": "",
       "ex": {
         "t": "Sie müssen den Schaden innerhalb einer Woche melden.",
@@ -141,7 +141,7 @@
       "emoji": "📈",
       "ex": {
         "t": "Sie kauft jeden Monat Aktien für hundert Euro.",
-        "s": "She buys shares for a hundred euros every month."
+        "s": "She buys a hundred euros' worth of stock every month."
       },
       "sym": true
     },
@@ -181,7 +181,10 @@
     {
       "id": "p01",
       "t": "Wie hoch ist der Beitrag im Monat?",
-      "s": "How much is the premium per month?"
+      "s": "How much is the premium per month?",
+      "alts": [
+        "Wie hoch ist im Monat der Beitrag?"
+      ]
     },
     {
       "id": "p02",
@@ -191,17 +194,27 @@
     {
       "id": "p03",
       "t": "Ich möchte einen Schaden melden.",
-      "s": "I'd like to report a damage."
+      "s": "I'd like to file a claim.",
+      "alts": [
+        "Einen Schaden möchte ich melden."
+      ]
     },
     {
       "id": "p04",
       "t": "Das kann ich mir im Moment nicht leisten.",
-      "s": "I can't afford that at the moment."
+      "s": "I can't afford that at the moment.",
+      "alts": [
+        "Ich kann mir das im Moment nicht leisten.",
+        "Im Moment kann ich mir das nicht leisten."
+      ]
     },
     {
       "id": "p05",
       "t": "Ich lege jeden Monat etwas zur Seite.",
-      "s": "I put a little aside every month."
+      "s": "I put a little aside every month.",
+      "alts": [
+        "Jeden Monat lege ich etwas zur Seite."
+      ]
     },
     {
       "id": "p06",
@@ -216,7 +229,11 @@
     {
       "id": "p08",
       "t": "Ich komme mit meinem Geld gut aus.",
-      "s": "I get by well on my money."
+      "s": "I get by well on my money.",
+      "alts": [
+        "Ich komme gut mit meinem Geld aus.",
+        "Mit meinem Geld komme ich gut aus."
+      ]
     }
   ],
   "dialogue": {
@@ -238,7 +255,7 @@
       {
         "sp": "A",
         "t": "Guten Tag, Rostami hier. Ich möchte einen Schaden melden.",
-        "s": "Hello, this is Ms. Rostami. I'd like to report a damage."
+        "s": "Hello, this is Ms. Rostami. I'd like to file a claim."
       },
       {
         "sp": "B",
@@ -263,7 +280,10 @@
       {
         "sp": "B",
         "t": "Verstehe. Haben Sie eine Haftpflichtversicherung bei uns?",
-        "s": "I see. Do you have liability insurance with us?"
+        "s": "I see. Do you have liability insurance with us?",
+        "alts": [
+          "Verstehe. Haben Sie bei uns eine Haftpflichtversicherung?"
+        ]
       },
       {
         "sp": "A",
@@ -272,7 +292,7 @@
       },
       {
         "sp": "B",
-        "t": "In der Regel ja. Ich brauche aber die Rechnung des Laptops und ein Foto des Schadens.",
+        "t": "In der Regel ja. Ich brauche aber die Rechnung für den Laptop und ein Foto des Schadens.",
         "s": "As a rule, yes. But I need the receipt for the laptop and a photo of the damage."
       },
       {
@@ -347,7 +367,7 @@
             "und"
           ],
           "answer": 0,
-          "s": "He has neither shares nor a savings account.",
+          "s": "He has neither stocks nor a savings account.",
           "why": "After weder the second part starts with noch: weder … noch = neither … nor."
         },
         {
@@ -371,7 +391,10 @@
         {
           "type": "order",
           "t": "Ich kann die Rechnung nicht bezahlen.",
-          "s": "I can't pay the bill."
+          "s": "I can't pay the bill.",
+          "alts": [
+            "Die Rechnung kann ich nicht bezahlen."
+          ]
         },
         {
           "type": "type",
@@ -379,7 +402,8 @@
           "cue": "Die Versicherung hat den Schaden bezahlt.",
           "t": "Die Versicherung hat den Schaden ___ bezahlt.",
           "answer": [
-            "nicht"
+            "nicht",
+            "nie"
           ],
           "s": "The insurance company didn't pay for the damage.",
           "why": "The whole sentence is negated: nicht stands before the participle at the end."
@@ -443,8 +467,8 @@
         "s": "The Germans are considered world champions at insuring themselves."
       },
       {
-        "t": "Im Durchschnitt hat jeder Haushalt sechs verschiedene Versicherungen und gibt dafür mehr als zweitausend Euro im Jahr aus.",
-        "s": "On average, every household has six different insurance policies and spends more than two thousand euros a year on them."
+        "t": "Im Durchschnitt hat jeder Deutsche sechs verschiedene Versicherungen und gibt dafür mehr als zweitausend Euro im Jahr aus.",
+        "s": "On average, every German has six different insurance policies and spends more than two thousand euros a year on them."
       },
       {
         "t": "Trotzdem sind viele Menschen falsch versichert, sagen Verbraucherschützer.",
@@ -491,7 +515,7 @@
         "s": "A broken cell phone is annoying, but it doesn't threaten your livelihood."
       },
       {
-        "t": "Die Verbraucherschützer geben deshalb eine einfache Regel: Man sollte nur das versichern, was man nicht selbst bezahlen könnte.",
+        "t": "Die Verbraucherschützer nennen deshalb eine einfache Regel: Man sollte nur das versichern, was man nicht selbst bezahlen könnte.",
         "s": "The consumer advocates therefore give a simple rule: you should insure only what you couldn't pay for yourself."
       },
       {
@@ -550,7 +574,7 @@
       },
       {
         "q": {
-          "t": "Welche Regel geben die Verbraucherschützer?",
+          "t": "Welche Regel nennen die Verbraucherschützer?",
           "s": "What rule do the consumer advocates give?"
         },
         "options": [
@@ -589,23 +613,38 @@
     },
     {
       "t": "Die Miete bezahle ich per Dauerauftrag.",
-      "s": "I pay the rent by standing order."
+      "s": "I pay the rent by standing order.",
+      "alts": [
+        "Ich bezahle die Miete per Dauerauftrag."
+      ]
     },
     {
       "t": "Er hat schon zwei Mahnungen bekommen.",
-      "s": "He has already received two reminders."
+      "s": "He has already received two reminders.",
+      "alts": [
+        "Zwei Mahnungen hat er schon bekommen."
+      ]
     },
     {
       "t": "Ich möchte mein Geld sicher anlegen.",
-      "s": "I'd like to invest my money safely."
+      "s": "I'd like to invest my money safely.",
+      "alts": [
+        "Mein Geld möchte ich sicher anlegen."
+      ]
     },
     {
       "t": "Das Risiko ist mir zu hoch.",
-      "s": "The risk is too high for me."
+      "s": "The risk is too high for me.",
+      "alts": [
+        "Mir ist das Risiko zu hoch."
+      ]
     },
     {
       "t": "Mein Großvater ist seit zehn Jahren in Rente.",
-      "s": "My grandfather has been retired for ten years."
+      "s": "My grandfather has been retired for ten years.",
+      "alts": [
+        "Seit zehn Jahren ist mein Großvater in Rente."
+      ]
     }
   ],
   "speaking": {
@@ -632,11 +671,11 @@
       },
       {
         "t": "Einen Teil davon lege ich in Aktien an, obwohl das natürlich ein Risiko ist.",
-        "s": "I invest part of it in shares, although that is of course a risk."
+        "s": "I invest part of it in stocks, although that is of course a risk."
       },
       {
         "t": "Für teure Wünsche spare ich lieber, als einen Kredit aufzunehmen.",
-        "s": "For expensive wishes I prefer to save rather than take out a loan."
+        "s": "For big purchases I prefer to save rather than take out a loan."
       },
       {
         "t": "So komme ich mit meinem Geld gut aus und habe weniger Sorgen.",
@@ -651,7 +690,7 @@
         },
         "a": {
           "t": "Am wichtigsten finde ich die Haftpflichtversicherung, weil ein Schaden sehr teuer werden kann. Eine Versicherung für das Handy brauche ich dagegen nicht.",
-          "s": "I consider liability insurance the most important because a damage can become very expensive. By contrast, I don't need insurance for my cell phone."
+          "s": "I consider liability insurance the most important because damage can get very expensive. By contrast, I don't need insurance for my cell phone."
         },
         "h": "die Haftpflichtversicherung · der Schaden"
       },
@@ -661,8 +700,8 @@
           "s": "Do you save regularly? How do you do it?"
         },
         "a": {
-          "t": "Ja, ich lege jeden Monat einen festen Betrag zur Seite. Das Geld wird automatisch auf ein anderes Konto überwiesen, damit ich es nicht ausgebe.",
-          "s": "Yes, I put aside a fixed amount every month. The money is transferred automatically to another account so that I don't spend it."
+          "t": "Ja, ich lege jeden Monat einen festen Betrag zur Seite. Das Geld geht per Dauerauftrag auf ein anderes Konto, damit ich es nicht ausgebe.",
+          "s": "Yes, I put aside a fixed amount every month. The money goes to another account by standing order so that I don't spend it."
         },
         "h": "zur Seite legen · der Dauerauftrag"
       },

@@ -87,11 +87,11 @@
     {
       "id": "w08",
       "t": "der Elternabend",
-      "s": "parents' evening, parent-teacher meeting",
+      "s": "parents' night, parent-teacher meeting",
       "emoji": "",
       "ex": {
         "t": "Beim Elternabend stellt sich die neue Klassenlehrerin vor.",
-        "s": "At the parents' evening the new class teacher introduces herself."
+        "s": "At parents' night the new homeroom teacher introduces herself."
       }
     },
     {
@@ -185,7 +185,11 @@
     {
       "id": "p02",
       "t": "Er hat Schwierigkeiten in Mathe.",
-      "s": "He is having difficulties in math."
+      "s": "He is having difficulties in math.",
+      "alts": [
+        "Er hat in Mathe Schwierigkeiten.",
+        "In Mathe hat er Schwierigkeiten."
+      ]
     },
     {
       "id": "p03",
@@ -195,7 +199,10 @@
     {
       "id": "p04",
       "t": "Jedes Kind lernt in seinem eigenen Tempo.",
-      "s": "Every child learns at their own pace."
+      "s": "Every child learns at their own pace.",
+      "alts": [
+        "In seinem eigenen Tempo lernt jedes Kind."
+      ]
     },
     {
       "id": "p05",
@@ -210,12 +217,18 @@
     {
       "id": "p07",
       "t": "Wir sollten ihm mehr zutrauen.",
-      "s": "We should have more confidence in him."
+      "s": "We should have more confidence in him.",
+      "alts": [
+        "Ihm sollten wir mehr zutrauen."
+      ]
     },
     {
       "id": "p08",
       "t": "Da bin ich ganz anderer Meinung.",
-      "s": "I have a completely different opinion on that."
+      "s": "I have a completely different opinion on that.",
+      "alts": [
+        "Ich bin da ganz anderer Meinung."
+      ]
     }
   ],
   "dialogue": {
@@ -251,8 +264,8 @@
       },
       {
         "sp": "B",
-        "t": "Seine Noten sind gut, und er lernt gern. Ich würde es an deiner Stelle versuchen.",
-        "s": "His grades are good, and he likes learning. If I were you, I would try it."
+        "t": "Seine Noten sind gut, und er lernt gern. Ich würde es einfach versuchen.",
+        "s": "His grades are good, and he likes learning. I would simply give it a try."
       },
       {
         "sp": "A",
@@ -262,7 +275,7 @@
       {
         "sp": "B",
         "t": "Das verstehe ich. Wir könnten uns beide Schulen am Tag der offenen Tür ansehen.",
-        "s": "I understand that. We could look at both schools on the open day."
+        "s": "I understand that. We could look at both schools at their open house."
       },
       {
         "sp": "A",
@@ -330,11 +343,11 @@
           "t": "Du ___ mit der Klassenlehrerin über das Problem sprechen.",
           "options": [
             "solltest",
-            "sollst",
+            "sollen",
             "sollest"
           ],
           "answer": 0,
-          "s": "You should talk to the class teacher about the problem.",
+          "s": "You should talk to the homeroom teacher about the problem.",
           "why": "Friendly advice uses the Konjunktiv II of sollen: du solltest."
         },
         {
@@ -371,7 +384,10 @@
         {
           "type": "order",
           "t": "Du solltest ihm mehr zutrauen.",
-          "s": "You should have more confidence in him."
+          "s": "You should have more confidence in him.",
+          "alts": [
+            "Ihm solltest du mehr zutrauen."
+          ]
         },
         {
           "type": "type",
@@ -460,8 +476,8 @@
     },
     "text": [
       {
-        "t": "In den meisten Ländern der Welt gehen Kinder acht oder neun Jahre lang gemeinsam zur Schule.",
-        "s": "In most countries of the world, children go to school together for eight or nine years."
+        "t": "In den meisten Ländern der Welt gehen Kinder mindestens acht oder neun Jahre lang gemeinsam zur Schule.",
+        "s": "In most countries of the world, children go to school together for at least eight or nine years."
       },
       {
         "t": "In Deutschland ist das anders, denn in den meisten Bundesländern dauert die Grundschule nur vier Jahre.",
@@ -496,7 +512,7 @@
         "s": "Strong students don't get bored, and weaker ones get more support."
       },
       {
-        "t": "Die Kritiker halten dagegen, dass zehn Jahre viel zu früh sind, um über die Zukunft eines Kindes zu entscheiden.",
+        "t": "Die Kritiker halten dagegen, dass es mit zehn Jahren viel zu früh ist, um über die Zukunft eines Kindes zu entscheiden.",
         "s": "The critics counter that ten is far too early to decide on a child's future."
       },
       {
@@ -512,8 +528,8 @@
         "s": "With the same grades, children of university graduates go to the Gymnasium much more often than children from poorer families."
       },
       {
-        "t": "Ein Grund dafür ist, dass diese Eltern öfter Nachhilfe bezahlen und bei den Hausaufgaben helfen können.",
-        "s": "One reason for this is that these parents can more often pay for tutoring and help with homework."
+        "t": "Ein Grund dafür ist, dass Akademiker ihren Kindern das Gymnasium eher zutrauen und sie beim Lernen besser unterstützen können.",
+        "s": "One reason for this is that university graduates are more likely to believe their children can manage the Gymnasium and are better able to support them with their schoolwork."
       },
       {
         "t": "In den letzten Jahren hat sich allerdings einiges verändert.",
@@ -598,11 +614,18 @@
   "sentences": [
     {
       "t": "Morgen schreiben wir eine Klassenarbeit.",
-      "s": "Tomorrow we're having a written test."
+      "s": "Tomorrow we're having a written test.",
+      "alts": [
+        "Wir schreiben morgen eine Klassenarbeit."
+      ]
     },
     {
       "t": "Sie macht nächstes Jahr das Abitur.",
-      "s": "She is taking the Abitur next year."
+      "s": "She is taking the Abitur next year.",
+      "alts": [
+        "Nächstes Jahr macht sie das Abitur.",
+        "Sie macht das Abitur nächstes Jahr."
+      ]
     },
     {
       "t": "Lob ist wichtiger als Kritik.",
@@ -610,11 +633,15 @@
     },
     {
       "t": "Er bekommt Nachhilfe in Englisch.",
-      "s": "He gets tutoring in English."
+      "s": "He gets tutoring in English.",
+      "alts": [
+        "Er bekommt in Englisch Nachhilfe.",
+        "In Englisch bekommt er Nachhilfe."
+      ]
     },
     {
       "t": "Wann ist der nächste Elternabend?",
-      "s": "When is the next parents' evening?"
+      "s": "When is the next parents' night?"
     },
     {
       "t": "Kinder brauchen klare Grenzen.",
@@ -696,7 +723,7 @@
           "t": "Meiner Meinung nach sollten Eltern klare Grenzen setzen, aber nicht ständig schimpfen. Kinder brauchen vor allem Lob und Vertrauen.",
           "s": "In my opinion, parents should set clear limits but not scold all the time. Children need praise and trust above all."
         },
-        "h": "Grenzen setzen · loben"
+        "h": "Grenzen setzen · das Lob"
       }
     ]
   }

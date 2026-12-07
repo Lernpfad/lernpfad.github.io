@@ -18,8 +18,8 @@
       "s": "species; kind, type (plural: die Arten)",
       "emoji": "",
       "ex": {
-        "t": "In diesem Wald leben über zweihundert Arten von Vögeln.",
-        "s": "More than two hundred species of birds live in this forest."
+        "t": "In diesem Nationalpark leben über zweihundert Vogelarten.",
+        "s": "More than two hundred bird species live in this national park."
       }
     },
     {
@@ -28,8 +28,8 @@
       "s": "to die out, to become extinct",
       "emoji": "",
       "ex": {
-        "t": "Wenn wir nichts tun, sterben viele Tiere in den nächsten Jahren aus.",
-        "s": "If we do nothing, many animals will die out in the coming years."
+        "t": "Wenn wir nichts tun, sterben viele Tierarten in den nächsten Jahren aus.",
+        "s": "If we do nothing, many animal species will die out in the coming years."
       }
     },
     {
@@ -190,12 +190,19 @@
     {
       "id": "p03",
       "t": "Wir müssen sorgsam mit der Natur umgehen.",
-      "s": "We must treat nature with care."
+      "s": "We must treat nature with care.",
+      "alts": [
+        "Wir müssen mit der Natur sorgsam umgehen.",
+        "Mit der Natur müssen wir sorgsam umgehen."
+      ]
     },
     {
       "id": "p04",
       "t": "Das ist gut für die Umwelt.",
-      "s": "That is good for the environment."
+      "s": "That is good for the environment.",
+      "alts": [
+        "Für die Umwelt ist das gut."
+      ]
     },
     {
       "id": "p05",
@@ -205,7 +212,11 @@
     {
       "id": "p06",
       "t": "Jeder kann etwas dafür tun.",
-      "s": "Everyone can do something about it."
+      "s": "Everyone can do something to help.",
+      "alts": [
+        "Dafür kann jeder etwas tun.",
+        "Jeder kann dafür etwas tun."
+      ]
     },
     {
       "id": "p07",
@@ -215,7 +226,10 @@
     {
       "id": "p08",
       "t": "Ich bin gern draußen in der Natur.",
-      "s": "I like being outside in nature."
+      "s": "I like being outside in nature.",
+      "alts": [
+        "Draußen in der Natur bin ich gern."
+      ]
     }
   ],
   "dialogue": {
@@ -261,8 +275,8 @@
       },
       {
         "sp": "B",
-        "t": "Genau. Ohne Insekten wird kaum eine Pflanze bestäubt, und dann fällt auch die Ernte schlechter aus.",
-        "s": "Exactly. Without insects hardly any plant is pollinated, and then the harvest turns out worse too."
+        "t": "Genau. Ohne Insekten werden viele Pflanzen nicht bestäubt, und dann fällt auch die Ernte schlechter aus.",
+        "s": "Exactly. Without insects many plants are not pollinated, and then the harvest turns out worse too."
       },
       {
         "sp": "A",
@@ -353,7 +367,8 @@
           "type": "type",
           "t": "Der Himmel war blau und ___.",
           "answer": [
-            "wolkenlos"
+            "wolkenlos",
+            "wolkenfrei"
           ],
           "s": "The sky was blue and cloudless.",
           "why": "Without = -los, with a linking -n-: wolkenlos.",
@@ -363,15 +378,20 @@
           "type": "type",
           "t": "Dieses Tier ist nicht gefährlich, es ist ___.",
           "answer": [
-            "ungefährlich"
+            "ungefährlich",
+            "harmlos"
           ],
           "s": "This animal is not dangerous; it is harmless.",
-          "why": "The prefix un- makes the opposite → ungefährlich."
+          "why": "The prefix un- makes the opposite → ungefährlich.",
+          "hint": "un-"
         },
         {
           "type": "order",
           "t": "Alte Wälder sind besonders wertvoll.",
-          "s": "Old forests are particularly valuable."
+          "s": "Old forests are particularly valuable.",
+          "alts": [
+            "Besonders wertvoll sind alte Wälder."
+          ]
         },
         {
           "type": "type",
@@ -441,15 +461,15 @@
     },
     "text": [
       {
-        "t": "Über hundertfünfzig Jahre lang gab es in Deutschland keine Wölfe.",
-        "s": "For more than a hundred and fifty years there were no wolves in Germany."
+        "t": "Rund hundertfünfzig Jahre lang gab es in Deutschland keine Wölfe.",
+        "s": "For about a hundred and fifty years there were no wolves in Germany."
       },
       {
         "t": "Die Menschen hatten sie gejagt, bis die Art hier ausgestorben war.",
         "s": "People had hunted them until the species had died out here."
       },
       {
-        "t": "Im Jahr 2000 wurden in Sachsen zum ersten Mal wieder junge Wölfe in der Wildnis geboren.",
+        "t": "Im Jahr 2000 wurden in Sachsen zum ersten Mal wieder junge Wölfe in freier Wildbahn geboren.",
         "s": "In the year 2000, young wolves were born in the wild again for the first time, in Saxony."
       },
       {
@@ -465,8 +485,8 @@
         "s": "For nature conservation this is a great success."
       },
       {
-        "t": "Der Wolf steht unter strengem Schutz und darf nicht gejagt werden.",
-        "s": "The wolf is under strict protection and may not be hunted."
+        "t": "Lange stand der Wolf unter strengem Schutz und durfte nicht gejagt werden.",
+        "s": "For a long time the wolf was strictly protected and could not be hunted."
       },
       {
         "t": "Biologen betonen, dass er eine wichtige Rolle im Wald spielt.",
@@ -497,16 +517,16 @@
         "s": "In some villages parents are also afraid to let their children go into the forest alone."
       },
       {
-        "t": "Fachleute halten diese Angst für unbegründet, denn Wölfe sind scheu und meiden Menschen.",
-        "s": "Experts consider this fear unfounded because wolves are shy and avoid people."
+        "t": "Fachleute halten diese Angst für übertrieben, denn Wölfe sind scheu und meiden Menschen.",
+        "s": "Experts consider this fear exaggerated because wolves are shy and avoid people."
       },
       {
-        "t": "Seit der Rückkehr der Tiere ist in Deutschland kein einziger Mensch von einem Wolf angegriffen worden.",
-        "s": "Since the animals returned, not a single person in Germany has been attacked by a wolf."
+        "t": "Seit der Rückkehr der Tiere ist in Deutschland erst ein einziges Mal ein Mensch von einem Wolf verletzt worden.",
+        "s": "Since the animals returned, a person has been injured by a wolf only once in Germany."
       },
       {
-        "t": "Trotzdem fordern einige Politiker, dass man Wölfe in bestimmten Regionen wieder jagen darf.",
-        "s": "Nevertheless, some politicians are calling for wolves to be hunted again in certain regions."
+        "t": "Trotzdem darf man Wölfe seit 2026 unter bestimmten Bedingungen wieder jagen.",
+        "s": "Nevertheless, since 2026 wolves may be hunted again under certain conditions."
       },
       {
         "t": "Die Diskussion zeigt, wie schwierig es ist, die Interessen von Mensch und Natur zusammenzubringen.",
@@ -587,7 +607,10 @@
     },
     {
       "t": "Die Ernte war dieses Jahr gut.",
-      "s": "The harvest was good this year."
+      "s": "The harvest was good this year.",
+      "alts": [
+        "Dieses Jahr war die Ernte gut."
+      ]
     },
     {
       "t": "Der Wolf stand kurz vor dem Aussterben.",
@@ -603,11 +626,17 @@
     },
     {
       "t": "Im Naturschutzgebiet gelten strenge Regeln.",
-      "s": "Strict rules apply in the nature reserve."
+      "s": "Strict rules apply in the nature reserve.",
+      "alts": [
+        "Strenge Regeln gelten im Naturschutzgebiet."
+      ]
     },
     {
       "t": "Der Himmel ist heute wolkenlos.",
-      "s": "The sky is cloudless today."
+      "s": "The sky is cloudless today.",
+      "alts": [
+        "Heute ist der Himmel wolkenlos."
+      ]
     }
   ],
   "speaking": {

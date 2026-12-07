@@ -195,7 +195,10 @@
     {
       "id": "p04",
       "t": "Ich muss mich erst aufwärmen.",
-      "s": "I have to warm up first."
+      "s": "I have to warm up first.",
+      "alts": [
+        "Erst muss ich mich aufwärmen."
+      ]
     },
     {
       "id": "p05",
@@ -215,7 +218,11 @@
     {
       "id": "p08",
       "t": "Sport ist für mich ein guter Ausgleich.",
-      "s": "For me, sports are a good way to balance things out."
+      "s": "For me, sports are a good way to balance things out.",
+      "alts": [
+        "Für mich ist Sport ein guter Ausgleich.",
+        "Sport ist ein guter Ausgleich für mich."
+      ]
     }
   ],
   "dialogue": {
@@ -282,7 +289,12 @@
       {
         "sp": "B",
         "t": "Abgemacht. Aber erwarte bitte keinen Sieg von mir.",
-        "s": "Deal. But please don't expect a victory from me."
+        "s": "Deal. But please don't expect a victory from me.",
+        "alts": [
+          "Abgemacht. Aber erwarte bitte von mir keinen Sieg.",
+          "Abgemacht. Aber bitte erwarte keinen Sieg von mir.",
+          "Abgemacht. Aber erwarte von mir bitte keinen Sieg."
+        ]
       }
     ]
   },
@@ -503,7 +515,7 @@
       },
       {
         "t": "Für ihn war dieser Tag ein größerer Sieg als jede gute Note in der Schule.",
-        "s": "For him, this day was a bigger victory than any good grade at school."
+        "s": "For him, this day was a bigger victory than any good grade in school."
       },
       {
         "t": "Heute leitet Thomas selbst eine Gruppe für Anfänger.",
@@ -592,14 +604,17 @@
     },
     {
       "t": "Du musst dich vor dem Sport dehnen.",
-      "s": "You have to stretch before doing sports."
+      "s": "You have to stretch before doing sports.",
+      "alts": [
+        "Vor dem Sport musst du dich dehnen."
+      ]
     },
     {
       "t": "Der Gegner war sehr stark.",
       "s": "The opponent was very strong."
     },
     {
-      "t": "Welche Sportart machst du am liebsten?",
+      "t": "Welche Sportart betreibst du am liebsten?",
       "s": "Which sport do you like doing best?"
     },
     {
@@ -608,7 +623,10 @@
     },
     {
       "t": "Sie nimmt an einem Turnier teil.",
-      "s": "She is taking part in a tournament."
+      "s": "She is taking part in a tournament.",
+      "alts": [
+        "An einem Turnier nimmt sie teil."
+      ]
     }
   ],
   "speaking": {
@@ -649,7 +667,7 @@
     "prompts": [
       {
         "q": {
-          "t": "Welche Sportart machen Sie oder würden Sie gern machen?",
+          "t": "Welche Sportart betreiben Sie oder würden Sie gern betreiben?",
           "s": "Which sport do you do or would you like to do?"
         },
         "a": {
@@ -678,7 +696,7 @@
           "t": "Ich verabrede mich mit einem Freund, dann kann ich nicht so leicht absagen. Außerdem denke ich daran, wie gut ich mich danach fühle.",
           "s": "I arrange to meet a friend, then I can't cancel so easily. Besides, I think about how good I feel afterward."
         },
-        "h": "sich verabreden · sich überwinden"
+        "h": "sich verabreden · absagen"
       }
     ]
   }

@@ -68,7 +68,7 @@
     {
       "id": "w06",
       "t": "widersprechen + D",
-      "s": "to contradict, to disagree with",
+      "s": "to contradict, to disagree with (widerspricht, widersprach, hat widersprochen)",
       "emoji": "",
       "ex": {
         "t": "Da muss ich Ihnen leider widersprechen.",
@@ -182,17 +182,24 @@
     {
       "id": "p01",
       "t": "Darf ich kurz etwas dazu sagen?",
-      "s": "May I briefly say something about that?"
+      "s": "May I briefly say something about that?",
+      "alts": [
+        "Darf ich dazu kurz etwas sagen?",
+        "Darf ich kurz dazu etwas sagen?"
+      ]
     },
     {
       "id": "p02",
       "t": "Das sehe ich ein wenig anders.",
-      "s": "I see that a little differently."
+      "s": "I see that a little differently.",
+      "alts": [
+        "Ich sehe das ein wenig anders."
+      ]
     },
     {
       "id": "p03",
       "t": "Können wir auf den Punkt zurückkommen?",
-      "s": "Can we come back to the point?"
+      "s": "Can we come back to that point?"
     },
     {
       "id": "p04",
@@ -202,12 +209,18 @@
     {
       "id": "p05",
       "t": "Das schaffe ich bis Freitag nicht.",
-      "s": "I can't manage that by Friday."
+      "s": "I can't manage that by Friday.",
+      "alts": [
+        "Ich schaffe das bis Freitag nicht.",
+        "Bis Freitag schaffe ich das nicht.",
+        "Das schaffe ich nicht bis Freitag.",
+        "Ich schaffe das nicht bis Freitag."
+      ]
     },
     {
       "id": "p06",
       "t": "Darf ich kurz einhaken?",
-      "s": "May I come in here for a moment?"
+      "s": "May I jump in for a moment?"
     },
     {
       "id": "p07",
@@ -279,7 +292,7 @@
       {
         "sp": "A",
         "t": "Einverstanden. Und in Zukunft schreiben wir die Zuständigkeiten gleich in eine gemeinsame Liste.",
-        "s": "Agreed. And in future we'll write the responsibilities straight into a shared list."
+        "s": "Agreed. And in the future we'll write the responsibilities straight into a shared list."
       },
       {
         "sp": "B",
@@ -295,7 +308,7 @@
         "t": "Sodass, so … dass, also, folglich",
         "s": "Expressing consequences"
       },
-      "explain": "A **consequence** can be expressed in a subordinate clause or in a main clause.\n**sodass** introduces a subordinate clause (verb at the **end**) and always comes **after** the main clause: Die Besprechung dauerte drei Stunden, **sodass** ich den Zug **verpasste**.\nWith **so + adjective/adverb … dass**, the *so* stands in the first clause and stresses the degree: Die Arbeitsbelastung war **so** hoch, **dass** zwei Kollegen krank **wurden**. With a noun you use **solch- / so ein-**: Es war **so ein** Stress, **dass** …\n**also, deshalb, folglich, infolgedessen** are adverbs in a **main clause**; the verb comes right after them: Der Bericht fehlt, **also müssen** wir den Termin verschieben. *folglich* and *infolgedessen* are formal and typical of written texts.\nDo not confuse **sodass** (consequence) with **damit** (purpose): Ich schreibe es auf, **damit** ich es nicht vergesse.",
+      "explain": "A **consequence** can be expressed in a subordinate clause or in a main clause.\n**sodass** introduces a subordinate clause (verb at the **end**) and always comes **after** the main clause: Die Besprechung dauerte drei Stunden, **sodass** ich den Zug **verpasste**.\nWith **so + adjective/adverb … dass**, the *so* stands in the first clause and stresses the degree: Die Arbeitsbelastung war **so** hoch, **dass** zwei Kollegen krank **wurden**. With a noun you use **solch- / so ein-**: Es war **so ein** Stress, **dass** …\n**also, deshalb, folglich, infolgedessen** are adverbs in a **main clause**; at the start of the clause the verb comes right after them (they can also stand after the verb: Wir müssen **also** den Termin verschieben): Der Bericht fehlt, **also müssen** wir den Termin verschieben. *folglich* and *infolgedessen* are formal and typical of written texts.\nDo not confuse **sodass** (consequence) with **damit** (purpose): Ich schreibe es auf, **damit** ich es nicht vergesse.",
       "examples": [
         {
           "t": "Niemand hatte das Protokoll gelesen, sodass die Aufgaben liegen blieben.",
@@ -307,7 +320,7 @@
         },
         {
           "t": "Die Kollegin ist krank, also übernehme ich ihre Präsentation.",
-          "s": "My colleague is ill, so I'm taking over her presentation."
+          "s": "My colleague is sick, so I'm taking over her presentation."
         },
         {
           "t": "Der Kunde hat nicht bezahlt, folglich wurde die Lieferung gestoppt.",
@@ -368,15 +381,22 @@
             "deshalb",
             "folglich",
             "daher",
-            "deswegen"
+            "deswegen",
+            "darum",
+            "infolgedessen",
+            "somit"
           ],
-          "s": "Two colleagues are ill, so we have to reassign the tasks.",
+          "s": "Two colleagues are sick, so we have to reassign the tasks.",
           "why": "A consequence in a main clause (verb directly after it) → also / deshalb / folglich."
         },
         {
           "type": "order",
           "t": "Also verschieben wir die Besprechung.",
-          "s": "So we're postponing the meeting."
+          "s": "So we're postponing the meeting.",
+          "alts": [
+            "Wir verschieben also die Besprechung.",
+            "Wir verschieben die Besprechung also."
+          ]
         },
         {
           "type": "type",
@@ -469,8 +489,8 @@
         "s": "At some point the two only talk to each other about what is strictly necessary, and the whole team suffers."
       },
       {
-        "t": "Die Beraterin Sabine Kraus hilft Firmen seit fünfzehn Jahren, solche Situationen zu lösen.",
-        "s": "The consultant Sabine Kraus has been helping companies resolve such situations for fifteen years."
+        "t": "Die Beraterin Sabine Kraus hilft Firmen seit fünfzehn Jahren, solche Konflikte zu lösen.",
+        "s": "The consultant Sabine Kraus has been helping companies resolve such conflicts for fifteen years."
       },
       {
         "t": "Ihrer Erfahrung nach machen die meisten Menschen denselben Fehler.",
@@ -587,11 +607,18 @@
     },
     {
       "t": "Da muss ich leider widersprechen.",
-      "s": "I'm afraid I have to disagree there."
+      "s": "I'm afraid I have to disagree there.",
+      "alts": [
+        "Leider muss ich da widersprechen.",
+        "Ich muss da leider widersprechen."
+      ]
     },
     {
       "t": "Der Abgabetermin ist am Freitag.",
-      "s": "The deadline is on Friday."
+      "s": "The deadline is on Friday.",
+      "alts": [
+        "Am Freitag ist der Abgabetermin."
+      ]
     },
     {
       "t": "Wir stehen unter großem Zeitdruck.",
@@ -607,7 +634,10 @@
     },
     {
       "t": "Wir haben uns auf Montag geeinigt.",
-      "s": "We agreed on Monday."
+      "s": "We agreed on Monday.",
+      "alts": [
+        "Auf Montag haben wir uns geeinigt."
+      ]
     }
   ],
   "speaking": {
@@ -652,8 +682,8 @@
           "s": "How do you disagree politely in a meeting?"
         },
         "a": {
-          "t": "Ich sage zum Beispiel: Ich verstehe Ihren Punkt, aber ich sehe das etwas anders. Dann erkläre ich ruhig meine Gründe.",
-          "s": "I say, for example: I understand your point, but I see it a little differently. Then I calmly explain my reasons."
+          "t": "Ich sage zum Beispiel: Ich verstehe Ihren Standpunkt, aber ich sehe das etwas anders. Dann erkläre ich ruhig meine Gründe.",
+          "s": "I say, for example: I understand your position, but I see it a little differently. Then I calmly explain my reasons."
         },
         "h": "Ich sehe das anders · der Grund"
       },
@@ -666,7 +696,7 @@
           "t": "Ich spreche früh mit meinem Vorgesetzten und erkläre, welche Aufgaben ich nicht schaffe. Gemeinsam überlegen wir, was wichtiger ist.",
           "s": "I talk to my superior early on and explain which tasks I can't manage. Together we consider what is more important."
         },
-        "h": "der Vorgesetzte · die Arbeitsbelastung"
+        "h": "der Vorgesetzte · schaffen"
       },
       {
         "q": {
@@ -677,7 +707,7 @@
           "t": "Einmal dachten ein Kollege und ich, dass der andere den Kunden anruft. Folglich rief niemand an, und wir mussten uns beim Kunden entschuldigen.",
           "s": "Once a colleague and I each thought the other would call the client. Consequently nobody called, and we had to apologize to the client."
         },
-        "h": "das Missverständnis · folglich"
+        "h": "folglich · sich entschuldigen"
       }
     ]
   }

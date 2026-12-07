@@ -87,7 +87,7 @@
     {
       "id": "w08",
       "t": "beweisen",
-      "s": "to prove",
+      "s": "to prove (bewies, hat bewiesen)",
       "emoji": "",
       "ex": {
         "t": "Man konnte nie beweisen, dass er den Fehler gemacht hatte.",
@@ -127,7 +127,7 @@
     {
       "id": "w12",
       "t": "messen",
-      "s": "to measure",
+      "s": "to measure (misst, maß, hat gemessen)",
       "emoji": "🌡",
       "ex": {
         "t": "Die Geräte messen die Temperatur jede Minute.",
@@ -186,7 +186,10 @@
     {
       "id": "p02",
       "t": "Das ist wissenschaftlich bewiesen.",
-      "s": "That is scientifically proven."
+      "s": "That is scientifically proven.",
+      "alts": [
+        "Wissenschaftlich ist das bewiesen."
+      ]
     },
     {
       "id": "p03",
@@ -196,7 +199,10 @@
     {
       "id": "p04",
       "t": "Das hängt von vielen Faktoren ab.",
-      "s": "That depends on many factors."
+      "s": "That depends on many factors.",
+      "alts": [
+        "Von vielen Faktoren hängt das ab."
+      ]
     },
     {
       "id": "p05",
@@ -238,7 +244,11 @@
       {
         "sp": "A",
         "t": "Papa, warum ist der Himmel eigentlich blau?",
-        "s": "Dad, why is the sky actually blue?"
+        "s": "Dad, why is the sky actually blue?",
+        "alts": [
+          "Warum ist der Himmel eigentlich blau, Papa?",
+          "Papa, warum ist eigentlich der Himmel blau?"
+        ]
       },
       {
         "sp": "B",
@@ -262,8 +272,8 @@
       },
       {
         "sp": "B",
-        "t": "Wenn das Licht auf die Luft trifft, wird das blaue Licht am stärksten in alle Richtungen gestreut.",
-        "s": "When the light hits the air, the blue light is scattered most strongly in all directions."
+        "t": "Wenn das Licht auf die Luft trifft, wird das blaue Licht viel stärker in alle Richtungen gestreut als das rote.",
+        "s": "When the light hits the air, the blue light is scattered in all directions much more strongly than the red."
       },
       {
         "sp": "A",
@@ -363,7 +373,8 @@
           "type": "type",
           "t": "Im Labor war ___, alle waren schon nach Hause gegangen.",
           "answer": [
-            "niemand"
+            "niemand",
+            "keiner"
           ],
           "s": "There was no one in the laboratory; everyone had already gone home.",
           "why": "No one = niemand."
@@ -491,8 +502,8 @@
         "s": "For this, Fleming received the Nobel Prize in Medicine in 1945 together with two colleagues."
       },
       {
-        "t": "Ähnliche Geschichten gibt es viele: Auch die Röntgenstrahlen und die Mikrowelle wurden zufällig entdeckt.",
-        "s": "There are many similar stories: X-rays and the microwave oven were also discovered by chance."
+        "t": "Ähnliche Geschichten gibt es viele: Auch die Röntgenstrahlen und das Prinzip der Mikrowelle wurden zufällig entdeckt.",
+        "s": "There are many similar stories: X-rays and the principle of the microwave oven were also discovered by chance."
       },
       {
         "t": "In allen diesen Fällen suchten die Forscher eigentlich nach etwas ganz anderem.",
@@ -589,15 +600,25 @@
     },
     {
       "t": "Dafür gibt es keinen Beweis.",
-      "s": "There is no proof of that."
+      "s": "There is no proof of that.",
+      "alts": [
+        "Es gibt dafür keinen Beweis.",
+        "Es gibt keinen Beweis dafür."
+      ]
     },
     {
       "t": "Man lernt aus Fehlern.",
-      "s": "You learn from mistakes."
+      "s": "You learn from mistakes.",
+      "alts": [
+        "Aus Fehlern lernt man."
+      ]
     },
     {
       "t": "Die Ergebnisse haben alle überrascht.",
-      "s": "The results surprised everyone."
+      "s": "The results surprised everyone.",
+      "alts": [
+        "Alle haben die Ergebnisse überrascht."
+      ]
     },
     {
       "t": "Kinder sind sehr neugierig.",
@@ -609,7 +630,11 @@
     },
     {
       "t": "Irgendwann finden wir die Lösung.",
-      "s": "At some point we'll find the solution."
+      "s": "At some point we'll find the solution.",
+      "alts": [
+        "Wir finden irgendwann die Lösung.",
+        "Wir finden die Lösung irgendwann."
+      ]
     }
   ],
   "speaking": {
@@ -623,8 +648,8 @@
         "s": "I'd like to talk about a discovery that fascinates me."
       },
       {
-        "t": "Es geht um das Penicillin, das vor fast hundert Jahren entdeckt wurde.",
-        "s": "It is about penicillin, which was discovered almost a hundred years ago."
+        "t": "Es geht um das Penicillin, das vor rund hundert Jahren entdeckt wurde.",
+        "s": "It is about penicillin, which was discovered about a hundred years ago."
       },
       {
         "t": "Der Forscher fand es nicht durch einen Plan, sondern durch einen Zufall im Labor.",

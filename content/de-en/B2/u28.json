@@ -81,7 +81,7 @@
       "emoji": "",
       "ex": {
         "t": "Die Süßigkeiten an der Kasse sind typische Impulskäufe.",
-        "s": "The candy at the checkout is a typical impulse buy for many people."
+        "s": "The candy at the checkout is a typical impulse buy."
       }
     },
     {
@@ -91,7 +91,7 @@
       "emoji": "",
       "ex": {
         "t": "Nur diese Woche gibt es Kaffee im Sonderangebot.",
-        "s": "Coffee is on special offer this week only."
+        "s": "Coffee is on sale this week only."
       }
     },
     {
@@ -132,7 +132,7 @@
       "emoji": "",
       "ex": {
         "t": "Kleidung aus zweiter Hand liegt gerade im Trend.",
-        "s": "Secondhand clothing is on trend right now."
+        "s": "Secondhand clothing is in style right now."
       }
     },
     {
@@ -190,7 +190,11 @@
     {
       "id": "p03",
       "t": "Das brauche ich eigentlich gar nicht.",
-      "s": "I don't actually need that at all."
+      "s": "I don't actually need that at all.",
+      "alts": [
+        "Ich brauche das eigentlich gar nicht.",
+        "Eigentlich brauche ich das gar nicht."
+      ]
     },
     {
       "id": "p04",
@@ -200,7 +204,11 @@
     {
       "id": "p05",
       "t": "Davon lasse ich mich nicht beeinflussen.",
-      "s": "I don't let that influence me."
+      "s": "I don't let that influence me.",
+      "alts": [
+        "Ich lasse mich davon nicht beeinflussen.",
+        "Ich lasse mich nicht davon beeinflussen."
+      ]
     },
     {
       "id": "p06",
@@ -215,7 +223,11 @@
     {
       "id": "p08",
       "t": "Darauf falle ich nicht herein.",
-      "s": "I won't fall for that."
+      "s": "I won't fall for that.",
+      "alts": [
+        "Ich falle darauf nicht herein.",
+        "Ich falle nicht darauf herein."
+      ]
     }
   ],
   "dialogue": {
@@ -257,7 +269,10 @@
       {
         "sp": "A",
         "t": "Meinst du? Es gibt aber viele gute Kundenbewertungen.",
-        "s": "Do you think so? But there are many good customer reviews."
+        "s": "Do you think so? But there are many good customer reviews.",
+        "alts": [
+          "Meinst du? Aber es gibt viele gute Kundenbewertungen."
+        ]
       },
       {
         "sp": "B",
@@ -293,7 +308,7 @@
         "t": "Viele gute Angebote, alle guten Angebote",
         "s": "Adjective endings after quantity words"
       },
-      "explain": "After **quantity words**, the adjective ending depends on the word.\nAfter **viele, einige, wenige, mehrere, andere** (plural), the adjective has the **same ending as the quantity word**, as if there were no article: **viele gute** Angebote (nom./acc.), mit **vielen guten** Angeboten (dat.), der Preis **vieler guter** Angebote (gen.).\nAfter **alle, beide, keine, manche** and possessives (meine, deine …), the adjective takes **-en** in all cases: **alle guten** Angebote, **keine neuen** Produkte, **manche günstigen** Preise.\n**Without any article**, the adjective itself shows gender and case with the ending of *der/die/das*: **guter** Kaffee (der), **frische** Milch (die), **kaltes** Wasser (das), mit **frischem** Brot (dem).\nAfter numbers there is no article either: **zwei neue** Kopfhörer, mit **drei alten** Freunden.",
+      "explain": "After **quantity words**, the adjective ending depends on the word.\nAfter **viele, einige, wenige, mehrere, andere** (plural), the adjective has the **same ending as the quantity word**, as if there were no article: **viele gute** Angebote (nom./acc.), mit **vielen guten** Angeboten (dat.), der Preis **vieler guter** Angebote (gen.).\nAfter **alle, beide, keine** and possessives (meine, deine …) in the **plural**, the adjective takes **-en** in all cases: **alle guten** Angebote, **keine neuen** Produkte, **meine alten** Kopfhörer. After *manche* both endings are correct: manche günstige / günstigen Preise.\n**Without any article**, the adjective itself shows gender and case with the ending of *der/die/das*: **guter** Kaffee (der), **frische** Milch (die), **kaltes** Wasser (das), mit **frischem** Brot (dem).\nAfter numbers there is no article either: **zwei neue** Kopfhörer, mit **drei alten** Freunden.",
       "examples": [
         {
           "t": "Es gibt viele gute Kundenbewertungen.",
@@ -512,7 +527,7 @@
     "questions": [
       {
         "q": {
-          "t": "Warum liegt am Eingang oft Obst und Gemüse?",
+          "t": "Warum liegen am Eingang oft Obst und Gemüse?",
           "s": "Why are fruit and vegetables often at the entrance?"
         },
         "options": [
@@ -587,7 +602,11 @@
     },
     {
       "t": "Ich lese immer die Kundenbewertungen.",
-      "s": "I always read the customer reviews."
+      "s": "I always read the customer reviews.",
+      "alts": [
+        "Ich lese die Kundenbewertungen immer.",
+        "Die Kundenbewertungen lese ich immer."
+      ]
     },
     {
       "t": "Die Rücksendung ist kostenlos.",
@@ -595,7 +614,10 @@
     },
     {
       "t": "Heute gönne ich mir etwas.",
-      "s": "Today I'm treating myself to something."
+      "s": "Today I'm treating myself to something.",
+      "alts": [
+        "Ich gönne mir heute etwas."
+      ]
     },
     {
       "t": "Es gibt viele gute Angebote.",
@@ -618,7 +640,7 @@
       },
       {
         "t": "Früher habe ich viele unnötige Dinge gekauft, nur weil sie im Sonderangebot waren.",
-        "s": "I used to buy many unnecessary things just because they were on special offer."
+        "s": "I used to buy many unnecessary things just because they were on sale."
       },
       {
         "t": "Heute schreibe ich vor jedem Einkauf einen Zettel und halte mich daran.",
@@ -673,7 +695,7 @@
           "t": "Letzte Woche habe ich an der Kasse eine teure Schokolade gekauft, obwohl sie nicht auf meinem Zettel stand. Das Angebot war einfach zu verlockend.",
           "s": "Last week I bought an expensive chocolate at the checkout although it wasn't on my list. The offer was simply too tempting."
         },
-        "h": "der Impulskauf · verlockend"
+        "h": "an der Kasse · verlockend"
       }
     ]
   }

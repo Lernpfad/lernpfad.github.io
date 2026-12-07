@@ -38,8 +38,8 @@
       "s": "peace",
       "emoji": "🕯",
       "ex": {
-        "t": "Seit über siebzig Jahren herrscht in Westeuropa Frieden.",
-        "s": "There has been peace in Western Europe for more than seventy years."
+        "t": "Seit rund achtzig Jahren herrscht in Westeuropa Frieden.",
+        "s": "There has been peace in Western Europe for about eighty years."
       },
       "sym": true
     },
@@ -107,7 +107,7 @@
     {
       "id": "w10",
       "t": "der Zeitzeuge",
-      "s": "contemporary witness, eyewitness to history",
+      "s": "contemporary witness, eyewitness to history (den / dem / des Zeitzeugen; female: die Zeitzeugin)",
       "emoji": "",
       "ex": {
         "t": "In der Schule erzählte ein Zeitzeuge von seiner Kindheit in Ostberlin.",
@@ -127,7 +127,7 @@
     {
       "id": "w12",
       "t": "fliehen",
-      "s": "to flee, to escape",
+      "s": "to flee, to escape (floh, ist geflohen)",
       "emoji": "",
       "ex": {
         "t": "Viele Menschen flohen damals in den Westen.",
@@ -151,8 +151,8 @@
       "s": "to commemorate, to remember",
       "emoji": "",
       "ex": {
-        "t": "Am 9. November gedenkt man in Deutschland der Opfer der Diktatur.",
-        "s": "On November 9, people in Germany commemorate the victims of the dictatorship."
+        "t": "Am 27. Januar gedenkt man in Deutschland der Opfer des Nationalsozialismus.",
+        "s": "On January 27, people in Germany commemorate the victims of National Socialism."
       }
     },
     {
@@ -185,17 +185,27 @@
     {
       "id": "p02",
       "t": "Daran kann ich mich noch gut erinnern.",
-      "s": "I can still remember that well."
+      "s": "I can still remember that well.",
+      "alts": [
+        "Ich kann mich noch gut daran erinnern.",
+        "Ich kann mich daran noch gut erinnern."
+      ]
     },
     {
       "id": "p03",
       "t": "Damals war vieles anders.",
-      "s": "Many things were different back then."
+      "s": "Many things were different back then.",
+      "alts": [
+        "Vieles war damals anders."
+      ]
     },
     {
       "id": "p04",
       "t": "Das darf nie wieder passieren.",
-      "s": "That must never happen again."
+      "s": "That must never happen again.",
+      "alts": [
+        "Nie wieder darf das passieren."
+      ]
     },
     {
       "id": "p05",
@@ -205,12 +215,18 @@
     {
       "id": "p06",
       "t": "Niemand hatte damit gerechnet.",
-      "s": "Nobody had expected that."
+      "s": "Nobody had expected that.",
+      "alts": [
+        "Damit hatte niemand gerechnet."
+      ]
     },
     {
       "id": "p07",
       "t": "Aus der Geschichte kann man lernen.",
-      "s": "You can learn from history."
+      "s": "You can learn from history.",
+      "alts": [
+        "Man kann aus der Geschichte lernen."
+      ]
     },
     {
       "id": "p08",
@@ -277,7 +293,10 @@
       {
         "sp": "A",
         "t": "Was habt ihr im Westen zuerst gemacht?",
-        "s": "What did you do first in the West?"
+        "s": "What did you do first in the West?",
+        "alts": [
+          "Was habt ihr zuerst im Westen gemacht?"
+        ]
       },
       {
         "sp": "B",
@@ -331,7 +350,7 @@
           "options": [
             "waren",
             "hatten",
-            "sind"
+            "wurden"
           ],
           "answer": 0,
           "s": "Many people had already fled before the Wall was built.",
@@ -342,7 +361,7 @@
           "t": "Sie war aufgeregt, denn sie ___ noch nie im Westen gewesen.",
           "options": [
             "hatte",
-            "ist",
+            "wurde",
             "war"
           ],
           "answer": 2,
@@ -360,17 +379,22 @@
         },
         {
           "type": "type",
-          "t": "Er erzählte, dass er vorher zehn Jahre in Leipzig gelebt ___.",
+          "t": "Bevor er nach Berlin zog, ___ er zehn Jahre in Leipzig gelebt.",
           "answer": [
             "hatte"
           ],
-          "s": "He said that he had previously lived in Leipzig for ten years.",
+          "s": "Before he moved to Berlin, he had lived in Leipzig for ten years.",
           "why": "leben forms its perfect tenses with haben; before another past event → hatte gelebt."
         },
         {
           "type": "order",
           "t": "Wir hatten lange auf diesen Tag gewartet.",
-          "s": "We had waited a long time for this day."
+          "s": "We had waited a long time for this day.",
+          "alts": [
+            "Wir hatten auf diesen Tag lange gewartet.",
+            "Auf diesen Tag hatten wir lange gewartet.",
+            "Lange hatten wir auf diesen Tag gewartet."
+          ]
         },
         {
           "type": "type",
@@ -591,11 +615,17 @@
   "sentences": [
     {
       "t": "Die Mauer fiel im November 1989.",
-      "s": "The Wall fell in November 1989."
+      "s": "The Wall fell in November 1989.",
+      "alts": [
+        "Im November 1989 fiel die Mauer."
+      ]
     },
     {
       "t": "Viele Menschen flohen in den Westen.",
-      "s": "Many people fled to the West."
+      "s": "Many people fled to the West.",
+      "alts": [
+        "In den Westen flohen viele Menschen."
+      ]
     },
     {
       "t": "Der Krieg hatte alles zerstört.",
@@ -607,11 +637,14 @@
     },
     {
       "t": "Das Denkmal steht mitten in der Stadt.",
-      "s": "The memorial stands in the middle of the city."
+      "s": "The memorial stands in the middle of the city.",
+      "alts": [
+        "Mitten in der Stadt steht das Denkmal."
+      ]
     },
     {
-      "t": "Die Teilung dauerte vierzig Jahre.",
-      "s": "The division lasted forty years."
+      "t": "Die Teilung dauerte über vierzig Jahre.",
+      "s": "The division lasted more than forty years."
     },
     {
       "t": "Mein Großvater ist ein Zeitzeuge.",
@@ -619,7 +652,10 @@
     },
     {
       "t": "Wir leben seit Jahrzehnten in Frieden.",
-      "s": "We have been living in peace for decades."
+      "s": "We have been living in peace for decades.",
+      "alts": [
+        "Seit Jahrzehnten leben wir in Frieden."
+      ]
     }
   ],
   "speaking": {
@@ -682,7 +718,7 @@
       },
       {
         "q": {
-          "t": "Haben Sie schon einmal ein Denkmal oder ein Museum zur Geschichte besucht?",
+          "t": "Haben Sie schon einmal ein Denkmal oder ein historisches Museum besucht?",
           "s": "Have you ever visited a monument or a history museum?"
         },
         "a": {
