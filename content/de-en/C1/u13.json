@@ -80,8 +80,8 @@
       "s": "storage technology",
       "emoji": "",
       "ex": {
-        "t": "Ohne leistungsfähige Speichertechnologie bleibt Solarstrom nachts ungenutzt.",
-        "s": "Without efficient storage technology, solar power remains unused at night."
+        "t": "Ohne leistungsfähige Speichertechnologie lässt sich Solarstrom nachts nicht nutzen.",
+        "s": "Without powerful storage technology, solar power cannot be used at night."
       }
     },
     {
@@ -152,7 +152,7 @@
       "emoji": "",
       "ex": {
         "t": "Nur gemeinsam lässt sich die Erderwärmung eindämmen.",
-        "s": "Global warming can only be curbed together."
+        "s": "Only by working together can we curb global warming."
       }
     },
     {
@@ -190,7 +190,10 @@
     {
       "id": "p03",
       "t": "Hier prallen unterschiedliche Interessen aufeinander.",
-      "s": "Different interests clash here."
+      "s": "Different interests clash here.",
+      "alts": [
+        "Unterschiedliche Interessen prallen hier aufeinander."
+      ]
     },
     {
       "id": "p04",
@@ -200,7 +203,10 @@
     {
       "id": "p05",
       "t": "Daran wird man sich messen lassen müssen.",
-      "s": "One will have to be judged by that."
+      "s": "One will have to be judged by that.",
+      "alts": [
+        "Man wird sich daran messen lassen müssen."
+      ]
     },
     {
       "id": "p06",
@@ -370,7 +376,10 @@
         {
           "type": "order",
           "t": "Das Gesetz tritt nächstes Jahr in Kraft.",
-          "s": "The law comes into force next year."
+          "s": "The law comes into force next year.",
+          "alts": [
+            "Nächstes Jahr tritt das Gesetz in Kraft."
+          ]
         },
         {
           "type": "type",
@@ -473,8 +482,8 @@
         "s": "Added to this is a geographical problem: most wind power is generated in the north, while the large industrial plants are located in the south."
       },
       {
-        "t": "Die dafür notwendigen Leitungen werden seit über einem Jahrzehnt geplant, sind aber erst zu einem Teil fertiggestellt.",
-        "s": "The lines needed for this have been planned for more than a decade but have so far been only partly completed."
+        "t": "Die für den Transport notwendigen Leitungen werden seit über einem Jahrzehnt geplant, sind aber erst zu einem Teil fertiggestellt.",
+        "s": "The lines needed to transport it have been planned for more than a decade but have so far been only partly completed."
       },
       {
         "t": "Schuld daran sind langwierige Genehmigungsverfahren und zahlreiche Klagen von Anwohnern.",
@@ -583,11 +592,17 @@
     },
     {
       "t": "Das Gesetz tritt bald in Kraft.",
-      "s": "The law will soon come into force."
+      "s": "The law will soon come into force.",
+      "alts": [
+        "Bald tritt das Gesetz in Kraft."
+      ]
     },
     {
       "t": "Wir müssen die Emissionen senken.",
-      "s": "We have to reduce emissions."
+      "s": "We have to reduce emissions.",
+      "alts": [
+        "Die Emissionen müssen wir senken."
+      ]
     },
     {
       "t": "Die Pläne stehen zur Verfügung.",
@@ -595,7 +610,10 @@
     },
     {
       "t": "Niemand stellt das Ziel in Frage.",
-      "s": "Nobody questions the goal."
+      "s": "Nobody questions the goal.",
+      "alts": [
+        "Das Ziel stellt niemand in Frage."
+      ]
     },
     {
       "t": "Das Stromnetz muss ausgebaut werden.",
@@ -675,7 +693,7 @@
         },
         "a": {
           "t": "Höhere Preise setzen zwar die richtigen Anreize, treffen aber Menschen mit geringem Einkommen besonders hart. Deshalb müsste es einen sozialen Ausgleich geben.",
-          "s": "Higher prices do set the right incentives, but they hit people on low incomes particularly hard. That is why there would have to be social compensation."
+          "s": "Higher prices do set the right incentives, but they hit people with low incomes particularly hard. That is why there would have to be social compensation."
         },
         "h": "der Anreiz · der soziale Ausgleich"
       }

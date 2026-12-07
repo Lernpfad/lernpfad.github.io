@@ -188,7 +188,10 @@
     {
       "id": "p03",
       "t": "Hier wird am Bedarf vorbei gebaut.",
-      "s": "What is being built here does not meet the need."
+      "s": "What is being built here does not meet the need.",
+      "alts": [
+        "Am Bedarf vorbei wird hier gebaut."
+      ]
     },
     {
       "id": "p04",
@@ -198,12 +201,18 @@
     {
       "id": "p05",
       "t": "Dagegen regt sich Widerstand.",
-      "s": "There is growing resistance to that."
+      "s": "There is growing resistance to that.",
+      "alts": [
+        "Widerstand regt sich dagegen."
+      ]
     },
     {
       "id": "p06",
       "t": "Der Markt allein wird es nicht richten.",
-      "s": "The market alone will not fix it."
+      "s": "The market alone will not fix it.",
+      "alts": [
+        "Der Markt wird es allein nicht richten."
+      ]
     },
     {
       "id": "p07",
@@ -244,12 +253,12 @@
       },
       {
         "sp": "A",
-        "t": "Genau. Danach soll meine Miete um zweihundert Euro steigen. Dazu bin ich nicht in der Lage.",
-        "s": "Exactly. According to it, my rent is to go up by two hundred euros. I am not in a position to pay that."
+        "t": "Genau. Danach soll meine Miete um zweihundert Euro steigen. Das kann ich mir nicht leisten.",
+        "s": "Exactly. According to it, my rent is to go up by two hundred euros. I can't afford that."
       },
       {
         "sp": "B",
-        "t": "Das bedaure ich. Das Haus ist allerdings dringend auf neue Fenster und eine neue Heizung angewiesen.",
+        "t": "Das bedaure ich. Das Haus braucht allerdings dringend neue Fenster und eine neue Heizung.",
         "s": "I regret that. However, the building urgently needs new windows and a new heating system."
       },
       {
@@ -275,7 +284,7 @@
       {
         "sp": "A",
         "t": "Auf eine Erhöhung in mehreren Schritten und auf eine Obergrenze für Mieter mit geringem Einkommen.",
-        "s": "A raise in several stages and a cap for tenants with low incomes."
+        "s": "An increase in several stages and a cap for tenants with low incomes."
       },
       {
         "sp": "B",
@@ -363,12 +372,16 @@
             "davon"
           ],
           "s": "I am convinced that more has to be built.",
-          "why": "überzeugt von → before a dass-clause: davon."
+          "why": "überzeugt von → before a dass-clause: davon.",
+          "hint": "von"
         },
         {
           "type": "order",
           "t": "Wir sind an einer Lösung interessiert.",
-          "s": "We are interested in a solution."
+          "s": "We are interested in a solution.",
+          "alts": [
+            "An einer Lösung sind wir interessiert."
+          ]
         },
         {
           "type": "type",
@@ -446,7 +459,7 @@
         "s": "In Munich, Frankfurt or Berlin many households now spend more than forty percent of their income on rent."
       },
       {
-        "t": "Krankenschwestern, Busfahrer und Erzieherinnen, auf die jede Stadt angewiesen ist, können sich das Leben in ihr kaum noch leisten.",
+        "t": "Pflegekräfte, Busfahrer und Erzieherinnen, auf die jede Stadt angewiesen ist, können sich das Leben in ihr kaum noch leisten.",
         "s": "Nurses, bus drivers and childcare workers, on whom every city depends, can hardly afford to live in it anymore."
       },
       {
@@ -455,15 +468,15 @@
       },
       {
         "t": "Seit Jahren ziehen mehr Menschen in die Ballungsräume, als dort Wohnungen entstehen.",
-        "s": "For years more people have been moving to the conurbations than apartments are being built there."
+        "s": "For years more people have been moving to the metropolitan areas than apartments are being built there."
       },
       {
         "t": "Gleichzeitig hat sich der Staat aus dem sozialen Wohnungsbau weitgehend zurückgezogen.",
         "s": "At the same time the state has largely withdrawn from social housing construction."
       },
       {
-        "t": "Gab es Ende der achtziger Jahre noch rund drei Millionen Sozialwohnungen, so ist es heute nur noch gut eine Million.",
-        "s": "Whereas there were still around three million social housing units at the end of the 1980s, today there are only just over one million."
+        "t": "Gab es 1990 noch rund drei Millionen Sozialwohnungen, so ist es heute nur noch gut eine Million.",
+        "s": "Whereas there were still around three million social housing units in 1990, today there are only just over one million."
       },
       {
         "t": "Hinzu kommt, dass Immobilien in Zeiten niedriger Zinsen zu einer begehrten Geldanlage wurden.",
@@ -498,12 +511,12 @@
         "s": "Vienna is often cited as a model."
       },
       {
-        "t": "Dort wohnt mehr als die Hälfte der Bevölkerung in geförderten oder städtischen Wohnungen, die dauerhaft günstig bleiben.",
-        "s": "There more than half of the population lives in subsidized or municipal apartments that remain inexpensive permanently."
+        "t": "Dort wohnt rund die Hälfte der Bevölkerung in geförderten oder städtischen Wohnungen, die dauerhaft günstig bleiben.",
+        "s": "There about half of the population lives in subsidized or municipal apartments that remain inexpensive permanently."
       },
       {
-        "t": "Die Stadt hat ihre Grundstücke nie in großem Stil verkauft und baut seit hundert Jahren selbst.",
-        "s": "The city has never sold its land on a large scale and has been building itself for a hundred years."
+        "t": "Die Stadt hat ihre Grundstücke nie in großem Stil verkauft und begann schon vor hundert Jahren, selbst zu bauen.",
+        "s": "The city has never sold its land on a large scale and began building housing itself a hundred years ago."
       },
       {
         "t": "Ein solches Modell lässt sich nicht über Nacht kopieren, zeigt aber, dass bezahlbares Wohnen in einer attraktiven Großstadt eine Frage politischer Entscheidungen ist.",
@@ -580,11 +593,17 @@
     },
     {
       "t": "Es fehlt an bezahlbarem Wohnraum.",
-      "s": "There is a shortage of affordable housing."
+      "s": "There is a shortage of affordable housing.",
+      "alts": [
+        "An bezahlbarem Wohnraum fehlt es."
+      ]
     },
     {
       "t": "Wir sind auf günstige Wohnungen angewiesen.",
-      "s": "We depend on inexpensive apartments."
+      "s": "We depend on inexpensive apartments.",
+      "alts": [
+        "Auf günstige Wohnungen sind wir angewiesen."
+      ]
     },
     {
       "t": "Das Viertel hat sich stark verändert.",
@@ -592,11 +611,17 @@
     },
     {
       "t": "Wer ist dafür verantwortlich?",
-      "s": "Who is responsible for that?"
+      "s": "Who is responsible for that?",
+      "alts": [
+        "Wer ist verantwortlich dafür?"
+      ]
     },
     {
       "t": "Nach der Sanierung stieg die Miete.",
-      "s": "After the renovation the rent went up."
+      "s": "After the renovation the rent went up.",
+      "alts": [
+        "Die Miete stieg nach der Sanierung."
+      ]
     },
     {
       "t": "Viele Mieter fürchten die Verdrängung.",
@@ -663,7 +688,7 @@
           "t": "Ich halte eine Begrenzung für vertretbar, sofern gleichzeitig mehr gebaut wird. Andernfalls ziehen sich die Eigentümer zurück, und der Wohnraum wird noch knapper.",
           "s": "I consider a limit justifiable provided that more is built at the same time. Otherwise the owners will withdraw, and housing will become even scarcer."
         },
-        "h": "die Mietpreisbremse · der Wohnraum"
+        "h": "die Begrenzung · der Wohnraum"
       },
       {
         "q": {

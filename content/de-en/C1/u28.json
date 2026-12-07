@@ -150,7 +150,7 @@
       "emoji": "🎭",
       "ex": {
         "t": "Im Kabarett wird die Politik der Woche aufs Korn genommen.",
-        "s": "In the cabaret the week's politics are taken aim at."
+        "s": "The cabaret takes aim at the week's politics."
       },
       "sym": true
     },
@@ -214,7 +214,10 @@
     {
       "id": "p08",
       "t": "Mir ist das Lachen vergangen.",
-      "s": "I no longer feel like laughing."
+      "s": "I no longer feel like laughing.",
+      "alts": [
+        "Das Lachen ist mir vergangen."
+      ]
     }
   ],
   "dialogue": {
@@ -251,7 +254,10 @@
       {
         "sp": "B",
         "t": "Alle außer mir. Ich fand das ziemlich unverschämt.",
-        "s": "Everyone except me. I found it pretty outrageous."
+        "s": "Everyone except me. I found it pretty outrageous.",
+        "alts": [
+          "Alle außer mir. Das fand ich ziemlich unverschämt."
+        ]
       },
       {
         "sp": "A",
@@ -292,7 +298,7 @@
         "t": "Das ist halt so · Lach ruhig!",
         "s": "Small words that color a sentence"
       },
-      "explain": "Modal particles are short, **unstressed** words in the middle of the sentence. They do not change the facts but show the **speaker's attitude**. They cannot stand in first position and are hardly ever translated literally.\n**halt / eben:** something cannot be changed and has to be accepted: Das ist **halt** so. · Dann warten wir **eben**.\n**wohl:** an **assumption**: Er hat den Witz **wohl** nicht verstanden. (= probably)\n**schon:** **partial agreement** before an objection: Das ist **schon** lustig, aber … – or **reassurance**: Das wird **schon** klappen.\n**bloß** (= nur): a **warning** in commands: Sag das **bloß** nicht weiter! – or helplessness in questions: Wo ist **bloß** mein Schlüssel?\n**ruhig:** **encouragement** or permission: Lach **ruhig**! · Sie können **ruhig** fragen.\n**etwa:** in yes/no questions it shows **surprise**; the speaker hopes the answer is no: Hast du das **etwa** ernst gemeint?",
+      "explain": "Modal particles are short, usually **unstressed** words in the middle of the sentence (only *bloß* in a warning is stressed). They do not change the facts but show the **speaker's attitude**. They cannot stand in first position and are hardly ever translated literally.\n**halt / eben:** something cannot be changed and has to be accepted: Das ist **halt** so. · Dann warten wir **eben**.\n**wohl:** an **assumption**: Er hat den Witz **wohl** nicht verstanden. (= probably)\n**schon:** **partial agreement** before an objection: Das ist **schon** lustig, aber … – or **reassurance**: Das wird **schon** klappen.\n**bloß** (= nur): a **warning** in commands: Sag das **bloß** nicht weiter! – or helplessness in questions: Wo ist **bloß** mein Schlüssel?\n**ruhig:** **encouragement** or permission: Lach **ruhig**! · Sie können **ruhig** fragen.\n**etwa:** in yes/no questions it shows **surprise**; the speaker hopes the answer is no: Hast du das **etwa** ernst gemeint?",
       "examples": [
         {
           "t": "Er versteht keine Ironie, so ist er eben.",
@@ -341,7 +347,7 @@
           "t": "Erzähl ihm den Witz ___ nicht, er versteht keinen Spaß!",
           "options": [
             "wohl",
-            "eben",
+            "etwa",
             "bloß"
           ],
           "answer": 2,
@@ -356,7 +362,7 @@
           ],
           "s": "He isn't laughing. He probably didn't get the punchline.",
           "why": "An assumption → wohl.",
-          "hint": "Vermutung"
+          "hint": "Partikel: Vermutung"
         },
         {
           "type": "type",
@@ -366,7 +372,8 @@
             "eben"
           ],
           "s": "Some people have no sense of humor. That's just how it is; nothing can be done about it.",
-          "why": "Something has to be accepted → halt or eben."
+          "why": "Something has to be accepted → halt or eben.",
+          "hint": "Partikel"
         },
         {
           "type": "order",
@@ -588,11 +595,17 @@
     },
     {
       "t": "Er nimmt mich ständig auf den Arm.",
-      "s": "He is always pulling my leg."
+      "s": "He is always pulling my leg.",
+      "alts": [
+        "Ständig nimmt er mich auf den Arm."
+      ]
     },
     {
       "t": "Die Pointe habe ich nicht verstanden.",
-      "s": "I didn't get the punchline."
+      "s": "I didn't get the punchline.",
+      "alts": [
+        "Ich habe die Pointe nicht verstanden."
+      ]
     },
     {
       "t": "Das war wohl ironisch gemeint.",
@@ -604,7 +617,10 @@
     },
     {
       "t": "Mach dich nicht über mich lustig.",
-      "s": "Don't make fun of me."
+      "s": "Don't make fun of me.",
+      "alts": [
+        "Mach dich über mich nicht lustig."
+      ]
     },
     {
       "t": "Die Karikatur ist ziemlich gewagt.",
@@ -612,7 +628,10 @@
     },
     {
       "t": "Sag das bloß nicht dem Chef.",
-      "s": "Whatever you do, don't tell the boss that."
+      "s": "Whatever you do, don't tell the boss that.",
+      "alts": [
+        "Sag das dem Chef bloß nicht."
+      ]
     }
   ],
   "speaking": {
@@ -671,7 +690,7 @@
           "t": "Meiner Meinung nach darf Satire scharf sein, solange sie sich gegen Mächtige richtet. Wenn sie Menschen trifft, die sich nicht wehren können, ist für mich eine Grenze erreicht.",
           "s": "In my opinion satire may be sharp as long as it is directed against the powerful. When it hits people who cannot defend themselves, a limit has been reached for me."
         },
-        "h": "die Satire · der Spott"
+        "h": "die Satire · die Grenze"
       },
       {
         "q": {
@@ -679,8 +698,8 @@
           "s": "Is humor in your home country different from that in Germany?"
         },
         "a": {
-          "t": "In meinem Heimatland wird lauter und direkter gelacht, und man erzählt gern lange Witze. In Deutschland ist der Humor wohl trockener, und die Ironie erkennt man oft erst auf den zweiten Blick.",
-          "s": "In my home country people laugh more loudly and directly, and they like telling long jokes. In Germany humor is probably drier, and the irony is often recognized only at second glance."
+          "t": "In meinem Heimatland wird lauter gelacht, der Humor ist direkter, und man erzählt gern lange Witze. In Deutschland ist der Humor wohl trockener, und die Ironie erkennt man oft erst auf den zweiten Blick.",
+          "s": "In my home country people laugh more loudly, the humor is more direct, and people like telling long jokes. In Germany humor is probably drier, and the irony is often recognized only at second glance."
         },
         "h": "die Ironie · wohl"
       }

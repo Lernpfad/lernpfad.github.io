@@ -188,12 +188,15 @@
     {
       "id": "p03",
       "t": "Das steht in den Sternen.",
-      "s": "That is written in the stars."
+      "s": "That's anyone's guess."
     },
     {
       "id": "p04",
       "t": "Früher oder später wird es so kommen.",
-      "s": "Sooner or later it will come to that."
+      "s": "Sooner or later it will come to that.",
+      "alts": [
+        "Es wird früher oder später so kommen."
+      ]
     },
     {
       "id": "p05",
@@ -203,17 +206,24 @@
     {
       "id": "p06",
       "t": "Wir stehen an einem Wendepunkt.",
-      "s": "We are at a turning point."
+      "s": "We are at a turning point.",
+      "alts": [
+        "An einem Wendepunkt stehen wir."
+      ]
     },
     {
       "id": "p07",
       "t": "Darauf würde ich nicht wetten.",
-      "s": "I wouldn't bet on it."
+      "s": "I wouldn't bet on it.",
+      "alts": [
+        "Ich würde darauf nicht wetten.",
+        "Ich würde nicht darauf wetten."
+      ]
     },
     {
       "id": "p08",
       "t": "Es bleibt spannend.",
-      "s": "It remains exciting."
+      "s": "We'll see how it plays out."
     }
   ],
   "dialogue": {
@@ -250,7 +260,7 @@
       {
         "sp": "B",
         "t": "Technisch bestimmt. Viele Krankheiten werden heilbar sein, und kaum jemand wird noch selbst Auto fahren.",
-        "s": "Technically, certainly. Many diseases will be curable, and hardly anyone will still drive a car themselves."
+        "s": "Technologically, certainly. Many diseases will be curable, and hardly anyone will still drive a car themselves."
       },
       {
         "sp": "A",
@@ -275,7 +285,7 @@
       {
         "sp": "A",
         "t": "Da ist etwas dran. Was nimmst du dir denn selbst für die nächsten Jahre vor?",
-        "s": "There's something in that. What are you planning for yourself for the next few years?"
+        "s": "There's something to that. What are you planning for yourself for the next few years?"
       },
       {
         "sp": "B",
@@ -291,7 +301,7 @@
         "t": "In zehn Jahren · bis 2050 · wird sich verändert haben",
         "s": "Talking about the future"
       },
-      "explain": "**Tenses.** With a time expression German normally uses the **present** for the future: Morgen **fahre** ich nach Bonn. **Futur I** (werden + infinitive) is used for **predictions, promises and firm intentions**, especially without a time expression: Die Städte **werden** weiter **wachsen**. With *wohl* or *sicher* it also expresses an **assumption about the present**: Sie **wird** wohl noch **arbeiten**.\n**Futur II** (werden + participle + haben / sein) describes something that will be **completed by a point in the future**: Bis 2050 **wird** sich vieles **verändert haben**.\n**Time expressions.** **in + dative** counts from now: **in** zehn Jahren. **ab + dative** names the starting point: **ab** nächstem Jahr, **ab** 2030. **bis** (+ accusative) or **bis zu + dative** names the end point or deadline: **bis** 2040, **bis zum** Jahresende. **innerhalb + genitive** and the more formal **binnen** mean within a period: **innerhalb** der nächsten fünf Jahre, **binnen** weniger Jahre.\nDo not confuse **in** zwei Jahren (two years from now) with **nach** zwei Jahren (after two years, counted from another point in time).",
+      "explain": "**Tenses.** With a time expression German normally uses the **present** for the future: Morgen **fahre** ich nach Bonn. **Futur I** (werden + infinitive) is used for **predictions, promises and firm intentions**, especially without a time expression: Die Städte **werden** weiter **wachsen**. With *wohl* or *sicher* it also expresses an **assumption about the present**: Sie **wird** wohl noch **arbeiten**.\n**Futur II** (werden + participle + haben / sein) describes something that will be **completed by a point in the future**: Bis 2050 **wird** sich vieles **verändert haben**. It also expresses an **assumption about the past**: Er **wird** es vergessen **haben**.\n**Time expressions.** **in + dative** counts from now: **in** zehn Jahren. **ab + dative** names the starting point: **ab** nächstem Jahr, **ab** 2030. **bis** (+ accusative) or **bis zu + dative** names the end point or deadline: **bis** 2040, **bis zum** Jahresende. **innerhalb + genitive** and the more formal **binnen** (+ dative, in elevated style also genitive) mean within a period: **innerhalb** der nächsten fünf Jahre, **binnen** drei Monaten, **binnen** weniger Jahre.\nDo not confuse **in** zwei Jahren (two years from now) with **nach** zwei Jahren (after two years, counted from another point in time).",
       "examples": [
         {
           "t": "Ab dem nächsten Jahr gilt ein neues Gesetz.",
@@ -369,7 +379,10 @@
         {
           "type": "order",
           "t": "Das wird sich bald ändern.",
-          "s": "That will change soon."
+          "s": "That will change soon.",
+          "alts": [
+            "Bald wird sich das ändern."
+          ]
         },
         {
           "type": "type",
@@ -419,9 +432,9 @@
           "bis 2040, bis zum Jahresende"
         ],
         [
-          "innerhalb, binnen + genitive",
+          "innerhalb + genitive; binnen + dative (formal: genitive)",
           "within a period",
-          "innerhalb weniger Jahre"
+          "innerhalb weniger Jahre, binnen drei Tagen"
         ],
         [
           "Futur II",
@@ -447,8 +460,8 @@
         "s": "It is indeed worth taking a look at the predictions of past decades before believing today's."
       },
       {
-        "t": "Im Jahr 1930 sagte der britische Ökonom John Maynard Keynes voraus, seine Enkel würden nur noch fünfzehn Stunden pro Woche arbeiten.",
-        "s": "In 1930 the British economist John Maynard Keynes predicted that his grandchildren would work only fifteen hours a week."
+        "t": "Im Jahr 1930 sagte der britische Ökonom John Maynard Keynes voraus, die Generation seiner Enkel werde nur noch fünfzehn Stunden pro Woche arbeiten.",
+        "s": "In 1930 the British economist John Maynard Keynes predicted that his grandchildren's generation would work only fifteen hours a week."
       },
       {
         "t": "In den fünfziger Jahren galt es als ausgemacht, dass wir bis zur Jahrtausendwende in fliegenden Autos unterwegs sein und Urlaub auf dem Mond machen würden.",
@@ -577,15 +590,24 @@
   "sentences": [
     {
       "t": "Niemand kann die Zukunft vorhersagen.",
-      "s": "Nobody can predict the future."
+      "s": "Nobody can predict the future.",
+      "alts": [
+        "Die Zukunft kann niemand vorhersagen."
+      ]
     },
     {
       "t": "In zehn Jahren sieht alles anders aus.",
-      "s": "In ten years everything will look different."
+      "s": "In ten years everything will look different.",
+      "alts": [
+        "Alles sieht in zehn Jahren anders aus."
+      ]
     },
     {
       "t": "Das ist bisher nur eine Vision.",
-      "s": "So far that is only a vision."
+      "s": "So far that is only a vision.",
+      "alts": [
+        "Bisher ist das nur eine Vision."
+      ]
     },
     {
       "t": "Die Entwicklung ist unumkehrbar.",
@@ -593,19 +615,33 @@
     },
     {
       "t": "Wir müssen jetzt die Weichen stellen.",
-      "s": "We have to set the course now."
+      "s": "We have to set the course now.",
+      "alts": [
+        "Wir müssen die Weichen jetzt stellen.",
+        "Jetzt müssen wir die Weichen stellen."
+      ]
     },
     {
       "t": "Bis dahin wird viel passiert sein.",
-      "s": "A lot will have happened by then."
+      "s": "A lot will have happened by then.",
+      "alts": [
+        "Viel wird bis dahin passiert sein."
+      ]
     },
     {
       "t": "Die Prognose war leider falsch.",
-      "s": "Unfortunately the forecast was wrong."
+      "s": "Unfortunately the forecast was wrong.",
+      "alts": [
+        "Leider war die Prognose falsch."
+      ]
     },
     {
       "t": "Ab morgen ändere ich mein Leben.",
-      "s": "Starting tomorrow, I'm changing my life."
+      "s": "Starting tomorrow, I'm changing my life.",
+      "alts": [
+        "Ich ändere ab morgen mein Leben.",
+        "Ich ändere mein Leben ab morgen."
+      ]
     }
   ],
   "speaking": {
@@ -628,7 +664,7 @@
       },
       {
         "t": "Wo ich dann wohnen werde, steht noch in den Sternen.",
-        "s": "Where I will be living then is still written in the stars."
+        "s": "Where I will be living then is still anyone's guess."
       },
       {
         "t": "Sicher ist nur, dass sich meine Arbeit durch neue Technik stark verändern wird.",
@@ -664,7 +700,7 @@
           "t": "Ich wünsche mir ein Gerät, das Gespräche sofort übersetzt, ohne dass man es bemerkt. Sprachen würde ich trotzdem weiter lernen, weil man dadurch andere Kulturen besser versteht.",
           "s": "I would like a device that translates conversations instantly without anyone noticing. I would go on learning languages all the same, because that way you understand other cultures better."
         },
-        "h": "die Vision · etw. vorhersagen"
+        "h": "das Gerät · übersetzen"
       },
       {
         "q": {
@@ -675,7 +711,7 @@
           "t": "Ich bin vorsichtig optimistisch. Die Probleme sind groß, aber innerhalb weniger Jahrzehnte hat die Menschheit schon oft Lösungen gefunden, die vorher niemand für möglich hielt.",
           "s": "I am cautiously optimistic. The problems are big, but within a few decades humanity has often found solutions that nobody previously thought possible."
         },
-        "h": "innerhalb · die Ungewissheit"
+        "h": "innerhalb · für möglich halten"
       }
     ]
   }

@@ -29,8 +29,8 @@
       "s": "nerve cell, neuron",
       "emoji": "",
       "ex": {
-        "t": "Das menschliche Gehirn besteht aus etwa 86 Milliarden Nervenzellen.",
-        "s": "The human brain consists of about 86 billion nerve cells."
+        "t": "Das menschliche Gehirn enthält etwa 86 Milliarden Nervenzellen.",
+        "s": "The human brain contains about 86 billion nerve cells."
       }
     },
     {
@@ -179,12 +179,18 @@
     {
       "id": "p01",
       "t": "Das kann ich mir einfach nicht merken.",
-      "s": "I just can't remember that."
+      "s": "I just can't remember that.",
+      "alts": [
+        "Ich kann mir das einfach nicht merken."
+      ]
     },
     {
       "id": "p02",
       "t": "Es liegt mir auf der Zunge.",
-      "s": "It's on the tip of my tongue."
+      "s": "It's on the tip of my tongue.",
+      "alts": [
+        "Mir liegt es auf der Zunge."
+      ]
     },
     {
       "id": "p03",
@@ -204,17 +210,27 @@
     {
       "id": "p06",
       "t": "Jetzt fällt es mir wieder ein.",
-      "s": "Now it's coming back to me."
+      "s": "Now it's coming back to me.",
+      "alts": [
+        "Es fällt mir jetzt wieder ein."
+      ]
     },
     {
       "id": "p07",
       "t": "Ich kann mich beim besten Willen nicht erinnern.",
-      "s": "I can't remember for the life of me."
+      "s": "I can't remember for the life of me.",
+      "alts": [
+        "Beim besten Willen kann ich mich nicht erinnern."
+      ]
     },
     {
       "id": "p08",
       "t": "Darüber muss ich eine Nacht schlafen.",
-      "s": "I have to sleep on it."
+      "s": "I have to sleep on it.",
+      "alts": [
+        "Ich muss eine Nacht darüber schlafen.",
+        "Ich muss darüber eine Nacht schlafen."
+      ]
     }
   ],
   "dialogue": {
@@ -369,7 +385,10 @@
         {
           "type": "order",
           "t": "Darauf kommt es an.",
-          "s": "That is what matters."
+          "s": "That is what matters.",
+          "alts": [
+            "Es kommt darauf an."
+          ]
         },
         {
           "type": "type",
@@ -495,8 +514,8 @@
         "s": "Finally, the effect of distraction is underestimated."
       },
       {
-        "t": "Versuche haben gezeigt, dass schon ein ausgeschaltetes Handy auf dem Tisch die Aufmerksamkeit messbar verringert.",
-        "s": "Experiments have shown that even a switched-off cell phone on the table measurably reduces attention."
+        "t": "Einer viel zitierten Studie zufolge verringert schon ein ausgeschaltetes Handy auf dem Tisch die geistige Leistungsfähigkeit.",
+        "s": "According to a much-cited study, even a switched-off cell phone on the table reduces mental performance."
       },
       {
         "t": "Das Gehirn kann sich nämlich nicht zwei anspruchsvollen Aufgaben gleichzeitig widmen, es springt lediglich rasch zwischen ihnen hin und her.",
@@ -577,19 +596,32 @@
   "sentences": [
     {
       "t": "Ich kann mir Namen schlecht merken.",
-      "s": "I'm bad at remembering names."
+      "s": "I'm bad at remembering names.",
+      "alts": [
+        "Namen kann ich mir schlecht merken."
+      ]
     },
     {
       "t": "Das Gedächtnis lässt im Alter nach.",
-      "s": "Memory declines in old age."
+      "s": "Memory declines in old age.",
+      "alts": [
+        "Im Alter lässt das Gedächtnis nach."
+      ]
     },
     {
       "t": "Schlaf ist wichtig für das Lernen.",
-      "s": "Sleep is important for learning."
+      "s": "Sleep is important for learning.",
+      "alts": [
+        "Schlaf ist für das Lernen wichtig.",
+        "Für das Lernen ist Schlaf wichtig."
+      ]
     },
     {
       "t": "Es kommt auf die Wiederholung an.",
-      "s": "It all depends on reviewing."
+      "s": "It all depends on reviewing.",
+      "alts": [
+        "Auf die Wiederholung kommt es an."
+      ]
     },
     {
       "t": "Ich habe eine gute Eselsbrücke.",
@@ -605,7 +637,10 @@
     },
     {
       "t": "Neues sollte man mit Bekanntem verknüpfen.",
-      "s": "New things should be linked with what is already known."
+      "s": "New things should be linked with what is already known.",
+      "alts": [
+        "Man sollte Neues mit Bekanntem verknüpfen."
+      ]
     }
   ],
   "speaking": {
@@ -664,7 +699,7 @@
           "t": "Am stärksten lenkt mich mein Handy ab. Deshalb lege ich es in ein anderes Zimmer, bevor ich anfange, und es ist erstaunlich, wie viel ruhiger ich dann arbeite.",
           "s": "My phone distracts me most. That is why I put it in another room before I start, and it is astonishing how much more calmly I then work."
         },
-        "h": "die Ablenkung · es ist erstaunlich"
+        "h": "ablenken · es ist erstaunlich"
       },
       {
         "q": {
@@ -675,7 +710,7 @@
           "t": "Um mir den Artikel eines Wortes einzuprägen, stelle ich mir das Ding in einer bestimmten Farbe vor. Maskuline Wörter sind bei mir blau, also sehe ich einen blauen Tisch vor mir.",
           "s": "To memorize the article of a word, I picture the thing in a particular color. Masculine words are blue for me, so I see a blue table in front of me."
         },
-        "h": "die Eselsbrücke · sich einprägen"
+        "h": "sich etw. einprägen · sich etw. vorstellen"
       }
     ]
   }

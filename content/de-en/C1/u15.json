@@ -166,8 +166,8 @@
     },
     {
       "id": "w16",
-      "t": "etw. verbreiten",
-      "s": "to spread something, to disseminate something",
+      "t": "etw. verbreiten / sich verbreiten",
+      "s": "to spread something, to disseminate something; to spread",
       "emoji": "",
       "ex": {
         "t": "Falschmeldungen verbreiten sich schneller als ihre Richtigstellung.",
@@ -189,22 +189,36 @@
     {
       "id": "p03",
       "t": "Die Quelle halte ich für wenig vertrauenswürdig.",
-      "s": "I consider the source not very trustworthy."
+      "s": "I consider the source not very trustworthy.",
+      "alts": [
+        "Ich halte die Quelle für wenig vertrauenswürdig."
+      ]
     },
     {
       "id": "p04",
       "t": "Das wurde inzwischen widerlegt.",
-      "s": "That has since been disproved."
+      "s": "That has since been disproved.",
+      "alts": [
+        "Inzwischen wurde das widerlegt."
+      ]
     },
     {
       "id": "p05",
       "t": "Hier werden Meinung und Bericht vermischt.",
-      "s": "Opinion and reporting are being mixed here."
+      "s": "Opinion and reporting are being mixed here.",
+      "alts": [
+        "Hier werden Bericht und Meinung vermischt.",
+        "Meinung und Bericht werden hier vermischt.",
+        "Bericht und Meinung werden hier vermischt."
+      ]
     },
     {
       "id": "p06",
       "t": "Man sollte beide Seiten hören.",
-      "s": "One should hear both sides."
+      "s": "One should hear both sides.",
+      "alts": [
+        "Beide Seiten sollte man hören."
+      ]
     },
     {
       "id": "p07",
@@ -214,7 +228,11 @@
     {
       "id": "p08",
       "t": "Dafür gibt es keinerlei Belege.",
-      "s": "There is no evidence whatsoever for that."
+      "s": "There is no evidence whatsoever for that.",
+      "alts": [
+        "Es gibt dafür keinerlei Belege.",
+        "Es gibt keinerlei Belege dafür."
+      ]
     }
   ],
   "dialogue": {
@@ -240,8 +258,8 @@
       },
       {
         "sp": "B",
-        "t": "Ehrlich gesagt nicht. Laut dem Beitrag soll die Regierung das schon beschlossen haben.",
-        "s": "To be honest, no. According to the post, the government is said to have already decided on it."
+        "t": "Ehrlich gesagt nicht. Laut dem Beitrag hat die Regierung das schon beschlossen.",
+        "s": "To be honest, no. According to the post, the government has already decided on it."
       },
       {
         "sp": "A",
@@ -281,7 +299,7 @@
       {
         "sp": "B",
         "t": "Du hast recht. Künftig lese ich mehr als die Überschrift, bevor ich etwas teile.",
-        "s": "You're right. In future I'll read more than the headline before I share anything."
+        "s": "You're right. From now on I'll read more than the headline before I share anything."
       }
     ]
   },
@@ -318,18 +336,18 @@
           "options": [
             "laut",
             "zufolge",
-            "nach"
+            "so"
           ],
           "answer": 1,
           "s": "According to the police, there were no injuries at the demonstration.",
-          "why": "The expression follows the noun, so it must be zufolge."
+          "why": "laut stands before its noun; after the noun the standard expression is zufolge."
         },
         {
           "type": "choice",
           "t": "___ einer neuen Studie lesen Jugendliche kaum noch Zeitung.",
           "options": [
             "Laut",
-            "Zufolge",
+            "Angeblich",
             "So"
           ],
           "answer": 0,
@@ -355,21 +373,26 @@
             "so"
           ],
           "s": "The post was completely made up, according to the ministry's spokeswoman.",
-          "why": "After a quotation the source is added with so + name."
+          "why": "After a quotation the source can be added without a verb: so + noun.",
+          "hint": "kein Verb"
         },
         {
           "type": "type",
-          "t": "Der Mann soll ___ mehrere Zeitungen bestochen haben, Beweise gibt es bisher nicht.",
+          "t": "Der Mann hat ___ mehrere Zeitungen bestochen, Beweise gibt es bisher nicht.",
           "answer": [
-            "angeblich"
+            "angeblich",
+            "mutmaßlich"
           ],
-          "s": "The man is alleged to have bribed several newspapers; there is no proof so far.",
-          "why": "An unconfirmed claim is marked with angeblich."
+          "s": "The man allegedly bribed several newspapers; there is no proof so far.",
+          "why": "An unconfirmed claim is marked with angeblich; it is not combined with sollen, which already expresses the same distance."
         },
         {
           "type": "order",
           "t": "Laut Polizei wurde niemand verletzt.",
-          "s": "According to the police, nobody was injured."
+          "s": "According to the police, nobody was injured.",
+          "alts": [
+            "Niemand wurde laut Polizei verletzt."
+          ]
         },
         {
           "type": "type",
@@ -471,11 +494,11 @@
       },
       {
         "t": "Wer um Klicks konkurriert, gerät in Versuchung, selbst zuzuspitzen und zu vereinfachen.",
-        "s": "Those who compete for clicks are tempted to exaggerate and simplify themselves."
+        "s": "Those who compete for clicks are themselves tempted to exaggerate and oversimplify."
       },
       {
-        "t": "Der öffentlich-rechtliche Rundfunk ist von diesem Druck zwar weniger abhängig, muss sich aber den Vorwurf gefallen lassen, zu einseitig zu berichten.",
-        "s": "Public service broadcasting is admittedly less dependent on this pressure but has to put up with the accusation of reporting too one-sidedly."
+        "t": "Der öffentlich-rechtliche Rundfunk ist diesem Druck zwar weniger ausgesetzt, muss sich aber den Vorwurf gefallen lassen, zu einseitig zu berichten.",
+        "s": "Public service broadcasting is admittedly less exposed to this pressure but has to put up with the accusation of reporting too one-sidedly."
       },
       {
         "t": "Hinzu kommt, dass viele Menschen Nachrichten nur noch in ihrer Filterblase wahrnehmen.",
@@ -510,8 +533,8 @@
         "s": "In comparative studies the country has for years been considered particularly resistant to disinformation."
       },
       {
-        "t": "Am Ende, so der Medienforscher Klaus Reinhardt, sei jeder Einzelne gefragt, vor dem Teilen einen Moment innezuhalten.",
-        "s": "In the end, according to the media researcher Klaus Reinhardt, it is up to each individual to pause for a moment before sharing."
+        "t": "Am Ende, so die Medienforscherin Silke Reinhardt, sei jeder Einzelne gefragt, vor dem Teilen einen Moment innezuhalten.",
+        "s": "In the end, according to the media researcher Silke Reinhardt, it is up to each individual to pause for a moment before sharing."
       }
     ],
     "questions": [
@@ -584,11 +607,17 @@
     },
     {
       "t": "Laut Polizei gab es keine Verletzten.",
-      "s": "According to the police, there were no injuries."
+      "s": "According to the police, there were no injuries.",
+      "alts": [
+        "Es gab laut Polizei keine Verletzten."
+      ]
     },
     {
       "t": "Empörung verbreitet sich schnell.",
-      "s": "Outrage spreads quickly."
+      "s": "Outrage spreads quickly.",
+      "alts": [
+        "Schnell verbreitet sich Empörung."
+      ]
     },
     {
       "t": "Die Pressefreiheit ist ein Grundrecht.",
@@ -596,7 +625,10 @@
     },
     {
       "t": "Das wurde längst widerlegt.",
-      "s": "That was disproved long ago."
+      "s": "That was disproved long ago.",
+      "alts": [
+        "Längst wurde das widerlegt."
+      ]
     },
     {
       "t": "Guter Journalismus ordnet ein.",
@@ -656,7 +688,7 @@
           "t": "Am meisten vertraue ich Medien, die ihre Quellen offenlegen und Fehler öffentlich korrigieren. Reißerische Schlagzeilen machen mich dagegen misstrauisch.",
           "s": "I trust most those media that disclose their sources and correct errors publicly. Sensationalist headlines, by contrast, make me suspicious."
         },
-        "h": "die Quelle · die Glaubwürdigkeit"
+        "h": "die Quelle · reißerisch"
       },
       {
         "q": {

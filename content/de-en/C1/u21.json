@@ -178,7 +178,10 @@
     {
       "id": "p01",
       "t": "Da kommen wir Ihnen gern entgegen.",
-      "s": "We're happy to meet you halfway on that."
+      "s": "We're happy to meet you halfway on that.",
+      "alts": [
+        "Wir kommen Ihnen da gern entgegen."
+      ]
     },
     {
       "id": "p02",
@@ -188,12 +191,16 @@
     {
       "id": "p03",
       "t": "Lassen Sie uns einen Mittelweg suchen.",
-      "s": "Let's look for a middle course."
+      "s": "Let's look for a middle ground."
     },
     {
       "id": "p04",
       "t": "Darauf kann ich mich nicht einlassen.",
-      "s": "I can't agree to that."
+      "s": "I can't agree to that.",
+      "alts": [
+        "Ich kann mich darauf nicht einlassen.",
+        "Ich kann mich nicht darauf einlassen."
+      ]
     },
     {
       "id": "p05",
@@ -203,7 +210,11 @@
     {
       "id": "p06",
       "t": "Da ist noch Luft nach oben.",
-      "s": "There's still room for improvement."
+      "s": "There's still room for improvement.",
+      "alts": [
+        "Da ist nach oben noch Luft.",
+        "Nach oben ist da noch Luft."
+      ]
     },
     {
       "id": "p07",
@@ -213,7 +224,10 @@
     {
       "id": "p08",
       "t": "Damit kann ich leben.",
-      "s": "I can live with that."
+      "s": "I can live with that.",
+      "alts": [
+        "Ich kann damit leben."
+      ]
     }
   ],
   "dialogue": {
@@ -245,7 +259,10 @@
       {
         "sp": "A",
         "t": "Das habe ich befürchtet. Was schlagen Sie vor?",
-        "s": "I feared as much. What do you suggest?"
+        "s": "I feared as much. What do you suggest?",
+        "alts": [
+          "Ich habe das befürchtet. Was schlagen Sie vor?"
+        ]
       },
       {
         "sp": "B",
@@ -291,7 +308,7 @@
         "t": "Zu groß, als dass … · erfahren genug, um … zu",
         "s": "Too … to and … enough to"
       },
-      "explain": "**zu + adjective** says that a quality goes beyond a limit, so that something does **not** happen. The consequence that does not occur is expressed\n– with **um … zu** when both parts have the **same subject**: Er hat **zu** viele Projekte, **um** sich um jedes **zu** kümmern.\n– with **als dass + Konjunktiv II** when the **subjects differ** (possible, and more formal, with the same subject too): Das Budget ist **zu** groß, **als dass** ich es aus der Hand geben **könnte**.\nBecause the action does not take place, the als-dass clause contains **no negation**: … als dass ich es abgeben könnte (= I cannot hand it over).\n**adjective + genug** says that a limit **is** reached; the consequence that becomes possible follows with **um … zu**: Sie ist erfahren **genug, um** das Team **zu** leiten. *genug* stands **after** an adjective but **before** a noun: alt genug · genug Geld.",
+      "explain": "**zu + adjective** says that a quality goes beyond a limit, so that something does **not** happen. The consequence that does not occur is expressed\n– with **um … zu** when both parts have the **same subject**, or when the infinitive means people in general (*man*): Er hat **zu** viele Projekte, **um** sich um jedes **zu** kümmern. · Die Zeit ist **zu** knapp, **um** alles **zu** besprechen.\n– with **als dass + Konjunktiv II** when the **subjects differ** (possible, and more formal, with the same subject too): Das Budget ist **zu** groß, **als dass** ich es aus der Hand geben **könnte**.\nBecause the action does not take place, the als-dass clause contains **no negation**: … als dass ich es abgeben könnte (= I cannot hand it over).\n**adjective + genug** says that a limit **is** reached; the consequence that becomes possible follows with **um … zu**: Sie ist erfahren **genug, um** das Team **zu** leiten. *genug* stands **after** an adjective but **before** a noun: alt genug · genug Geld.",
       "examples": [
         {
           "t": "Die Zeit ist zu knapp, um alle Punkte zu besprechen.",
@@ -369,7 +386,11 @@
         {
           "type": "order",
           "t": "Dafür bin ich nicht mutig genug.",
-          "s": "I'm not brave enough for that."
+          "s": "I'm not brave enough for that.",
+          "alts": [
+            "Ich bin dafür nicht mutig genug.",
+            "Ich bin nicht mutig genug dafür."
+          ]
         },
         {
           "type": "type",
@@ -437,8 +458,8 @@
         "s": "Most people imagine a negotiation as a tug-of-war in which one side wins what the other loses."
       },
       {
-        "t": "Jeder nennt eine überhöhte Forderung, gibt dann widerwillig nach und trifft sich schließlich irgendwo in der Mitte.",
-        "s": "Each names an inflated demand, then gives way reluctantly and finally meets somewhere in the middle."
+        "t": "Jeder nennt eine überhöhte Forderung, gibt dann widerwillig nach, und schließlich trifft man sich irgendwo in der Mitte.",
+        "s": "Each names an inflated demand, then gives way reluctantly, and finally they meet somewhere in the middle."
       },
       {
         "t": "Dass es auch anders geht, zeigten Wissenschaftler der Universität Harvard Anfang der achtziger Jahre mit einem Konzept, das bis heute in Seminaren gelehrt wird.",
@@ -541,7 +562,7 @@
       {
         "q": {
           "t": "Was wenden Kritiker gegen das Konzept ein?",
-          "s": "What do critics object to the concept?"
+          "s": "What objection do critics raise to the concept?"
         },
         "options": [
           "Es ist zu kompliziert.",
@@ -575,11 +596,17 @@
     },
     {
       "t": "Sie besteht auf einem höheren Gehalt.",
-      "s": "She insists on a higher salary."
+      "s": "She insists on a higher salary.",
+      "alts": [
+        "Auf einem höheren Gehalt besteht sie."
+      ]
     },
     {
       "t": "Er wollte auf keinen Fall nachgeben.",
-      "s": "He did not want to give in under any circumstances."
+      "s": "He did not want to give in under any circumstances.",
+      "alts": [
+        "Auf keinen Fall wollte er nachgeben."
+      ]
     },
     {
       "t": "Wir verhandeln auf Augenhöhe.",
@@ -595,7 +622,10 @@
     },
     {
       "t": "Wer hat hier die Entscheidungsbefugnis?",
-      "s": "Who has the authority to decide here?"
+      "s": "Who has the authority to decide here?",
+      "alts": [
+        "Wer hat die Entscheidungsbefugnis hier?"
+      ]
     }
   ],
   "speaking": {
@@ -606,7 +636,7 @@
     "lines": [
       {
         "t": "Unter guter Führung verstehe ich vor allem Klarheit und Vertrauen.",
-        "s": "By good leadership I understand above all clarity and trust."
+        "s": "To me, good leadership means above all clarity and trust."
       },
       {
         "t": "Eine Führungskraft sollte Ziele vorgeben, den Weg dorthin aber dem Team überlassen.",
@@ -630,7 +660,7 @@
       },
       {
         "t": "Ein gutes Ergebnis ist eines, mit dem beide Seiten auch in einem Jahr noch zufrieden sind.",
-        "s": "A good outcome is one that both sides are still satisfied with a year later."
+        "s": "A good outcome is one that both sides are still satisfied with a year from now."
       }
     ],
     "prompts": [
@@ -643,18 +673,18 @@
           "t": "Eine gute Führungskraft hört zu, entscheidet klar und steht hinter ihrem Team. Außerdem kann sie delegieren, statt alles selbst zu erledigen.",
           "s": "A good manager listens, decides clearly and stands behind the team. In addition, she can delegate instead of doing everything herself."
         },
-        "h": "delegieren · der Führungsstil"
+        "h": "delegieren · die Führungskraft"
       },
       {
         "q": {
           "t": "Erzählen Sie von einer Verhandlung, die Sie geführt haben.",
-          "s": "Tell about a negotiation you have conducted."
+          "s": "Tell us about a negotiation you have conducted."
         },
         "a": {
           "t": "Vor zwei Jahren habe ich über mein Gehalt verhandelt. Ich hatte mich gut vorbereitet und konnte belegen, was ich geleistet hatte, sodass mein Chef zu einem Zugeständnis bereit war.",
           "s": "Two years ago I negotiated my salary. I had prepared well and was able to show what I had achieved, so my boss was prepared to make a concession."
         },
-        "h": "das Zugeständnis · etw. aushandeln"
+        "h": "das Zugeständnis · etw. belegen"
       },
       {
         "q": {

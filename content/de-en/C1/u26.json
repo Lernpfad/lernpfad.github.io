@@ -19,7 +19,7 @@
       "emoji": "🚆",
       "ex": {
         "t": "Ohne den Ausbau der Bahn wird die Verkehrswende nicht gelingen.",
-        "s": "Without the expansion of the railways the transport transition will not succeed."
+        "s": "Without the expansion of the rail network the transport transition will not succeed."
       },
       "sym": true
     },
@@ -179,22 +179,34 @@
     {
       "id": "p01",
       "t": "Ich stehe schon wieder im Stau.",
-      "s": "I'm stuck in traffic again."
+      "s": "I'm stuck in traffic again.",
+      "alts": [
+        "Schon wieder stehe ich im Stau."
+      ]
     },
     {
       "id": "p02",
       "t": "Der Zug hat wieder einmal Verspätung.",
-      "s": "The train is late once again."
+      "s": "The train is late once again.",
+      "alts": [
+        "Wieder einmal hat der Zug Verspätung."
+      ]
     },
     {
       "id": "p03",
       "t": "Ohne Auto geht hier gar nichts.",
-      "s": "You can't get anywhere here without a car."
+      "s": "You can't get anywhere here without a car.",
+      "alts": [
+        "Hier geht ohne Auto gar nichts."
+      ]
     },
     {
       "id": "p04",
       "t": "Ich bin auf das Auto angewiesen.",
-      "s": "I depend on the car."
+      "s": "I depend on the car.",
+      "alts": [
+        "Auf das Auto bin ich angewiesen."
+      ]
     },
     {
       "id": "p05",
@@ -209,7 +221,10 @@
     {
       "id": "p07",
       "t": "Das letzte Stück gehe ich zu Fuß.",
-      "s": "I walk the last stretch."
+      "s": "I walk the last stretch.",
+      "alts": [
+        "Ich gehe das letzte Stück zu Fuß."
+      ]
     },
     {
       "id": "p08",
@@ -241,7 +256,7 @@
       {
         "sp": "B",
         "t": "Nein, ich habe ihn letzte Woche verkauft. Seit Montag fahre ich mit dem Rad zum Bahnhof und von dort mit der S-Bahn weiter.",
-        "s": "No, I sold it last week. Since Monday I've been cycling to the station and going on from there by suburban train."
+        "s": "No, I sold it last week. Since Monday I've been cycling to the station and going on from there by commuter train."
       },
       {
         "sp": "A",
@@ -314,23 +329,27 @@
       "exercises": [
         {
           "type": "choice",
-          "t": "Sie fährt ___ zur Arbeit.",
+          "task": "Which sentence has the neutral word order?",
+          "cue": "Eine Kollegin erzählt.",
+          "t": "___",
           "options": [
-            "jeden Tag mit der Bahn",
-            "mit der Bahn jeden Tag",
-            "mit jeden Tag der Bahn"
+            "Sie fährt jeden Tag mit der Bahn zur Arbeit.",
+            "Sie fährt mit der Bahn jeden Tag zur Arbeit.",
+            "Sie fährt zur Arbeit mit der Bahn jeden Tag."
           ],
           "answer": 0,
           "s": "She takes the train to work every day.",
-          "why": "Temporal (jeden Tag) comes before modal (mit der Bahn)."
+          "why": "Temporal (jeden Tag) comes before modal (mit der Bahn), and the place comes last."
         },
         {
           "type": "choice",
-          "t": "Der Zug ist ___ ausgefallen.",
+          "task": "Which sentence has the neutral word order?",
+          "cue": "Am Bahnhof.",
+          "t": "___",
           "options": [
-            "wegen eines Sturms gestern",
-            "gestern wegen eines Sturms",
-            "wegen gestern eines Sturms"
+            "Der Zug ist wegen eines Sturms gestern ausgefallen.",
+            "Der Zug ist gestern wegen eines Sturms ausgefallen.",
+            "Der Zug ist ausgefallen gestern wegen eines Sturms."
           ],
           "answer": 1,
           "s": "The train was canceled yesterday because of a storm.",
@@ -371,7 +390,10 @@
         {
           "type": "order",
           "t": "Ich fahre heute mit dem Rad ins Büro.",
-          "s": "I'm cycling to the office today."
+          "s": "I'm cycling to the office today.",
+          "alts": [
+            "Heute fahre ich mit dem Rad ins Büro."
+          ]
         },
         {
           "type": "type",
@@ -395,7 +417,7 @@
             "Ich bin mit der S-Bahn gestern in die Stadt wegen des Staus gefahren."
           ],
           "answer": 0,
-          "s": "Yesterday I took the suburban train into the city because of the traffic jam.",
+          "s": "Yesterday I took the commuter train into the city because of the traffic jam.",
           "why": "gestern (te) – wegen des Staus (ka) – mit der S-Bahn (mo) – in die Stadt (lo)."
         }
       ],
@@ -489,11 +511,11 @@
       },
       {
         "t": "Hinzu kommt der Zustand der Bahn.",
-        "s": "Then there is the state of the railways."
+        "s": "Then there is the state of the rail system."
       },
       {
         "t": "Jahrzehntelang wurde zu wenig in Gleise, Brücken und Stellwerke investiert, was sich heute in Verspätungen und Ausfällen rächt.",
-        "s": "For decades too little was invested in tracks, bridges and signal boxes, which is now taking its toll in delays and cancellations."
+        "s": "For decades too little was invested in tracks, bridges and signaling systems, which is now taking its toll in delays and cancellations."
       },
       {
         "t": "Die nun begonnene Sanierung wichtiger Strecken bedeutet zunächst monatelange Sperrungen.",
@@ -505,7 +527,7 @@
       },
       {
         "t": "Solange Parken fast nichts kostet und die Bahn unzuverlässig bleibt, wird kaum jemand freiwillig den Autoschlüssel abgeben.",
-        "s": "As long as parking costs almost nothing and the railways remain unreliable, hardly anyone will voluntarily hand in their car key."
+        "s": "As long as parking costs almost nothing and the trains remain unreliable, hardly anyone will voluntarily hand in their car key."
       }
     ],
     "questions": [
@@ -574,11 +596,17 @@
   "sentences": [
     {
       "t": "Ich fahre täglich mit der Bahn.",
-      "s": "I take the train every day."
+      "s": "I take the train every day.",
+      "alts": [
+        "Täglich fahre ich mit der Bahn."
+      ]
     },
     {
       "t": "Das Auto bleibt heute stehen.",
-      "s": "The car is staying put today."
+      "s": "The car is staying put today.",
+      "alts": [
+        "Heute bleibt das Auto stehen."
+      ]
     },
     {
       "t": "Die neuen Busse fahren elektrisch.",
@@ -590,7 +618,10 @@
     },
     {
       "t": "Auf dem Land fehlen Busse.",
-      "s": "There is a lack of buses in the countryside."
+      "s": "There is a lack of buses in the countryside.",
+      "alts": [
+        "Busse fehlen auf dem Land."
+      ]
     },
     {
       "t": "Wo kann ich mein Auto laden?",
@@ -602,7 +633,10 @@
     },
     {
       "t": "Er hat es mir gestern erzählt.",
-      "s": "He told me about it yesterday."
+      "s": "He told me about it yesterday.",
+      "alts": [
+        "Gestern hat er es mir erzählt."
+      ]
     }
   ],
   "speaking": {
@@ -617,7 +651,7 @@
       },
       {
         "t": "Von dort nehme ich wegen der besseren Verbindung den Regionalzug statt der S-Bahn.",
-        "s": "From there I take the regional train instead of the suburban train because of the better connection."
+        "s": "From there I take the regional train instead of the commuter train because of the better connection."
       },
       {
         "t": "Insgesamt bin ich etwa fünfzig Minuten unterwegs.",
@@ -650,7 +684,7 @@
           "t": "Ich fahre meistens mit der U-Bahn, weil sie alle fünf Minuten kommt. Bei schönem Wetter nehme ich das Fahrrad und brauche dafür kaum länger.",
           "s": "I mostly take the subway because it comes every five minutes. In fine weather I take my bike and it hardly takes me any longer."
         },
-        "h": "die Taktung · mit der U-Bahn"
+        "h": "mit der U-Bahn · bei schönem Wetter"
       },
       {
         "q": {
@@ -661,7 +695,7 @@
           "t": "In der Stadt problemlos, weil alles mit Bus und Bahn erreichbar ist. Auf dem Land wäre ich dagegen auf ein Auto angewiesen.",
           "s": "In the city without any problem, because everything can be reached by bus and train. In the countryside, by contrast, I would depend on a car."
         },
-        "h": "der Individualverkehr · angewiesen sein auf"
+        "h": "erreichbar · angewiesen sein auf"
       },
       {
         "q": {
@@ -672,7 +706,7 @@
           "t": "Ich vermute, dass die meisten Autos elektrisch fahren und viele sich selbst steuern. Hoffentlich gibt es in den Innenstädten dann mehr Platz für Fußgänger und Radfahrer.",
           "s": "I suspect that most cars will be electric and many will drive themselves. I hope there will then be more room for pedestrians and cyclists in the city centers."
         },
-        "h": "das autonome Fahren · die Elektromobilität"
+        "h": "elektrisch · sich selbst steuern"
       }
     ]
   }

@@ -28,8 +28,8 @@
       "s": "organic farming",
       "emoji": "🌱",
       "ex": {
-        "t": "Im Ökolandbau sind chemische Pflanzenschutzmittel verboten.",
-        "s": "In organic farming chemical pesticides are prohibited."
+        "t": "Im Ökolandbau sind chemisch-synthetische Pflanzenschutzmittel verboten.",
+        "s": "In organic farming synthetic chemical pesticides are prohibited."
       },
       "sym": true
     },
@@ -119,8 +119,8 @@
       "s": "agricultural subsidy",
       "emoji": "",
       "ex": {
-        "t": "Rund ein Drittel des europäischen Haushalts fließt in Agrarsubventionen.",
-        "s": "Around a third of the European budget goes into agricultural subsidies."
+        "t": "Etwa ein Viertel der europäischen Ausgaben fließt in Agrarsubventionen.",
+        "s": "About a quarter of European spending goes into agricultural subsidies."
       }
     },
     {
@@ -184,7 +184,10 @@
     {
       "id": "p02",
       "t": "Das kommt mir nicht auf den Teller.",
-      "s": "That's not going on my plate."
+      "s": "That's not going on my plate.",
+      "alts": [
+        "Mir kommt das nicht auf den Teller."
+      ]
     },
     {
       "id": "p03",
@@ -194,12 +197,18 @@
     {
       "id": "p04",
       "t": "Bio muss man sich leisten können.",
-      "s": "You have to be able to afford organic."
+      "s": "You have to be able to afford organic.",
+      "alts": [
+        "Man muss sich Bio leisten können."
+      ]
     },
     {
       "id": "p05",
       "t": "Am liebsten kaufe ich direkt beim Erzeuger.",
-      "s": "I prefer to buy directly from the producer."
+      "s": "I prefer to buy directly from the producer.",
+      "alts": [
+        "Ich kaufe am liebsten direkt beim Erzeuger."
+      ]
     },
     {
       "id": "p06",
@@ -209,12 +218,18 @@
     {
       "id": "p07",
       "t": "Weniger ist manchmal mehr.",
-      "s": "Less is sometimes more."
+      "s": "Less is sometimes more.",
+      "alts": [
+        "Manchmal ist weniger mehr."
+      ]
     },
     {
       "id": "p08",
       "t": "Davon wird die Welt nicht satt.",
-      "s": "That won't feed the world."
+      "s": "That won't feed the world.",
+      "alts": [
+        "Die Welt wird davon nicht satt."
+      ]
     }
   ],
   "dialogue": {
@@ -280,8 +295,8 @@
       },
       {
         "sp": "B",
-        "t": "Das ist der richtige Weg. Wissen Sie was, die Tomaten bekommen Sie heute zum halben Preis eingepackt.",
-        "s": "That is the right way. You know what, today you'll get the tomatoes wrapped up for you at half price."
+        "t": "Das ist der richtige Weg. Wissen Sie was, die Tomaten bekommen Sie heute zum halben Preis, und ein Bund Petersilie bekommen Sie geschenkt.",
+        "s": "That is the right way. You know what, today you get the tomatoes at half price, and you get a bunch of parsley thrown in for free."
       }
     ]
   },
@@ -379,7 +394,9 @@
           "cue": "Man hat dem Hof einen Preis verliehen.",
           "t": "Der Hof hat einen Preis verliehen ___.",
           "answer": [
-            "bekommen"
+            "bekommen",
+            "erhalten",
+            "gekriegt"
           ],
           "s": "The farm was awarded a prize.",
           "why": "dem Hof → der Hof; the perfect is hat … verliehen bekommen."
@@ -456,11 +473,11 @@
       },
       {
         "t": "Die Folgen sind bekannt: Monokulturen, überdüngte Böden, belastetes Grundwasser und Ställe, in denen Tiere kaum Platz haben.",
-        "s": "The consequences are well known: monocultures, overfertilized soils, polluted groundwater and sheds in which animals have hardly any room."
+        "s": "The consequences are well known: monocultures, overfertilized soils, polluted groundwater and barns in which animals have hardly any room."
       },
       {
-        "t": "Als Alternative gilt vielen der Ökolandbau, der auf künstlichen Dünger und chemische Pflanzenschutzmittel verzichtet.",
-        "s": "Many regard organic farming, which does without artificial fertilizer and chemical pesticides, as the alternative."
+        "t": "Als Alternative gilt vielen der Ökolandbau, der auf künstlichen Dünger und chemisch-synthetische Pflanzenschutzmittel verzichtet.",
+        "s": "Many regard organic farming, which does without artificial fertilizer and synthetic chemical pesticides, as the alternative."
       },
       {
         "t": "Er schont Böden und Gewässer, bringt aber im Durchschnitt geringere Erträge.",
@@ -483,8 +500,8 @@
         "s": "In addition, around a third of all food worldwide is lost or thrown away."
       },
       {
-        "t": "Andere setzen auf Technik: Sensoren, die jede Pflanze einzeln mit Wasser versorgen, neue Züchtungsverfahren oder Fleisch aus dem Labor.",
-        "s": "Others rely on technology: sensors that supply each plant individually with water, new breeding methods or meat from the laboratory."
+        "t": "Andere setzen auf Technik: Systeme, die jede Pflanze einzeln mit Wasser versorgen, neue Züchtungsverfahren oder Fleisch aus dem Labor.",
+        "s": "Others rely on technology: systems that supply each plant individually with water, new breeding methods or meat from the laboratory."
       },
       {
         "t": "In Europa stoßen vor allem gentechnisch veränderte Pflanzen auf große Skepsis, obwohl manche Forscher in ihnen eine Chance für trockene Regionen sehen.",
@@ -495,8 +512,8 @@
         "s": "Finally, the role of politics is disputed."
       },
       {
-        "t": "Bislang bekommen Betriebe den größten Teil der europäischen Fördergelder nach der Größe ihrer Fläche ausgezahlt, unabhängig davon, wie sie wirtschaften.",
-        "s": "So far farms have been paid most of the European subsidies according to the size of their land, regardless of how they farm."
+        "t": "Bislang bekommen Betriebe den größten Teil der europäischen Fördergelder nach der Größe ihrer Fläche ausgezahlt, weitgehend unabhängig davon, wie sie wirtschaften.",
+        "s": "So far farms have been paid most of the European subsidies according to the size of their land, largely regardless of how they farm."
       },
       {
         "t": "Kritiker fordern, öffentliches Geld solle nur noch erhalten, wer Leistungen für Umwelt, Klima und Tierwohl erbringt.",
@@ -577,11 +594,17 @@
     },
     {
       "t": "Der Hof verzichtet auf künstlichen Dünger.",
-      "s": "The farm does without artificial fertilizer."
+      "s": "The farm does without artificial fertilizer.",
+      "alts": [
+        "Auf künstlichen Dünger verzichtet der Hof."
+      ]
     },
     {
       "t": "Die Erträge sind dieses Jahr gering.",
-      "s": "Yields are low this year."
+      "s": "Yields are low this year.",
+      "alts": [
+        "Dieses Jahr sind die Erträge gering."
+      ]
     },
     {
       "t": "Das Grundwasser ist stark belastet.",
@@ -589,7 +612,7 @@
     },
     {
       "t": "Solche Ställe gehören verboten.",
-      "s": "Such sheds ought to be banned."
+      "s": "Barns like that ought to be banned."
     },
     {
       "t": "Sie bekam eine Kiste Gemüse geschenkt.",
@@ -601,7 +624,10 @@
     },
     {
       "t": "Massentierhaltung lehne ich ab.",
-      "s": "I reject factory farming."
+      "s": "I reject factory farming.",
+      "alts": [
+        "Ich lehne Massentierhaltung ab."
+      ]
     }
   ],
   "speaking": {
@@ -660,7 +686,7 @@
           "t": "Meiner Ansicht nach ja, sofern das zusätzliche Geld den Tieren und den Erzeugern zugutekommt. Familien mit geringem Einkommen müssten allerdings entlastet werden.",
           "s": "In my view yes, provided the additional money benefits the animals and the producers. Families on low incomes would have to be given relief, however."
         },
-        "h": "das Tierwohl · der Erzeuger"
+        "h": "zugutekommen · der Erzeuger"
       },
       {
         "q": {

@@ -119,8 +119,8 @@
       "s": "correlation",
       "emoji": "",
       "ex": {
-        "t": "Eine Korrelation zwischen zwei Größen beweist noch keine Ursache.",
-        "s": "A correlation between two variables does not yet prove a cause."
+        "t": "Eine Korrelation zwischen zwei Größen beweist noch keinen ursächlichen Zusammenhang.",
+        "s": "A correlation between two variables does not yet prove a causal link."
       }
     },
     {
@@ -149,8 +149,8 @@
       "s": "representative",
       "emoji": "",
       "ex": {
-        "t": "Für eine repräsentative Umfrage braucht man etwa tausend Befragte.",
-        "s": "For a representative survey you need about a thousand respondents."
+        "t": "Für eine repräsentative Umfrage braucht man etwa tausend zufällig ausgewählte Befragte.",
+        "s": "For a representative survey you need about a thousand randomly selected respondents."
       }
     },
     {
@@ -178,12 +178,18 @@
     {
       "id": "p01",
       "t": "Das belegen die Zahlen eindeutig.",
-      "s": "The figures prove that clearly."
+      "s": "The figures prove that clearly.",
+      "alts": [
+        "Die Zahlen belegen das eindeutig."
+      ]
     },
     {
       "id": "p02",
       "t": "Das ist statistisch gesehen unwahrscheinlich.",
-      "s": "Statistically speaking, that is unlikely."
+      "s": "Statistically speaking, that is unlikely.",
+      "alts": [
+        "Statistisch gesehen ist das unwahrscheinlich."
+      ]
     },
     {
       "id": "p03",
@@ -193,17 +199,26 @@
     {
       "id": "p04",
       "t": "Unterm Strich bleibt wenig übrig.",
-      "s": "The bottom line is that little is left."
+      "s": "The bottom line is that little is left.",
+      "alts": [
+        "Wenig bleibt unterm Strich übrig."
+      ]
     },
     {
       "id": "p05",
       "t": "Daraus lässt sich kein Trend ablesen.",
-      "s": "No trend can be read from that."
+      "s": "No trend can be read from that.",
+      "alts": [
+        "Kein Trend lässt sich daraus ablesen."
+      ]
     },
     {
       "id": "p06",
       "t": "Grob geschätzt sind es zweihundert.",
-      "s": "At a rough estimate it's two hundred."
+      "s": "At a rough estimate it's two hundred.",
+      "alts": [
+        "Es sind grob geschätzt zweihundert."
+      ]
     },
     {
       "id": "p07",
@@ -213,7 +228,10 @@
     {
       "id": "p08",
       "t": "Die Zahlen sind mit Vorsicht zu genießen.",
-      "s": "The figures should be treated with caution."
+      "s": "The figures should be treated with caution.",
+      "alts": [
+        "Mit Vorsicht sind die Zahlen zu genießen."
+      ]
     }
   ],
   "dialogue": {
@@ -291,7 +309,7 @@
         "t": "Um fünf Prozent auf dreißig · jeder Dritte",
         "s": "Talking precisely about figures"
       },
-      "explain": "**Changes.** With *steigen, sinken, wachsen, fallen, zunehmen, zurückgehen* the preposition decides the meaning: **um** gives the **size of the change**, **auf** the **new level**, **von … auf** both levels: Der Anteil ist **von** 20 **auf** 25 Prozent gestiegen, also **um** fünf Prozentpunkte. A level that does not change is given with **bei**: Die Quote **liegt bei** 25 Prozent.\nNote the difference between **Prozent** and **Prozentpunkte**: from 20 to 25 percent is a rise of five percentage points, but of a quarter, that is 25 percent.\n**Fractions** are neuter nouns: **ein Drittel, ein Viertel, drei Viertel, die Hälfte**. After *ein Drittel* the verb is usually singular, after *zwei Drittel* plural: Ein Drittel **lehnt** das ab. · Zwei Drittel **stimmen** zu.\n**jeder Dritte / jede Vierte / jeder Zehnte** means one in three, four, ten; before a noun the number word is written small: **jeder dritte Kunde**.\n**Multiples:** sich verdoppeln, sich verdreifachen, sich halbieren; **doppelt so viele wie**.\n**Approximate figures:** **rund / etwa** (about), **knapp** (just under), **gut** (just over), **fast** (almost).",
+      "explain": "**Changes.** With *steigen, sinken, wachsen, fallen, zunehmen, zurückgehen* the preposition decides the meaning: **um** gives the **size of the change**, **auf** the **new level**, **von … auf** both levels: Der Anteil ist **von** 20 **auf** 25 Prozent gestiegen, also **um** fünf Prozentpunkte. A level that does not change is given with **bei**: Die Quote **liegt bei** 25 Prozent.\nNote the difference between **Prozent** and **Prozentpunkte**: from 20 to 25 percent is a rise of five percentage points, but of a quarter, that is 25 percent.\n**Fractions** in -tel are neuter nouns: **ein Drittel, ein Viertel, drei Viertel**; but: **die Hälfte**. After *ein Drittel* the verb is usually singular, after *zwei Drittel* plural: Ein Drittel **lehnt** das ab. · Zwei Drittel **stimmen** zu.\n**jeder Dritte / jede Vierte / jeder Zehnte** means one in three, four, ten; before a noun the number word is written small: **jeder dritte Kunde**.\n**Multiples:** sich verdoppeln, sich verdreifachen, sich halbieren; **doppelt so viele wie**.\n**Approximate figures:** **rund / etwa** (about), **knapp** (just under), **gut** (just over), **fast** (almost).",
       "examples": [
         {
           "t": "Die Mieten sind in fünf Jahren um ein Fünftel gestiegen.",
@@ -354,7 +372,8 @@
             "verdoppelt"
           ],
           "s": "Ten years ago there were 100 cases, today there are 200. The number has doubled.",
-          "why": "Twice as many → sich verdoppeln."
+          "why": "Twice as many → sich verdoppeln.",
+          "hint": "doppelt"
         },
         {
           "type": "type",
@@ -368,7 +387,10 @@
         {
           "type": "order",
           "t": "Der Anteil liegt bei zwanzig Prozent.",
-          "s": "The share is twenty percent."
+          "s": "The share is twenty percent.",
+          "alts": [
+            "Bei zwanzig Prozent liegt der Anteil."
+          ]
         },
         {
           "type": "type",
@@ -581,11 +603,14 @@
   "sentences": [
     {
       "t": "Die Preise sind um drei Prozent gestiegen.",
-      "s": "Prices have risen by three percent."
+      "s": "Prices have risen by three percent.",
+      "alts": [
+        "Um drei Prozent sind die Preise gestiegen."
+      ]
     },
     {
       "t": "Jeder Zweite besitzt ein Fahrrad.",
-      "s": "Every second person owns a bicycle."
+      "s": "One person in two owns a bicycle."
     },
     {
       "t": "Die Zahl hat sich verdoppelt.",
@@ -593,7 +618,10 @@
     },
     {
       "t": "Die Löhne stagnieren seit Jahren.",
-      "s": "Wages have been stagnating for years."
+      "s": "Wages have been stagnating for years.",
+      "alts": [
+        "Seit Jahren stagnieren die Löhne."
+      ]
     },
     {
       "t": "Das ist nur eine Hochrechnung.",
@@ -601,11 +629,17 @@
     },
     {
       "t": "Zwei Drittel sind dafür.",
-      "s": "Two thirds are in favor."
+      "s": "Two thirds are in favor.",
+      "alts": [
+        "Dafür sind zwei Drittel."
+      ]
     },
     {
       "t": "Die Grafik veranschaulicht den Rückgang.",
-      "s": "The chart illustrates the decline."
+      "s": "The chart illustrates the decline.",
+      "alts": [
+        "Den Rückgang veranschaulicht die Grafik."
+      ]
     },
     {
       "t": "Die Umfrage ist nicht repräsentativ.",
@@ -665,8 +699,8 @@
           "s": "Do you trust statistics? Why or why not?"
         },
         "a": {
-          "t": "Grundsätzlich ja, sofern klar ist, wer sie erhoben hat und wie viele Personen befragt wurden. Skeptisch werde ich, wenn nur Prozentzahlen ohne die absoluten Zahlen genannt werden.",
-          "s": "In principle yes, provided it is clear who collected them and how many people were surveyed. I become skeptical when only percentages are given without the absolute numbers."
+          "t": "Grundsätzlich ja, sofern die Umfrage repräsentativ ist und klar ist, wer sie erhoben hat. Skeptisch werde ich, wenn nur ein Anteil in Prozent ohne die absoluten Zahlen genannt wird.",
+          "s": "In principle yes, provided the survey is representative and it is clear who conducted it. I become skeptical when only a share in percent is given without the absolute numbers."
         },
         "h": "repräsentativ · der Anteil"
       },

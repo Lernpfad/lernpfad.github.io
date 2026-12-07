@@ -56,11 +56,11 @@
     {
       "id": "w05",
       "t": "der Migrationshintergrund",
-      "s": "migration background",
+      "s": "immigrant background",
       "emoji": "",
       "ex": {
-        "t": "Rund ein Viertel der Bevölkerung hat einen Migrationshintergrund.",
-        "s": "Around a quarter of the population has a migration background."
+        "t": "Fast ein Drittel der Bevölkerung hat einen Migrationshintergrund.",
+        "s": "Almost a third of the population has an immigrant background."
       }
     },
     {
@@ -127,11 +127,11 @@
     {
       "id": "w12",
       "t": "zwischen den Stühlen sitzen",
-      "s": "to be caught between two stools, to belong to neither side",
+      "s": "to be caught between two worlds, to belong to neither side",
       "emoji": "",
       "ex": {
         "t": "Als Kind zweier Kulturen hatte sie oft das Gefühl, zwischen den Stühlen zu sitzen.",
-        "s": "As a child of two cultures, she often felt caught between two stools."
+        "s": "As a child of two cultures, she often felt caught between two worlds."
       }
     },
     {
@@ -161,7 +161,7 @@
       "emoji": "",
       "ex": {
         "t": "Viele empfinden die kulturelle Vielfalt ihrer Stadt als Bereicherung.",
-        "s": "Many regard the cultural diversity of their city as an enrichment."
+        "s": "Many feel that the cultural diversity of their city enriches it."
       }
     },
     {
@@ -184,7 +184,10 @@
     {
       "id": "p02",
       "t": "Ich fühle mich in beiden Welten zu Hause.",
-      "s": "I feel at home in both worlds."
+      "s": "I feel at home in both worlds.",
+      "alts": [
+        "In beiden Welten fühle ich mich zu Hause."
+      ]
     },
     {
       "id": "p03",
@@ -194,7 +197,10 @@
     {
       "id": "p04",
       "t": "Das hat mich tief verletzt.",
-      "s": "That hurt me deeply."
+      "s": "That hurt me deeply.",
+      "alts": [
+        "Mich hat das tief verletzt."
+      ]
     },
     {
       "id": "p05",
@@ -209,12 +215,20 @@
     {
       "id": "p07",
       "t": "Man kann an zwei Orten zu Hause sein.",
-      "s": "You can be at home in two places."
+      "s": "You can be at home in two places.",
+      "alts": [
+        "An zwei Orten kann man zu Hause sein."
+      ]
     },
     {
       "id": "p08",
       "t": "Ich bin hier längst angekommen.",
-      "s": "I arrived here long ago; this has long been my home."
+      "s": "I arrived here long ago; this has long been my home.",
+      "alts": [
+        "Ich bin längst hier angekommen.",
+        "Hier bin ich längst angekommen.",
+        "Längst bin ich hier angekommen."
+      ]
     }
   ],
   "dialogue": {
@@ -292,7 +306,7 @@
         "t": "Bewahren, entwurzeln, erkämpfen, verlernen, zerreißen",
         "s": "What inseparable prefixes mean"
       },
-      "explain": "The inseparable prefixes change the meaning of a verb in fairly regular ways. Recognizing them helps you guess unknown words.\n**be-** makes a verb transitive or directs the action at an object: antworten auf → eine Frage **be**antworten; **be**wahren, **be**reichern, **be**nachteiligen.\n**ent-** means *away, out of, removing*: **ent**wurzeln (to uproot), **ent**fremden (to alienate), **ent**decken, **ent**lassen, **ent**stehen (to come into being).\n**er-** often means *to achieve or obtain by an action*, or the beginning of a state: **er**kämpfen (to win by fighting), **er**arbeiten, **er**lernen, **er**kennen, **er**reichen.\n**ver-** has several meanings: a **change** (**ver**ändern, **ver**bessern), **doing something wrong** (sich **ver**laufen, sich **ver**sprechen), or *away* / *losing* (**ver**lernen, **ver**lassen, **ver**treiben).\n**zer-** means *apart, into pieces*: **zer**reißen, **zer**stören, **zer**brechen.\nAll these verbs form the participle **without ge-**: bewahrt, entwurzelt, erkämpft, verlernt, zerrissen.",
+      "explain": "The inseparable prefixes be-, ent-, er-, ver- and zer- change the meaning of a verb in fairly regular ways. Recognizing them helps you guess unknown words.\n**be-** makes a verb transitive or directs the action at an object: antworten auf → eine Frage **be**antworten; **be**wahren, **be**reichern, **be**nachteiligen.\n**ent-** means *away, out of, removing*: **ent**wurzeln (to uproot), **ent**fremden (to alienate), **ent**decken, **ent**lassen, **ent**stehen (to come into being).\n**er-** often means *to achieve or obtain by an action* (**er**kämpfen = to win by fighting, **er**arbeiten, **er**lernen, **er**reichen) or the beginning of a state (**er**kranken, **er**blühen).\n**ver-** has several meanings: a **change** (**ver**ändern, **ver**bessern), **doing something wrong** (sich **ver**laufen, sich **ver**sprechen), or *away* / *losing* (**ver**lernen, **ver**lassen, **ver**treiben).\n**zer-** means *apart, into pieces*: **zer**reißen, **zer**stören, **zer**brechen.\nAll these verbs form the participle **without ge-**: bewahrt, entwurzelt, erkämpft, verlernt, zerrissen.",
       "examples": [
         {
           "t": "Viele Kinder verlernen die Sprache ihrer Großeltern.",
@@ -371,7 +385,10 @@
         {
           "type": "order",
           "t": "Ich habe mich in der Altstadt verlaufen.",
-          "s": "I got lost in the old town."
+          "s": "I got lost in the old town.",
+          "alts": [
+            "In der Altstadt habe ich mich verlaufen."
+          ]
         },
         {
           "type": "type",
@@ -453,8 +470,8 @@
         "s": "As a child she wanted one thing above all: not to stand out."
       },
       {
-        "t": "Sie schämte sich für den Akzent ihrer Eltern und bat ihre Mutter, ihr statt Reis mit Kräutern belegte Brote in die Schule mitzugeben.",
-        "s": "She was ashamed of her parents' accent and asked her mother to give her sandwiches to take to school instead of rice with herbs."
+        "t": "Sie schämte sich für den Akzent ihrer Eltern und bat ihre Mutter, ihr statt Kräuterreis belegte Brote in die Schule mitzugeben.",
+        "s": "She was ashamed of her parents' accent and asked her mother to give her sandwiches to take to school instead of herbed rice."
       },
       {
         "t": "Zu Hause sprach sie Persisch, auf dem Schulhof ein Deutsch, das akzentfreier war als das mancher Mitschüler.",
@@ -466,7 +483,7 @@
       },
       {
         "t": "Lange empfand sie diesen Zustand als Mangel, als ein Leben zwischen den Stühlen.",
-        "s": "For a long time she felt this state to be a deficiency, a life between two stools."
+        "s": "For a long time she felt this state to be a deficiency, a life caught between two worlds."
       },
       {
         "t": "Überall schien ihr ein Stück zu fehlen, um ganz dazuzugehören.",
@@ -579,7 +596,10 @@
   "sentences": [
     {
       "t": "Ich fühle mich hier zugehörig.",
-      "s": "I feel that I belong here."
+      "s": "I feel that I belong here.",
+      "alts": [
+        "Hier fühle ich mich zugehörig."
+      ]
     },
     {
       "t": "Sie hat die doppelte Staatsbürgerschaft.",
@@ -587,15 +607,22 @@
     },
     {
       "t": "Heimat ist für mich ein Gefühl.",
-      "s": "For me, home is a feeling."
+      "s": "For me, home is a feeling.",
+      "alts": [
+        "Für mich ist Heimat ein Gefühl.",
+        "Heimat ist ein Gefühl für mich."
+      ]
     },
     {
       "t": "Er möchte seine Wurzeln nicht vergessen.",
-      "s": "He doesn't want to forget his roots."
+      "s": "He doesn't want to forget his roots.",
+      "alts": [
+        "Seine Wurzeln möchte er nicht vergessen."
+      ]
     },
     {
       "t": "Vielfalt ist eine Bereicherung.",
-      "s": "Diversity is an enrichment."
+      "s": "Diversity enriches us."
     },
     {
       "t": "Niemand sollte Ausgrenzung erleben müssen.",
@@ -607,7 +634,10 @@
     },
     {
       "t": "Ich saß lange zwischen den Stühlen.",
-      "s": "For a long time I was caught between two stools."
+      "s": "For a long time I was caught between two worlds.",
+      "alts": [
+        "Lange saß ich zwischen den Stühlen."
+      ]
     }
   ],
   "speaking": {
@@ -626,7 +656,7 @@
       },
       {
         "t": "Anfangs hatte ich das Gefühl, zwischen den Stühlen zu sitzen und nirgends ganz dazuzugehören.",
-        "s": "At first I had the feeling of being caught between two stools and not quite belonging anywhere."
+        "s": "At first I had the feeling of being caught between two worlds and not quite belonging anywhere."
       },
       {
         "t": "Mit der Zeit habe ich erkannt, dass das eine das andere nicht ausschließt.",
@@ -677,7 +707,7 @@
           "t": "Entscheidend sind meines Erachtens die Sprache und persönliche Kontakte, etwa im Verein oder am Arbeitsplatz. Ebenso wichtig ist die Offenheit der Aufnahmegesellschaft.",
           "s": "In my opinion, the decisive factors are language and personal contacts, for instance in a club or at work. The openness of the host society is just as important."
         },
-        "h": "die Aufnahmegesellschaft · die Teilhabe"
+        "h": "die Aufnahmegesellschaft · meines Erachtens"
       }
     ]
   }

@@ -49,8 +49,8 @@
       "s": "life expectancy",
       "emoji": "",
       "ex": {
-        "t": "Die Lebenserwartung ist in hundert Jahren um mehr als dreißig Jahre gestiegen.",
-        "s": "Life expectancy has risen by more than thirty years in a hundred years."
+        "t": "Die Lebenserwartung ist in hundert Jahren um mehr als zwanzig Jahre gestiegen.",
+        "s": "Life expectancy has risen by more than twenty years in a hundred years."
       }
     },
     {
@@ -120,7 +120,7 @@
       "emoji": "",
       "ex": {
         "t": "Immer weniger Beitragszahler müssen für immer mehr Rentner aufkommen.",
-        "s": "Fewer and fewer contributors have to pay for more and more pensioners."
+        "s": "Fewer and fewer contributors have to pay for more and more retirees."
       }
     },
     {
@@ -139,8 +139,8 @@
       "s": "the working population, people in employment (plural)",
       "emoji": "",
       "ex": {
-        "t": "Die Zahl der Erwerbstätigen war noch nie so hoch wie heute.",
-        "s": "The number of people in employment has never been as high as it is today."
+        "t": "Die Zahl der Erwerbstätigen erreichte 2024 einen historischen Höchststand.",
+        "s": "The number of people in employment reached an all-time high in 2024."
       }
     },
     {
@@ -199,12 +199,19 @@
     {
       "id": "p05",
       "t": "Davon kann man kaum leben.",
-      "s": "One can hardly live on that."
+      "s": "One can hardly live on that.",
+      "alts": [
+        "Man kann davon kaum leben.",
+        "Man kann kaum davon leben."
+      ]
     },
     {
       "id": "p06",
       "t": "Ich habe mein Leben lang eingezahlt.",
-      "s": "I've paid in all my life."
+      "s": "I've paid in all my life.",
+      "alts": [
+        "Mein Leben lang habe ich eingezahlt."
+      ]
     },
     {
       "id": "p07",
@@ -214,7 +221,10 @@
     {
       "id": "p08",
       "t": "Das Problem ist seit Langem bekannt.",
-      "s": "The problem has long been known."
+      "s": "The problem has long been known.",
+      "alts": [
+        "Seit Langem ist das Problem bekannt."
+      ]
     }
   ],
   "dialogue": {
@@ -261,7 +271,7 @@
       {
         "sp": "B",
         "t": "Das verstehe ich. Als ich anfing, kamen auf einen Rentner noch viel mehr Beitragszahler als heute.",
-        "s": "I understand that. When I started, there were far more contributors per pensioner than today."
+        "s": "I understand that. When I started, there were far more contributors per retiree than today."
       },
       {
         "sp": "A",
@@ -369,17 +379,20 @@
         {
           "type": "order",
           "t": "Sie hilft, indem sie zuhört.",
-          "s": "She helps by listening."
+          "s": "She helps by listening.",
+          "alts": [
+            "Indem sie zuhört, hilft sie."
+          ]
         },
         {
           "type": "type",
-          "task": "Join the two sentences with one word.",
+          "task": "Join the two sentences so that the second names the means (by …ing).",
           "cue": "Viele Rentner bleiben fit. Sie engagieren sich ehrenamtlich.",
           "t": "Viele Rentner bleiben fit, ___ sie sich ehrenamtlich engagieren.",
           "answer": [
             "indem"
           ],
-          "s": "Many pensioners stay fit by doing volunteer work.",
+          "s": "Many retirees stay fit by doing volunteer work.",
           "why": "The second sentence names the means → indem; the verb goes to the end."
         },
         {
@@ -434,12 +447,12 @@
     },
     "text": [
       {
-        "t": "Deutschland altert, und zwar schneller als die meisten anderen Industrieländer.",
-        "s": "Germany is aging, and faster than most other industrialized countries."
+        "t": "Deutschland altert und gehört schon heute zu den ältesten Gesellschaften der Welt.",
+        "s": "Germany is aging and is already one of the oldest societies in the world."
       },
       {
-        "t": "Seit Jahrzehnten bringt jede Frau im Durchschnitt weniger als anderthalb Kinder zur Welt, während die Lebenserwartung stetig gestiegen ist.",
-        "s": "For decades each woman has on average given birth to fewer than one and a half children, while life expectancy has risen steadily."
+        "t": "Seit Jahrzehnten bringen Frauen im Durchschnitt nur etwa anderthalb Kinder zur Welt, während die Lebenserwartung stetig gestiegen ist.",
+        "s": "For decades women have on average given birth to only about one and a half children, while life expectancy has risen steadily."
       },
       {
         "t": "In den kommenden Jahren gehen zudem die geburtenstarken Jahrgänge der fünfziger und sechziger Jahre in den Ruhestand.",
@@ -455,7 +468,7 @@
       },
       {
         "t": "Kamen Anfang der sechziger Jahre noch sechs Beitragszahler auf einen Rentner, so sind es inzwischen nur noch etwa zwei.",
-        "s": "Whereas at the beginning of the 1960s there were still six contributors per pensioner, there are now only about two."
+        "s": "Whereas at the beginning of the 1960s there were still six contributors per retiree, there are now only about two."
       },
       {
         "t": "Wie sich das System stabilisieren lässt, ist politisch heftig umstritten.",
@@ -538,7 +551,7 @@
       {
         "q": {
           "t": "Wie hat sich das Verhältnis von Beitragszahlern zu Rentnern verändert?",
-          "s": "How has the ratio of contributors to pensioners changed?"
+          "s": "How has the ratio of contributors to retirees changed?"
         },
         "options": [
           "von zwei auf sechs",
@@ -580,7 +593,10 @@
     },
     {
       "t": "Er geht nächstes Jahr in den Ruhestand.",
-      "s": "He is retiring next year."
+      "s": "He is retiring next year.",
+      "alts": [
+        "Nächstes Jahr geht er in den Ruhestand."
+      ]
     },
     {
       "t": "Die Lebenserwartung ist deutlich gestiegen.",
@@ -588,7 +604,10 @@
     },
     {
       "t": "Viele fürchten sich vor Altersarmut.",
-      "s": "Many are afraid of old-age poverty."
+      "s": "Many are afraid of old-age poverty.",
+      "alts": [
+        "Vor Altersarmut fürchten sich viele."
+      ]
     },
     {
       "t": "Wer finanziert die Renten von morgen?",
@@ -596,7 +615,10 @@
     },
     {
       "t": "Sie bleibt fit, indem sie viel wandert.",
-      "s": "She stays fit by hiking a lot."
+      "s": "She stays fit by hiking a lot.",
+      "alts": [
+        "Indem sie viel wandert, bleibt sie fit."
+      ]
     },
     {
       "t": "Das Renteneintrittsalter wurde angehoben.",
@@ -604,7 +626,12 @@
     },
     {
       "t": "Ohne Zuwanderung fehlen bald Arbeitskräfte.",
-      "s": "Without immigration there will soon be a shortage of workers."
+      "s": "Without immigration there will soon be a shortage of workers.",
+      "alts": [
+        "Bald fehlen ohne Zuwanderung Arbeitskräfte.",
+        "Arbeitskräfte fehlen ohne Zuwanderung bald.",
+        "Ohne Zuwanderung fehlen Arbeitskräfte bald."
+      ]
     }
   ],
   "speaking": {
@@ -649,8 +676,8 @@
           "s": "What is the relationship between the generations like in your family?"
         },
         "a": {
-          "t": "In meiner Familie leben drei Generationen eng zusammen. Die Großeltern helfen bei der Kinderbetreuung, und wir unterstützen sie, indem wir Einkäufe und Arztbesuche übernehmen.",
-          "s": "In my family three generations live closely together. The grandparents help with childcare, and we support them by taking care of shopping and visits to the doctor."
+          "t": "In meiner Familie leben drei Generationen eng zusammen. Die Großeltern helfen bei der Kinderbetreuung, und wir unterstützen sie, indem wir für sie einkaufen und sie zum Arzt begleiten.",
+          "s": "In my family three generations live closely together. The grandparents help with childcare, and we support them by doing their shopping and taking them to the doctor."
         },
         "h": "indem · die Generation"
       },
@@ -663,7 +690,7 @@
           "t": "Das hängt meiner Meinung nach stark vom Beruf ab. Wer im Büro arbeitet, kann oft länger bleiben, während körperlich schwere Arbeit das kaum zulässt.",
           "s": "In my opinion that depends heavily on the occupation. Those who work in an office can often stay longer, whereas physically hard work hardly permits it."
         },
-        "h": "das Renteneintrittsalter · körperlich"
+        "h": "abhängen von · körperlich"
       },
       {
         "q": {

@@ -48,8 +48,8 @@
       "s": "memorial (as a warning to future generations)",
       "emoji": "🕯",
       "ex": {
-        "t": "Das Mahnmal im Zentrum Berlins besteht aus fast dreitausend Betonblöcken.",
-        "s": "The memorial in the center of Berlin consists of almost three thousand concrete blocks."
+        "t": "Das Mahnmal im Zentrum Berlins besteht aus rund 2700 Betonstelen.",
+        "s": "The memorial in the center of Berlin consists of around 2,700 concrete slabs."
       },
       "sym": true
     },
@@ -139,8 +139,8 @@
       "s": "to play something down, to trivialize something",
       "emoji": "",
       "ex": {
-        "t": "Wer diese Verbrechen verharmlost, macht sich in Deutschland strafbar.",
-        "s": "Anyone who trivializes these crimes is liable to prosecution in Germany."
+        "t": "Wer diese Verbrechen öffentlich verharmlost, macht sich in Deutschland strafbar.",
+        "s": "Anyone who publicly trivializes these crimes is liable to prosecution in Germany."
       }
     },
     {
@@ -159,8 +159,8 @@
       "s": "survivor (ein Überlebender / eine Überlebende)",
       "emoji": "",
       "ex": {
-        "t": "Die letzten Überlebenden sind heute über neunzig Jahre alt.",
-        "s": "The last survivors are over ninety years old today."
+        "t": "Viele der letzten Überlebenden sind heute über neunzig Jahre alt.",
+        "s": "Many of the last survivors are over ninety years old today."
       }
     },
     {
@@ -178,7 +178,10 @@
     {
       "id": "p01",
       "t": "Das darf sich niemals wiederholen.",
-      "s": "That must never be repeated."
+      "s": "That must never be repeated.",
+      "alts": [
+        "Niemals darf sich das wiederholen."
+      ]
     },
     {
       "id": "p02",
@@ -188,7 +191,11 @@
     {
       "id": "p03",
       "t": "Darüber wurde zu Hause nie gesprochen.",
-      "s": "That was never spoken about at home."
+      "s": "That was never spoken about at home.",
+      "alts": [
+        "Zu Hause wurde darüber nie gesprochen.",
+        "Zu Hause wurde nie darüber gesprochen."
+      ]
     },
     {
       "id": "p04",
@@ -203,12 +210,18 @@
     {
       "id": "p06",
       "t": "Man muss die Erinnerung wachhalten.",
-      "s": "The memory must be kept alive."
+      "s": "The memory must be kept alive.",
+      "alts": [
+        "Die Erinnerung muss man wachhalten."
+      ]
     },
     {
       "id": "p07",
       "t": "Das hat mich tief erschüttert.",
-      "s": "That shook me deeply."
+      "s": "That shook me deeply.",
+      "alts": [
+        "Mich hat das tief erschüttert."
+      ]
     },
     {
       "id": "p08",
@@ -302,7 +315,7 @@
           "s": "Deeply moved by the photos, the students left the room in silence."
         },
         {
-          "t": "Streng genommen, begann die Aufarbeitung erst in den sechziger Jahren.",
+          "t": "Streng genommen begann die Aufarbeitung erst in den sechziger Jahren.",
           "s": "Strictly speaking, the reappraisal began only in the 1960s."
         },
         {
@@ -337,7 +350,7 @@
         },
         {
           "type": "choice",
-          "t": "___ genommen, ist das keine Entschuldigung, sondern eine Ausrede.",
+          "t": "___ genommen ist das keine Entschuldigung, sondern eine Ausrede.",
           "options": [
             "Streng",
             "Strenge",
@@ -359,17 +372,22 @@
         },
         {
           "type": "type",
-          "t": "Offen ___, wusste ich bis heute nichts von der Geschichte dieses Hauses.",
+          "t": "Offen ___ wusste ich bis heute nichts von der Geschichte dieses Hauses.",
           "answer": [
-            "gesagt"
+            "gesagt",
+            "gestanden",
+            "gesprochen"
           ],
           "s": "Frankly, I knew nothing about the history of this building until today.",
-          "why": "The fixed phrase is offen gesagt (= to be frank)."
+          "why": "The fixed phrase is offen gesagt (also offen gestanden) = to be frank."
         },
         {
           "type": "order",
           "t": "Genau genommen stimmt das nicht.",
-          "s": "Strictly speaking, that is not true."
+          "s": "Strictly speaking, that is not true.",
+          "alts": [
+            "Das stimmt genau genommen nicht."
+          ]
         },
         {
           "type": "type",
@@ -433,8 +451,8 @@
         "s": "Anyone who walks through a German city encounters the past at every turn."
       },
       {
-        "t": "Gedenktafeln an Hauswänden, Mahnmale auf zentralen Plätzen und mehr als hunderttausend Stolpersteine in den Gehwegen erinnern an die Opfer des Nationalsozialismus.",
-        "s": "Commemorative plaques on the walls of buildings, memorials in central squares and more than a hundred thousand stumbling stones in the sidewalks commemorate the victims of National Socialism."
+        "t": "Gedenktafeln an Hauswänden, Mahnmale auf zentralen Plätzen und Zehntausende Stolpersteine in den Gehwegen erinnern an die Opfer des Nationalsozialismus.",
+        "s": "Commemorative plaques on the walls of buildings, memorials in central squares and tens of thousands of stumbling stones in the sidewalks commemorate the victims of National Socialism."
       },
       {
         "t": "Dass diese Erinnerung heute so selbstverständlich wirkt, täuscht über ihre schwierige Entstehung hinweg.",
@@ -457,8 +475,8 @@
         "s": "Major trials, an American television series and finally the work of countless local initiatives gradually broke the silence."
       },
       {
-        "t": "Heute gehört der Besuch einer Gedenkstätte in fast allen Bundesländern zum Lehrplan.",
-        "s": "Today a visit to a memorial site is part of the curriculum in almost all federal states."
+        "t": "Heute empfehlen die Lehrpläne fast aller Bundesländer den Besuch einer Gedenkstätte, in einigen ist er Pflicht.",
+        "s": "Today the curricula of almost all federal states recommend a visit to a memorial site; in some it is compulsory."
       },
       {
         "t": "Dennoch steht die Erinnerungskultur vor einem tiefgreifenden Wandel.",
@@ -490,7 +508,7 @@
       },
       {
         "t": "Statt nach Schuld zu fragen, könne man gemeinsam untersuchen, wie aus Nachbarn Verfolgte und aus Mitläufern Täter wurden.",
-        "s": "Instead of asking about guilt, they say, one can investigate together how neighbors became the persecuted and how followers became perpetrators."
+        "s": "Instead of asking about guilt, they say, one can investigate together how neighbors became the persecuted and how those who went along became perpetrators."
       },
       {
         "t": "Solche Fragen betreffen jede Gesellschaft, unabhängig von der Herkunft ihrer Mitglieder.",
@@ -567,15 +585,24 @@
   "sentences": [
     {
       "t": "So etwas darf nie wieder geschehen.",
-      "s": "Something like that must never happen again."
+      "s": "Something like that must never happen again.",
+      "alts": [
+        "Nie wieder darf so etwas geschehen."
+      ]
     },
     {
       "t": "Die Verbrechen wurden lange verdrängt.",
-      "s": "The crimes were repressed for a long time."
+      "s": "The crimes were repressed for a long time.",
+      "alts": [
+        "Lange wurden die Verbrechen verdrängt."
+      ]
     },
     {
       "t": "Vor dem Haus liegt ein Stolperstein.",
-      "s": "There is a stumbling stone in front of the building."
+      "s": "There is a stumbling stone in front of the building.",
+      "alts": [
+        "Ein Stolperstein liegt vor dem Haus."
+      ]
     },
     {
       "t": "Wir haben eine Gedenkstätte besucht.",
@@ -583,7 +610,10 @@
     },
     {
       "t": "Genau genommen ist das falsch.",
-      "s": "Strictly speaking, that is wrong."
+      "s": "Strictly speaking, that is wrong.",
+      "alts": [
+        "Das ist genau genommen falsch."
+      ]
     },
     {
       "t": "Die letzten Überlebenden sind sehr alt.",
@@ -591,11 +621,17 @@
     },
     {
       "t": "Man darf nichts verharmlosen.",
-      "s": "Nothing must be played down."
+      "s": "Nothing must be played down.",
+      "alts": [
+        "Nichts darf man verharmlosen."
+      ]
     },
     {
       "t": "Aus der Geschichte kann man Lehren ziehen.",
-      "s": "Lessons can be drawn from history."
+      "s": "Lessons can be drawn from history.",
+      "alts": [
+        "Man kann aus der Geschichte Lehren ziehen."
+      ]
     }
   ],
   "speaking": {
@@ -625,7 +661,7 @@
         "s": "Those who know how exclusion begins recognize the warning signs sooner."
       },
       {
-        "t": "Genau betrachtet, geht es also weniger um die Vergangenheit als um die Gegenwart.",
+        "t": "Genau betrachtet geht es also weniger um die Vergangenheit als um die Gegenwart.",
         "s": "Looked at closely, it is therefore less about the past than about the present."
       },
       {
@@ -640,7 +676,7 @@
           "s": "How are difficult chapters of history remembered in your home country?"
         },
         "a": {
-          "t": "In meinem Heimatland gibt es Gedenktage und Museen, über manche Ereignisse wird jedoch kaum gesprochen. Offen gesagt, wünsche ich mir dort eine ehrlichere Aufarbeitung.",
+          "t": "In meinem Heimatland gibt es Gedenktage und Museen, über manche Ereignisse wird jedoch kaum gesprochen. Offen gesagt wünsche ich mir dort eine ehrlichere Aufarbeitung.",
           "s": "In my home country there are days of remembrance and museums, but some events are hardly spoken about. Frankly, I would like to see a more honest reappraisal there."
         },
         "h": "die Aufarbeitung · offen gesagt"
@@ -665,7 +701,7 @@
           "t": "Meines Erachtens wirken Einzelschicksale stärker als abstrakte Daten. Wer die Geschichte eines Menschen aus der eigenen Straße kennt, vergisst sie nicht so leicht.",
           "s": "In my opinion, individual fates have a stronger effect than abstract data. Those who know the story of a person from their own street do not forget it so easily."
         },
-        "h": "das Einzelschicksal · der Stolperstein"
+        "h": "das Einzelschicksal · meines Erachtens"
       }
     ]
   }

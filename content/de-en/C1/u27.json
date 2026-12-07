@@ -189,7 +189,10 @@
     {
       "id": "p03",
       "t": "Meine Daten gehören mir.",
-      "s": "My data belongs to me."
+      "s": "My data belongs to me.",
+      "alts": [
+        "Mir gehören meine Daten."
+      ]
     },
     {
       "id": "p04",
@@ -204,7 +207,10 @@
     {
       "id": "p06",
       "t": "Das ist mir nicht geheuer.",
-      "s": "I don't feel comfortable with that."
+      "s": "I don't feel comfortable with that.",
+      "alts": [
+        "Mir ist das nicht geheuer."
+      ]
     },
     {
       "id": "p07",
@@ -214,7 +220,10 @@
     {
       "id": "p08",
       "t": "Man wird auf Schritt und Tritt verfolgt.",
-      "s": "You are tracked at every turn."
+      "s": "You are tracked at every turn.",
+      "alts": [
+        "Auf Schritt und Tritt wird man verfolgt."
+      ]
     }
   ],
   "dialogue": {
@@ -276,11 +285,11 @@
       {
         "sp": "A",
         "t": "Du hast ja recht. Ich ärgere mich schon, nicht genauer hingeschaut zu haben.",
-        "s": "You're right. I'm already annoyed at not having looked more closely."
+        "s": "You're right. I really am annoyed with myself for not having looked more closely."
       },
       {
         "sp": "B",
-        "t": "Schau wenigstens in die Einstellungen. Den Zugriff auf den Standort und die persönliche Werbung kann man meistens abschalten.",
+        "t": "Schau wenigstens in die Einstellungen. Den Zugriff auf den Standort und die personalisierte Werbung kann man meistens abschalten.",
         "s": "At least look in the settings. Access to your location and personalized advertising can usually be switched off."
       }
     ]
@@ -292,7 +301,7 @@
         "t": "Ohne gefragt zu werden · gelesen zu haben",
         "s": "Infinitive clauses in the passive and the perfect"
       },
-      "explain": "An infinitive with **zu** can also be **passive** or refer to something that happened **earlier**.\n**Passive** (something is done to the subject): participle + **zu werden** → Niemand hat Lust, **beobachtet zu werden**.\n**Perfect** (the action lies before that of the main clause): participle + **zu haben / zu sein** → Er behauptet, die Mail nie **erhalten zu haben**. · Sie ist froh, früh **gegangen zu sein**.\n**Perfect passive:** participle + **worden zu sein** → Sie ärgert sich, nicht **informiert worden zu sein**.\nThese forms follow the same expressions as simple infinitive clauses and also **ohne**, **statt** and **um**: Er wurde gefilmt, **ohne gefragt zu werden**. · Sie klickte auf Akzeptieren, **ohne** den Text **gelesen zu haben**.\nAs always, the infinitive clause is possible only when its subject is the **same** as in the main clause; otherwise a **dass**-clause is needed.",
+      "explain": "An infinitive with **zu** can also be **passive** or refer to something that happened **earlier**.\n**Passive** (something is done to the subject): participle + **zu werden** → Niemand hat Lust, **beobachtet zu werden**.\n**Perfect** (the action lies before that of the main clause): participle + **zu haben / zu sein** → Er behauptet, die Mail nie **erhalten zu haben**. · Sie ist froh, früh **gegangen zu sein**.\n**Perfect passive:** participle + **worden zu sein** → Sie ärgert sich, nicht **informiert worden zu sein**.\nThese forms follow the same expressions as simple infinitive clauses and also **ohne**, **statt** and **um**: Er wurde gefilmt, **ohne gefragt zu werden**. · Sie klickte auf Akzeptieren, **ohne** den Text **gelesen zu haben**.\nThe infinitive clause is possible only when its understood subject is already named in the main clause – usually the **subject** (Er behauptet, nichts gewusst zu haben), with verbs like *vorwerfen* or *bitten* the **object** (Man wirft ihm vor, gelogen zu haben); otherwise a **dass**-clause is needed.",
       "examples": [
         {
           "t": "Viele Menschen haben Angst, im Internet betrogen zu werden.",
@@ -464,8 +473,8 @@
         "s": "In 2018 the European Union tried to shift the balance of power with the General Data Protection Regulation."
       },
       {
-        "t": "Seitdem dürfen personenbezogene Daten nur noch verarbeitet werden, wenn die Betroffenen zugestimmt haben oder ein Gesetz es erlaubt.",
-        "s": "Since then personal data may be processed only if those concerned have consented or a law permits it."
+        "t": "Personenbezogene Daten dürfen danach nur verarbeitet werden, wenn die Betroffenen zugestimmt haben oder ein Gesetz es erlaubt.",
+        "s": "Under it, personal data may be processed only if those concerned have consented or a law permits it."
       },
       {
         "t": "Jeder hat das Recht, Auskunft über gespeicherte Daten zu erhalten und ihre Löschung zu verlangen.",
@@ -562,15 +571,24 @@
   "sentences": [
     {
       "t": "Meine Privatsphäre ist mir wichtig.",
-      "s": "My privacy is important to me."
+      "s": "My privacy is important to me.",
+      "alts": [
+        "Mir ist meine Privatsphäre wichtig."
+      ]
     },
     {
       "t": "Die App sammelt ständig Daten.",
-      "s": "The app constantly collects data."
+      "s": "The app constantly collects data.",
+      "alts": [
+        "Ständig sammelt die App Daten."
+      ]
     },
     {
       "t": "Ich habe meine Einwilligung widerrufen.",
-      "s": "I have withdrawn my consent."
+      "s": "I have withdrawn my consent.",
+      "alts": [
+        "Meine Einwilligung habe ich widerrufen."
+      ]
     },
     {
       "t": "Die Nachrichten sind verschlüsselt.",
@@ -649,7 +667,7 @@
           "t": "Für einen Dienst, den ich täglich nutze, wäre ich durchaus bereit, ein paar Euro im Monat zu zahlen. Voraussetzung wäre, dass nachvollziehbar ist, was mit meinen Daten geschieht.",
           "s": "For a service that I use daily I would certainly be prepared to pay a few euros a month. The condition would be that it is clear what happens to my data."
         },
-        "h": "nachvollziehbar · personenbezogene Daten"
+        "h": "nachvollziehbar · die Voraussetzung"
       },
       {
         "q": {
@@ -660,7 +678,7 @@
           "t": "Ich sehe das kritisch, weil jeder erfasst wird, ohne gefragt zu werden. An besonders gefährdeten Orten halte ich sie unter strengen Regeln jedoch für vertretbar.",
           "s": "I view that critically, because everyone is recorded without being asked. At particularly vulnerable locations, however, I consider them justifiable under strict rules."
         },
-        "h": "die Gesichtserkennung · ohne gefragt zu werden"
+        "h": "erfassen · ohne gefragt zu werden"
       }
     ]
   }

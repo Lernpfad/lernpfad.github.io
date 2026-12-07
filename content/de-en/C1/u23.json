@@ -99,7 +99,7 @@
       "emoji": "🗣",
       "ex": {
         "t": "Wer viel liest, erweitert seinen Wortschatz ganz nebenbei.",
-        "s": "Those who read a lot expand their vocabulary quite incidentally."
+        "s": "Those who read a lot expand their vocabulary without even trying."
       },
       "sym": true
     },
@@ -178,7 +178,11 @@
     {
       "id": "p01",
       "t": "Das sagt man heute nicht mehr.",
-      "s": "People don't say that anymore."
+      "s": "People don't say that anymore.",
+      "alts": [
+        "Heute sagt man das nicht mehr.",
+        "Man sagt das heute nicht mehr."
+      ]
     },
     {
       "id": "p02",
@@ -193,12 +197,18 @@
     {
       "id": "p04",
       "t": "Das darfst du nicht so wörtlich nehmen.",
-      "s": "You mustn't take that so literally."
+      "s": "You mustn't take that so literally.",
+      "alts": [
+        "Du darfst das nicht so wörtlich nehmen."
+      ]
     },
     {
       "id": "p05",
       "t": "Mir fehlen die Worte.",
-      "s": "Words fail me."
+      "s": "Words fail me.",
+      "alts": [
+        "Die Worte fehlen mir."
+      ]
     },
     {
       "id": "p06",
@@ -208,12 +218,19 @@
     {
       "id": "p07",
       "t": "Wo kommt das Wort eigentlich her?",
-      "s": "Where does the word actually come from?"
+      "s": "Where does the word actually come from?",
+      "alts": [
+        "Wo kommt eigentlich das Wort her?"
+      ]
     },
     {
       "id": "p08",
       "t": "Dafür gibt es kein deutsches Wort.",
-      "s": "There's no German word for that."
+      "s": "There's no German word for that.",
+      "alts": [
+        "Es gibt dafür kein deutsches Wort.",
+        "Es gibt kein deutsches Wort dafür."
+      ]
     }
   ],
   "dialogue": {
@@ -260,7 +277,7 @@
       {
         "sp": "B",
         "t": "Mama, du sagst selbst Friseur, Portemonnaie und Balkon. Das ist auch nicht gerade urdeutsch.",
-        "s": "Mom, you yourself say Friseur, Portemonnaie and Balkon. Those aren't exactly ancient German either."
+        "s": "Mom, you yourself say Friseur, Portemonnaie and Balkon. Those aren't exactly pure German either."
       },
       {
         "sp": "A",
@@ -291,7 +308,7 @@
         "t": "Das Meeting, die Hobbys, gegoogelt",
         "s": "English words in German grammar"
       },
-      "explain": "English words that enter German are fitted into **German grammar**.\n**Gender.** Every noun needs an article. It often follows the **German equivalent** (die E-Mail ← die Post, der Job ← der Beruf) or the **ending**: nouns in **-er** are masculine (der Computer, der Manager), nouns in **-ing** and nouns made from verbs are neuter (das Meeting, das Training, das Feedback, das Update), nouns in **-ion** and **-ness** are feminine (die Präsentation, die Fitness). A few vary: der or das Blog.\n**Plural.** Most take **-s**: die Teams, die Jobs, die Meetings. Nouns in **-er** have **no ending**: die Computer, die Manager. Nouns in **-y** simply add **-s**: die Hobb**ys**, die Part**ys** (never -ies).\n**Verbs** are regular: ich google, du googelst; the participle has **ge-** and **-t**: **gegoogelt, gechattet, gepostet, gemanagt, gesurft**.\n**Adjectives** take normal endings: ein fair**er** Preis, das cool**e** Design.\nAll nouns are **capitalized**; compounds are written as one word or with a hyphen: das Onlinebanking, der Homeoffice-Tag.",
+      "explain": "English words that enter German are fitted into **German grammar**.\n**Gender.** Every noun needs an article. It often follows the **German equivalent** (die E-Mail ← die Post, der Job ← der Beruf) or the **ending**: nouns in **-er** are masculine (der Computer, der Manager), nouns in **-ing** and nouns made from a verb + particle are neuter (das Meeting, das Training, das Feedback, das Update), while short nouns made from a verb are usually masculine (der Chat, der Talk, der Download); nouns in **-ion** and **-ness** are feminine (die Session, die Fitness). A few vary: der or das Blog.\n**Plural.** Most take **-s**: die Teams, die Jobs, die Meetings. Nouns in **-er** have **no ending**: die Computer, die Manager. Nouns in **-y** simply add **-s**: die Hobb**ys**, die Part**ys** (never -ies).\n**Verbs** are regular: ich google, du googelst; the participle has **ge-** and **-t**: **gegoogelt, gechattet, gepostet, gemanagt, gesurft**.\n**Adjectives** take normal endings: ein fair**er** Preis, das cool**e** Design.\nAll nouns are **capitalized**; compounds are written as one word or with a hyphen: das Onlinebanking, der Homeoffice-Tag.",
       "examples": [
         {
           "t": "Ich habe den ganzen Abend im Internet gesurft.",
@@ -456,16 +473,16 @@
         "s": "Even then lovers of the language tried to replace foreign words with German ones."
       },
       {
-        "t": "Dem Dichter Philipp von Zesen verdanken wir Wörter wie Anschrift, Leidenschaft und Augenblick, die neben Adresse, Passion und Moment bis heute geläufig sind.",
-        "s": "To the poet Philipp von Zesen we owe words such as Anschrift, Leidenschaft and Augenblick, which are still common today alongside Adresse, Passion and Moment."
+        "t": "Dem Dichter Philipp von Zesen verdanken wir Wörter wie Anschrift, Leidenschaft und Abstand, die neben Adresse, Passion und Distanz bis heute geläufig sind.",
+        "s": "To the poet Philipp von Zesen we owe words such as Anschrift, Leidenschaft and Abstand, which are still common today alongside Adresse, Passion and Distanz."
       },
       {
         "t": "Andere seiner Vorschläge, etwa Tageleuchter für Fenster, setzten sich dagegen nie durch.",
         "s": "Others of his suggestions, such as Tageleuchter for window, by contrast never caught on."
       },
       {
-        "t": "Dabei ist auch das Wort Fenster kein ursprünglich deutsches, sondern stammt wie Mauer, Wein und Straße aus dem Lateinischen.",
-        "s": "Yet the word Fenster is not originally German either but, like Mauer, Wein and Straße, comes from Latin."
+        "t": "Dabei ist auch das Wort Fenster kein ursprünglich deutsches, sondern stammt wie Mauer, Käse und Straße aus dem Lateinischen.",
+        "s": "Yet the word Fenster is not originally German either but, like Mauer, Käse and Straße, comes from Latin."
       },
       {
         "t": "Nach einigen Jahrhunderten empfindet niemand mehr solche Lehnwörter als fremd.",
@@ -578,7 +595,10 @@
   "sentences": [
     {
       "t": "Sprache verändert sich ständig.",
-      "s": "Language is constantly changing."
+      "s": "Language is constantly changing.",
+      "alts": [
+        "Ständig verändert sich Sprache."
+      ]
     },
     {
       "t": "Dieses Wort ist längst veraltet.",
@@ -590,23 +610,38 @@
     },
     {
       "t": "Ich habe das Wort gegoogelt.",
-      "s": "I googled the word."
+      "s": "I googled the word.",
+      "alts": [
+        "Das Wort habe ich gegoogelt."
+      ]
     },
     {
       "t": "Viele Wörter stammen aus dem Lateinischen.",
-      "s": "Many words come from Latin."
+      "s": "Many words come from Latin.",
+      "alts": [
+        "Aus dem Lateinischen stammen viele Wörter."
+      ]
     },
     {
       "t": "Das meine ich im übertragenen Sinn.",
-      "s": "I mean that in a figurative sense."
+      "s": "I mean that in a figurative sense.",
+      "alts": [
+        "Ich meine das im übertragenen Sinn."
+      ]
     },
     {
       "t": "Die Jugendsprache verstehe ich kaum.",
-      "s": "I hardly understand youth slang."
+      "s": "I hardly understand youth slang.",
+      "alts": [
+        "Ich verstehe die Jugendsprache kaum."
+      ]
     },
     {
       "t": "Das Wort hat sich längst eingebürgert.",
-      "s": "The word has long since become established."
+      "s": "The word has long since become established.",
+      "alts": [
+        "Längst hat sich das Wort eingebürgert."
+      ]
     }
   ],
   "speaking": {
@@ -625,7 +660,7 @@
       },
       {
         "t": "Manche Leute halten das für schlechten Stil, ich sehe darin eher einen Reichtum.",
-        "s": "Some people consider that bad style; I see it rather as a richness."
+        "s": "Some people consider that bad style; I see it more as an asset."
       },
       {
         "t": "An Anglizismen im Deutschen störe ich mich kaum, solange alle verstehen, was gemeint ist.",
@@ -640,8 +675,8 @@
         "s": "I am especially fond of German idioms that must not be taken literally."
       },
       {
-        "t": "Dass jemand nur Bahnhof versteht, fand ich anfangs rätselhaft und heute einfach wunderbar.",
-        "s": "That someone \"understands only train station\" I found puzzling at first and simply wonderful today."
+        "t": "Dass jemand nur Bahnhof versteht, fand ich anfangs rätselhaft, heute finde ich es einfach wunderbar.",
+        "s": "That someone \"understands only train station\" I found puzzling at first; today I find it simply wonderful."
       }
     ],
     "prompts": [
@@ -665,7 +700,7 @@
           "t": "Im Alltag stören sie mich nicht, zumal viele kürzer sind als die deutschen Entsprechungen. In offiziellen Texten finde ich sie allerdings oft überflüssig.",
           "s": "In everyday life they don't bother me, especially since many are shorter than the German equivalents. In official texts, however, I often find them superfluous."
         },
-        "h": "der Anglizismus · überflüssig"
+        "h": "die Entsprechung · überflüssig"
       },
       {
         "q": {
@@ -673,7 +708,7 @@
           "s": "Which German idiom do you particularly like?"
         },
         "a": {
-          "t": "Mir gefällt die Redewendung, jemandem die Daumen zu drücken. Im übertragenen Sinn bedeutet sie, dass man jemandem Glück wünscht.",
+          "t": "Mir gefällt die Redewendung jemandem die Daumen drücken. Im übertragenen Sinn bedeutet sie, dass man jemandem Glück wünscht.",
           "s": "I like the idiom of pressing one's thumbs for someone. In a figurative sense it means wishing someone luck."
         },
         "h": "die Redewendung · im übertragenen Sinn"

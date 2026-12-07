@@ -179,17 +179,23 @@
     {
       "id": "p01",
       "t": "Europa spricht nicht mit einer Stimme.",
-      "s": "Europe does not speak with one voice."
+      "s": "Europe does not speak with one voice.",
+      "alts": [
+        "Mit einer Stimme spricht Europa nicht."
+      ]
     },
     {
       "id": "p02",
       "t": "Darüber ist das letzte Wort noch nicht gesprochen.",
-      "s": "The last word has not yet been spoken on that."
+      "s": "The last word has not yet been spoken on that.",
+      "alts": [
+        "Das letzte Wort ist darüber noch nicht gesprochen."
+      ]
     },
     {
       "id": "p03",
       "t": "Die Fronten sind verhärtet.",
-      "s": "The fronts have hardened."
+      "s": "Positions have hardened."
     },
     {
       "id": "p04",
@@ -209,12 +215,18 @@
     {
       "id": "p07",
       "t": "Hier ist Fingerspitzengefühl gefragt.",
-      "s": "This calls for tact."
+      "s": "This calls for tact.",
+      "alts": [
+        "Fingerspitzengefühl ist hier gefragt."
+      ]
     },
     {
       "id": "p08",
       "t": "Gemeinsam sind wir stärker.",
-      "s": "Together we are stronger."
+      "s": "Together we are stronger.",
+      "alts": [
+        "Wir sind gemeinsam stärker."
+      ]
     }
   ],
   "dialogue": {
@@ -236,7 +248,10 @@
       {
         "sp": "A",
         "t": "Gregor, gehst du am Sonntag zur Europawahl?",
-        "s": "Gregor, are you going to vote in the European election on Sunday?"
+        "s": "Gregor, are you going to vote in the European election on Sunday?",
+        "alts": [
+          "Gehst du am Sonntag zur Europawahl, Gregor?"
+        ]
       },
       {
         "sp": "B",
@@ -292,7 +307,7 @@
         "t": "Der Einfluss auf, die Kritik an, die Forderung nach",
         "s": "Nouns with fixed prepositions"
       },
-      "explain": "Many nouns are followed by a **fixed preposition**, which has to be learned together with the noun. Often it is the same as that of the related verb or adjective: abhängen **von** → die Abhängigkeit **von**; antworten **auf** → die Antwort **auf**; zweifeln **an** → der Zweifel **an**.\nSometimes, however, the noun takes a preposition where the verb has **none** or a **different** one: etw. kritisieren → die Kritik **an** + dative; etw. fordern → die Forderung **nach**; etw. brauchen → der Bedarf **an** + dative; sich interessieren **für** → das Interesse **an** + dative.\nWhen a clause follows, the preposition appears as **da(r)-**: der Zweifel **daran**, dass …; die Angst **davor**, zu …\nIn formal texts such nouns often form long chains: die **Kritik an** der **Abhängigkeit von** Importen.",
+      "explain": "Many nouns are followed by a **fixed preposition**, which has to be learned together with the noun. Often it is the same as that of the related verb or adjective: abhängen **von** → die Abhängigkeit **von**; antworten **auf** → die Antwort **auf**; zweifeln **an** → der Zweifel **an**.\nSometimes, however, the noun takes a preposition where the verb has **none** or a **different** one: etw. kritisieren → die Kritik **an** + dative; etw. fordern → die Forderung **nach**; etw. brauchen → der Bedarf **an** + dative; sich interessieren **für** → das Interesse **an** + dative (*für* is also possible).\nWhen a clause follows, the preposition appears as **da(r)-**: der Zweifel **daran**, dass …; die Angst **davor**, zu …\nIn formal texts such nouns often form long chains: die **Kritik an** der **Abhängigkeit von** Importen.",
       "examples": [
         {
           "t": "Der Bedarf an gemeinsamen Regeln ist groß.",
@@ -369,7 +384,11 @@
         {
           "type": "order",
           "t": "Darauf haben wir keinen Einfluss.",
-          "s": "We have no influence on that."
+          "s": "We have no influence on that.",
+          "alts": [
+            "Wir haben darauf keinen Einfluss.",
+            "Wir haben keinen Einfluss darauf."
+          ]
         },
         {
           "type": "type",
@@ -377,10 +396,11 @@
           "cue": "Die Bürger interessieren sich immer mehr für Europa.",
           "t": "Das Interesse der Bürger ___ Europa wächst.",
           "answer": [
-            "an"
+            "an",
+            "für"
           ],
           "s": "Citizens' interest in Europe is growing.",
-          "why": "sich interessieren für, but: das Interesse an + dative."
+          "why": "sich interessieren für, but usually: das Interesse an + dative (für is also possible)."
         },
         {
           "type": "choice",
@@ -501,8 +521,8 @@
         "s": "The planned enlargement makes the debate urgent."
       },
       {
-        "t": "Mehrere Staaten des westlichen Balkans sowie die Ukraine streben die Mitgliedschaft an.",
-        "s": "Several states of the western Balkans as well as Ukraine are seeking membership."
+        "t": "Unter anderem streben mehrere Staaten des westlichen Balkans und die Ukraine die Mitgliedschaft an.",
+        "s": "Among others, several states of the western Balkans and Ukraine are seeking membership."
       },
       {
         "t": "Mit mehr als dreißig Mitgliedern, so die Sorge, wäre eine Union, in der jeder alles verhindern kann, kaum noch handlungsfähig.",
@@ -591,7 +611,10 @@
     },
     {
       "t": "Das Abkommen wurde gestern unterzeichnet.",
-      "s": "The agreement was signed yesterday."
+      "s": "The agreement was signed yesterday.",
+      "alts": [
+        "Gestern wurde das Abkommen unterzeichnet."
+      ]
     },
     {
       "t": "Jedes Land hat ein Vetorecht.",
@@ -599,7 +622,10 @@
     },
     {
       "t": "Der Gipfel endete ohne Ergebnis.",
-      "s": "The summit ended without a result."
+      "s": "The summit ended without a result.",
+      "alts": [
+        "Ohne Ergebnis endete der Gipfel."
+      ]
     },
     {
       "t": "Die Sanktionen zeigen kaum Wirkung.",
@@ -607,7 +633,10 @@
     },
     {
       "t": "Daran besteht kein Zweifel.",
-      "s": "There is no doubt about that."
+      "s": "There is no doubt about that.",
+      "alts": [
+        "Kein Zweifel besteht daran."
+      ]
     },
     {
       "t": "Diplomatie braucht viel Geduld.",
@@ -674,7 +703,7 @@
           "t": "Grundsätzlich bin ich dafür, weil eine Mitgliedschaft Stabilität und Wohlstand fördert. Voraussetzung dafür ist allerdings, dass die Union vorher ihre eigenen Regeln reformiert.",
           "s": "In principle I am in favor, because membership promotes stability and prosperity. A prerequisite for this, however, is that the Union first reforms its own rules."
         },
-        "h": "die Erweiterung · die Voraussetzung für"
+        "h": "die Mitgliedschaft · die Voraussetzung für"
       },
       {
         "q": {
@@ -685,7 +714,7 @@
           "t": "Die Beziehungen zu den Nachbarländern sind wirtschaftlich eng, politisch aber nicht immer einfach. Ich wünsche mir mehr Austausch, vor allem für Studierende.",
           "s": "Relations with the neighboring countries are close economically but not always easy politically. I would like to see more exchange, especially for students."
         },
-        "h": "die Beziehung zu · das Abkommen"
+        "h": "die Beziehung zu · der Austausch"
       }
     ]
   }

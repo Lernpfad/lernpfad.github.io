@@ -15,7 +15,7 @@
     {
       "id": "w01",
       "t": "die Rechtsprechung",
-      "s": "case law, jurisdiction, administration of justice",
+      "s": "case law, court rulings; administration of justice",
       "emoji": "",
       "ex": {
         "t": "Die Rechtsprechung zu diesem Thema hat sich in den letzten Jahren gewandelt.",
@@ -116,11 +116,11 @@
     {
       "id": "w11",
       "t": "die Berufung",
-      "s": "appeal; Berufung einlegen = to lodge an appeal",
+      "s": "appeal; Berufung einlegen = to file an appeal",
       "emoji": "",
       "ex": {
         "t": "Gegen das Urteil kann innerhalb einer Woche Berufung eingelegt werden.",
-        "s": "An appeal against the judgment can be lodged within one week."
+        "s": "An appeal against the judgment can be filed within one week."
       }
     },
     {
@@ -183,37 +183,59 @@
     {
       "id": "p02",
       "t": "Recht haben und Recht bekommen sind zweierlei.",
-      "s": "Being in the right and being proved right in court are two different things."
+      "s": "Being in the right and being proved right in court are two different things.",
+      "alts": [
+        "Recht bekommen und Recht haben sind zweierlei."
+      ]
     },
     {
       "id": "p03",
       "t": "Das ist rechtlich nicht haltbar.",
-      "s": "That is not legally tenable."
+      "s": "That is not legally tenable.",
+      "alts": [
+        "Rechtlich ist das nicht haltbar."
+      ]
     },
     {
       "id": "p04",
       "t": "Dagegen werde ich Einspruch einlegen.",
-      "s": "I will lodge an objection against that."
+      "s": "I will file an objection to that.",
+      "alts": [
+        "Ich werde dagegen Einspruch einlegen.",
+        "Ich werde Einspruch dagegen einlegen."
+      ]
     },
     {
       "id": "p05",
       "t": "Unwissenheit schützt vor Strafe nicht.",
-      "s": "Ignorance of the law is no excuse."
+      "s": "Ignorance of the law is no excuse.",
+      "alts": [
+        "Unwissenheit schützt nicht vor Strafe."
+      ]
     },
     {
       "id": "p06",
       "t": "Das Urteil hat mich fassungslos gemacht.",
-      "s": "The verdict left me stunned."
+      "s": "The verdict left me stunned.",
+      "alts": [
+        "Mich hat das Urteil fassungslos gemacht."
+      ]
     },
     {
       "id": "p07",
       "t": "Hier steht Aussage gegen Aussage.",
-      "s": "It is one person's word against another's here."
+      "s": "It is one person's word against another's here.",
+      "alts": [
+        "Aussage steht hier gegen Aussage."
+      ]
     },
     {
       "id": "p08",
       "t": "Das muss ein Gericht klären.",
-      "s": "A court has to settle that."
+      "s": "A court has to settle that.",
+      "alts": [
+        "Ein Gericht muss das klären."
+      ]
     }
   ],
   "dialogue": {
@@ -255,7 +277,10 @@
       {
         "sp": "A",
         "t": "Für das Opfer muss das wie Hohn klingen.",
-        "s": "To the victim that must sound like mockery."
+        "s": "To the victim that must sound like mockery.",
+        "alts": [
+          "Das muss für das Opfer wie Hohn klingen."
+        ]
       },
       {
         "sp": "B",
@@ -269,7 +294,7 @@
       },
       {
         "sp": "B",
-        "t": "Dann muss er die Strafe absitzen. Außerdem ist der Führerschein für fünf Jahre entzogen.",
+        "t": "Dann muss er die Strafe absitzen. Außerdem wurde ihm der Führerschein für fünf Jahre entzogen.",
         "s": "Then he has to serve the sentence. Besides, his driver's license has been revoked for five years."
       },
       {
@@ -280,7 +305,7 @@
       {
         "sp": "B",
         "t": "Das Gefühl kenne ich. Übrigens hat die Staatsanwaltschaft Berufung eingelegt, rechtskräftig ist also noch nichts.",
-        "s": "I know that feeling. Incidentally, the public prosecutor's office has lodged an appeal, so nothing is final yet."
+        "s": "I know that feeling. Incidentally, the public prosecutor's office has filed an appeal, so nothing is final yet."
       }
     ]
   },
@@ -362,7 +387,7 @@
           "answer": [
             "auszufüllenden"
           ],
-          "s": "You will find the documents to be filled in in the attachment.",
+          "s": "You will find the documents to be filled out in the attachment.",
           "why": "Separable verb: zu stands in the middle, plus participle and plural ending → die auszufüllenden Dokumente.",
           "hint": "ausfüllen"
         },
@@ -462,7 +487,7 @@
       },
       {
         "t": "Sie haben nicht nur die Tat zu berücksichtigen, sondern ebenso das Vorleben des Täters, sein Geständnis und die Aussicht, dass er sich künftig an die Gesetze hält.",
-        "s": "They have to take into account not only the offense but also the offender's past life, his confession and the prospect that he will abide by the law in future."
+        "s": "They have to take into account not only the offense but also the offender's past life, his confession and the prospect that he will abide by the law in the future."
       },
       {
         "t": "Das deutsche Strafrecht zielt nämlich weniger auf Vergeltung als darauf, weitere Taten zu verhindern.",
@@ -481,12 +506,12 @@
         "s": "Many decisions are rejected, she says, because nobody knows the reasons, not because they are wrong."
       },
       {
-        "t": "In einigen Bundesländern erläutern Gerichte ihre Urteile inzwischen in kurzen, allgemein verständlichen Mitteilungen.",
-        "s": "In some federal states, courts now explain their rulings in short, generally comprehensible statements."
+        "t": "Viele Gerichte erläutern wichtige Urteile inzwischen in kurzen, allgemein verständlichen Pressemitteilungen.",
+        "s": "Many courts now explain important rulings in short, generally comprehensible press releases."
       },
       {
-        "t": "Erste Untersuchungen deuten darauf hin, dass dies das Vertrauen in die Justiz stärkt.",
-        "s": "Initial studies indicate that this strengthens trust in the justice system."
+        "t": "Befürworter erwarten, dass dies das Vertrauen in die Justiz stärkt.",
+        "s": "Supporters expect this to strengthen trust in the justice system."
       },
       {
         "t": "Kritik an Urteilen bleibt gleichwohl legitim und sogar notwendig.",
@@ -579,7 +604,7 @@
     },
     {
       "t": "Er hat Berufung eingelegt.",
-      "s": "He has lodged an appeal."
+      "s": "He has filed an appeal."
     },
     {
       "t": "Das verstößt gegen das Grundgesetz.",
@@ -591,7 +616,10 @@
     },
     {
       "t": "Der Prozess endete mit einem Freispruch.",
-      "s": "The trial ended in an acquittal."
+      "s": "The trial ended in an acquittal.",
+      "alts": [
+        "Mit einem Freispruch endete der Prozess."
+      ]
     },
     {
       "t": "Sie will die Firma verklagen.",
@@ -643,7 +671,7 @@
           "t": "Ja, bei einem Fall von Steuerbetrug erschien mir die Strafe viel zu milde. Als ich die Begründung las, konnte ich die Entscheidung allerdings besser nachvollziehen.",
           "s": "Yes, in a case of tax fraud the sentence seemed far too lenient to me. When I read the reasoning, however, I was better able to understand the decision."
         },
-        "h": "das Urteil · nachvollziehen"
+        "h": "die Begründung · nachvollziehen"
       },
       {
         "q": {
@@ -652,7 +680,7 @@
         },
         "a": {
           "t": "Härtere Strafen schrecken nach meiner Überzeugung kaum ab. Wichtiger ist, dass Taten schnell aufgeklärt werden und die Strafe verhältnismäßig bleibt.",
-          "s": "In my conviction, harsher punishments are hardly a deterrent. It is more important that offenses are solved quickly and that the punishment remains proportionate."
+          "s": "I am convinced that harsher punishments are hardly a deterrent. It is more important that offenses are solved quickly and that the punishment remains proportionate."
         },
         "h": "verhältnismäßig · abschrecken"
       },

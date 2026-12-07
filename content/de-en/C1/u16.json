@@ -177,7 +177,13 @@
     {
       "id": "p01",
       "t": "Das kann ich mit meinem Gewissen nicht vereinbaren.",
-      "s": "I cannot reconcile that with my conscience."
+      "s": "I cannot reconcile that with my conscience.",
+      "alts": [
+        "Ich kann das mit meinem Gewissen nicht vereinbaren.",
+        "Mit meinem Gewissen kann ich das nicht vereinbaren.",
+        "Das kann ich nicht mit meinem Gewissen vereinbaren.",
+        "Ich kann das nicht mit meinem Gewissen vereinbaren."
+      ]
     },
     {
       "id": "p02",
@@ -187,22 +193,34 @@
     {
       "id": "p03",
       "t": "Das muss jeder für sich selbst entscheiden.",
-      "s": "Everyone has to decide that for themselves."
+      "s": "Everyone has to decide that for themselves.",
+      "alts": [
+        "Jeder muss das für sich selbst entscheiden."
+      ]
     },
     {
       "id": "p04",
       "t": "Der Zweck heiligt nicht die Mittel.",
-      "s": "The end does not justify the means."
+      "s": "The end does not justify the means.",
+      "alts": [
+        "Der Zweck heiligt die Mittel nicht."
+      ]
     },
     {
       "id": "p05",
       "t": "Schweigen ist auch eine Entscheidung.",
-      "s": "Remaining silent is also a decision."
+      "s": "Remaining silent is also a decision.",
+      "alts": [
+        "Auch Schweigen ist eine Entscheidung."
+      ]
     },
     {
       "id": "p06",
       "t": "Dafür stehe ich gerade.",
-      "s": "I'll take the blame for that; I answer for it."
+      "s": "I'll take the blame for that; I answer for it.",
+      "alts": [
+        "Ich stehe dafür gerade."
+      ]
     },
     {
       "id": "p07",
@@ -212,7 +230,10 @@
     {
       "id": "p08",
       "t": "Es kommt auf die Umstände an.",
-      "s": "It depends on the circumstances."
+      "s": "It depends on the circumstances.",
+      "alts": [
+        "Auf die Umstände kommt es an."
+      ]
     }
   ],
   "dialogue": {
@@ -244,7 +265,10 @@
       {
         "sp": "A",
         "t": "Und nun machst du dir Vorwürfe.",
-        "s": "And now you're blaming yourself."
+        "s": "And now you're blaming yourself.",
+        "alts": [
+          "Und du machst dir nun Vorwürfe."
+        ]
       },
       {
         "sp": "B",
@@ -353,17 +377,20 @@
             "sofern",
             "solange",
             "falls",
+            "soweit",
             "vorausgesetzt, dass"
           ],
           "s": "You can decide freely provided you bear the consequences yourself.",
-          "why": "Provided that, with the verb at the end → sofern (also solange, falls)."
+          "why": "Provided that, with the verb at the end → sofern (also solange, falls).",
+          "hint": "nicht: wenn"
         },
         {
           "type": "type",
           "t": "Wir müssen jetzt handeln, ___ ist es zu spät.",
           "answer": [
             "sonst",
-            "andernfalls"
+            "andernfalls",
+            "ansonsten"
           ],
           "s": "We have to act now; otherwise it will be too late.",
           "why": "Otherwise in a main clause, with the verb right after it → sonst / andernfalls."
@@ -371,7 +398,10 @@
         {
           "type": "order",
           "t": "Sollte er anrufen, sag mir Bescheid.",
-          "s": "Should he call, let me know."
+          "s": "Should he call, let me know.",
+          "alts": [
+            "Sag mir Bescheid, sollte er anrufen."
+          ]
         },
         {
           "type": "type",
@@ -457,8 +487,8 @@
         "s": "This thought experiment, devised by the British philosopher Philippa Foot in 1967, still occupies ethicists today."
       },
       {
-        "t": "In Befragungen erklären rund neunzig Prozent der Teilnehmer, sie würden die Weiche umstellen.",
-        "s": "In surveys around ninety percent of participants say they would throw the switch."
+        "t": "In Befragungen erklären achtzig bis neunzig Prozent der Teilnehmer, sie würden die Weiche umstellen.",
+        "s": "In surveys eighty to ninety percent of participants say they would throw the switch."
       },
       {
         "t": "Ein Leben zu opfern, um fünf zu retten, erscheint den meisten vernünftig.",
@@ -477,8 +507,8 @@
         "s": "If you pushed him off, the car would come to a halt, and the five workers would be saved."
       },
       {
-        "t": "Rein rechnerisch hat sich nichts geändert, dennoch lehnt die große Mehrheit diese Handlung entschieden ab.",
-        "s": "In purely arithmetical terms nothing has changed, yet the great majority firmly rejects this act."
+        "t": "Rein rechnerisch hat sich nichts geändert, dennoch stößt diese Handlung auf weit größere Ablehnung.",
+        "s": "In purely arithmetical terms nothing has changed, yet this act meets with far greater rejection."
       },
       {
         "t": "Warum wir so unterschiedlich urteilen, erklären zwei klassische Denkschulen.",
@@ -569,7 +599,7 @@
         },
         "options": [
           "Menschen entscheiden rein rechnerisch.",
-          "Unser moralisches Urteil folgt keiner einzigen Regel.",
+          "Unser moralisches Urteil folgt nicht nur einer einzigen Regel.",
           "Die meisten Menschen kennen die Philosophie gut."
         ],
         "answer": 1
@@ -579,15 +609,25 @@
   "sentences": [
     {
       "t": "Jeder trägt Verantwortung für sein Handeln.",
-      "s": "Everyone bears responsibility for their actions."
+      "s": "Everyone bears responsibility for their actions.",
+      "alts": [
+        "Für sein Handeln trägt jeder Verantwortung.",
+        "Jeder trägt für sein Handeln Verantwortung."
+      ]
     },
     {
       "t": "Mein Gewissen lässt das nicht zu.",
-      "s": "My conscience does not allow that."
+      "s": "My conscience does not allow that.",
+      "alts": [
+        "Das lässt mein Gewissen nicht zu."
+      ]
     },
     {
       "t": "Das kann niemand rechtfertigen.",
-      "s": "Nobody can justify that."
+      "s": "Nobody can justify that.",
+      "alts": [
+        "Niemand kann das rechtfertigen."
+      ]
     },
     {
       "t": "Das ist ein echtes Dilemma.",
@@ -595,11 +635,14 @@
     },
     {
       "t": "Sollte er anrufen, bin ich nicht da.",
-      "s": "Should he call, I'm not here."
+      "s": "Should he call, I'm not here.",
+      "alts": [
+        "Ich bin nicht da, sollte er anrufen."
+      ]
     },
     {
       "t": "Zivilcourage erfordert Mut.",
-      "s": "Moral courage takes courage."
+      "s": "Standing up for others takes courage."
     },
     {
       "t": "Gleichgültigkeit ist keine Lösung.",
@@ -607,7 +650,10 @@
     },
     {
       "t": "Man muss vieles hinterfragen.",
-      "s": "You have to question many things."
+      "s": "You have to question many things.",
+      "alts": [
+        "Vieles muss man hinterfragen."
+      ]
     }
   ],
   "speaking": {
@@ -652,10 +698,10 @@
           "s": "Would you step in to help a stranger in a dangerous situation?"
         },
         "a": {
-          "t": "Das hängt von den Umständen ab. Sollte ich mich selbst in Gefahr bringen, würde ich zumindest die Polizei rufen und andere um Hilfe bitten.",
-          "s": "That depends on the circumstances. Should I be putting myself in danger, I would at least call the police and ask others for help."
+          "t": "Das hängt von den Umständen ab. Sollte ich mich dabei selbst in Gefahr bringen, würde ich zumindest die Polizei rufen und andere um Hilfe bitten.",
+          "s": "That depends on the circumstances. If stepping in meant putting myself in danger, I would at least call the police and ask others for help."
         },
-        "h": "eingreifen · die Zivilcourage"
+        "h": "die Umstände · sich in Gefahr bringen"
       },
       {
         "q": {

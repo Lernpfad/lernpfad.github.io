@@ -182,7 +182,11 @@
     {
       "id": "p02",
       "t": "Davon sind wir noch weit entfernt.",
-      "s": "We are still a long way from that."
+      "s": "We are still a long way from that.",
+      "alts": [
+        "Wir sind davon noch weit entfernt.",
+        "Wir sind noch weit davon entfernt."
+      ]
     },
     {
       "id": "p03",
@@ -192,12 +196,18 @@
     {
       "id": "p04",
       "t": "Hier besteht dringender Handlungsbedarf.",
-      "s": "There is an urgent need for action here."
+      "s": "There is an urgent need for action here.",
+      "alts": [
+        "Dringender Handlungsbedarf besteht hier."
+      ]
     },
     {
       "id": "p05",
       "t": "Das greift meiner Ansicht nach zu kurz.",
-      "s": "In my view, that doesn't go far enough."
+      "s": "In my view, that doesn't go far enough.",
+      "alts": [
+        "Meiner Ansicht nach greift das zu kurz."
+      ]
     },
     {
       "id": "p06",
@@ -207,12 +217,18 @@
     {
       "id": "p07",
       "t": "Daran führt kein Weg vorbei.",
-      "s": "There is no way around it."
+      "s": "There is no way around it.",
+      "alts": [
+        "Kein Weg führt daran vorbei."
+      ]
     },
     {
       "id": "p08",
       "t": "Die Weichen werden früh gestellt.",
-      "s": "The course is set early."
+      "s": "The course is set early.",
+      "alts": [
+        "Früh werden die Weichen gestellt."
+      ]
     }
   ],
   "dialogue": {
@@ -359,7 +375,8 @@
           "type": "type",
           "t": "Nach ___ der Schule machte er zunächst eine Ausbildung.",
           "answer": [
-            "Abschluss"
+            "Abschluss",
+            "dem Abschluss"
           ],
           "s": "After finishing school he first did vocational training.",
           "why": "abschließen → der Abschluss; nach + dative replaces a nachdem-clause.",
@@ -368,7 +385,10 @@
         {
           "type": "order",
           "t": "Trotz aller Probleme gab sie nicht auf.",
-          "s": "Despite all the problems she did not give up."
+          "s": "Despite all the problems she did not give up.",
+          "alts": [
+            "Sie gab trotz aller Probleme nicht auf."
+          ]
         },
         {
           "type": "type",
@@ -454,8 +474,8 @@
         "s": "Among children whose parents did not go to university, the figure is only around twenty-five."
       },
       {
-        "t": "Auf jeder weiteren Stufe wird der Trichter enger: Einen Doktortitel erwirbt am Ende nur eines von hundert Arbeiterkindern, aber zehn von hundert Akademikerkindern.",
-        "s": "At each further stage the funnel becomes narrower: in the end only one in a hundred working-class children earns a doctorate, but ten in a hundred children of graduates do."
+        "t": "Auf jeder weiteren Stufe wird der Trichter enger: Einen Doktortitel erwerben am Ende nur zwei von hundert Nichtakademikerkindern, aber sechs von hundert Akademikerkindern.",
+        "s": "At each further stage the funnel becomes narrower: in the end only two in a hundred children of non-graduates earn a doctorate, but six in a hundred children of graduates do."
       },
       {
         "t": "An mangelnder Begabung liegt das nachweislich nicht.",
@@ -510,8 +530,8 @@
         "s": "As long as children are divided among different types of school at the age of ten, they say, the system remains unjust."
       },
       {
-        "t": "Einig sind sich beide Seiten nur darin, dass ein Land ohne Rohstoffe es sich nicht leisten kann, Talente zu verschwenden.",
-        "s": "The two sides agree only that a country without raw materials cannot afford to waste talent."
+        "t": "Einig sind sich beide Seiten nur darin, dass ein rohstoffarmes Land es sich nicht leisten kann, Talente zu verschwenden.",
+        "s": "The two sides agree only that a country poor in raw materials cannot afford to waste talent."
       }
     ],
     "questions": [
@@ -580,7 +600,10 @@
   "sentences": [
     {
       "t": "Bildung darf nicht vom Einkommen abhängen.",
-      "s": "Education must not depend on income."
+      "s": "Education must not depend on income.",
+      "alts": [
+        "Vom Einkommen darf Bildung nicht abhängen."
+      ]
     },
     {
       "t": "Sie hat ein Stipendium bekommen.",
@@ -596,7 +619,10 @@
     },
     {
       "t": "Trotz aller Hürden hat er promoviert.",
-      "s": "Despite all the hurdles he earned a doctorate."
+      "s": "Despite all the hurdles he earned a doctorate.",
+      "alts": [
+        "Er hat trotz aller Hürden promoviert."
+      ]
     },
     {
       "t": "Viele Kinder sind benachteiligt.",
@@ -604,7 +630,10 @@
     },
     {
       "t": "Begabung allein reicht oft nicht aus.",
-      "s": "Talent alone is often not enough."
+      "s": "Talent alone is often not enough.",
+      "alts": [
+        "Oft reicht Begabung allein nicht aus."
+      ]
     },
     {
       "t": "Wir brauchen mehr frühe Förderung.",
@@ -638,8 +667,8 @@
         "s": "I consider targeted support as early as kindergarten particularly important."
       },
       {
-        "t": "Darüber hinaus sollten Stipendien bekannter gemacht und einfacher beantragt werden können.",
-        "s": "In addition, scholarships should be made better known and easier to apply for."
+        "t": "Darüber hinaus sollten Stipendien bekannter und einfacher zu beantragen sein.",
+        "s": "In addition, scholarships should be better known and easier to apply for."
       },
       {
         "t": "Chancengleichheit entsteht nicht von selbst, sie setzt politischen Willen voraus.",
@@ -678,7 +707,7 @@
           "t": "Man könnte mehr Ganztagsschulen einrichten und die Sprachförderung im Kindergarten ausbauen. Außerdem halte ich Mentorenprogramme für sinnvoll, weil persönliche Vorbilder sehr motivieren.",
           "s": "More all-day schools could be set up and language support in kindergarten expanded. I also consider mentoring programs worthwhile because personal role models are very motivating."
         },
-        "h": "benachteiligt · die Förderung"
+        "h": "die Sprachförderung · das Vorbild"
       }
     ]
   }
