@@ -417,7 +417,11 @@
         "um acht Uhr, am Abend, im Mai"
        ]
       }
-     ]
+     ],
+     "off": {
+      "mb": 11,
+      "rev": "b6467e6c22"
+     }
     },
     {
      "id": "A2",
@@ -791,7 +795,11 @@
         "Könnten Sie mir helfen? Ich werde morgen kommen."
        ]
       }
-     ]
+     ],
+     "off": {
+      "mb": 18,
+      "rev": "ef47063566"
+     }
     },
     {
      "id": "B1",
@@ -1064,7 +1072,11 @@
         "speaking": false
        }
       }
-     ]
+     ],
+     "off": {
+      "mb": 17,
+      "rev": "a90d2279ef"
+     }
     },
     {
      "id": "B2",
@@ -1491,7 +1503,7 @@
        "emoji": "💶",
        "goals": [
         "Talk about insurance, taxes and saving for old age",
-        "Report a damage to an insurance company",
+        "File a claim with an insurance company",
         "Negate correctly with nicht, kein, weder … noch and nie"
        ],
        "has": {
@@ -1830,7 +1842,11 @@
         "speaking": true
        }
       }
-     ]
+     ],
+     "off": {
+      "mb": 56,
+      "rev": "e623055ea8"
+     }
     },
     {
      "id": "C1",
@@ -2596,7 +2612,11 @@
         "speaking": true
        }
       }
-     ]
+     ],
+     "off": {
+      "mb": 65,
+      "rev": "1d3120ec64"
+     }
     }
    ]
   },
@@ -2775,7 +2795,11 @@
         "speaking": false
        }
       }
-     ]
+     ],
+     "off": {
+      "mb": 11,
+      "rev": "88b2a299b8"
+     }
     },
     {
      "id": "C1",
@@ -3015,7 +3039,11 @@
         "speaking": false
        }
       }
-     ]
+     ],
+     "off": {
+      "mb": 22,
+      "rev": "926e25b99d"
+     }
     }
    ]
   }
